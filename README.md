@@ -1,0 +1,16 @@
+# Biochamps
+
+Site de materiais de Biologia de **Deschamps Biologia** para o ensino médio. Site estático, hospedado de graça no GitHub Pages.
+
+## Como adicionar um material
+
+1. Coloque o PDF em `materiais/` (ex.: `materiais/1ano-citologia.pdf`).
+2. Gere a capa (primeira página) em `materiais/capas/` com o mesmo nome em `.jpg`.
+3. Acrescente um item na lista `materiais` de `data/materiais.json`, com `serie` e `tema` iguais aos ids definidos em `series`.
+
+## Estrutura
+
+- `index.html`, `serie.html`, `materiais.html`, `material.html`: páginas
+- `flashcards.html`, `mapas.html`: em construção
+- `assets/css/site.css`: visual (cores e fontes da identidade Deschamps Biologia)
+- `assets/js/site.js`: monta cabeçalho, rodapé e listas a partir de `data/materiais.json`

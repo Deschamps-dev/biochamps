@@ -1,0 +1,187 @@
+// Deschamps Biologia: cabeçalho, rodapé e páginas montadas a partir de data/materiais.json
+
+const PAGINAS = [
+  { href: "index.html", nome: "Início" },
+  { href: "materiais.html", nome: "Materiais" },
+  { href: "flashcards.html", nome: "Flashcards" },
+  { href: "mapas.html", nome: "Mapas mentais" },
+];
+
+function esc(texto) {
+  return String(texto ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+function montarCabecalho() {
+  const atual = location.pathname.split("/").pop() || "index.html";
+  const pai = document.body.dataset.secao; // página filha marca qual menu fica ativo
+  const links = PAGINAS.map((p) => {
+    const ativo = p.href === atual || p.href === pai;
+    return `<a href="${p.href}"${ativo ? ' aria-current="page"' : ""}>${p.nome}</a>`;
+  }).join("");
+  const topo = document.createElement("header");
+  topo.className = "topo";
+  topo.innerHTML = `
+    <div class="container">
+      <a class="marca" href="index.html" aria-label="Deschamps Biologia, página inicial">
+        <img src="assets/img/simbolo-deschamps.png" alt="" width="38" height="38">
+        <span class="marca-nome">Deschamps<span class="marca-sub">Biologia</span></span>
+      </a>
+      <button class="menu-botao" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+      <nav class="menu" id="menu" aria-label="Principal">${links}</nav>
+    </div>`;
+  document.body.prepend(topo);
+  const botao = topo.querySelector(".menu-botao");
+  const menu = topo.querySelector(".menu");
+  botao.addEventListener("click", () => {
+    const aberto = menu.classList.toggle("aberto");
+    botao.setAttribute("aria-expanded", String(aberto));
+  });
+
+  const rodape = document.createElement("footer");
+  rodape.className = "rodape";
+  rodape.innerHTML = `
+    <div class="container">
+      <span><strong>Deschamps Biologia</strong> · materiais gratuitos para o ensino médio</span>
+      <a href="https://www.instagram.com/deschamps.bio/" target="_blank" rel="noopener">@deschamps.bio no Instagram</a>
+    </div>`;
+  document.body.append(rodape);
+}
+
+let _dados;
+async function carregarDados() {
+  if (!_dados) {
+    const resp = await fetch("data/materiais.json", { cache: "no-cache" });
+    _dados = await resp.json();
+  }
+  return _dados;
+}
+
+function nomeSerie(dados, id) { return dados.series.find((s) => s.id === id)?.nome ?? ""; }
+function nomeTema(dados, serieId, temaId) {
+  return dados.series.find((s) => s.id === serieId)?.temas.find((t) => t.id === temaId)?.nome ?? "";
+}
+
+function cartaoMaterial(dados, m) {
+  return `
+    <a class="cartao material" href="material.html?id=${encodeURIComponent(m.id)}">
+      <img class="capa" src="${esc(m.capa)}" alt="" loading="lazy">
+      <div class="corpo">
+        <span class="rotulo">${esc(m.tipo)} · ${esc(nomeSerie(dados, m.serie))} · ${esc(nomeTema(dados, m.serie, m.tema))}</span>
+        <h3>${esc(m.titulo)}</h3>
+        <p>${esc(m.descricao)}</p>
+      </div>
+    </a>`;
+}
+
+function recentes(dados) {
+  return [...dados.materiais].sort((a, b) => (b.data || "").localeCompare(a.data || ""));
+}
+
+// Página inicial
+async function paginaInicio() {
+  const dados = await carregarDados();
+  document.getElementById("series").innerHTML = dados.series.map((s) => {
+    const qtd = dados.materiais.filter((m) => m.serie === s.id).length;
+    return `
+      <a class="cartao" href="serie.html?s=${s.id}">
+        <span class="serie-numero">${esc(s.nome)}</span>
+        <p>${esc(s.descricao)}</p>
+        <div class="temas-lista">${s.temas.map((t) => `<span class="tema-chip">${esc(t.nome)}</span>`).join("")}</div>
+        <span class="rotulo" style="margin-top:.4rem">${qtd} ${qtd === 1 ? "material" : "materiais"}</span>
+      </a>`;
+  }).join("");
+  document.getElementById("recentes").innerHTML = recentes(dados).slice(0, 6).map((m) => cartaoMaterial(dados, m)).join("");
+}
+
+// Página de uma série
+async function paginaSerie() {
+  const dados = await carregarDados();
+  const id = new URLSearchParams(location.search).get("s");
+  const serie = dados.series.find((s) => s.id === id) ?? dados.series[0];
+  document.title = `${serie.nome} · Biochamps | Deschamps Biologia`;
+  document.getElementById("serie-nome").textContent = serie.nome;
+  document.getElementById("serie-descricao").textContent = serie.descricao;
+  document.getElementById("temas").innerHTML = serie.temas.map((t) => {
+    const lista = dados.materiais.filter((m) => m.serie === serie.id && m.tema === t.id);
+    const conteudo = lista.length
+      ? `<div class="grade">${lista.map((m) => cartaoMaterial(dados, m)).join("")}</div>`
+      : `<p class="vazio">Materiais de ${esc(t.nome)} chegam em breve.</p>`;
+    return `<section class="tema-bloco" id="${t.id}"><h2>${esc(t.nome)}</h2>${conteudo}</section>`;
+  }).join("");
+}
+
+// Lista de todos os materiais com filtro e busca
+async function paginaMateriais() {
+  const dados = await carregarDados();
+  const filtros = document.getElementById("filtros");
+  const busca = document.getElementById("busca");
+  const alvo = document.getElementById("lista");
+  let serieAtual = new URLSearchParams(location.search).get("s") || "todas";
+
+  filtros.innerHTML = [{ id: "todas", nome: "Todas as séries" }, ...dados.series]
+    .map((s) => `<button class="filtro" data-s="${s.id}" aria-pressed="${s.id === serieAtual}">${esc(s.nome)}</button>`).join("");
+  filtros.addEventListener("click", (e) => {
+    const b = e.target.closest(".filtro");
+    if (!b) return;
+    serieAtual = b.dataset.s;
+    filtros.querySelectorAll(".filtro").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    desenhar();
+  });
+  busca.addEventListener("input", desenhar);
+
+  const normalizar = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  function desenhar() {
+    const termo = normalizar(busca.value.trim());
+    const lista = recentes(dados).filter((m) => {
+      if (serieAtual !== "todas" && m.serie !== serieAtual) return false;
+      if (!termo) return true;
+      const texto = normalizar([m.titulo, m.descricao, m.tipo, nomeTema(dados, m.serie, m.tema)].join(" "));
+      return texto.includes(termo);
+    });
+    alvo.innerHTML = lista.length
+      ? lista.map((m) => cartaoMaterial(dados, m)).join("")
+      : `<p class="vazio">Nenhum material encontrado.</p>`;
+  }
+  desenhar();
+}
+
+// Página de um material
+async function paginaMaterial() {
+  const dados = await carregarDados();
+  const id = new URLSearchParams(location.search).get("id");
+  const m = dados.materiais.find((x) => x.id === id);
+  const alvo = document.getElementById("material");
+  if (!m) {
+    alvo.innerHTML = `<div class="container secao"><p class="vazio">Material não encontrado. <a href="materiais.html">Ver todos os materiais</a>.</p></div>`;
+    return;
+  }
+  document.title = `${m.titulo} · Biochamps | Deschamps Biologia`;
+  const serie = nomeSerie(dados, m.serie);
+  const tema = nomeTema(dados, m.serie, m.tema);
+  alvo.innerHTML = `
+    <section class="cabecalho-pagina">
+      <div class="container material-cabecalho">
+        <div>
+          <span class="trilha"><a href="serie.html?s=${m.serie}">${esc(serie)}</a> › <a href="serie.html?s=${m.serie}#${m.tema}">${esc(tema)}</a></span>
+          <h1>${esc(m.titulo)}</h1>
+          <p>${esc(m.descricao)}</p>
+        </div>
+        <div class="botoes">
+          <a class="botao" href="${esc(m.arquivo)}" download>Baixar PDF</a>
+          <a class="botao secundario" href="${esc(m.arquivo)}" target="_blank" rel="noopener">Abrir em tela cheia</a>
+        </div>
+      </div>
+    </section>
+    <section class="secao">
+      <div class="container">
+        <div class="visualizador">
+          <iframe src="${esc(m.arquivo)}#view=FitH" title="${esc(m.titulo)}"></iframe>
+          <p class="aviso-celular">No celular, toque em <strong>Abrir em tela cheia</strong> para ver os slides, ou em <strong>Baixar PDF</strong> para guardar no aparelho.</p>
+        </div>
+      </div>
+    </section>`;
+}
+
+montarCabecalho();
+const pagina = document.body.dataset.pagina;
+({ inicio: paginaInicio, serie: paginaSerie, materiais: paginaMateriais, material: paginaMaterial }[pagina])?.();

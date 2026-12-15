@@ -1,0 +1,53 @@
+{
+  "series": [
+    {
+      "id": "1ano",
+      "nome": "1º ano",
+      "descricao": "A base da vida: moléculas, células e tecidos.",
+      "temas": [
+        { "id": "bioquimica", "nome": "Bioquímica" },
+        { "id": "citologia", "nome": "Citologia" },
+        { "id": "divisao-celular", "nome": "Divisão celular" },
+        { "id": "embriologia", "nome": "Embriologia" },
+        { "id": "histologia", "nome": "Histologia" }
+      ]
+    },
+    {
+      "id": "2ano",
+      "nome": "2º ano",
+      "descricao": "A diversidade dos seres vivos e o funcionamento do corpo.",
+      "temas": [
+        { "id": "virus", "nome": "Vírus" },
+        { "id": "bacterias", "nome": "Bactérias e protistas" },
+        { "id": "fungos", "nome": "Fungos" },
+        { "id": "botanica", "nome": "Botânica" },
+        { "id": "zoologia", "nome": "Zoologia" },
+        { "id": "fisiologia", "nome": "Fisiologia humana" }
+      ]
+    },
+    {
+      "id": "3ano",
+      "nome": "3º ano",
+      "descricao": "Hereditariedade, evolução e as relações dos seres com o ambiente.",
+      "temas": [
+        { "id": "genetica", "nome": "Genética" },
+        { "id": "evolucao", "nome": "Evolução" },
+        { "id": "ecologia", "nome": "Ecologia" }
+      ]
+    }
+  ],
+  "materiais": [
+    {
+      "id": "2ano-virus",
+      "titulo": "Vírus",
+      "tipo": "Slides",
+      "serie": "2ano",
+      "tema": "virus",
+      "descricao": "Estrutura e organização, tipos de vírus, vírus de RNA, formas de invasão viral e os ciclos lítico e lisogênico.",
+      "arquivo": "materiais/2ano-virus.pdf",
+      "capa": "materiais/capas/2ano-virus.jpg",
+      "paginas": 8,
+      "data": "2026-12-15"
+    }
+  ]
+}
