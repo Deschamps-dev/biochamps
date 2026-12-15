@@ -1,5 +1,8 @@
 // Deschamps Biologia: cabeçalho, rodapé e páginas montadas a partir de data/materiais.json
 
+// Quando o iChamps for liberado, coloque o endereço aqui e o botão da página inicial passa a funcionar.
+const ICHAMPS_URL = "";
+
 const ICONES = {
   inicio: '<path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
   materiais: '<path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5M8.5 13h7M8.5 17h5"/>',
@@ -183,7 +186,7 @@ async function paginaMaterial() {
           <p>${esc(m.descricao)}</p>
         </div>
         <div class="botoes">
-          <a class="botao" href="${esc(m.arquivo)}" download>Baixar PDF</a>
+          <a class="botao secundario" href="${esc(m.arquivo)}" download>Baixar PDF</a>
           <a class="botao secundario" href="${esc(m.arquivo)}" target="_blank" rel="noopener">Abrir em tela cheia</a>
         </div>
       </div>
@@ -196,6 +199,12 @@ async function paginaMaterial() {
       </div>
     </section>`;
   mostrarSlides(m.arquivo, document.getElementById("slides"));
+  // Se houver baralho de flashcards ligado a este material, mostra o atalho
+  fetch("data/flashcards.json", { cache: "no-cache" }).then((r) => r.json()).then((fc) => {
+    const bar = fc.baralhos.find((b) => b.material === m.id);
+    if (bar) alvo.querySelector(".botoes").insertAdjacentHTML("afterbegin",
+      `<a class="botao" href="flashcards.html?b=${encodeURIComponent(bar.id)}">Estudar com flashcards</a>`);
+  }).catch(() => {});
 }
 
 // Desenha cada página do PDF como imagem, só quando ela chega perto da tela (economiza dados no celular)
@@ -255,6 +264,20 @@ function carregarScript(src) {
   });
 }
 
+function ativarIchamps() {
+  const b = document.getElementById("botao-ichamps");
+  if (!b) return;
+  if (ICHAMPS_URL) {
+    b.href = ICHAMPS_URL;
+    b.removeAttribute("aria-disabled");
+    b.closest(".ichamps")?.querySelector(".selo")?.remove();
+  } else {
+    b.textContent = "Acessar o iChamps (em breve)";
+    b.addEventListener("click", (e) => e.preventDefault());
+  }
+}
+
 montarCabecalho();
+ativarIchamps();
 const pagina = document.body.dataset.pagina;
 ({ inicio: paginaInicio, serie: paginaSerie, materiais: paginaMateriais, material: paginaMaterial }[pagina])?.();

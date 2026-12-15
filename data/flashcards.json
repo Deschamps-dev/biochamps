@@ -1,0 +1,29 @@
+{
+  "baralhos": [
+    {
+      "id": "2ano-virus",
+      "titulo": "Vírus",
+      "serie": "2ano",
+      "tema": "virus",
+      "material": "2ano-virus",
+      "descricao": "Estrutura, tipos, invasão da célula e ciclos de reprodução.",
+      "cartoes": [
+        { "f": "Por que os vírus são chamados de acelulares?", "v": "Porque não têm célula: são formados apenas por ácido nucleico envolto por uma cápsula de proteínas (capsídeo)." },
+        { "f": "Quais são os dois componentes básicos de todo vírus?", "v": "Ácido nucleico (DNA ou RNA) e proteínas, que formam o capsídeo." },
+        { "f": "O que é o capsídeo?", "v": "A cápsula de proteínas que envolve e protege o material genético do vírus. É formada por unidades chamadas capsômeros." },
+        { "f": "Por que os vírus são parasitas intracelulares obrigatórios?", "v": "Porque não realizam metabolismo sozinhos: só conseguem se reproduzir dentro de uma célula hospedeira, usando a maquinaria dela." },
+        { "f": "O que é o envelope viral?", "v": "Uma membrana lipoproteica que envolve o capsídeo de alguns vírus (os envelopados), obtida da membrana da célula hospedeira." },
+        { "f": "Desoxivírus x ribovírus: qual a diferença?", "v": "Desoxivírus têm DNA como material genético; ribovírus têm RNA." },
+        { "f": "O que é um retrovírus?", "v": "Um vírus de RNA de fita simples que usa a enzima transcriptase reversa para produzir DNA a partir do seu RNA. Exemplo: HIV." },
+        { "f": "Qual a função da transcriptase reversa?", "v": "Sintetizar DNA a partir de um molde de RNA (o caminho inverso da transcrição)." },
+        { "f": "O que são arbovírus?", "v": "Vírus transmitidos por artrópodes, como mosquitos. Exemplos: dengue, zika e chikungunya." },
+        { "f": "Quais são as três formas de um vírus entrar na célula?", "v": "Injeção do ácido nucleico (bacteriófagos), fusão do envelope com a membrana (HIV) e endocitose (vírus da gripe)." },
+        { "f": "Quais são as etapas do ciclo lítico?", "v": "1. Adsorção (ancoragem)  2. Penetração  3. Replicação (biossíntese)  4. Montagem (maturação)  5. Lise e liberação." },
+        { "f": "O que acontece no ciclo lisogênico?", "v": "O DNA do vírus se integra ao cromossomo da bactéria, virando um prófago, e é copiado junto a cada divisão celular, sem destruir a célula." },
+        { "f": "O que é um prófago?", "v": "O DNA de um bacteriófago integrado ao cromossomo da bactéria hospedeira, durante o ciclo lisogênico." },
+        { "f": "Como o ciclo lisogênico pode virar lítico?", "v": "Quando o prófago é ativado (por exemplo, por estresse na célula), solta-se do cromossomo e inicia o ciclo lítico." },
+        { "f": "Por que os vírus mudam tão rápido e exigem novas vacinas (como a da gripe)?", "v": "Porque sofrem mutações com frequência, principalmente os vírus de RNA, o que altera suas proteínas de superfície." }
+      ]
+    }
+  ]
+}
