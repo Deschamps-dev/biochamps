@@ -17,7 +17,7 @@ Site de materiais de Biologia de **Deschamps Biologia** para o ensino médio. Si
 
 ## Como adicionar um baralho de flashcards
 
-Acrescente um item em `baralhos` de `data/flashcards.json`: `id`, `titulo`, `serie`, `tema`, `material` (id do PDF relacionado, opcional), `descricao` e `cartoes`, uma lista de `{ "f": "pergunta", "v": "resposta" }`. O progresso de cada aluno fica salvo no navegador dele (localStorage), com revisão espaçada inspirada no Anki.
+Acrescente um item em `baralhos` de `data/flashcards.json`: `id`, `titulo`, `serie`, `tema`, `material` (id do PDF relacionado, opcional), `descricao` e `cartoes`, uma lista de `{ "f": "pergunta", "v": "resposta", "img": "tema/desenho.svg" }`. `capa` e `img` apontam para ilustrações SVG em `assets/img/flashcards/` (traço em `currentColor`, destaque em `var(--acento)`). O progresso de cada aluno fica salvo no navegador dele (localStorage), com revisão espaçada inspirada no Anki.
 
 ## iChamps
 

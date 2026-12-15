@@ -10,6 +10,17 @@ const progresso = {
   salvar(p) { try { localStorage.setItem(CHAVE, JSON.stringify(p)); } catch { /* modo anônimo: segue sem salvar */ } },
 };
 
+// Ilustrações em SVG (assets/img/flashcards/...), embutidas na página para herdar as cores do tema
+const _svgs = {};
+function svg(caminho) {
+  if (!caminho) return Promise.resolve("");
+  _svgs[caminho] ??= fetch(`assets/img/flashcards/${caminho}`).then((r) => (r.ok ? r.text() : "")).catch(() => "");
+  return _svgs[caminho];
+}
+async function preencherIlustracoes(raiz) {
+  for (const el of raiz.querySelectorAll("[data-svg]")) el.innerHTML = await svg(el.dataset.svg);
+}
+
 function hojeISO() { return new Date().toISOString().slice(0, 10); }
 
 function estadoDoBaralho(p, id) {
@@ -87,7 +98,7 @@ async function telaLista() {
       return `
         <a class="deck" href="flashcards.html?b=${encodeURIComponent(b.id)}">
           <div class="deck-capa">
-            <div class="deck-pilha" aria-hidden="true"><span></span><span></span><span>?</span></div>
+            <div class="deck-pilha" aria-hidden="true"><span></span><span></span><span data-svg="${esc(b.capa || "")}"></span></div>
             <div class="deck-info">
               <span class="deck-chip">${esc(s.nome)} · ${esc(tema)}</span>
               <h3>${esc(b.titulo)}</h3>
@@ -109,6 +120,7 @@ async function telaLista() {
     return `<section class="tema-bloco"><h2>${esc(s.nome)}</h2><div class="decks">${cartoes}</div></section>`;
   }).join("");
   alvo.innerHTML = blocos || `<p class="vazio">Os primeiros baralhos chegam em breve.</p>`;
+  preencherIlustracoes(alvo);
 }
 
 // Estudo de um baralho
@@ -160,11 +172,13 @@ async function telaEstudo(id) {
         <span class="fc-inner">
           <span class="fc-face fc-frente">
             <span class="fc-tag">${novo ? "Novo" : "Revisão"}</span>
+            ${card.img ? `<span class="fc-arte" data-svg="${esc(card.img)}" aria-hidden="true"></span>` : ""}
             <span class="fc-pergunta">${esc(card.f)}</span>
             <span class="fc-dica"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 11V5a2 2 0 0 1 4 0v6m0-2a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-.5a6 6 0 0 1-5-2.7L3 15.5a1.8 1.8 0 0 1 3-2l3 3"/></svg>Toque para ver a resposta</span>
           </span>
           <span class="fc-face fc-verso">
             <span class="fc-tag">Resposta</span>
+            ${card.img ? `<span class="fc-arte-mini" data-svg="${esc(card.img)}" aria-hidden="true"></span>` : ""}
             <span class="fc-mini">${esc(card.f)}</span>
             <span class="fc-resposta">${esc(card.v)}</span>
           </span>
@@ -174,6 +188,7 @@ async function telaEstudo(id) {
         ${["Errei", "Difícil", "Bom", "Fácil"].map((nome, r) => `
           <button class="resp r${r}" data-r="${r}" tabindex="-1"><strong>${nome}</strong><small>${rotuloIntervalo(est.cartoes[i], r)}</small></button>`).join("")}
       </div>`;
+    preencherIlustracoes(area);
     const fc = document.getElementById("flashcard");
     fc.addEventListener("click", () => {
       if (fc.classList.contains("virado")) return;

@@ -274,7 +274,7 @@ a.cartao:hover { transform: translateY(-2px); border-color: var(--roxo); color: 
   padding: 1.5rem 1.3rem; color: var(--branco); overflow: hidden;
   background: radial-gradient(circle at 110% -10%, rgba(62,255,182,.45), transparent 45%), linear-gradient(135deg, #3815E8 0%, #2509B0 100%);
 }
-.deck-pilha { position: relative; width: 62px; height: 78px; }
+.deck-pilha { position: relative; width: 70px; height: 88px; }
 .deck-pilha span {
   position: absolute; inset: 0; border-radius: 10px; background: var(--branco);
   box-shadow: 0 4px 12px rgba(0,0,0,.18);
@@ -282,9 +282,10 @@ a.cartao:hover { transform: translateY(-2px); border-color: var(--roxo); color: 
 .deck-pilha span:nth-child(1) { transform: rotate(-12deg) translate(-6px, 2px); opacity: .45; }
 .deck-pilha span:nth-child(2) { transform: rotate(-5deg) translate(-2px, 0); opacity: .7; }
 .deck-pilha span:nth-child(3) {
-  display: grid; place-items: center; font-family: var(--titulo); font-weight: 800; font-size: 1.8rem; color: var(--roxo);
+  display: grid; place-items: center; color: var(--roxo); --acento: var(--verde); padding: 8px;
   border-top: 6px solid var(--menta); transform: rotate(4deg);
 }
+.deck-pilha svg { width: 100%; height: 100%; }
 .deck-chip { display: inline-block; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; background: rgba(255,255,255,.16); border-radius: 999px; padding: .15rem .6rem; }
 .deck-info h3 { font-family: var(--titulo); font-weight: 800; font-size: 1.7rem; line-height: 1.1; margin: .35rem 0 .25rem; }
 .deck-info p { margin: 0; color: #DCD6FF; font-size: .9rem; line-height: 1.45; text-align: left !important; }
@@ -312,7 +313,7 @@ a.cartao:hover { transform: translateY(-2px); border-color: var(--roxo); color: 
 .voltar { text-decoration: none; font-weight: 600; padding-block: .4rem; }
 
 .flashcard {
-  display: block; width: 100%; height: clamp(300px, calc(100vh - 340px), 520px); height: clamp(300px, calc(100dvh - 340px), 520px); padding: 0; border: 0; background: none; font: inherit; color: inherit;
+  display: block; width: 100%; height: clamp(320px, calc(100vh - 355px), 540px); height: clamp(320px, calc(100dvh - 355px), 540px); padding: 0; border: 0; background: none; font: inherit; color: inherit;
   perspective: 1400px; cursor: pointer; -webkit-tap-highlight-color: transparent;
 }
 .fc-inner { position: relative; display: block; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .55s cubic-bezier(.3,.7,.3,1); }
@@ -337,12 +338,16 @@ a.cartao:hover { transform: translateY(-2px); border-color: var(--roxo); color: 
   padding: .2rem .65rem; border-radius: 999px; background: rgba(255,255,255,.18);
 }
 .fc-verso .fc-tag { background: var(--menta-suave); color: var(--verde); }
+.fc-arte { width: clamp(84px, 24vw, 120px); height: clamp(84px, 24vw, 120px); color: var(--branco); --acento: var(--menta); flex: 0 0 auto; filter: drop-shadow(0 6px 12px rgba(0,0,0,.18)); }
+.fc-arte svg, .fc-arte-mini svg { width: 100%; height: 100%; display: block; }
+.fc-arte-mini { position: absolute; top: .7rem; right: .9rem; width: 40px; height: 40px; color: var(--roxo); --acento: var(--verde); opacity: .9; }
 .fc-pergunta { font-family: var(--titulo); font-weight: 800; font-size: clamp(1.5rem, 5.5vw, 2rem); line-height: 1.22; }
 .fc-dica { display: inline-flex; align-items: center; gap: .4rem; font-size: .85rem; color: #DCD6FF; position: absolute; bottom: 1.2rem; left: 0; right: 0; justify-content: center; }
 .fc-mini { font-weight: 700; color: var(--cinza); font-size: .95rem; text-align: center; padding-bottom: 1rem; border-bottom: 2px dashed var(--borda); width: 100%; }
 .fc-resposta { font-size: clamp(1.12rem, 4.4vw, 1.35rem); line-height: 1.55; text-align: justify; hyphens: manual; -webkit-hyphens: manual; width: 100%; margin-block: auto; }
 
 .respostas {
+  margin-top: .9rem;
   display: grid; grid-template-columns: repeat(4, 1fr); gap: .55rem;
   opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity .25s ease .2s, transform .25s ease .2s;
 }
