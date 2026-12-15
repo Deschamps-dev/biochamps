@@ -1,6 +1,6 @@
 # Biochamps
 
-Site de materiais de Biologia de **Deschamps Biologia** para o ensino médio. Site estático, hospedado de graça no GitHub Pages.
+Site de estudos de Biologia de **Deschamps Biologia** para o ensino médio: flashcards, mapas mentais, fichas interativas, apostilas e slides. Site estático, hospedado de graça no GitHub Pages.
 
 ## Como adicionar um material
 
