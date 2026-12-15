@@ -28,3 +28,7 @@ Quando o iChamps for liberado, preencha `ICHAMPS_URL` no início de `assets/js/s
 ## Cache dos navegadores
 
 Os arquivos CSS e JS são chamados com `?v=AAAAMMDDhhmm` nos HTML. Sempre que mudar `site.css`, `site.js` ou `flashcards.js`, atualize esse número em todas as páginas para os celulares baixarem a versão nova.
+
+## Como adicionar um mapa mental
+
+Acrescente um item em `mapas` de `data/mapas.json`: `id`, `titulo`, `serie`, `tema`, `material` e `baralho` (opcionais, viram atalhos), `capa` (SVG), `descricao` e `ramos`. Cada ramo tem `t` (título), `img` (SVG) e `filhos`; cada filho tem `t`, `n` (nota curta, opcional) e pode ter `filhos` de novo.

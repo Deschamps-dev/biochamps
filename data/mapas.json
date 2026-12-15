@@ -1,0 +1,100 @@
+{
+  "mapas": [
+    {
+      "id": "2ano-virus",
+      "titulo": "Vírus",
+      "serie": "2ano",
+      "tema": "virus",
+      "material": "2ano-virus",
+      "baralho": "2ano-virus",
+      "capa": "virus/virion.svg",
+      "descricao": "Características, estrutura, tipos, invasão da célula e reprodução.",
+      "ramos": [
+        {
+          "t": "Características",
+          "img": "virus/virion.svg",
+          "filhos": [
+            { "t": "Acelulares", "n": "Não têm célula: só ácido nucleico e proteínas." },
+            { "t": "Parasitas intracelulares obrigatórios", "n": "Só se reproduzem dentro de uma célula hospedeira." },
+            { "t": "Sem metabolismo próprio", "n": "Usam a maquinaria da célula que infectam." },
+            { "t": "Autoduplicação" },
+            { "t": "Sofrem mutações", "n": "Principalmente os vírus de RNA." }
+          ]
+        },
+        {
+          "t": "Estrutura",
+          "img": "virus/capsideo.svg",
+          "filhos": [
+            { "t": "Ácido nucleico", "n": "DNA ou RNA, nunca os dois." },
+            { "t": "Capsídeo", "n": "Cápsula de proteínas formada por capsômeros." },
+            { "t": "Envelope", "n": "Membrana lipoproteica de alguns vírus, retirada da célula hospedeira." },
+            {
+              "t": "Formas do capsídeo",
+              "filhos": [
+                { "t": "Helicoidal", "n": "Ex.: vírus Ebola." },
+                { "t": "Helicoidal envelopado", "n": "Ex.: vírus da gripe (Influenza)." },
+                { "t": "Poliédrico", "n": "Ex.: adenovírus." },
+                { "t": "Complexo", "n": "Ex.: bacteriófago (cabeça, cauda e fibras)." }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "Tipos",
+          "img": "virus/acidos.svg",
+          "filhos": [
+            { "t": "Desoxivírus", "n": "Material genético de DNA.", "filhos": [ { "t": "DNA fita simples" }, { "t": "DNA fita dupla" } ] },
+            {
+              "t": "Ribovírus",
+              "n": "Material genético de RNA.",
+              "filhos": [
+                { "t": "RNA fita simples", "filhos": [ { "t": "Senso +", "n": "O RNA funciona direto como RNAm." }, { "t": "Senso −", "n": "Precisa ser copiado em RNA + antes." } ] },
+                { "t": "RNA fita dupla" }
+              ]
+            },
+            { "t": "Retrovírus", "n": "RNA fita simples + transcriptase reversa, que faz DNA a partir de RNA. Ex.: HIV." },
+            { "t": "Arbovírus", "n": "Transmitidos por artrópodes. Ex.: dengue, zika e chikungunya." },
+            { "t": "Envelopados", "n": "Têm envelope por fora do capsídeo." }
+          ]
+        },
+        {
+          "t": "Invasão da célula",
+          "img": "virus/invasao.svg",
+          "filhos": [
+            { "t": "Injeção do ácido nucleico", "n": "Só o material genético entra. Ex.: bacteriófagos." },
+            { "t": "Fusão do envelope", "n": "O envelope se funde à membrana plasmática. Ex.: HIV." },
+            { "t": "Endocitose", "n": "A célula engloba o vírus. Ex.: vírus da gripe." }
+          ]
+        },
+        {
+          "t": "Reprodução",
+          "img": "virus/ciclo.svg",
+          "filhos": [
+            {
+              "t": "Ciclo lítico",
+              "n": "Termina com a destruição (lise) da célula.",
+              "filhos": [
+                { "t": "1. Adsorção (ancoragem)" },
+                { "t": "2. Penetração" },
+                { "t": "3. Replicação (biossíntese)" },
+                { "t": "4. Montagem (maturação)" },
+                { "t": "5. Lise e liberação" }
+              ]
+            },
+            {
+              "t": "Ciclo lisogênico",
+              "n": "O vírus fica \"escondido\" no cromossomo da bactéria.",
+              "filhos": [
+                { "t": "1. Adsorção (ancoragem)" },
+                { "t": "2. Penetração" },
+                { "t": "3. Recombinação", "n": "O DNA viral se integra ao cromossomo: vira prófago." },
+                { "t": "4. Replicação", "n": "O prófago é copiado a cada divisão da bactéria." },
+                { "t": "5. Ativação do prófago", "n": "Ele se solta e inicia o ciclo lítico." }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
