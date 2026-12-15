@@ -503,3 +503,46 @@ details[open] > .nos { animation: abrir .25s ease; }
   .nos .nos { padding-left: 1rem; }
   .mapa-acoes span { font-size: .8rem; }
 }
+
+/* Mapa mental radial */
+.mapa-cabeca { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.mapa-modos { margin: 0; width: auto !important; display: inline-grid !important; grid-template-columns: none !important; }
+.modo-mapa .mapa { max-width: 1100px; }
+.mm-palco {
+  position: relative; height: min(78vh, 760px); height: min(calc(100dvh - 220px), 760px); min-height: 380px;
+  background: var(--branco); border: 1px solid var(--borda); border-radius: 24px; overflow: hidden; touch-action: none;
+  background-image: radial-gradient(circle, #DCDCE2 1px, transparent 1.2px); background-size: 22px 22px; user-select: none; -webkit-user-select: none;
+}
+.mm-svg { width: 100%; height: 100%; display: block; cursor: grab; }
+.mm-svg:active { cursor: grabbing; }
+#mm-camada { transform-origin: 0 0; }
+.mm-no { cursor: pointer; outline: none; }
+.mm-no .sombra { filter: drop-shadow(0 4px 8px rgba(20,20,20,.16)); }
+.mm-no:focus-visible .mm-caixa { stroke: var(--menta); stroke-width: 3; }
+.mm-no.tem-filhos:active .mm-caixa { opacity: .85; }
+.mm-arte { width: 100%; height: 100%; }
+.mm-arte svg { width: 100%; height: 100%; display: block; }
+.mm-linhas path, .mm-linha { transition: d .3s ease; }
+.mm-controles { position: absolute; left: .6rem; right: .6rem; top: .6rem; display: flex; justify-content: space-between; gap: .4rem; pointer-events: none; }
+.mm-controles > * { pointer-events: auto; }
+.mm-zoom { display: flex; gap: .35rem; }
+.mm-controles button {
+  font: inherit; font-weight: 700; min-width: 42px; height: 42px; padding: 0 .7rem; border-radius: 12px; border: 1px solid var(--borda);
+  background: rgba(255,255,255,.95); color: var(--roxo); cursor: pointer; box-shadow: 0 2px 6px rgba(20,20,20,.08); font-size: 1rem;
+}
+.mm-controles #mm-abrir { font-size: .85rem; }
+.mm-dica { position: absolute; left: .8rem; bottom: .8rem; right: .8rem; margin: 0; text-align: center !important; font-size: .8rem; color: var(--cinza); pointer-events: none; }
+.mm-nota {
+  position: absolute; left: .6rem; right: .6rem; bottom: .6rem; background: var(--branco); border-radius: 16px; padding: .8rem 2.6rem .9rem 1rem;
+  border-left: 6px solid var(--cor, var(--roxo)); box-shadow: 0 8px 24px rgba(20,20,20,.18); display: flex; flex-direction: column; gap: .15rem;
+  animation: abrir .2s ease;
+}
+.mm-nota[hidden] { display: none; }
+.mm-nota strong { font-family: var(--titulo); font-size: 1rem; }
+.mm-nota span { font-size: .95rem; color: var(--cinza); }
+.mm-nota button { position: absolute; top: .4rem; right: .5rem; width: 36px; height: 36px; border: 0; background: none; font-size: 1.5rem; color: var(--cinza); cursor: pointer; }
+@media (max-width: 720px) {
+  .modo-mapa .secao { padding-top: 1rem; }
+  .modo-mapa .secao .container { width: calc(100% - 1rem); }
+  .mm-palco { border-radius: 18px; }
+}
