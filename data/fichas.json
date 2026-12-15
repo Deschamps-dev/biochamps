@@ -1,0 +1,14 @@
+{
+  "fichas": [
+    {
+      "id": "bacteriofago",
+      "titulo": "Bacteriófago em 3D",
+      "serie": "2ano",
+      "tema": "virus",
+      "pagina": "ficha-bacteriofago.html",
+      "capa": "virus/fago.svg",
+      "descricao": "Gire o vírus, toque nas partes e assista à infecção de uma bactéria, passo a passo.",
+      "recursos": ["Modelo 3D", "Animação", "Atividades"]
+    }
+  ]
+}

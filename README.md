@@ -32,3 +32,7 @@ Os arquivos CSS e JS são chamados com `?v=AAAAMMDDhhmm` nos HTML. Sempre que mu
 ## Como adicionar um mapa mental
 
 Acrescente um item em `mapas` de `data/mapas.json`: `id`, `titulo`, `serie`, `tema`, `material` e `baralho` (opcionais, viram atalhos), `capa` (SVG), `descricao` e `ramos`. Cada ramo tem `t` (título), `img` (SVG) e `filhos`; cada filho tem `t`, `n` (nota curta, opcional) e pode ter `filhos` de novo.
+
+## Fichas interativas
+
+Cada ficha é uma página própria (ex.: `ficha-bacteriofago.html`) listada em `data/fichas.json`. O 3D usa three.js (`assets/vendor/three/`, carregado por import map). As atividades de revisão vêm do bloco `<script type="application/json" id="atividades">` da página e são montadas por `assets/js/fichas/atividades.js`.
