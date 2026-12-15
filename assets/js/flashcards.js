@@ -1,4 +1,4 @@
-// Flashcards com revisão espaçada (inspirada no SM-2 do Anki).
+// Flashcards com revisão espaçada (algoritmo do tipo SM-2).
 // O progresso fica salvo no navegador do aluno (localStorage): sem login, sem servidor.
 
 const CHAVE = "biochamps-flashcards-v1";
@@ -83,19 +83,30 @@ async function telaLista() {
       const pendentes = k.revisar + k.novosLiberados;
       const pct = Math.round((k.aprendidos / k.total) * 100);
       const tema = s.temas.find((t) => t.id === b.tema)?.nome ?? "";
+      const anel = `conic-gradient(var(--menta) ${pct * 3.6}deg, rgba(255,255,255,.18) 0)`;
       return `
-        <a class="cartao baralho" href="flashcards.html?b=${encodeURIComponent(b.id)}">
-          <span class="rotulo">${esc(s.nome)} · ${esc(tema)}</span>
-          <h3>${esc(b.titulo)}</h3>
-          <p>${esc(b.descricao)}</p>
-          <div class="barra" aria-label="${pct}% aprendido"><span style="width:${pct}%"></span></div>
-          <div class="baralho-numeros">
-            <span>${k.total} cartões</span>
-            <span class="${pendentes ? "pendente" : "em-dia"}">${pendentes ? `${pendentes} para hoje` : "Em dia ✓"}</span>
+        <a class="deck" href="flashcards.html?b=${encodeURIComponent(b.id)}">
+          <div class="deck-capa">
+            <div class="deck-pilha" aria-hidden="true"><span></span><span></span><span>?</span></div>
+            <div class="deck-info">
+              <span class="deck-chip">${esc(s.nome)} · ${esc(tema)}</span>
+              <h3>${esc(b.titulo)}</h3>
+              <p>${esc(b.descricao)}</p>
+            </div>
+            <div class="deck-anel" style="background:${anel}"><span>${pct}%</span></div>
+          </div>
+          <div class="deck-corpo">
+            <div class="deck-stats">
+              <div><strong>${k.total}</strong><small>cartões</small></div>
+              <div><strong>${k.novos}</strong><small>novos</small></div>
+              <div><strong>${k.revisar}</strong><small>revisar</small></div>
+              <div><strong>${k.aprendidos}</strong><small>dominados</small></div>
+            </div>
+            <span class="deck-botao ${pendentes ? "" : "ok"}">${pendentes ? `Estudar agora · ${pendentes} ${pendentes === 1 ? "cartão" : "cartões"}` : "Tudo em dia ✓"}</span>
           </div>
         </a>`;
     }).join("");
-    return `<section class="tema-bloco"><h2>${esc(s.nome)}</h2><div class="grade">${cartoes}</div></section>`;
+    return `<section class="tema-bloco"><h2>${esc(s.nome)}</h2><div class="decks">${cartoes}</div></section>`;
   }).join("");
   alvo.innerHTML = blocos || `<p class="vazio">Os primeiros baralhos chegam em breve.</p>`;
 }
@@ -146,22 +157,31 @@ async function telaEstudo(id) {
     const novo = !est.cartoes[i];
     area.innerHTML = `
       <button class="flashcard" id="flashcard" aria-live="polite">
-        <span class="lado-rotulo">${novo ? "Novo" : "Revisão"}</span>
-        <span class="pergunta">${esc(card.f)}</span>
-        <span class="resposta" hidden>${esc(card.v)}</span>
-        <span class="toque">Toque para ver a resposta</span>
+        <span class="fc-inner">
+          <span class="fc-face fc-frente">
+            <span class="fc-tag">${novo ? "Novo" : "Revisão"}</span>
+            <span class="fc-pergunta">${esc(card.f)}</span>
+            <span class="fc-dica"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 11V5a2 2 0 0 1 4 0v6m0-2a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-.5a6 6 0 0 1-5-2.7L3 15.5a1.8 1.8 0 0 1 3-2l3 3"/></svg>Toque para ver a resposta</span>
+          </span>
+          <span class="fc-face fc-verso">
+            <span class="fc-tag">Resposta</span>
+            <span class="fc-mini">${esc(card.f)}</span>
+            <span class="fc-resposta">${esc(card.v)}</span>
+          </span>
+        </span>
       </button>
-      <div class="respostas" id="respostas" hidden>
+      <div class="respostas" id="respostas" aria-hidden="true">
         ${["Errei", "Difícil", "Bom", "Fácil"].map((nome, r) => `
-          <button class="resp r${r}" data-r="${r}"><strong>${nome}</strong><small>${rotuloIntervalo(est.cartoes[i], r)}</small></button>`).join("")}
+          <button class="resp r${r}" data-r="${r}" tabindex="-1"><strong>${nome}</strong><small>${rotuloIntervalo(est.cartoes[i], r)}</small></button>`).join("")}
       </div>`;
     const fc = document.getElementById("flashcard");
     fc.addEventListener("click", () => {
       if (fc.classList.contains("virado")) return;
       fc.classList.add("virado");
-      fc.querySelector(".resposta").hidden = false;
-      fc.querySelector(".toque").hidden = true;
-      document.getElementById("respostas").hidden = false;
+      const rs = document.getElementById("respostas");
+      rs.classList.add("visivel");
+      rs.setAttribute("aria-hidden", "false");
+      rs.querySelectorAll(".resp").forEach((x) => x.removeAttribute("tabindex"));
     }, { once: false });
     document.getElementById("respostas").addEventListener("click", (e) => {
       const b = e.target.closest(".resp");
