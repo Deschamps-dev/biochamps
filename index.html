@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=202612151804">
+  <link rel="stylesheet" href="assets/css/site.css?v=202612151834">
 </head>
 <body data-pagina="inicio">
   <main>
@@ -20,10 +20,10 @@
       <div class="container">
         <div>
           <h1>A sala de aula de Biologia, <span class="destaque">sempre aberta</span>.</h1>
-          <p>Slides, resumos, flashcards e mapas mentais do professor Deschamps para estudar quando e onde quiser. Tudo gratuito.</p>
+          <p>Flashcards, mapas mentais, fichas interativas, apostilas e slides do professor Deschamps para estudar quando e onde quiser. Tudo gratuito.</p>
           <div class="botoes">
-            <a class="botao" href="materiais.html">Ver materiais</a>
-            <a class="botao secundario" href="#series">Escolher minha série</a>
+            <a class="botao" href="flashcards.html">Estudar com flashcards</a>
+            <a class="botao secundario" href="#series-titulo">Escolher minha série</a>
           </div>
         </div>
         <img class="hero-logo" src="assets/img/logo-deschamps-biologia.png" alt="Deschamps Biologia">
@@ -32,15 +32,31 @@
 
     <section class="secao">
       <div class="container">
-        <div class="secao-titulo"><h2><span class="faixa">Séries</span></h2></div>
-        <div class="grade" id="series"></div>
-      </div>
-    </section>
-
-    <section class="secao" style="padding-top:0">
-      <div class="container">
-        <div class="secao-titulo"><h2>Novidades</h2><a href="materiais.html">Ver todos →</a></div>
-        <div class="grade" id="recentes"></div>
+        <div class="secao-titulo"><h2><span class="faixa">Para estudar</span></h2></div>
+        <div class="atalhos">
+          <a class="atalho destaque-principal" href="flashcards.html">
+            <span class="atalho-icone" data-icone="flashcards"></span>
+            <span class="atalho-texto"><strong>Flashcards</strong><small>Revise pergunta e resposta e memorize de vez.</small></span>
+          </a>
+          <a class="atalho" href="mapas.html">
+            <span class="atalho-icone" data-icone="mapas"></span>
+            <span class="atalho-texto"><strong>Mapas mentais</strong><small>Veja como os conteúdos se conectam.</small></span>
+            <span class="selo">Em breve</span>
+          </a>
+          <a class="atalho" href="fichas.html">
+            <span class="atalho-icone" data-icone="fichas"></span>
+            <span class="atalho-texto"><strong>Fichas interativas</strong><small>Modelos 3D e animações para explorar.</small></span>
+            <span class="selo">Em breve</span>
+          </a>
+          <a class="atalho" href="materiais.html?tipo=apostila">
+            <span class="atalho-icone" data-icone="apostilas"></span>
+            <span class="atalho-texto"><strong>Apostilas</strong><small>Teoria completa para ler e baixar.</small></span>
+          </a>
+          <a class="atalho" href="materiais.html?tipo=slides">
+            <span class="atalho-icone" data-icone="slides"></span>
+            <span class="atalho-texto"><strong>Slides</strong><small>Os slides das aulas.</small></span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -57,26 +73,20 @@
       </div>
     </section>
 
+    <section class="secao" style="padding-top:0" id="series-secao">
+      <div class="container">
+        <div class="secao-titulo" id="series-titulo"><h2>Séries</h2></div>
+        <div class="grade" id="series"></div>
+      </div>
+    </section>
+
     <section class="secao" style="padding-top:0">
       <div class="container">
-        <div class="secao-titulo"><h2>Para estudar</h2></div>
-        <div class="grade grade-3">
-          <a class="cartao" href="materiais.html">
-            <span class="rotulo">PDF</span><h3>Materiais</h3>
-            <p>Slides das aulas e resumos para ver no navegador ou baixar.</p>
-          </a>
-          <a class="cartao" href="flashcards.html">
-            <span class="rotulo">Revisão</span><h3>Flashcards</h3>
-            <p>Revise com cartões de pergunta e resposta, no ritmo certo para memorizar.</p>
-          </a>
-          <a class="cartao em-breve" href="mapas.html">
-            <span class="selo">Em breve</span><h3>Mapas mentais</h3>
-            <p>Mapas clicáveis para enxergar como os conteúdos se conectam.</p>
-          </a>
-        </div>
+        <div class="secao-titulo"><h2>Novidades</h2><a href="materiais.html">Ver todos →</a></div>
+        <div class="grade" id="recentes"></div>
       </div>
     </section>
   </main>
-  <script src="assets/js/site.js?v=202612151804"></script>
+  <script src="assets/js/site.js?v=202612151834"></script>
 </body>
 </html>

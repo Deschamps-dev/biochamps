@@ -11,7 +11,9 @@ Site de materiais de Biologia de **Deschamps Biologia** para o ensino médio. Si
 ## Estrutura
 
 - `index.html`, `serie.html`, `materiais.html`, `material.html`: páginas
-- `flashcards.html`, `mapas.html`: em construção
+- Ordem de prioridade: flashcards, mapas mentais, fichas interativas, apostilas e slides
+- `flashcards.html`: baralhos; `mapas.html` e `fichas.html`: em construção
+- Em `data/materiais.json`, `tipo` é `Apostila` ou `Slides`
 - `assets/css/site.css`: visual (cores e fontes da identidade Deschamps Biologia)
 - `assets/js/site.js`: monta cabeçalho, rodapé e listas a partir de `data/materiais.json`
 

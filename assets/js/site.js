@@ -7,14 +7,19 @@ const ICONES = {
   inicio: '<path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
   materiais: '<path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5M8.5 13h7M8.5 17h5"/>',
   flashcards: '<rect x="3" y="7" width="14" height="13" rx="2"/><path d="M7 7V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-2"/>',
+  fichas: '<path d="M12 2.8 20.5 7.6v8.8L12 21.2 3.5 16.4V7.6z"/><path d="M3.5 7.6 12 12.4l8.5-4.8M12 12.4v8.8"/>',
+  apostilas: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5M8 7.5h8M8 11h6"/>',
+  slides: '<rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M12 17v4M8 21h8M7 13l3-3 2.5 2.5L17 8"/>',
   mapas: '<circle cx="12" cy="12" r="2.5"/><circle cx="4.5" cy="5.5" r="2"/><circle cx="19.5" cy="5.5" r="2"/><circle cx="4.5" cy="18.5" r="2"/><circle cx="19.5" cy="18.5" r="2"/><path d="m6 7 4 3.5M18 7l-4 3.5M6 17l4-3.5M18 17l-4-3.5"/>',
 };
 
+// Ordem de prioridade do site: flashcards, mapas mentais, fichas interativas, apostilas e slides
 const PAGINAS = [
-  { href: "index.html", nome: "Início", icone: "inicio" },
-  { href: "materiais.html", nome: "Materiais", icone: "materiais" },
-  { href: "flashcards.html", nome: "Flashcards", icone: "flashcards" },
-  { href: "mapas.html", nome: "Mapas", icone: "mapas" },
+  { href: "index.html", nome: "Início", longo: "Início", icone: "inicio" },
+  { href: "flashcards.html", nome: "Flashcards", longo: "Flashcards", icone: "flashcards" },
+  { href: "mapas.html", nome: "Mapas", longo: "Mapas mentais", icone: "mapas" },
+  { href: "fichas.html", nome: "Fichas", longo: "Fichas interativas", icone: "fichas" },
+  { href: "materiais.html", nome: "Materiais", longo: "Apostilas e slides", icone: "materiais" },
 ];
 
 function esc(texto) {
@@ -26,7 +31,7 @@ function montarCabecalho() {
   const pai = document.body.dataset.secao; // página filha marca qual menu fica ativo
   const links = PAGINAS.map((p) => {
     const ativo = p.href === atual || p.href === pai;
-    return `<a href="${p.href}"${ativo ? ' aria-current="page"' : ""}>${p.nome === "Mapas" ? "Mapas mentais" : p.nome}</a>`;
+    return `<a href="${p.href}"${ativo ? ' aria-current="page"' : ""}>${p.longo}</a>`;
   }).join("");
   const topo = document.createElement("header");
   topo.className = "topo";
@@ -109,6 +114,7 @@ async function paginaInicio() {
         <span class="rotulo" style="margin-top:.4rem">${qtd} ${qtd === 1 ? "material" : "materiais"}</span>
       </a>`;
   }).join("");
+  desenharIconesAtalhos();
   document.getElementById("recentes").innerHTML = recentes(dados).slice(0, 6).map((m) => cartaoMaterial(dados, m)).join("");
 }
 
@@ -135,7 +141,20 @@ async function paginaMateriais() {
   const filtros = document.getElementById("filtros");
   const busca = document.getElementById("busca");
   const alvo = document.getElementById("lista");
-  let serieAtual = new URLSearchParams(location.search).get("s") || "todas";
+  const params = new URLSearchParams(location.search);
+  let serieAtual = params.get("s") || "todas";
+  let tipoAtual = params.get("tipo") || "todos";
+  const tipos = document.getElementById("tipos");
+  tipos.innerHTML = [["todos", "Tudo"], ["apostila", "Apostilas"], ["slides", "Slides"]]
+    .map(([id, nome]) => `<button class="segmento" data-t="${id}" aria-pressed="${id === tipoAtual}">${nome}</button>`).join("");
+  tipos.addEventListener("click", (e) => {
+    const b = e.target.closest(".segmento");
+    if (!b) return;
+    tipoAtual = b.dataset.t;
+    tipos.querySelectorAll(".segmento").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    history.replaceState(null, "", tipoAtual === "todos" ? "materiais.html" : `materiais.html?tipo=${tipoAtual}`);
+    desenhar();
+  });
 
   filtros.innerHTML = [{ id: "todas", nome: "Todas as séries" }, ...dados.series]
     .map((s) => `<button class="filtro" data-s="${s.id}" aria-pressed="${s.id === serieAtual}">${esc(s.nome)}</button>`).join("");
@@ -151,15 +170,17 @@ async function paginaMateriais() {
   const normalizar = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   function desenhar() {
     const termo = normalizar(busca.value.trim());
-    const lista = recentes(dados).filter((m) => {
+    const ordemTipo = (m) => (normalizar(m.tipo) === "apostila" ? 0 : 1); // apostilas antes dos slides
+    const lista = recentes(dados).sort((a, b) => ordemTipo(a) - ordemTipo(b)).filter((m) => {
       if (serieAtual !== "todas" && m.serie !== serieAtual) return false;
+      if (tipoAtual !== "todos" && normalizar(m.tipo) !== tipoAtual) return false;
       if (!termo) return true;
       const texto = normalizar([m.titulo, m.descricao, m.tipo, nomeTema(dados, m.serie, m.tema)].join(" "));
       return texto.includes(termo);
     });
     alvo.innerHTML = lista.length
       ? lista.map((m) => cartaoMaterial(dados, m)).join("")
-      : `<p class="vazio">Nenhum material encontrado.</p>`;
+      : `<p class="vazio">${tipoAtual === "apostila" ? "As primeiras apostilas chegam em breve." : "Nenhum material encontrado."}</p>`;
   }
   desenhar();
 }
@@ -261,6 +282,12 @@ function carregarScript(src) {
     s.onload = ok;
     s.onerror = falha;
     document.head.append(s);
+  });
+}
+
+function desenharIconesAtalhos() {
+  document.querySelectorAll("[data-icone]").forEach((el) => {
+    el.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONES[el.dataset.icone]}</svg>`;
   });
 }
 
