@@ -1,10 +1,17 @@
 // Deschamps Biologia: cabeçalho, rodapé e páginas montadas a partir de data/materiais.json
 
+const ICONES = {
+  inicio: '<path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
+  materiais: '<path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5M8.5 13h7M8.5 17h5"/>',
+  flashcards: '<rect x="3" y="7" width="14" height="13" rx="2"/><path d="M7 7V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-2"/>',
+  mapas: '<circle cx="12" cy="12" r="2.5"/><circle cx="4.5" cy="5.5" r="2"/><circle cx="19.5" cy="5.5" r="2"/><circle cx="4.5" cy="18.5" r="2"/><circle cx="19.5" cy="18.5" r="2"/><path d="m6 7 4 3.5M18 7l-4 3.5M6 17l4-3.5M18 17l-4-3.5"/>',
+};
+
 const PAGINAS = [
-  { href: "index.html", nome: "Início" },
-  { href: "materiais.html", nome: "Materiais" },
-  { href: "flashcards.html", nome: "Flashcards" },
-  { href: "mapas.html", nome: "Mapas mentais" },
+  { href: "index.html", nome: "Início", icone: "inicio" },
+  { href: "materiais.html", nome: "Materiais", icone: "materiais" },
+  { href: "flashcards.html", nome: "Flashcards", icone: "flashcards" },
+  { href: "mapas.html", nome: "Mapas", icone: "mapas" },
 ];
 
 function esc(texto) {
@@ -16,7 +23,7 @@ function montarCabecalho() {
   const pai = document.body.dataset.secao; // página filha marca qual menu fica ativo
   const links = PAGINAS.map((p) => {
     const ativo = p.href === atual || p.href === pai;
-    return `<a href="${p.href}"${ativo ? ' aria-current="page"' : ""}>${p.nome}</a>`;
+    return `<a href="${p.href}"${ativo ? ' aria-current="page"' : ""}>${p.nome === "Mapas" ? "Mapas mentais" : p.nome}</a>`;
   }).join("");
   const topo = document.createElement("header");
   topo.className = "topo";
@@ -36,6 +43,15 @@ function montarCabecalho() {
     const aberto = menu.classList.toggle("aberto");
     botao.setAttribute("aria-expanded", String(aberto));
   });
+
+  const abas = document.createElement("nav");
+  abas.className = "abas";
+  abas.setAttribute("aria-label", "Navegação");
+  abas.innerHTML = PAGINAS.map((p) => {
+    const ativo = p.href === atual || p.href === pai;
+    return `<a href="${p.href}"${ativo ? ' aria-current="page"' : ""}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONES[p.icone]}</svg>${p.nome}</a>`;
+  }).join("");
+  document.body.append(abas);
 
   const rodape = document.createElement("footer");
   rodape.className = "rodape";
@@ -172,14 +188,71 @@ async function paginaMaterial() {
         </div>
       </div>
     </section>
-    <section class="secao">
+    <section class="secao leitor">
       <div class="container">
         <div class="visualizador">
-          <iframe src="${esc(m.arquivo)}#view=FitH" title="${esc(m.titulo)}"></iframe>
-          <p class="aviso-celular">No celular, toque em <strong>Abrir em tela cheia</strong> para ver os slides, ou em <strong>Baixar PDF</strong> para guardar no aparelho.</p>
+          <div class="slides" id="slides"><p class="slides-status">Carregando os slides...</p></div>
         </div>
       </div>
     </section>`;
+  mostrarSlides(m.arquivo, document.getElementById("slides"));
+}
+
+// Desenha cada página do PDF como imagem, só quando ela chega perto da tela (economiza dados no celular)
+async function mostrarSlides(arquivo, alvo) {
+  try {
+    await carregarScript("assets/vendor/pdfjs/pdf.min.js");
+    const pdfjs = window.pdfjsLib;
+    pdfjs.GlobalWorkerOptions.workerSrc = "assets/vendor/pdfjs/pdf.worker.min.js";
+    const pdf = await pdfjs.getDocument(arquivo).promise;
+    const primeira = await pdf.getPage(1);
+    const v = primeira.getViewport({ scale: 1 });
+    alvo.innerHTML = "";
+    const obs = new IntersectionObserver((itens) => {
+      for (const it of itens) {
+        if (!it.isIntersecting) continue;
+        obs.unobserve(it.target);
+        desenharPagina(pdf, Number(it.target.dataset.pagina), it.target);
+      }
+    }, { rootMargin: "600px 0px" });
+    for (let n = 1; n <= pdf.numPages; n++) {
+      const caixa = document.createElement("div");
+      caixa.className = "slide";
+      caixa.style.aspectRatio = `${v.width} / ${v.height}`;
+      caixa.dataset.pagina = n;
+      caixa.innerHTML = `<span class="slide-num">${n} / ${pdf.numPages}</span>`;
+      alvo.append(caixa);
+      obs.observe(caixa);
+    }
+  } catch (erro) {
+    console.warn(erro);
+    alvo.innerHTML = `<p class="slides-status">Não foi possível mostrar os slides aqui. Use o botão <strong>Abrir em tela cheia</strong>.</p>`;
+  }
+}
+
+async function desenharPagina(pdf, n, caixa) {
+  const pagina = await pdf.getPage(n);
+  const base = pagina.getViewport({ scale: 1 });
+  const nitidez = Math.min(window.devicePixelRatio || 1, 2);
+  const escala = (caixa.clientWidth * nitidez) / base.width;
+  const vp = pagina.getViewport({ scale: escala });
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.floor(vp.width);
+  canvas.height = Math.floor(vp.height);
+  canvas.setAttribute("aria-label", `Slide ${n}`);
+  caixa.prepend(canvas);
+  await pagina.render({ canvasContext: canvas.getContext("2d"), viewport: vp }).promise;
+}
+
+function carregarScript(src) {
+  return new Promise((ok, falha) => {
+    if (window.pdfjsLib) return ok();
+    const s = document.createElement("script");
+    s.src = src;
+    s.onload = ok;
+    s.onerror = falha;
+    document.head.append(s);
+  });
 }
 
 montarCabecalho();
