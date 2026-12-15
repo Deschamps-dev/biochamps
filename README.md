@@ -22,3 +22,7 @@ Acrescente um item em `baralhos` de `data/flashcards.json`: `id`, `titulo`, `ser
 ## iChamps
 
 Quando o iChamps for liberado, preencha `ICHAMPS_URL` no início de `assets/js/site.js`.
+
+## Cache dos navegadores
+
+Os arquivos CSS e JS são chamados com `?v=AAAAMMDDhhmm` nos HTML. Sempre que mudar `site.css`, `site.js` ou `flashcards.js`, atualize esse número em todas as páginas para os celulares baixarem a versão nova.
