@@ -5,11 +5,26 @@
       "nome": "1º ano",
       "descricao": "A base da vida: moléculas, células e tecidos.",
       "temas": [
-        { "id": "bioquimica", "nome": "Bioquímica" },
-        { "id": "citologia", "nome": "Citologia" },
-        { "id": "divisao-celular", "nome": "Divisão celular" },
-        { "id": "embriologia", "nome": "Embriologia" },
-        { "id": "histologia", "nome": "Histologia" }
+        {
+          "id": "bioquimica",
+          "nome": "Bioquímica"
+        },
+        {
+          "id": "citologia",
+          "nome": "Citologia"
+        },
+        {
+          "id": "divisao-celular",
+          "nome": "Divisão celular"
+        },
+        {
+          "id": "embriologia",
+          "nome": "Embriologia"
+        },
+        {
+          "id": "histologia",
+          "nome": "Histologia"
+        }
       ]
     },
     {
@@ -17,12 +32,30 @@
       "nome": "2º ano",
       "descricao": "A diversidade dos seres vivos e o funcionamento do corpo.",
       "temas": [
-        { "id": "virus", "nome": "Vírus" },
-        { "id": "bacterias", "nome": "Bactérias e protistas" },
-        { "id": "fungos", "nome": "Fungos" },
-        { "id": "botanica", "nome": "Botânica" },
-        { "id": "zoologia", "nome": "Zoologia" },
-        { "id": "fisiologia", "nome": "Fisiologia humana" }
+        {
+          "id": "virus",
+          "nome": "Vírus"
+        },
+        {
+          "id": "bacterias",
+          "nome": "Bactérias e protistas"
+        },
+        {
+          "id": "fungos",
+          "nome": "Fungos"
+        },
+        {
+          "id": "botanica",
+          "nome": "Botânica"
+        },
+        {
+          "id": "zoologia",
+          "nome": "Zoologia"
+        },
+        {
+          "id": "fisiologia",
+          "nome": "Fisiologia humana"
+        }
       ]
     },
     {
@@ -30,13 +63,34 @@
       "nome": "3º ano",
       "descricao": "Hereditariedade, evolução e as relações dos seres com o ambiente.",
       "temas": [
-        { "id": "genetica", "nome": "Genética" },
-        { "id": "evolucao", "nome": "Evolução" },
-        { "id": "ecologia", "nome": "Ecologia" }
+        {
+          "id": "genetica",
+          "nome": "Genética"
+        },
+        {
+          "id": "evolucao",
+          "nome": "Evolução"
+        },
+        {
+          "id": "ecologia",
+          "nome": "Ecologia"
+        }
       ]
     }
   ],
   "materiais": [
+    {
+      "id": "2ano-apostila-virus",
+      "titulo": "Apostila: Vírus",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "virus",
+      "descricao": "Teoria completa sobre vírus: estrutura, tipos, invasão da célula, ciclos lítico e lisogênico, viroses humanas, vacina e soro, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-apostila-virus.pdf",
+      "capa": "materiais/capas/2ano-apostila-virus.jpg",
+      "paginas": 13,
+      "data": "2026-12-15"
+    },
     {
       "id": "2ano-virus",
       "titulo": "Vírus",
