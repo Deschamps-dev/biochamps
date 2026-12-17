@@ -25,6 +25,264 @@
         { "f": "Como o ciclo lisogênico pode virar lítico?", "v": "Quando o prófago é ativado (por exemplo, por estresse na célula), solta-se do cromossomo e inicia o ciclo lítico.", "img": "virus/ciclo.svg" },
         { "f": "Por que os vírus mudam tão rápido e exigem novas vacinas (como a da gripe)?", "v": "Porque sofrem mutações com frequência, principalmente os vírus de RNA, o que altera suas proteínas de superfície.", "img": "virus/mutacao.svg" }
       ]
+    },
+    {
+      "id": "1ano-metodo-cientifico",
+      "titulo": "Introdução à Biologia e método científico",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "material": "1ano-metodo-cientifico-slides",
+      "capa": "metodo-cientifico/microscopio.svg",
+      "descricao": "Áreas da Biologia, ciência e tecnologia, método hipotético-dedutivo, experimento controlado, teoria e lei.",
+      "cartoes": [
+        {
+          "f": "O que significa a palavra Biologia?",
+          "v": "Estudo da vida: do grego bios (vida) e logos (estudo).",
+          "img": "metodo-cientifico/microscopio.svg"
+        },
+        {
+          "f": "O que estuda a Citologia? E a Histologia?",
+          "v": "Citologia estuda as células; Histologia estuda os tecidos.",
+          "img": "metodo-cientifico/microscopio.svg"
+        },
+        {
+          "f": "O que foi o racionalismo dos filósofos gregos?",
+          "v": "Explicar a natureza por causas naturais, com observação e raciocínio, e não por forças sobrenaturais.",
+          "img": "metodo-cientifico/artigo.svg"
+        },
+        {
+          "f": "Por que Aristóteles é considerado o fundador da Zoologia?",
+          "v": "Descreveu cerca de 500 espécies de animais e as agrupou por semelhanças.",
+          "img": "metodo-cientifico/artigo.svg"
+        },
+        {
+          "f": "Qual a diferença entre ciência e tecnologia?",
+          "v": "Ciência produz conhecimento com métodos rigorosos; tecnologia aplica conhecimento para obter resultados práticos.",
+          "img": "metodo-cientifico/lampada.svg"
+        },
+        {
+          "f": "Quais são as etapas do método hipotético-dedutivo?",
+          "v": "Problema, hipótese, dedução (previsão), teste e conclusão.",
+          "img": "metodo-cientifico/ciclo.svg"
+        },
+        {
+          "f": "O que é uma hipótese?",
+          "v": "Uma explicação possível para um fato observado, que precisa poder ser testada.",
+          "img": "metodo-cientifico/lupa.svg"
+        },
+        {
+          "f": "O que é a dedução no método científico?",
+          "v": "A previsão do tipo \"se a hipótese estiver certa, então tal coisa deve acontecer\".",
+          "img": "metodo-cientifico/ciclo.svg"
+        },
+        {
+          "f": "O que é grupo controle?",
+          "v": "O grupo de referência, que não recebe o fator testado. Serve de comparação com o grupo experimental.",
+          "img": "metodo-cientifico/frascos.svg"
+        },
+        {
+          "f": "Quantas variáveis devem diferir entre controle e grupo experimental?",
+          "v": "Apenas uma: a variável que está sendo testada.",
+          "img": "metodo-cientifico/frascos.svg"
+        },
+        {
+          "f": "O que é falseabilidade?",
+          "v": "Ideia de Karl Popper: uma hipótese científica precisa poder ser mostrada falsa por um teste.",
+          "img": "metodo-cientifico/cisne.svg"
+        },
+        {
+          "f": "Por que observar muitos cisnes brancos não prova que todos são brancos?",
+          "v": "Porque um único cisne negro basta para derrubar a afirmação. A ciência é provisória.",
+          "img": "metodo-cientifico/cisne.svg"
+        },
+        {
+          "f": "Qual a diferença entre teoria e lei científica?",
+          "v": "Teoria é uma explicação ampla e bem apoiada por evidências; lei descreve uma regularidade. Teoria não vira lei.",
+          "img": "metodo-cientifico/grafico.svg"
+        },
+        {
+          "f": "O que é avaliação por pares?",
+          "v": "A análise de um trabalho científico por outros especialistas antes de ser publicado numa revista.",
+          "img": "metodo-cientifico/artigo.svg"
+        },
+        {
+          "f": "Fazer iogurte com bactérias é ciência ou tecnologia?",
+          "v": "Tecnologia: aplicação prática, feita até sem conhecimento científico do processo.",
+          "img": "metodo-cientifico/lampada.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-origem-da-vida",
+      "titulo": "Origem da vida",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "material": "1ano-origem-da-vida-slides",
+      "capa": "origem-da-vida/terra-primitiva.svg",
+      "descricao": "Big Bang, abiogênese x biogênese, Oparin e Haldane, Miller, primeiros seres vivos e endossimbiose.",
+      "cartoes": [
+        {
+          "f": "Há quanto tempo surgiram o Universo e a Terra?",
+          "v": "Universo: cerca de 13,8 bilhões de anos (Big Bang). Terra: cerca de 4,5 bilhões de anos.",
+          "img": "origem-da-vida/bigbang.svg"
+        },
+        {
+          "f": "O que é abiogênese?",
+          "v": "Ou geração espontânea: a ideia de que seres vivos surgem da matéria sem vida.",
+          "img": "origem-da-vida/terra-primitiva.svg"
+        },
+        {
+          "f": "O que é biogênese?",
+          "v": "A ideia de que todo ser vivo surge da reprodução de outro ser vivo.",
+          "img": "origem-da-vida/pasteur.svg"
+        },
+        {
+          "f": "Qual foi o erro da receita de Van Helmont?",
+          "v": "Não usou grupo controle: os ratos eram atraídos pela camisa e pelo trigo, e não nasciam deles.",
+          "img": "origem-da-vida/redi.svg"
+        },
+        {
+          "f": "O que Redi mostrou em 1668?",
+          "v": "Que as larvas da carne vêm de ovos de moscas: só surgiram nos frascos abertos, e não nos cobertos com gaze.",
+          "img": "origem-da-vida/redi.svg"
+        },
+        {
+          "f": "Needham e Spallanzani defendiam quais ideias?",
+          "v": "Needham, a abiogênese (força vital); Spallanzani, a biogênese (ferveu mais e fechou no fogo).",
+          "img": "origem-da-vida/pasteur.svg"
+        },
+        {
+          "f": "Por que o frasco com pescoço de cisne de Pasteur foi decisivo?",
+          "v": "O ar entrava, mas os micróbios ficavam presos na curva. O caldo seguia estéril: fim da abiogênese.",
+          "img": "origem-da-vida/pasteur.svg"
+        },
+        {
+          "f": "Quais gases formariam a atmosfera primitiva de Oparin e Haldane?",
+          "v": "Metano, amônia, hidrogênio e vapor-d'água, sem gás oxigênio livre.",
+          "img": "origem-da-vida/terra-primitiva.svg"
+        },
+        {
+          "f": "O que são coacervados?",
+          "v": "Aglomerados de proteínas envoltos por água, que separam um meio interno do externo. Não são seres vivos.",
+          "img": "origem-da-vida/coacervado.svg"
+        },
+        {
+          "f": "O que Miller obteve em seu experimento?",
+          "v": "Aminoácidos, a partir de gases e faíscas elétricas. Ele não criou vida.",
+          "img": "origem-da-vida/miller.svg"
+        },
+        {
+          "f": "O que é o mundo do RNA?",
+          "v": "A ideia de que o RNA foi o primeiro material genético, pois guarda informação e acelera reações (ribozimas).",
+          "img": "origem-da-vida/coacervado.svg"
+        },
+        {
+          "f": "Qual a sequência da hipótese heterotrófica?",
+          "v": "Fermentação → fotossíntese → respiração aeróbia.",
+          "img": "origem-da-vida/cianobacteria.svg"
+        },
+        {
+          "f": "O que diz a hipótese autotrófica?",
+          "v": "Os primeiros seres eram quimiolitoautótrofos: obtinham energia de reações com substâncias inorgânicas.",
+          "img": "origem-da-vida/cianobacteria.svg"
+        },
+        {
+          "f": "Qual a importância da camada de ozônio para a vida?",
+          "v": "Filtra a radiação ultravioleta e permitiu a ocupação da terra firme. Formou-se a partir do O₂ da fotossíntese.",
+          "img": "origem-da-vida/cianobacteria.svg"
+        },
+        {
+          "f": "O que diz a hipótese endossimbiótica?",
+          "v": "Mitocôndrias e cloroplastos vieram de bactérias englobadas por uma célula maior (Lynn Margulis).",
+          "img": "origem-da-vida/endossimbiose.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-seres-vivos",
+      "titulo": "Seres vivos",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "material": "1ano-seres-vivos-slides",
+      "capa": "seres-vivos/celula.svg",
+      "descricao": "Características dos seres vivos e níveis de organização, do átomo à biosfera.",
+      "cartoes": [
+        {
+          "f": "Quais elementos químicos formam a maior parte da matéria viva?",
+          "v": "CHONPS: carbono, hidrogênio, oxigênio, nitrogênio, fósforo e enxofre.",
+          "img": "seres-vivos/dna.svg"
+        },
+        {
+          "f": "O que diz a teoria celular?",
+          "v": "Todo ser vivo é formado por células, e toda célula se origina de outra célula.",
+          "img": "seres-vivos/celula.svg"
+        },
+        {
+          "f": "Qual a diferença entre célula procariótica e eucariótica?",
+          "v": "Procariótica não tem núcleo (bactérias e arqueas); eucariótica tem núcleo e organelas membranosas.",
+          "img": "seres-vivos/celula.svg"
+        },
+        {
+          "f": "O que é metabolismo?",
+          "v": "O conjunto das transformações químicas que ocorrem nas células.",
+          "img": "seres-vivos/metabolismo.svg"
+        },
+        {
+          "f": "Diferencie anabolismo e catabolismo.",
+          "v": "Anabolismo produz substâncias complexas (síntese); catabolismo quebra substâncias e libera energia.",
+          "img": "seres-vivos/metabolismo.svg"
+        },
+        {
+          "f": "O que é homeostase?",
+          "v": "A capacidade de manter o meio interno estável, como a temperatura do corpo perto de 37 °C.",
+          "img": "seres-vivos/homeostase.svg"
+        },
+        {
+          "f": "Dê um exemplo de reação a estímulo em plantas.",
+          "v": "Crescer em direção à luz, ou a sensitiva fechar as folhas ao ser tocada.",
+          "img": "seres-vivos/estimulo.svg"
+        },
+        {
+          "f": "Por que um cristal que cresce não é um ser vivo?",
+          "v": "Ele cresce só por agregação de matéria, sem metabolismo e sem células.",
+          "img": "seres-vivos/crescimento.svg"
+        },
+        {
+          "f": "Qual a diferença entre reprodução assexuada e sexuada?",
+          "v": "Assexuada: um parental, descendentes idênticos. Sexuada: união de gametas, gera variabilidade.",
+          "img": "seres-vivos/reproducao.svg"
+        },
+        {
+          "f": "O que é hereditariedade?",
+          "v": "A transmissão das instruções genéticas (DNA) dos pais para os descendentes.",
+          "img": "seres-vivos/dna.svg"
+        },
+        {
+          "f": "Como surgem as adaptações?",
+          "v": "Pela seleção natural: os indivíduos mais ajustados ao ambiente deixam mais descendentes.",
+          "img": "seres-vivos/evolucao.svg"
+        },
+        {
+          "f": "Por que os vírus geram polêmica sobre serem vivos?",
+          "v": "Têm material genético e evoluem, mas não têm células nem metabolismo próprio.",
+          "img": "seres-vivos/dna.svg"
+        },
+        {
+          "f": "Qual a sequência dos níveis de organização da célula ao organismo?",
+          "v": "Célula → tecido → órgão → sistema → organismo.",
+          "img": "seres-vivos/niveis.svg"
+        },
+        {
+          "f": "Diferencie população e comunidade.",
+          "v": "População: indivíduos da mesma espécie numa região. Comunidade: populações de espécies diferentes.",
+          "img": "seres-vivos/niveis.svg"
+        },
+        {
+          "f": "O que é ecossistema?",
+          "v": "A comunidade mais o ambiente físico e químico (biótopo), em interação.",
+          "img": "seres-vivos/niveis.svg"
+        }
+      ]
     }
   ]
 }

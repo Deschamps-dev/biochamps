@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Seres vivos · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:celula}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:46pt">Seres vivos</h1>
+    <div class="barra">Características e níveis de organização</div>
+    <p class="sub">O que os seres vivos têm em comum e como a vida se organiza, do átomo à biosfera.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que é vida?</li>
+    <li>Composição química</li>
+    <li>Organização celular</li>
+    <li>Metabolismo</li>
+    <li>Reação a estímulos e homeostase</li>
+    <li>Crescimento e reprodução</li>
+    <li>Hereditariedade e evolução</li>
+    <li>E os vírus?</li>
+    <li>Níveis de organização</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Este tema é a base de todo o ano: célula, metabolismo, reprodução, genética, evolução e ecologia voltam a aparecer depois. No site Biochamps você encontra também os <strong>slides</strong>, os <strong>flashcards</strong> e o <strong>mapa mental</strong> deste tema.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que é vida?</h2></div>
+  <p>Parece fácil dizer se algo está vivo: um cachorro está, uma pedra não. Mas, quando os cientistas tentam escrever uma <strong>definição de vida</strong>, surgem dificuldades. Até hoje, nenhuma definição foi aceita por todos.</p>
+  <p>Alguns pesquisadores propuseram definições baseadas em propriedades. Em 1959, o geneticista Norman Horowitz disse que a vida se caracteriza por <strong>autorreplicação, mutabilidade e troca de matéria e energia</strong> com o ambiente. Em 1986, o biólogo John Maynard Smith considerou vivas as entidades com <strong>multiplicação, variação e hereditariedade</strong>.</p>
+  <p>Já o zoólogo <strong>Ernst Mayr</strong> achava impossível definir "vida", porque não existe uma substância ou força especial que seja a vida. Para ele, porém, é possível descrever o <strong>processo da vida</strong>: os seres vivos têm atributos que não aparecem nos objetos sem vida.</p>
+  <div class="fig">
+    <div class="arte">{{svg:dna}}</div>
+    <div class="leg"><strong>O DNA</strong> guarda as instruções que controlam o funcionamento de cada ser vivo e que passam de geração em geração.</div>
+  </div>
+  <h3>As características dos seres vivos</h3>
+  <p>Nesta apostila vamos estudar as características que, em conjunto, distinguem os seres vivos da matéria sem vida:</p>
+  <table>
+    <thead><tr><th style="width:32%">Característica</th><th>Em poucas palavras</th></tr></thead>
+    <tbody>
+      <tr><td>Composição química</td><td>Formados principalmente por C, H, O, N, P e S, organizados em substâncias orgânicas</td></tr>
+      <tr><td>Organização celular</td><td>Formados por uma ou mais células</td></tr>
+      <tr><td>Metabolismo</td><td>Transformações químicas que ocorrem nas células</td></tr>
+      <tr><td>Reação a estímulos</td><td>Percebem mudanças no ambiente e respondem a elas</td></tr>
+      <tr><td>Homeostase</td><td>Mantêm o meio interno estável</td></tr>
+      <tr><td>Crescimento e reprodução</td><td>Crescem e originam novos seres</td></tr>
+      <tr><td>Hereditariedade</td><td>Transmitem instruções genéticas aos descendentes</td></tr>
+      <tr><td>Evolução</td><td>Variam e se adaptam ao ambiente ao longo das gerações</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Nenhuma característica isolada define um ser vivo. Um cristal cresce, o fogo "consome" material e libera energia, mas nenhum deles é vivo. É o <strong>conjunto</strong> das características que caracteriza a vida.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Composição química</h2></div>
+  <p>A matéria dos seres vivos é formada pelos <strong>mesmos átomos</strong> que formam as rochas, a água e o ar. Por isso, ela obedece às mesmas leis da Física e da Química. Mas alguns elementos estão sempre presentes e em grande quantidade: <strong>carbono (C), hidrogênio (H), oxigênio (O), nitrogênio (N), fósforo (P) e enxofre (S)</strong>.</p>
+  <table>
+    <thead><tr><th style="width:34%">Elemento</th><th style="width:20%">Símbolo</th><th>% dos átomos do corpo humano</th></tr></thead>
+    <tbody>
+      <tr><td>Hidrogênio</td><td>H</td><td>60,6</td></tr>
+      <tr><td>Oxigênio</td><td>O</td><td>25,7</td></tr>
+      <tr><td>Carbono</td><td>C</td><td>10,7</td></tr>
+      <tr><td>Nitrogênio</td><td>N</td><td>2,4</td></tr>
+      <tr><td>Fósforo</td><td>P</td><td>0,1</td></tr>
+      <tr><td>Enxofre</td><td>S</td><td>0,1</td></tr>
+    </tbody>
+  </table>
+  <p>Nos seres vivos, esses átomos estão organizados em <strong>substâncias orgânicas</strong>, moléculas grandes e complexas à base de carbono: <strong>proteínas</strong>, <strong>glicídios</strong> (carboidratos), <strong>lipídios</strong> e <strong>ácidos nucleicos</strong> (DNA e RNA). Os seres vivos também têm <strong>substâncias inorgânicas</strong>, como a água e os sais minerais.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Um macete para lembrar os elementos mais comuns da matéria viva é a sigla <strong>CHONPS</strong>. Você vai estudar as substâncias orgânicas com detalhes no capítulo de Bioquímica.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Organização celular</h2></div>
+  <p>A <strong>célula</strong> é a unidade de estrutura e de funcionamento dos seres vivos. A <strong>teoria celular</strong>, proposta por Schleiden e Schwann (1838–1839) e completada por Virchow (1855), afirma que <strong>todo ser vivo é formado por células</strong> e que <strong>toda célula se origina de outra célula</strong>.</p>
+  <ul class="marcadores">
+    <li><strong>Unicelulares</strong>: formados por uma só célula, como as bactérias e os protozoários.</li>
+    <li><strong>Multicelulares</strong> (ou pluricelulares): formados por muitas células. Em geral, há grupos de células especializadas, que formam tecidos e órgãos.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte verde">{{svg:celula}}</div>
+    <div class="leg"><strong>Célula eucariótica.</strong> O núcleo guarda o material genético; no citoplasma ficam as organelas.</div>
+  </div>
+  <h3>Dois tipos de célula</h3>
+  <table>
+    <thead><tr><th style="width:22%"></th><th>Procariótica</th><th>Eucariótica</th></tr></thead>
+    <tbody>
+      <tr><td>Núcleo</td><td><strong>Ausente</strong>: o DNA fica no citoplasma</td><td><strong>Presente</strong>: o DNA fica dentro do núcleo</td></tr>
+      <tr><td>Organelas membranosas</td><td>Geralmente ausentes</td><td>Presentes (mitocôndrias, por exemplo)</td></tr>
+      <tr><td>Tamanho</td><td>Em geral menor e mais simples</td><td>Em geral maior e mais complexa</td></tr>
+      <tr><td>Quem tem</td><td>Bactérias e arqueas</td><td>Protozoários, algas, fungos, plantas e animais</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Os nomes ajudam: <em>pro</em> = antes, <em>eu</em> = verdadeiro, <em>cário</em> = núcleo. A célula procariótica "vem antes do núcleo"; a eucariótica tem "núcleo verdadeiro".</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Metabolismo</h2></div>
+  <p>Para se manter vivo, todo ser precisa de <strong>energia</strong> e de <strong>matéria-prima</strong>. Os <strong>nutrientes</strong> fornecem as duas coisas. O conjunto de todas as transformações químicas que acontecem nas células é o <strong>metabolismo</strong>, palavra que vem do grego <em>metabole</em>, mudança.</p>
+  <div class="fig">
+    <div class="arte">{{svg:metabolismo}}</div>
+    <div class="leg"><strong>Transformação de matéria e energia.</strong> Tudo o que um ser vivo faz, de correr a pensar, depende de reações químicas nas células.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:22%">Tipo</th><th>O que acontece</th><th style="width:34%">Exemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Anabolismo</td><td><strong>Síntese</strong>: substâncias complexas são produzidas a partir de substâncias simples</td><td>Produção de proteínas a partir de aminoácidos</td></tr>
+      <tr><td>Catabolismo</td><td><strong>Degradação</strong>: substâncias complexas são quebradas em outras mais simples, liberando energia</td><td>Quebra da glicose em CO₂ e H₂O</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Venenos como o <strong>cianeto</strong> são tão perigosos porque bloqueiam reações do metabolismo responsáveis pela obtenção de energia. Sem energia, as células param de funcionar.</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Reação a estímulos e homeostase</h2></div>
+  <h3>Reação e movimento</h3>
+  <p>Os seres vivos percebem o que acontece ao seu redor e <strong>respondem a estímulos</strong>, como luz, calor, toque e substâncias químicas. Nos <strong>animais</strong>, as respostas costumam ser rápidas e envolver movimento: o cheiro de um leão faz um bando de antílopes fugir.</p>
+  <p>As <strong>plantas</strong> também reagem, porém mais devagar. Muitas mudam a posição das folhas ao longo do dia e crescem em direção à <strong>luz</strong>. Algumas reagem rápido, como a <strong>sensitiva</strong> (<em>Mimosa pudica</em>), que fecha as folhas em segundos quando é tocada. Muitos seres microscópicos se deslocam em resposta a estímulos, usando cílios ou flagelos.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:estimulo}}</div>
+    <div class="leg"><strong>Resposta à luz.</strong> O caule cresce em direção à fonte de luz, o que aumenta o aproveitamento da energia luminosa.</div>
+  </div>
+  <h3>Homeostase</h3>
+  <p><strong>Homeostase</strong> é a capacidade de manter o <strong>meio interno estável</strong>, mesmo quando o ambiente muda. É um <strong>equilíbrio dinâmico</strong>: o corpo está sempre fazendo pequenos ajustes, e isso depende do metabolismo.</p>
+  <ul class="marcadores">
+    <li>A temperatura do corpo humano fica perto de <strong>37 °C</strong>. No calor, produzimos <strong>suor</strong>, que evapora e resfria a pele; no frio, tremer produz calor.</li>
+    <li>A quantidade de <strong>glicose</strong> e de <strong>água</strong> no sangue também é controlada.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte laranja">{{svg:homeostase}}</div>
+    <div class="leg"><strong>Equilíbrio do meio interno.</strong> Quando uma condição se afasta do normal, o organismo reage para trazê-la de volta.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Homeostase não significa que nada muda no corpo. Significa que as condições internas <strong>variam dentro de limites</strong>, graças a ajustes constantes.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Crescimento e reprodução</h2></div>
+  <h3>Crescimento</h3>
+  <p>Os seres vivos <strong>crescem</strong> pela produção organizada de substâncias, por meio do <strong>metabolismo</strong>. Nos <strong>unicelulares</strong>, a célula aumenta de tamanho. Nos <strong>multicelulares</strong>, o crescimento ocorre principalmente pelo <strong>aumento do número de células</strong>.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:crescimento}}</div>
+    <div class="leg"><strong>Da semente à planta.</strong> O crescimento acontece de dentro para fora, com a produção de novas substâncias e novas células.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Um <strong>cristal</strong> também pode aumentar de tamanho, mas só pela <strong>agregação de matéria</strong> na superfície, sem metabolismo. Por isso, crescer não basta para ser vivo.</p>
+  </div>
+  <h3>Reprodução</h3>
+  <p>A <strong>reprodução</strong> é a capacidade de originar novos seres semelhantes. Só ela forma novos seres vivos e garante a <strong>continuidade da vida</strong>, que se mantém há mais de 3,5 bilhões de anos.</p>
+  <table>
+    <thead><tr><th style="width:22%"></th><th>Assexuada</th><th>Sexuada</th></tr></thead>
+    <tbody>
+      <tr><td>Parentais</td><td>Um só</td><td>Em geral, dois</td></tr>
+      <tr><td>Como ocorre</td><td>Divisão ou separação de partes do corpo</td><td>União de <strong>gametas</strong> (fecundação), formando o <strong>zigoto</strong></td></tr>
+      <tr><td>Descendentes</td><td>Geralmente <strong>idênticos</strong> ao parental</td><td>Com <strong>variabilidade</strong>: diferentes entre si e dos pais</td></tr>
+      <tr><td>Exemplos</td><td>Divisão de bactérias e de protozoários</td><td>Mamíferos, aves, a maioria das plantas</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte">{{svg:reproducao}}</div>
+    <div class="leg"><strong>Divisão celular.</strong> Nos unicelulares, a divisão de uma célula em duas é o próprio processo de reprodução.</div>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Hereditariedade e evolução</h2></div>
+  <h3>Hereditariedade</h3>
+  <p>Na reprodução, os pais transmitem aos filhos <strong>instruções genéticas</strong>, guardadas no <strong>DNA</strong>. Esse material genético controla o metabolismo e determina as características de cada ser. Por isso, filhos de onça são onças, e sementes de feijão originam feijoeiros.</p>
+  <p>O <strong>código genético</strong>, a "linguagem" usada para ler as instruções do DNA, é praticamente o mesmo em todos os seres vivos. Essa é uma forte evidência de que todos descendem de um <strong>ancestral comum</strong>. Alguns vírus usam <strong>RNA</strong>, e não DNA, como material genético.</p>
+  <h3>Variabilidade, seleção natural e adaptação</h3>
+  <p>Os indivíduos de uma mesma espécie não são todos iguais: há pequenas diferenças entre eles, a <strong>variabilidade genética</strong>. Os que têm características mais favoráveis no ambiente em que vivem sobrevivem e deixam <strong>mais descendentes</strong>. Esse processo é a <strong>seleção natural</strong>, proposta por <strong>Charles Darwin</strong> e <strong>Alfred Wallace</strong> no século XIX.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:evolucao}}</div>
+    <div class="leg"><strong>Diversificação.</strong> Ao longo de muitas gerações, a seleção natural acumula mudanças, e de um ancestral comum surgem espécies diferentes.</div>
+  </div>
+  <p>Com o tempo, a seleção natural produz <strong>adaptações</strong>: características que ajustam os seres ao ambiente. O bico longo do <strong>beija-flor</strong>, por exemplo, permite sugar o néctar no fundo das flores.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Quem evolui é a <strong>população</strong>, ao longo das gerações, e não um indivíduo durante a vida. Um beija-flor não "estica" o bico porque precisa: os de bico mais adequado deixam mais filhotes.</p>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>E os vírus?</h2></div>
+  <p>Os vírus são um caso especial. Os cientistas <strong>não chegaram a um consenso</strong> sobre se eles são ou não seres vivos.</p>
+  <table>
+    <thead><tr><th>Argumentos para dizer que não são vivos</th><th>Argumentos para dizer que são vivos</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Não têm células</strong> (são acelulares)</td><td>Têm material genético (DNA <strong>ou</strong> RNA)</td></tr>
+      <tr><td>Não têm metabolismo próprio</td><td>Reproduzem-se, mas só dentro de células</td></tr>
+      <tr><td>Fora de uma célula, são partículas inertes</td><td>Sofrem <strong>mutações</strong> e evoluem</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Se a questão considerar que todo ser vivo é <strong>formado por células</strong>, os vírus ficam de fora. Se considerar <strong>material genético e evolução</strong>, eles entram. Leia o enunciado com atenção. Você vai estudar os vírus com detalhes no 2º ano.</p>
+  </div>
+</section>
+
+<!-- ============ 09 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">09</span><h2>Níveis de organização</h2></div>
+  <p>A vida se organiza em <strong>níveis hierárquicos</strong>, do submicroscópico ao planetário. Cada nível reúne os anteriores e apresenta <strong>propriedades novas</strong>, que não existiam nos níveis de baixo. A água, por exemplo, tem propriedades diferentes das do hidrogênio e do oxigênio isolados; um tecido realiza funções que uma célula sozinha não realiza.</p>
+  <div class="fig">
+    <div class="arte">{{svg:niveis}}</div>
+    <div class="leg"><strong>Do átomo à biosfera.</strong> Cada nível contém os anteriores. A vida aparece no nível da célula.</div>
+  </div>
+  <h3>Do átomo ao organismo</h3>
+  <table>
+    <thead><tr><th style="width:20%">Nível</th><th>O que é</th><th style="width:28%">Exemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Átomo</td><td>Menor parte de um elemento químico</td><td>Carbono</td></tr>
+      <tr><td>Molécula</td><td>Átomos unidos por ligações químicas</td><td>Proteína, DNA</td></tr>
+      <tr><td>Organela</td><td>Estrutura da célula com função própria</td><td>Mitocôndria</td></tr>
+      <tr><td>Célula</td><td>Unidade básica da vida</td><td>Neurônio</td></tr>
+      <tr><td>Tecido</td><td>Células especializadas que trabalham juntas</td><td>Tecido muscular</td></tr>
+      <tr><td>Órgão</td><td>Vários tecidos formando uma unidade</td><td>Coração</td></tr>
+      <tr><td>Sistema</td><td>Órgãos que realizam uma função em conjunto</td><td>Sistema digestório</td></tr>
+      <tr><td>Organismo</td><td>O ser vivo completo</td><td>Uma pessoa</td></tr>
+    </tbody>
+  </table>
+  <h3>Do organismo à biosfera</h3>
+  <table>
+    <thead><tr><th style="width:20%">Nível</th><th>O que é</th><th style="width:32%">Exemplo</th></tr></thead>
+    <tbody>
+      <tr><td>População</td><td>Indivíduos da <strong>mesma espécie</strong> que vivem numa mesma região</td><td>Os micos-leões-dourados de uma mata</td></tr>
+      <tr><td>Comunidade</td><td>Populações de <strong>espécies diferentes</strong> que convivem numa região (biocenose)</td><td>Todos os seres vivos de um lago</td></tr>
+      <tr><td>Ecossistema</td><td>Comunidade + ambiente físico e químico (<strong>biótopo</strong>), em interação</td><td>O lago com seus seres, a água, a luz e a temperatura</td></tr>
+      <tr><td>Biosfera</td><td>Conjunto de <strong>todos os ecossistemas</strong> da Terra</td><td>O planeta com vida</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Comunidade</strong> reúne só os seres vivos de um lugar. <strong>Ecossistema</strong> é a comunidade mais os fatores abióticos (luz, água, temperatura, solo). Nos <strong>unicelulares</strong>, a célula já é o organismo: eles não têm tecidos nem órgãos.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Não há definição de vida aceita por todos; os seres vivos são reconhecidos por um <strong>conjunto</strong> de características.</li>
+      <li><strong>CHONPS</strong>: os elementos mais comuns da matéria viva, organizados em substâncias orgânicas.</li>
+      <li><strong>Teoria celular</strong>: todo ser vivo é formado por células, e toda célula vem de outra célula.</li>
+      <li>Procariótica: <strong>sem núcleo</strong> (bactérias e arqueas). Eucariótica: <strong>com núcleo</strong>.</li>
+      <li>Metabolismo: <strong>anabolismo</strong> constrói; <strong>catabolismo</strong> quebra e libera energia.</li>
+      <li>Seres vivos <strong>reagem a estímulos</strong> e mantêm a <strong>homeostase</strong>, o equilíbrio do meio interno.</li>
+      <li>Crescem por <strong>metabolismo</strong>; um cristal cresce só por agregação.</li>
+      <li>Reprodução <strong>assexuada</strong> (cópias) e <strong>sexuada</strong> (gametas, variabilidade).</li>
+      <li><strong>DNA</strong> e hereditariedade; variabilidade + <strong>seleção natural</strong> = adaptação.</li>
+      <li>Níveis: átomo → molécula → organela → célula → tecido → órgão → sistema → organismo → população → comunidade → ecossistema → biosfera.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Os elementos químicos mais abundantes na matéria viva são</p>
+    <ol>
+      <li>a) ferro, cálcio, sódio e potássio.</li>
+      <li>b) ouro, prata, cobre e zinco.</li>
+      <li>c) carbono, hidrogênio, oxigênio e nitrogênio.</li>
+      <li>d) hélio, neônio, argônio e criptônio.</li>
+      <li>e) cloro, flúor, iodo e bromo.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span>Uma estudante observou ao microscópio um organismo unicelular sem núcleo definido, com o DNA disperso no citoplasma. Esse organismo é</p>
+    <ol>
+      <li>a) um protozoário.</li>
+      <li>b) uma bactéria.</li>
+      <li>c) um fungo.</li>
+      <li>d) uma alga multicelular.</li>
+      <li>e) um vírus.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span>A produção de proteínas a partir de aminoácidos e a quebra da glicose em gás carbônico e água são, respectivamente, exemplos de</p>
+    <ol>
+      <li>a) catabolismo e anabolismo.</li>
+      <li>b) homeostase e reprodução.</li>
+      <li>c) anabolismo e catabolismo.</li>
+      <li>d) crescimento e hereditariedade.</li>
+      <li>e) anabolismo e homeostase.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span>Num dia muito quente, uma pessoa começa a suar. A evaporação do suor resfria a pele e ajuda a manter a temperatura do corpo perto de 37 °C. Esse fenômeno é um exemplo de</p>
+    <ol>
+      <li>a) homeostase.</li>
+      <li>b) reprodução.</li>
+      <li>c) anabolismo.</li>
+      <li>d) seleção natural.</li>
+      <li>e) hereditariedade.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span>Um cristal de sal pode aumentar de tamanho numa solução concentrada. Mesmo assim, ele não é considerado um ser vivo porque</p>
+    <ol class="longas">
+      <li>a) não é formado por átomos.</li>
+      <li>b) cresce apenas por agregação de matéria, sem metabolismo, e não tem organização celular.</li>
+      <li>c) não reage com a água.</li>
+      <li>d) cresce mais rápido que os seres vivos.</li>
+      <li>e) não tem forma definida.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span>Comparada com a reprodução assexuada, a principal vantagem da reprodução sexuada é</p>
+    <ol>
+      <li>a) produzir descendentes idênticos aos pais.</li>
+      <li>b) dispensar a formação de gametas.</li>
+      <li>c) ocorrer apenas em seres unicelulares.</li>
+      <li>d) ser sempre mais rápida.</li>
+      <li>e) gerar variabilidade entre os descendentes.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>Os vírus causam polêmica quando se discute se são seres vivos. A característica dos seres vivos que os vírus <strong>não</strong> apresentam é</p>
+    <ol>
+      <li>a) possuir material genético.</li>
+      <li>b) sofrer mutações.</li>
+      <li>c) ser formado por células.</li>
+      <li>d) reproduzir-se dentro de células.</li>
+      <li>e) evoluir ao longo do tempo.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>Num açude do Sertão vivem tilápias, sapos, algas, aguapés e muitas bactérias. O conjunto de <strong>todos esses seres vivos</strong> forma</p>
+    <ol>
+      <li>a) uma população.</li>
+      <li>b) um órgão.</li>
+      <li>c) uma comunidade.</li>
+      <li>d) um ecossistema.</li>
+      <li>e) a biosfera.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>A sequência correta de níveis de organização, do mais simples ao mais complexo, é</p>
+    <ol class="longas">
+      <li>a) célula → órgão → tecido → sistema → organismo.</li>
+      <li>b) célula → tecido → órgão → sistema → organismo.</li>
+      <li>c) tecido → célula → órgão → organismo → sistema.</li>
+      <li>d) organismo → sistema → órgão → tecido → célula.</li>
+      <li>e) célula → tecido → sistema → órgão → organismo.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Explique a diferença entre comunidade e ecossistema e dê um exemplo de cada um usando um mesmo ambiente.</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) O beija-flor tem um bico longo, adequado para sugar o néctar de flores compridas. Explique, usando os conceitos de variabilidade e seleção natural, como essa adaptação pode ter surgido.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. C.</strong> Os elementos mais comuns da matéria viva são C, H, O e N, além de P e S (CHONPS).</div>
+  <div class="item"><strong>2. B.</strong> Sem núcleo definido, com DNA no citoplasma: célula procariótica, típica de bactérias e arqueas. Protozoários, fungos e algas são eucariontes; vírus não têm células.</div>
+  <div class="item"><strong>3. C.</strong> Produzir proteínas a partir de aminoácidos é síntese (anabolismo). Quebrar glicose e liberar energia é degradação (catabolismo).</div>
+  <div class="item"><strong>4. A.</strong> O suor é um ajuste que mantém a temperatura interna estável apesar do calor: homeostase.</div>
+  <div class="item"><strong>5. B.</strong> O cristal cresce por agregação na superfície, sem metabolismo e sem células. Crescer, sozinho, não define um ser vivo.</div>
+  <div class="item"><strong>6. E.</strong> A união de gametas de indivíduos diferentes combina características e gera descendentes diferentes entre si, o que aumenta a variabilidade.</div>
+  <div class="item"><strong>7. C.</strong> Os vírus são acelulares. Eles têm material genético, sofrem mutações, evoluem e se reproduzem dentro de células.</div>
+  <div class="item"><strong>8. C.</strong> Populações de várias espécies convivendo no mesmo lugar formam uma comunidade. Para ser ecossistema, seria preciso incluir a água, a luz, a temperatura e os outros fatores abióticos.</div>
+  <div class="item"><strong>9. B.</strong> Células especializadas formam tecidos; tecidos formam órgãos; órgãos formam sistemas; sistemas formam o organismo.</div>
+  <div class="item"><strong>10.</strong> Comunidade é o conjunto das populações de espécies diferentes de um lugar, só os seres vivos. Ecossistema é a comunidade mais o ambiente físico e químico, em interação. Exemplo: os seres vivos de um lago formam a comunidade; eles mais a água, a luz e a temperatura formam o ecossistema.</div>
+  <div class="item"><strong>11.</strong> Havia variação no tamanho do bico na população. Aves de bico mais longo obtinham mais néctar e deixavam mais descendentes, que herdavam o bico longo. Ao longo das gerações, a seleção natural tornou essa característica comum.</div>
+  </div>
+</section>
+
+</body>
+</html>

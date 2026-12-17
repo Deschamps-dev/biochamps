@@ -95,6 +95,411 @@
           ]
         }
       ]
+    },
+    {
+      "id": "1ano-metodo-cientifico",
+      "titulo": "Introdução à Biologia e método científico",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "material": "1ano-metodo-cientifico-slides",
+      "baralho": "1ano-metodo-cientifico",
+      "capa": "metodo-cientifico/microscopio.svg",
+      "descricao": "A Biologia, a história da ciência e o método científico.",
+      "ramos": [
+        {
+          "t": "Biologia",
+          "img": "metodo-cientifico/microscopio.svg",
+          "filhos": [
+            {
+              "t": "Bios + logos",
+              "n": "Estudo da vida."
+            },
+            {
+              "t": "Áreas",
+              "filhos": [
+                {
+                  "t": "Citologia",
+                  "n": "Células."
+                },
+                {
+                  "t": "Histologia",
+                  "n": "Tecidos."
+                },
+                {
+                  "t": "Genética",
+                  "n": "Hereditariedade."
+                },
+                {
+                  "t": "Ecologia",
+                  "n": "Seres vivos e ambiente."
+                },
+                {
+                  "t": "Evolução",
+                  "n": "Mudança das espécies."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "História da ciência",
+          "img": "metodo-cientifico/artigo.svg",
+          "filhos": [
+            {
+              "t": "Racionalismo grego",
+              "n": "Causas naturais, observação e raciocínio."
+            },
+            {
+              "t": "Aristóteles",
+              "n": "Fundador da Zoologia."
+            },
+            {
+              "t": "Revolução científica",
+              "n": "Copérnico, Vesalius, Bacon e Galileu."
+            }
+          ]
+        },
+        {
+          "t": "Ciência e tecnologia",
+          "img": "metodo-cientifico/lampada.svg",
+          "filhos": [
+            {
+              "t": "Senso comum",
+              "n": "Conhecimento do dia a dia, sem testes rigorosos."
+            },
+            {
+              "t": "Ciência",
+              "n": "Produz conhecimento com métodos rigorosos."
+            },
+            {
+              "t": "Tecnologia",
+              "n": "Aplica conhecimento para fins práticos."
+            }
+          ]
+        },
+        {
+          "t": "Método hipotético-dedutivo",
+          "img": "metodo-cientifico/ciclo.svg",
+          "filhos": [
+            {
+              "t": "Problema",
+              "n": "Uma observação gera uma pergunta."
+            },
+            {
+              "t": "Hipótese",
+              "n": "Explicação possível e testável."
+            },
+            {
+              "t": "Dedução",
+              "n": "Previsão \"se... então...\"."
+            },
+            {
+              "t": "Teste",
+              "n": "Experimentos ou novas observações."
+            },
+            {
+              "t": "Conclusão",
+              "n": "Aceita ou rejeita a hipótese."
+            }
+          ]
+        },
+        {
+          "t": "Experimento controlado",
+          "img": "metodo-cientifico/frascos.svg",
+          "filhos": [
+            {
+              "t": "Grupo controle",
+              "n": "Referência, sem o fator testado."
+            },
+            {
+              "t": "Grupo experimental",
+              "n": "Recebe o fator testado."
+            },
+            {
+              "t": "Variável",
+              "n": "Só uma diferença entre os grupos."
+            }
+          ]
+        },
+        {
+          "t": "Natureza da ciência",
+          "img": "metodo-cientifico/cisne.svg",
+          "filhos": [
+            {
+              "t": "Falseabilidade",
+              "n": "Popper: hipóteses precisam poder ser refutadas."
+            },
+            {
+              "t": "Ciência provisória",
+              "n": "Muda com novas evidências."
+            },
+            {
+              "t": "Teoria x lei",
+              "n": "Teoria explica; lei descreve. Teoria não vira lei."
+            },
+            {
+              "t": "Avaliação por pares",
+              "n": "Revisão antes da publicação."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-origem-da-vida",
+      "titulo": "Origem da vida",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "material": "1ano-origem-da-vida-slides",
+      "baralho": "1ano-origem-da-vida",
+      "capa": "origem-da-vida/terra-primitiva.svg",
+      "descricao": "Do Big Bang às primeiras células e à endossimbiose.",
+      "ramos": [
+        {
+          "t": "Universo e Terra",
+          "img": "origem-da-vida/bigbang.svg",
+          "filhos": [
+            {
+              "t": "Big Bang",
+              "n": "Cerca de 13,8 bilhões de anos; o Universo se expande."
+            },
+            {
+              "t": "Terra",
+              "n": "Cerca de 4,5 bilhões de anos."
+            },
+            {
+              "t": "Terra primitiva",
+              "n": "Vulcões, raios, UV e chuvas; sem O₂ livre."
+            }
+          ]
+        },
+        {
+          "t": "Explicações",
+          "img": "origem-da-vida/meteorito.svg",
+          "filhos": [
+            {
+              "t": "Criacionismo",
+              "n": "Religiosa; não testável."
+            },
+            {
+              "t": "Panspermia",
+              "n": "Vida vinda do espaço."
+            },
+            {
+              "t": "Evolução química",
+              "n": "A mais aceita pela ciência."
+            }
+          ]
+        },
+        {
+          "t": "Abiogênese x biogênese",
+          "img": "origem-da-vida/redi.svg",
+          "filhos": [
+            {
+              "t": "Van Helmont",
+              "n": "Ratos de camisa suja e trigo; sem controle."
+            },
+            {
+              "t": "Redi (1668)",
+              "n": "Larvas vêm de ovos de moscas."
+            },
+            {
+              "t": "Needham x Spallanzani",
+              "n": "Força vital x fervura longa e vedação no fogo."
+            },
+            {
+              "t": "Pasteur",
+              "n": "Pescoço de cisne: fim da abiogênese."
+            }
+          ]
+        },
+        {
+          "t": "Evolução química",
+          "img": "origem-da-vida/miller.svg",
+          "filhos": [
+            {
+              "t": "Oparin e Haldane",
+              "n": "Gases + energia → moléculas orgânicas → sopa."
+            },
+            {
+              "t": "Coacervados",
+              "n": "Gotas de proteínas; não são vivos."
+            },
+            {
+              "t": "Miller (1953)",
+              "n": "Obteve aminoácidos; não criou vida."
+            }
+          ]
+        },
+        {
+          "t": "Primeiros seres vivos",
+          "img": "origem-da-vida/cianobacteria.svg",
+          "filhos": [
+            {
+              "t": "Mundo do RNA",
+              "n": "RNA guarda informação e acelera reações."
+            },
+            {
+              "t": "Heterotrófica",
+              "n": "Fermentação → fotossíntese → respiração."
+            },
+            {
+              "t": "Autotrófica",
+              "n": "Quimiolitoautótrofos; tende a ser a mais aceita."
+            },
+            {
+              "t": "Fotossíntese",
+              "n": "Libera O₂ e forma a camada de ozônio."
+            }
+          ]
+        },
+        {
+          "t": "Eucariontes",
+          "img": "origem-da-vida/endossimbiose.svg",
+          "filhos": [
+            {
+              "t": "Endossimbiose",
+              "n": "Mitocôndrias e cloroplastos vieram de bactérias."
+            },
+            {
+              "t": "Evidências",
+              "n": "DNA próprio, duas membranas, ribossomos bacterianos."
+            },
+            {
+              "t": "Multicelulares",
+              "n": "Fósseis de cerca de 1 bilhão de anos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-seres-vivos",
+      "titulo": "Seres vivos",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "material": "1ano-seres-vivos-slides",
+      "baralho": "1ano-seres-vivos",
+      "capa": "seres-vivos/celula.svg",
+      "descricao": "Características dos seres vivos e níveis de organização.",
+      "ramos": [
+        {
+          "t": "Composição e células",
+          "img": "seres-vivos/celula.svg",
+          "filhos": [
+            {
+              "t": "CHONPS",
+              "n": "Elementos mais comuns da matéria viva."
+            },
+            {
+              "t": "Substâncias orgânicas",
+              "n": "Proteínas, glicídios, lipídios e ácidos nucleicos."
+            },
+            {
+              "t": "Teoria celular",
+              "n": "Todo ser vivo tem células; toda célula vem de outra."
+            },
+            {
+              "t": "Procariótica x eucariótica",
+              "n": "Sem núcleo x com núcleo."
+            }
+          ]
+        },
+        {
+          "t": "Metabolismo",
+          "img": "seres-vivos/metabolismo.svg",
+          "filhos": [
+            {
+              "t": "Anabolismo",
+              "n": "Síntese de substâncias complexas."
+            },
+            {
+              "t": "Catabolismo",
+              "n": "Quebra de substâncias, libera energia."
+            }
+          ]
+        },
+        {
+          "t": "Reação e equilíbrio",
+          "img": "seres-vivos/homeostase.svg",
+          "filhos": [
+            {
+              "t": "Estímulos",
+              "n": "Animais rápidos; plantas lentas (luz)."
+            },
+            {
+              "t": "Homeostase",
+              "n": "Meio interno estável, como 37 °C."
+            }
+          ]
+        },
+        {
+          "t": "Crescimento e reprodução",
+          "img": "seres-vivos/reproducao.svg",
+          "filhos": [
+            {
+              "t": "Crescimento",
+              "n": "Por metabolismo; cristal só agrega matéria."
+            },
+            {
+              "t": "Assexuada",
+              "n": "Um parental, cópias."
+            },
+            {
+              "t": "Sexuada",
+              "n": "Gametas e variabilidade."
+            }
+          ]
+        },
+        {
+          "t": "Hereditariedade e evolução",
+          "img": "seres-vivos/evolucao.svg",
+          "filhos": [
+            {
+              "t": "DNA",
+              "n": "Instruções passadas aos descendentes."
+            },
+            {
+              "t": "Seleção natural",
+              "n": "Os mais ajustados deixam mais descendentes."
+            },
+            {
+              "t": "Adaptação",
+              "n": "Ex.: bico do beija-flor."
+            },
+            {
+              "t": "Vírus",
+              "n": "Sem células: não há consenso."
+            }
+          ]
+        },
+        {
+          "t": "Níveis de organização",
+          "img": "seres-vivos/niveis.svg",
+          "filhos": [
+            {
+              "t": "Do átomo ao organismo",
+              "n": "Átomo, molécula, organela, célula, tecido, órgão, sistema, organismo."
+            },
+            {
+              "t": "População",
+              "n": "Mesma espécie."
+            },
+            {
+              "t": "Comunidade",
+              "n": "Espécies diferentes."
+            },
+            {
+              "t": "Ecossistema",
+              "n": "Comunidade + biótopo."
+            },
+            {
+              "t": "Biosfera",
+              "n": "Todos os ecossistemas."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

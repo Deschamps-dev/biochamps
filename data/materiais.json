@@ -266,6 +266,78 @@
       "capa": "materiais/capas/2ano-virus-slides.jpg",
       "paginas": 24,
       "data": "2026-12-17"
+    },
+    {
+      "id": "1ano-metodo-cientifico-apostila",
+      "titulo": "Apostila: Introdução à Biologia e método científico",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "descricao": "Áreas da Biologia, raízes do pensamento científico, ciência e tecnologia, método hipotético-dedutivo, experimento controlado, falseabilidade, teoria e lei e comunicação científica, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-metodo-cientifico-apostila.pdf",
+      "capa": "materiais/capas/1ano-metodo-cientifico-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-17"
+    },
+    {
+      "id": "1ano-metodo-cientifico-slides",
+      "titulo": "Introdução à Biologia e método científico",
+      "tipo": "Slides",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "descricao": "O que a Biologia estuda, a história da ciência, o método hipotético-dedutivo, o experimento controlado e a diferença entre teoria e lei.",
+      "arquivo": "materiais/1ano-metodo-cientifico-slides.pdf",
+      "capa": "materiais/capas/1ano-metodo-cientifico-slides.jpg",
+      "paginas": 16,
+      "data": "2026-12-17"
+    },
+    {
+      "id": "1ano-origem-da-vida-apostila",
+      "titulo": "Apostila: Origem da vida",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "descricao": "Big Bang e Terra primitiva, abiogênese x biogênese (Redi, Needham, Spallanzani, Pasteur), Oparin e Haldane, Miller, hipóteses heterotrófica e autotrófica, fotossíntese e endossimbiose, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-origem-da-vida-apostila.pdf",
+      "capa": "materiais/capas/1ano-origem-da-vida-apostila.jpg",
+      "paginas": 15,
+      "data": "2026-12-17"
+    },
+    {
+      "id": "1ano-origem-da-vida-slides",
+      "titulo": "Origem da vida",
+      "tipo": "Slides",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "descricao": "Aula completa: do Big Bang às primeiras células, os experimentos contra a geração espontânea, a evolução química, Miller e a hipótese endossimbiótica.",
+      "arquivo": "materiais/1ano-origem-da-vida-slides.pdf",
+      "capa": "materiais/capas/1ano-origem-da-vida-slides.jpg",
+      "paginas": 21,
+      "data": "2026-12-17"
+    },
+    {
+      "id": "1ano-seres-vivos-apostila",
+      "titulo": "Apostila: Seres vivos",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "descricao": "Características dos seres vivos (composição química, células, metabolismo, estímulos, homeostase, reprodução, hereditariedade e evolução), o caso dos vírus e os níveis de organização, com resumo e 11 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-seres-vivos-apostila.pdf",
+      "capa": "materiais/capas/1ano-seres-vivos-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-17"
+    },
+    {
+      "id": "1ano-seres-vivos-slides",
+      "titulo": "Seres vivos",
+      "tipo": "Slides",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "descricao": "Aula completa: as características que distinguem os seres vivos e os níveis de organização, do átomo à biosfera.",
+      "arquivo": "materiais/1ano-seres-vivos-slides.pdf",
+      "capa": "materiais/capas/1ano-seres-vivos-slides.jpg",
+      "paginas": 20,
+      "data": "2026-12-17"
     }
   ]
 }

@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Slides · Características e níveis de organização dos seres vivos · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: 1920px 1080px; margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --fundo:#F3F3F6; --fundo2:#FCFCFE; --borda:#DCDCE2; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; background: #888; font-family: "Open Sans", Arial, sans-serif; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; margin: 0; letter-spacing: -.01em; }
+  strong { font-weight: 700; }
+  em { font-style: italic; }
+  .notas { display: none; }
+
+  .slide { width: 1920px; height: 1080px; position: relative; overflow: hidden; background: var(--fundo2); page-break-after: always; break-after: page; display: flex; flex-direction: column; padding: 56px 96px 0; font-size: 36px; line-height: 1.38; }
+  @media screen { .slide { margin: 0 auto 30px; box-shadow: 0 10px 40px rgba(0,0,0,.25); } }
+
+  /* Cabeçalho dos slides de conteúdo */
+  .topo { display: flex; justify-content: space-between; align-items: flex-start; height: 190px; flex: 0 0 auto; }
+  .topo .rot { font-family: "Archivo"; font-weight: 800; font-size: 26px; letter-spacing: .14em; text-transform: uppercase; color: var(--verde); margin: 6px 0 14px; }
+  .topo h2 { display: inline-block; font-size: 64px; line-height: 1.1; text-transform: uppercase; background: var(--menta); padding: 10px 30px 12px; border-radius: 18px; max-width: 1400px; }
+  .topo img { width: 250px; margin-top: -14px; }
+  .corpo { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; padding: 10px 0 30px; min-height: 0; }
+  .rodape { flex: 0 0 auto; height: 86px; border-top: 4px solid var(--roxo); display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: var(--cinza); }
+  .rodape b { color: var(--roxo); }
+
+  /* Tópicos */
+  ul.top { list-style: none; margin: 0; padding: 0; }
+  ul.top > li { position: relative; padding-left: 50px; margin-bottom: 20px; }
+  ul.top > li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 20px; height: 20px; border-radius: 50%; background: var(--roxo); }
+  ul.top.verde > li::before { background: var(--verde); }
+  ul.top ul { list-style: none; padding: 0; margin: 8px 0 0; font-size: 32px; color: var(--cinza); }
+  ul.top ul li { padding-left: 34px; position: relative; margin-bottom: 4px; }
+  ul.top ul li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 13px; height: 13px; border-radius: 50%; border: 3px solid var(--verde); }
+
+  /* Layout 1: texto + ilustração */
+  .l1 { display: grid; grid-template-columns: 1fr 440px; gap: 80px; align-items: center; }
+  .quad { width: 440px; height: 440px; border-radius: 40px; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 60px; position: relative; overflow: hidden; }
+  .quad::after { content: ""; position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .quad.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .quad.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .quad svg { width: 100%; height: 100%; display: block; position: relative; z-index: 1; }
+  .legenda { font-size: 24px; color: var(--cinza); text-align: center; margin-top: 14px; }
+
+  /* Layout 2: cards */
+  .cards { display: grid; gap: 40px; }
+  .cards.c2 { grid-template-columns: 1fr 1fr; }
+  .cards.c3 { grid-template-columns: 1fr 1fr 1fr; }
+  .cards.c4 { grid-template-columns: repeat(4, 1fr); gap: 30px; }
+  .card { background: var(--fundo); border-top: 10px solid var(--roxo); border-radius: 26px; padding: 40px 40px; font-size: 33px; line-height: 1.35; }
+  .card h3 { font-size: 38px; color: var(--roxo); margin-bottom: 14px; }
+  .card.dest { background: var(--menta2); border-top-color: var(--verde); }
+  .card.dest h3 { color: var(--verde); }
+  .card .ic { width: 150px; height: 150px; color: var(--roxo); --acento: var(--verde); margin-bottom: 14px; }
+  .card .ic svg { width: 100%; height: 100%; }
+  .card ul.top > li { padding-left: 38px; margin-bottom: 10px; }
+  .card ul.top > li::before { width: 15px; height: 15px; top: 15px; }
+
+  /* Layout 3: fluxo de etapas */
+  .fluxo { display: flex; align-items: stretch; gap: 0; }
+  .passo { flex: 1; background: var(--fundo); border-radius: 26px; padding: 34px 22px; font-size: 29px; line-height: 1.32; text-align: center; }
+  .passo .n { width: 78px; height: 78px; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 40px; display: grid; place-items: center; margin: 0 auto 16px; }
+  .passo h4 { font-size: 33px; color: var(--roxo); margin-bottom: 10px; }
+  .passo.g .n { background: var(--verde); }
+  .passo.g h4 { color: var(--verde); }
+  .seta { flex: 0 0 54px; display: grid; place-items: center; color: var(--roxo); font-size: 48px; font-weight: 800; }
+
+  /* Layout 4: tabela */
+  table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 31px; line-height: 1.3; }
+  th { background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; text-align: left; padding: 16px 22px; }
+  th:first-child { border-top-left-radius: 18px; }
+  th:last-child { border-top-right-radius: 18px; }
+  td { padding: 14px 22px; border-bottom: 2px solid var(--borda); vertical-align: top; }
+  td:first-child { font-weight: 700; }
+  tbody tr:nth-child(even) td { background: #EEEEF3; }
+  table.peq { font-size: 28px; }
+  table.peq td { padding: 10px 18px; }
+
+  /* Layout 5: grade 4x2 */
+  .grade { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+  .mini { background: var(--fundo); border-left: 10px solid var(--roxo); border-radius: 20px; padding: 30px 30px; font-size: 30px; line-height: 1.3; min-height: 210px; }
+  .mini:nth-child(even) { border-left-color: var(--verde); }
+  .mini h4 { font-size: 34px; margin-bottom: 8px; color: var(--preto); }
+
+  /* Layout 6: alerta */
+  .alerta { background: #FFF2E2; border-left: 16px solid var(--laranja); border-radius: 26px; padding: 40px 50px; font-size: 34px; }
+  .alerta .tag { display: inline-block; background: var(--laranja); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 24px; letter-spacing: .12em; text-transform: uppercase; padding: 6px 18px; border-radius: 40px; margin-bottom: 18px; }
+  .destaque { background: #EEEBFF; border-left: 16px solid var(--roxo); border-radius: 26px; padding: 30px 44px; font-size: 32px; }
+
+  /* Layout 7: revisão (fundo roxo) */
+  .slide.revisao { background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; }
+  .slide.revisao::after { content: ""; position: absolute; right: -200px; top: -200px; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .slide.revisao .topo .rot { color: var(--menta); }
+  .slide.revisao .topo h2 { color: var(--preto); }
+  .slide.revisao .rodape { border-top-color: var(--menta); color: rgba(255,255,255,.8); }
+  .slide.revisao .rodape b { color: var(--menta); }
+  .slide.revisao ul.top > li::before { background: var(--menta); }
+  .slide.revisao strong { color: var(--menta); }
+  .logo-branca { width: 250px; height: 190px; margin-top: -14px; border-radius: 24px; background: #fff; display: grid; place-items: center; }
+  .logo-branca img { width: 220px; margin: 0; }
+
+  /* Capa */
+  .slide.capa { padding: 0; background: var(--fundo); }
+  .capa .faixa { position: absolute; left: 0; top: 0; bottom: 0; width: 640px; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa::after { content: ""; position: absolute; left: -160px; top: -160px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 70px; top: 250px; width: 580px; height: 580px; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .anel { position: absolute; right: -210px; bottom: -210px; width: 500px; height: 500px; border-radius: 50%; border: 76px solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 120px; top: 90px; width: 110px; height: 110px; border-radius: 50%; border: 24px solid var(--menta); }
+  .capa .logo { position: absolute; left: 640px; right: 0; top: 70px; text-align: center; }
+  .capa .logo img { width: 400px; }
+  .capa .texto { position: absolute; left: 790px; right: 120px; top: 450px; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; font-size: 30px; letter-spacing: .16em; text-transform: uppercase; color: var(--verde); margin-bottom: 12px; }
+  .capa h1 { font-size: 130px; line-height: 1; margin-bottom: 30px; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 38px; padding: 14px 30px; border-radius: 14px; }
+  .capa .insta { position: absolute; left: 60px; bottom: 50px; color: #fff; font-weight: 700; font-size: 30px; }
+
+  /* Encerramento */
+  .slide.final { padding: 0; display: grid; place-items: center; background: var(--fundo); }
+  .final .fio { position: absolute; left: 300px; top: 0; bottom: 0; width: 10px; background: var(--menta); border-radius: 10px; }
+  .final .conteudo { text-align: center; position: relative; }
+  .final img { width: 560px; }
+  .final p { font-size: 36px; color: var(--cinza); margin: 20px 0 0; }
+  .final p b { color: var(--roxo); }
+  .final .anel { position: absolute; right: -160px; bottom: -160px; width: 480px; height: 480px; border-radius: 50%; border: 76px solid var(--roxo); }
+
+  .pequeno { font-size: 29px; color: var(--cinza); }
+  .centro { text-align: center; }
+  .mt { margin-top: 34px; }
+
+  /* Animação suave de entrada (só na tela) */
+  @media screen {
+    .card, .mini, .passo { animation: entra .6s ease both; }
+    .card:nth-child(2), .mini:nth-child(2), .passo:nth-child(3) { animation-delay: .12s; }
+    .card:nth-child(3), .mini:nth-child(3), .passo:nth-child(5) { animation-delay: .24s; }
+    .card:nth-child(4), .mini:nth-child(4), .passo:nth-child(7) { animation-delay: .36s; }
+    @keyframes entra { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+</head>
+<body>
+
+<!-- 1 · CAPA -->
+<section class="slide capa">
+  <div class="faixa"></div>
+  <div class="arte">{{svg:celula}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="logo"><img src="{{logo}}" alt="Deschamps Biologia"></div>
+  <div class="texto">
+    <div class="tipo">Aulas · 1º ano</div>
+    <h1 style="font-size:124px">Seres vivos</h1>
+    <div class="barra">Características e níveis de organização</div>
+  </div>
+  <div class="insta">@deschamps.bio</div>
+  <aside class="notas">Abrir perguntando: "O que diferencia uma pedra de uma semente?". Objetivo: reconhecer as características comuns aos seres vivos e os níveis de organização da vida, do átomo à biosfera. Planejamento 2027, 1º trimestre, semana 4. Fonte principal: Amabis e Martho, Biologia Moderna v.1, seções 1.3 e 1.4.</aside>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Características dos seres vivos</div><h2>O que é vida?</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Não existe uma definição de vida aceita por todos os cientistas</li><li>Mas os seres vivos têm <strong>características em comum</strong>, que os distinguem da matéria sem vida</li><li>Ernst Mayr: não dá para definir "vida", mas dá para descrever o <strong>processo da vida</strong></li><li>Ninguém tem só uma delas: é o <strong>conjunto</strong> que caracteriza um ser vivo</li></ul>
+      <div><div class="quad ">{{svg:dna}}</div><div class="legenda">DNA: as instruções da vida</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Definições citadas no Amabis: Horowitz (1959): autorreplicação, mutabilidade e troca de matéria e energia; Maynard Smith (1986): multiplicação, variação e hereditariedade. Fonte: Amabis v.1, seção 1.3.</aside>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Características dos seres vivos</div><h2>Oito características</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="grade">
+      <div class="mini"><h4>Composição química</h4>C, H, O, N, P e S; substâncias orgânicas</div>
+      <div class="mini"><h4>Organização celular</h4>Formados por uma ou mais células</div>
+      <div class="mini"><h4>Metabolismo</h4>Transformações químicas nas células</div>
+      <div class="mini"><h4>Reação a estímulos</h4>Respondem a mudanças do ambiente</div>
+      <div class="mini"><h4>Homeostase</h4>Mantêm o meio interno estável</div>
+      <div class="mini"><h4>Crescimento e reprodução</h4>Crescem e deixam descendentes</div>
+      <div class="mini"><h4>Hereditariedade</h4>Transmitem o DNA aos descendentes</div>
+      <div class="mini"><h4>Evolução</h4>Variam e se adaptam ao longo das gerações</div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Vamos ver cada uma nos próximos slides. Fonte: Amabis v.1, seção 1.3; Biologia Total (Jubilut), Introdução à Biologia.</aside>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Composição química</div><h2>Os elementos da vida</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table>
+      <thead><tr><th style="width:30%">Elemento</th><th style="width:20%">Símbolo</th><th style="width:50%">% dos átomos do corpo humano</th></tr></thead>
+      <tbody>
+        <tr><td>Hidrogênio</td><td>H</td><td>60,6</td></tr>
+        <tr><td>Oxigênio</td><td>O</td><td>25,7</td></tr>
+        <tr><td>Carbono</td><td>C</td><td>10,7</td></tr>
+        <tr><td>Nitrogênio</td><td>N</td><td>2,4</td></tr>
+        <tr><td>Fósforo e enxofre</td><td>P e S</td><td>0,1 cada</td></tr>
+      </tbody>
+    </table>
+    <p class="pequeno centro mt">Macete: <strong>CHONPS</strong>. São os mesmos átomos do mundo sem vida, mas organizados em <strong>substâncias orgânicas</strong>.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Substâncias orgânicas: proteínas, glicídios (carboidratos), lipídios e ácidos nucleicos, que estudaremos em Bioquímica. Água e sais minerais são substâncias inorgânicas também presentes nos seres vivos. Dados da Tabela 1.1 do Amabis v.1.</aside>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Organização celular</div><h2>A célula</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>A <strong>célula</strong> é a unidade de estrutura e de funcionamento dos seres vivos</li><li><strong>Teoria celular</strong>: todo ser vivo é formado por células, e toda célula vem de outra célula</li><li><strong>Unicelulares</strong>: uma só célula (bactérias, protozoários)</li><li><strong>Multicelulares</strong>: muitas células, que podem formar tecidos e órgãos</li></ul>
+      <div><div class="quad verde">{{svg:celula}}</div><div class="legenda">Célula eucariótica</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">A teoria celular foi proposta por Schleiden e Schwann (1838–1839). Os vírus são acelulares. Fonte: Amabis v.1, seção 1.3.</aside>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Organização celular</div><h2>Dois tipos de célula</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c2">
+      <div class="card"><h3>Procariótica</h3><ul class="top"><li>Mais simples</li><li><strong>Sem núcleo</strong>: o DNA fica solto no citoplasma</li><li>Geralmente sem compartimentos membranosos</li><li>Só em <strong>bactérias e arqueas</strong></li></ul></div>
+      <div class="card dest"><h3>Eucariótica</h3><ul class="top verde"><li>Mais complexa e, em geral, maior</li><li><strong>Com núcleo</strong>, onde fica o material genético</li><li>Tem <strong>organelas membranosas</strong></li><li>Protozoários, algas, fungos, plantas e animais</li></ul></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Pro = antes; eu = verdadeiro; cário = núcleo. Fonte: Amabis v.1, seção 1.3.</aside>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Metabolismo</div><h2>Metabolismo</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Conjunto das <strong>transformações químicas</strong> que ocorrem nas células</li><li><strong>Anabolismo</strong>: produz substâncias complexas a partir de simples (ex.: proteínas a partir de aminoácidos)</li><li><strong>Catabolismo</strong>: quebra substâncias complexas, liberando energia (ex.: glicose → CO₂ + H₂O)</li><li>Os <strong>nutrientes</strong> fornecem energia e matéria-prima</li></ul>
+      <div><div class="quad ">{{svg:metabolismo}}</div><div class="legenda">Transformação de matéria e energia</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Do grego metabole, mudança. Venenos como o cianeto matam porque bloqueiam reações do metabolismo. Fonte: Amabis v.1, seção 1.3.</aside>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Reação e movimento</div><h2>Reação a estímulos</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Os seres vivos percebem mudanças no ambiente e <strong>respondem</strong> a elas</li><li><strong>Animais</strong>: respostas rápidas, com movimento (fugir de um predador)</li><li><strong>Plantas</strong>: respostas lentas, como crescer em direção à <strong>luz</strong></li><li>Exceção rápida: a <strong>sensitiva</strong> (<em>Mimosa pudica</em>) fecha as folhas ao toque</li></ul>
+      <div><div class="quad verde">{{svg:estimulo}}</div><div class="legenda">A planta cresce em direção à luz</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Também se chama irritabilidade. Muitas bactérias e protozoários se movem em resposta a estímulos com flagelos e cílios. Fonte: Amabis v.1, seção 1.3.</aside>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Homeostase</div><h2>Homeostase</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Capacidade de manter o <strong>meio interno estável</strong>, mesmo com mudanças no ambiente</li><li>É um <strong>equilíbrio dinâmico</strong>, que depende do metabolismo</li><li>Ex.: a temperatura do corpo humano fica perto de <strong>37 °C</strong></li><li>No calor, o <strong>suor</strong> evapora e resfria a pele</li></ul>
+      <div><div class="quad ">{{svg:homeostase}}</div><div class="legenda">Equilíbrio do meio interno</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Exemplos: controle da glicose no sangue, da quantidade de água e da temperatura. Questão de referência: UDESC 2013 (Biologia Total, Introdução à Biologia).</aside>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Crescimento e reprodução</div><h2>Crescimento</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Todo ser vivo <strong>cresce</strong> pela produção organizada de substâncias, por meio do <strong>metabolismo</strong></li><li><strong>Unicelulares</strong>: a célula aumenta de tamanho</li><li><strong>Multicelulares</strong>: principalmente o <strong>número de células</strong> aumenta</li><li>Um <strong>cristal</strong> também "cresce", mas só por <strong>agregação</strong> de matéria</li></ul>
+      <div><div class="quad verde">{{svg:crescimento}}</div><div class="legenda">Crescimento por metabolismo</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Diferenciar crescimento biológico (de dentro para fora, com metabolismo) de crescimento mineral (por deposição). Fonte: Amabis v.1, seção 1.3.</aside>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Crescimento e reprodução</div><h2>Reprodução</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c2">
+      <div class="card"><div class="ic">{{svg:reproducao}}</div><h3>Assexuada</h3><ul class="top"><li><strong>Um só</strong> ser parental</li><li>Descendentes geralmente <strong>idênticos</strong> ao parental</li><li>Ex.: divisão de bactérias e de protozoários</li></ul></div>
+      <div class="card dest"><div class="ic">{{svg:dna}}</div><h3>Sexuada</h3><ul class="top verde"><li>União de <strong>gametas</strong> (fecundação) forma o <strong>zigoto</strong></li><li>Em geral, <strong>dois</strong> parentais</li><li>Gera <strong>variabilidade</strong> entre os descendentes</li></ul></div>
+    </div>
+    <p class="pequeno centro mt">A reprodução garante a <strong>continuidade da vida</strong>: só ela origina novos seres vivos.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Fecundação cruzada: gametas de dois indivíduos; autofecundação: do mesmo indivíduo. A vida se perpetua por reprodução há mais de 3,5 bilhões de anos. Fonte: Amabis v.1, seção 1.3.</aside>
+</section>
+
+<!-- 12 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Hereditariedade</div><h2>Hereditariedade</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Os pais transmitem aos filhos <strong>instruções genéticas</strong>, guardadas no <strong>DNA</strong></li><li>O material genético <strong>controla o metabolismo</strong> e as características de cada ser</li><li>O <strong>código genético</strong> é praticamente o mesmo em todos os seres vivos</li><li>Alguns vírus têm <strong>RNA</strong> como material genético</li></ul>
+      <div><div class="quad ">{{svg:dna}}</div><div class="legenda">Molécula de DNA</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">O código universal é uma forte evidência de que todos os seres vivos têm um ancestral comum. Fonte: Amabis v.1, seção 1.3.</aside>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Evolução</div><h2>Variabilidade e adaptação</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Indivíduos da mesma espécie são um pouco <strong>diferentes</strong> entre si: <strong>variabilidade genética</strong></li><li>Os mais ajustados ao ambiente deixam <strong>mais descendentes</strong>: <strong>seleção natural</strong></li><li>Assim surgem as <strong>adaptações</strong>, como o bico longo do <strong>beija-flor</strong></li><li>Proposta por <strong>Darwin</strong> e <strong>Wallace</strong> no século XIX</li></ul>
+      <div><div class="quad verde">{{svg:evolucao}}</div><div class="legenda">Diversificação a partir de um ancestral</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Evolução se aplica a populações, e não a um indivíduo isolado. Fonte: Amabis v.1, seção 1.3.</aside>
+</section>
+
+<!-- 14 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Características dos seres vivos</div><h2>E os vírus?</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c2">
+      <div class="card"><h3>Não são seres vivos</h3><ul class="top"><li><strong>Não têm células</strong> (são acelulares)</li><li>Não têm metabolismo próprio</li><li>Fora de uma célula, são partículas inertes</li></ul></div>
+      <div class="card dest"><h3>São seres vivos</h3><ul class="top verde"><li>Têm material genético (DNA <strong>ou</strong> RNA)</li><li>Reproduzem-se dentro das células</li><li>Sofrem <strong>mutações</strong> e evoluem</li></ul></div>
+    </div>
+    <p class="pequeno centro mt">Não há consenso. Se a prova exigir "ter células", os vírus ficam de fora.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Questão de referência: Fuvest 2010 (Biologia Total): os vírus preenchem os requisitos de material genético e evolução, mas não o de ser formado por células. Vírus são estudados no 2º ano.</aside>
+</section>
+
+<!-- 15 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Níveis de organização</div><h2>Níveis de organização</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>A vida se organiza em <strong>níveis hierárquicos</strong></li><li>Cada nível reúne os anteriores e tem <strong>propriedades novas</strong></li><li>Vai do <strong>submicroscópico</strong> (átomos e moléculas) ao <strong>planetário</strong> (biosfera)</li><li>Nem todo ser passa por todos os níveis: <strong>unicelulares não têm tecidos</strong></li></ul>
+      <div><div class="quad ">{{svg:niveis}}</div><div class="legenda">Do átomo à biosfera</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Propriedades emergentes: a água não tem as propriedades do hidrogênio e do oxigênio isolados; um tecido faz o que uma célula sozinha não faz. Fonte: Amabis v.1, seção 1.4.</aside>
+</section>
+
+<!-- 16 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Níveis de organização</div><h2>Do átomo ao organismo</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table class="peq">
+      <thead><tr><th style="width:20%">Nível</th><th style="width:50%">O que é</th><th style="width:30%">Exemplo</th></tr></thead>
+      <tbody>
+        <tr><td>Átomo</td><td>Menor parte de um elemento químico</td><td>Carbono</td></tr>
+        <tr><td>Molécula</td><td>Átomos unidos por ligações químicas</td><td>Proteína, DNA</td></tr>
+        <tr><td>Organela</td><td>Estrutura da célula com função própria</td><td>Mitocôndria</td></tr>
+        <tr><td>Célula</td><td>Unidade básica da vida</td><td>Neurônio</td></tr>
+        <tr><td>Tecido</td><td>Células especializadas que trabalham juntas</td><td>Tecido muscular</td></tr>
+        <tr><td>Órgão</td><td>Vários tecidos formando uma unidade</td><td>Coração</td></tr>
+        <tr><td>Sistema</td><td>Órgãos que realizam uma função juntos</td><td>Sistema digestório</td></tr>
+        <tr><td>Organismo</td><td>O ser vivo completo</td><td>Uma pessoa</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Átomos, moléculas e organelas não são vivos isoladamente: a vida aparece no nível celular. Fonte: Amabis v.1, seção 1.4.</aside>
+</section>
+
+<!-- 17 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Níveis de organização</div><h2>Do organismo à biosfera</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table>
+      <thead><tr><th style="width:20%">Nível</th><th style="width:50%">O que é</th><th style="width:30%">Exemplo</th></tr></thead>
+      <tbody>
+        <tr><td>População</td><td>Indivíduos da <strong>mesma espécie</strong> numa mesma região</td><td>Os micos-leões-dourados de uma mata</td></tr>
+        <tr><td>Comunidade</td><td>Populações de <strong>espécies diferentes</strong> que convivem numa região (biocenose)</td><td>Todos os seres vivos de um lago</td></tr>
+        <tr><td>Ecossistema</td><td>Comunidade + <strong>ambiente físico e químico</strong> (biótopo), em interação</td><td>Um lago com seus seres, a água, a luz e a temperatura</td></tr>
+        <tr><td>Biosfera</td><td>Conjunto de <strong>todos os ecossistemas</strong> da Terra</td><td>O planeta com vida</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Exemplos das questões do Amabis v.1 (micos-leões-dourados no Rio de Janeiro; lago). Biótopo: temperatura, umidade, luz, componentes químicos.</aside>
+</section>
+
+<!-- 18 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Níveis de organização</div><h2>Cuidado com estes níveis</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="alerta">
+      <span class="tag">Atenção</span>
+      <p style="margin:0 0 20px"><strong>Comunidade</strong> reúne <strong>só os seres vivos</strong> de um lugar. <strong>Ecossistema</strong> = comunidade <strong>+ fatores abióticos</strong> (luz, água, temperatura, solo).</p>
+      <p style="margin:0"><strong>População</strong> é de <strong>uma espécie só</strong>. Bactérias e protozoários são <strong>unicelulares</strong>: neles, a célula já é o organismo, sem tecidos nem órgãos.</p>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Questão de referência: Vunesp, citada no Amabis v.1: célula → tecido → órgão → organismo → população → comunidade → ecossistema → biosfera (os sistemas aparecem entre órgão e organismo).</aside>
+</section>
+
+<!-- 19 -->
+<section class="slide revisao">
+  <div class="topo"><div><div class="rot">Revisão</div><h2>Pegadinhas de prova</h2></div><div class="logo-branca"><img src="{{logo}}" alt=""></div></div>
+  <div class="corpo">
+    <ul class="top"><li>Vida = <strong>conjunto</strong> de características, não uma só</li><li><strong>CHONPS</strong>: os elementos mais comuns da matéria viva</li><li>Anabolismo <strong>constrói</strong>; catabolismo <strong>quebra</strong> e libera energia</li><li><strong>Homeostase</strong>: equilíbrio do meio interno</li><li>Comunidade = só seres vivos; <strong>ecossistema</strong> inclui o ambiente</li><li>Unicelulares <strong>não têm tecidos</strong></li></ul>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Revisar com perguntas rápidas. Indicar os flashcards e o mapa mental do tema no site Biochamps.</aside>
+</section>
+
+<!-- 20 · ENCERRAMENTO -->
+<section class="slide final">
+  <div class="fio"></div>
+  <div class="anel"></div>
+  <div class="conteudo">
+    <img src="{{logo}}" alt="Deschamps Biologia">
+    <p>@deschamps.bio</p>
+  </div>
+</section>
+
+</body>
+</html>

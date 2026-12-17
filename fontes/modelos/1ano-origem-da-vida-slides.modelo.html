@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Slides · Origem da vida · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: 1920px 1080px; margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --fundo:#F3F3F6; --fundo2:#FCFCFE; --borda:#DCDCE2; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; background: #888; font-family: "Open Sans", Arial, sans-serif; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; margin: 0; letter-spacing: -.01em; }
+  strong { font-weight: 700; }
+  em { font-style: italic; }
+  .notas { display: none; }
+
+  .slide { width: 1920px; height: 1080px; position: relative; overflow: hidden; background: var(--fundo2); page-break-after: always; break-after: page; display: flex; flex-direction: column; padding: 56px 96px 0; font-size: 36px; line-height: 1.38; }
+  @media screen { .slide { margin: 0 auto 30px; box-shadow: 0 10px 40px rgba(0,0,0,.25); } }
+
+  /* Cabeçalho dos slides de conteúdo */
+  .topo { display: flex; justify-content: space-between; align-items: flex-start; height: 190px; flex: 0 0 auto; }
+  .topo .rot { font-family: "Archivo"; font-weight: 800; font-size: 26px; letter-spacing: .14em; text-transform: uppercase; color: var(--verde); margin: 6px 0 14px; }
+  .topo h2 { display: inline-block; font-size: 64px; line-height: 1.1; text-transform: uppercase; background: var(--menta); padding: 10px 30px 12px; border-radius: 18px; max-width: 1400px; }
+  .topo img { width: 250px; margin-top: -14px; }
+  .corpo { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; padding: 10px 0 30px; min-height: 0; }
+  .rodape { flex: 0 0 auto; height: 86px; border-top: 4px solid var(--roxo); display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: var(--cinza); }
+  .rodape b { color: var(--roxo); }
+
+  /* Tópicos */
+  ul.top { list-style: none; margin: 0; padding: 0; }
+  ul.top > li { position: relative; padding-left: 50px; margin-bottom: 20px; }
+  ul.top > li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 20px; height: 20px; border-radius: 50%; background: var(--roxo); }
+  ul.top.verde > li::before { background: var(--verde); }
+  ul.top ul { list-style: none; padding: 0; margin: 8px 0 0; font-size: 32px; color: var(--cinza); }
+  ul.top ul li { padding-left: 34px; position: relative; margin-bottom: 4px; }
+  ul.top ul li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 13px; height: 13px; border-radius: 50%; border: 3px solid var(--verde); }
+
+  /* Layout 1: texto + ilustração */
+  .l1 { display: grid; grid-template-columns: 1fr 440px; gap: 80px; align-items: center; }
+  .quad { width: 440px; height: 440px; border-radius: 40px; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 60px; position: relative; overflow: hidden; }
+  .quad::after { content: ""; position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .quad.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .quad.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .quad svg { width: 100%; height: 100%; display: block; position: relative; z-index: 1; }
+  .legenda { font-size: 24px; color: var(--cinza); text-align: center; margin-top: 14px; }
+
+  /* Layout 2: cards */
+  .cards { display: grid; gap: 40px; }
+  .cards.c2 { grid-template-columns: 1fr 1fr; }
+  .cards.c3 { grid-template-columns: 1fr 1fr 1fr; }
+  .cards.c4 { grid-template-columns: repeat(4, 1fr); gap: 30px; }
+  .card { background: var(--fundo); border-top: 10px solid var(--roxo); border-radius: 26px; padding: 40px 40px; font-size: 33px; line-height: 1.35; }
+  .card h3 { font-size: 38px; color: var(--roxo); margin-bottom: 14px; }
+  .card.dest { background: var(--menta2); border-top-color: var(--verde); }
+  .card.dest h3 { color: var(--verde); }
+  .card .ic { width: 150px; height: 150px; color: var(--roxo); --acento: var(--verde); margin-bottom: 14px; }
+  .card .ic svg { width: 100%; height: 100%; }
+  .card ul.top > li { padding-left: 38px; margin-bottom: 10px; }
+  .card ul.top > li::before { width: 15px; height: 15px; top: 15px; }
+
+  /* Layout 3: fluxo de etapas */
+  .fluxo { display: flex; align-items: stretch; gap: 0; }
+  .passo { flex: 1; background: var(--fundo); border-radius: 26px; padding: 34px 22px; font-size: 29px; line-height: 1.32; text-align: center; }
+  .passo .n { width: 78px; height: 78px; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 40px; display: grid; place-items: center; margin: 0 auto 16px; }
+  .passo h4 { font-size: 33px; color: var(--roxo); margin-bottom: 10px; }
+  .passo.g .n { background: var(--verde); }
+  .passo.g h4 { color: var(--verde); }
+  .seta { flex: 0 0 54px; display: grid; place-items: center; color: var(--roxo); font-size: 48px; font-weight: 800; }
+
+  /* Layout 4: tabela */
+  table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 31px; line-height: 1.3; }
+  th { background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; text-align: left; padding: 16px 22px; }
+  th:first-child { border-top-left-radius: 18px; }
+  th:last-child { border-top-right-radius: 18px; }
+  td { padding: 14px 22px; border-bottom: 2px solid var(--borda); vertical-align: top; }
+  td:first-child { font-weight: 700; }
+  tbody tr:nth-child(even) td { background: #EEEEF3; }
+  table.peq { font-size: 28px; }
+  table.peq td { padding: 10px 18px; }
+
+  /* Layout 5: grade 4x2 */
+  .grade { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+  .mini { background: var(--fundo); border-left: 10px solid var(--roxo); border-radius: 20px; padding: 30px 30px; font-size: 30px; line-height: 1.3; min-height: 210px; }
+  .mini:nth-child(even) { border-left-color: var(--verde); }
+  .mini h4 { font-size: 34px; margin-bottom: 8px; color: var(--preto); }
+
+  /* Layout 6: alerta */
+  .alerta { background: #FFF2E2; border-left: 16px solid var(--laranja); border-radius: 26px; padding: 40px 50px; font-size: 34px; }
+  .alerta .tag { display: inline-block; background: var(--laranja); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 24px; letter-spacing: .12em; text-transform: uppercase; padding: 6px 18px; border-radius: 40px; margin-bottom: 18px; }
+  .destaque { background: #EEEBFF; border-left: 16px solid var(--roxo); border-radius: 26px; padding: 30px 44px; font-size: 32px; }
+
+  /* Layout 7: revisão (fundo roxo) */
+  .slide.revisao { background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; }
+  .slide.revisao::after { content: ""; position: absolute; right: -200px; top: -200px; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .slide.revisao .topo .rot { color: var(--menta); }
+  .slide.revisao .topo h2 { color: var(--preto); }
+  .slide.revisao .rodape { border-top-color: var(--menta); color: rgba(255,255,255,.8); }
+  .slide.revisao .rodape b { color: var(--menta); }
+  .slide.revisao ul.top > li::before { background: var(--menta); }
+  .slide.revisao strong { color: var(--menta); }
+  .logo-branca { width: 250px; height: 190px; margin-top: -14px; border-radius: 24px; background: #fff; display: grid; place-items: center; }
+  .logo-branca img { width: 220px; margin: 0; }
+
+  /* Capa */
+  .slide.capa { padding: 0; background: var(--fundo); }
+  .capa .faixa { position: absolute; left: 0; top: 0; bottom: 0; width: 640px; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa::after { content: ""; position: absolute; left: -160px; top: -160px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 70px; top: 250px; width: 580px; height: 580px; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .anel { position: absolute; right: -210px; bottom: -210px; width: 500px; height: 500px; border-radius: 50%; border: 76px solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 120px; top: 90px; width: 110px; height: 110px; border-radius: 50%; border: 24px solid var(--menta); }
+  .capa .logo { position: absolute; left: 640px; right: 0; top: 70px; text-align: center; }
+  .capa .logo img { width: 400px; }
+  .capa .texto { position: absolute; left: 790px; right: 120px; top: 450px; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; font-size: 30px; letter-spacing: .16em; text-transform: uppercase; color: var(--verde); margin-bottom: 12px; }
+  .capa h1 { font-size: 130px; line-height: 1; margin-bottom: 30px; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 38px; padding: 14px 30px; border-radius: 14px; }
+  .capa .insta { position: absolute; left: 60px; bottom: 50px; color: #fff; font-weight: 700; font-size: 30px; }
+
+  /* Encerramento */
+  .slide.final { padding: 0; display: grid; place-items: center; background: var(--fundo); }
+  .final .fio { position: absolute; left: 300px; top: 0; bottom: 0; width: 10px; background: var(--menta); border-radius: 10px; }
+  .final .conteudo { text-align: center; position: relative; }
+  .final img { width: 560px; }
+  .final p { font-size: 36px; color: var(--cinza); margin: 20px 0 0; }
+  .final p b { color: var(--roxo); }
+  .final .anel { position: absolute; right: -160px; bottom: -160px; width: 480px; height: 480px; border-radius: 50%; border: 76px solid var(--roxo); }
+
+  .pequeno { font-size: 29px; color: var(--cinza); }
+  .centro { text-align: center; }
+  .mt { margin-top: 34px; }
+
+  /* Animação suave de entrada (só na tela) */
+  @media screen {
+    .card, .mini, .passo { animation: entra .6s ease both; }
+    .card:nth-child(2), .mini:nth-child(2), .passo:nth-child(3) { animation-delay: .12s; }
+    .card:nth-child(3), .mini:nth-child(3), .passo:nth-child(5) { animation-delay: .24s; }
+    .card:nth-child(4), .mini:nth-child(4), .passo:nth-child(7) { animation-delay: .36s; }
+    @keyframes entra { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+</head>
+<body>
+
+<!-- 1 · CAPA -->
+<section class="slide capa">
+  <div class="faixa"></div>
+  <div class="arte">{{svg:terra-primitiva}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="logo"><img src="{{logo}}" alt="Deschamps Biologia"></div>
+  <div class="texto">
+    <div class="tipo">Aulas · 1º ano</div>
+    <h1 style="font-size:120px">Origem da vida</h1>
+    <div class="barra">Do Big Bang às primeiras células</div>
+  </div>
+  <div class="insta">@deschamps.bio</div>
+  <aside class="notas">Abrir com a pergunta: "Como e quando surgiu o primeiro ser vivo?". Objetivo: conhecer as explicações científicas para a origem do Universo, da Terra e da vida, e os experimentos que derrubaram a geração espontânea. Planejamento 2027, 1º trimestre, semanas 2 e 3. Fonte principal: Amabis e Martho, Biologia Moderna v.1, cap. 2.</aside>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Origem do Universo</div><h2>O Big Bang</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>O Universo começou há cerca de <strong>13,8 bilhões de anos</strong>, muito quente e denso, e <strong>vem se expandindo</strong> desde então</li><li>Evidência: as galáxias <strong>se afastam</strong> umas das outras (Hubble, 1929)</li><li>Os primeiros elementos foram os mais leves: <strong>hidrogênio</strong> e <strong>hélio</strong></li><li>Depois se formaram estrelas, galáxias e, dentro delas, os demais elementos</li></ul>
+      <div><div class="quad ">{{svg:bigbang}}</div><div class="legenda">Expansão do Universo</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Idade do Universo: 13,8 bilhões de anos (média dos dados dos satélites WMAP e Planck, NASA). O Sol produz energia pela fusão nuclear do hidrogênio em hélio. Fontes: NASA LAMBDA; material "Origem do Universo" do acervo do professor.</aside>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Origem da Terra</div><h2>A Terra primitiva</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>A Terra se formou há cerca de <strong>4,5 bilhões de anos</strong>, pela aglomeração de poeira, rochas e gases ao redor do Sol</li><li>No início era uma esfera <strong>incandescente</strong>, bombardeada por asteroides e cometas</li><li>Ao esfriar, formou-se a <strong>crosta</strong>; o vapor-d'água gerou <strong>chuvas torrenciais</strong></li><li>A água se acumulou nas depressões e formou os <strong>oceanos primitivos</strong></li></ul>
+      <div><div class="quad laranja">{{svg:terra-primitiva}}</div><div class="legenda">Vulcões, raios e chuvas</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Idade da Terra: 4,54 ± 0,05 bilhões de anos (datação de meteoritos). Parte da água e do carbono pode ter chegado em asteroides e cometas. Fonte: Amabis v.1, seção 2.2.</aside>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Origem da vida</div><h2>Explicações para a origem da vida</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c3">
+      <div class="card"><h3>Criacionismo</h3>A vida foi criada por uma divindade. É uma explicação <strong>religiosa</strong>, que não pode ser testada pelo método científico.<br><span class="pequeno">Inclui o fixismo: as espécies não mudariam</span></div>
+      <div class="card"><div class="ic">{{svg:meteorito}}</div><h3>Panspermia</h3>A vida ou suas moléculas teriam vindo <strong>do espaço</strong>, em meteoritos e cometas.<br><span class="pequeno">Defensores: Arrhenius, Lord Kelvin</span></div>
+      <div class="card dest"><div class="ic">{{svg:coacervado}}</div><h3>Evolução química</h3>Moléculas simples da Terra primitiva originaram moléculas orgânicas e, depois, os <strong>primeiros seres vivos</strong>.<br><span class="pequeno">Oparin (1924) e Haldane (1929)</span></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Ciência e religião respondem a perguntas diferentes; aqui estudamos as explicações científicas. A panspermia não explica como a vida surgiu, só desloca a pergunta para outro lugar. Fontes: Amabis v.1, seção 2.2; Biologia Total (Jubilut), Origem da Vida.</aside>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Abiogênese x biogênese</div><h2>Duas ideias opostas</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c2">
+      <div class="card"><h3>Abiogênese</h3><ul class="top"><li>Ou <strong>geração espontânea</strong></li><li>A vida surgiria da <strong>matéria bruta</strong>, sem vida, graças a um "princípio ativo"</li><li>Aceita de Aristóteles até o século XIX</li><li>Ex.: sapos nasceriam da lama</li></ul></div>
+      <div class="card dest"><h3>Biogênese</h3><ul class="top verde"><li>Todo ser vivo surge da <strong>reprodução de outro ser vivo</strong></li><li>Comprovada por Redi, Spallanzani e <strong>Pasteur</strong></li><li>É aceita pela ciência atual</li><li>Mas não explica como surgiu o <strong>primeiro</strong> ser vivo</li></ul></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Cientistas importantes aceitaram a abiogênese: Aristóteles, Descartes, Newton, Harvey. Mostra como as ideias científicas mudam com novas evidências. Fonte: Amabis v.1, seção 2.1.</aside>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Abiogênese x biogênese</div><h2>A "receita" de Van Helmont</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="destaque">
+      <p style="margin:0 0 20px">No século XVII, o médico Jan Baptista van Helmont escreveu que <strong>camisas sujas</strong> e <strong>grãos de trigo</strong>, deixados num canto escuro, produziriam <strong>ratos em 21 dias</strong>. Para ele, o suor humano seria o "princípio ativo".</p>
+      <p style="margin:0">O erro: ele <strong>não usou controle</strong> e não considerou que os ratos eram apenas <strong>atraídos</strong> pelo abrigo e pelo alimento.</p>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Bom exemplo para revisar o método científico: qual seria o experimento controlado para testar a receita? (um recipiente fechado e outro aberto). Fonte: Amabis v.1, seção 2.1.</aside>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Abiogênese x biogênese</div><h2>O experimento de Redi (1668)</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li><strong>Hipótese</strong>: os "vermes" da carne podre são <strong>larvas de moscas</strong>, nascidas de ovos</li><li>Colocou carne em frascos: uns <strong>abertos</strong>, outros cobertos com <strong>gaze</strong></li><li>Larvas surgiram <strong>só nos frascos abertos</strong>, onde as moscas pousavam</li><li>Conclusão: as larvas vêm de <strong>ovos de moscas</strong>, e não da carne</li></ul>
+      <div><div class="quad ">{{svg:redi}}</div><div class="legenda">Frasco com gaze x frasco aberto</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Francesco Redi, médico italiano. O frasco com gaze deixava o ar entrar, respondendo à crítica de que faltaria ar. Os microrganismos, descobertos por Leeuwenhoek no mesmo século, reabriram o debate. Fontes: Amabis v.1; OpenStax Microbiology 3.1.</aside>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Abiogênese x biogênese</div><h2>Needham x Spallanzani</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table>
+      <thead><tr><th style="width:22%">Cientista</th><th style="width:48%">O que fez</th><th style="width:30%">Conclusão</th></tr></thead>
+      <tbody>
+        <tr><td>John Needham (1745)</td><td>Ferveu caldos nutritivos por pouco tempo e fechou com rolhas de cortiça. Surgiram micróbios</td><td>Defendeu a <strong>abiogênese</strong></td></tr>
+        <tr><td>Lazzaro Spallanzani</td><td>Ferveu os caldos <strong>por mais tempo</strong> e <strong>fechou o gargalo no fogo</strong>. Não surgiram micróbios</td><td>Defendeu a <strong>biogênese</strong></td></tr>
+        <tr><td>Needham</td><td>Disse que a fervura longa destruiu a <strong>"força vital"</strong> do caldo</td><td>A polêmica continuou</td></tr>
+      </tbody>
+    </table>
+    <p class="pequeno centro mt">Spallanzani quebrou alguns gargalos e o caldo se contaminou, mas Needham disse que o ar fresco devolvia a força vital.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">O experimento de Spallanzani inspirou Nicolas Appert a criar os alimentos enlatados. Fonte: Amabis v.1, seção 2.1.</aside>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Abiogênese x biogênese</div><h2>O experimento de Pasteur</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="fluxo">
+      <div class="passo"><div class="n">1</div><h4>Caldo</h4>Caldo nutritivo num frasco de vidro</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">2</div><h4>Pescoço de cisne</h4>O gargalo é <strong>esticado e curvado</strong> no fogo</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">3</div><h4>Fervura</h4>O caldo é fervido e fica <strong>estéril</strong></div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">4</div><h4>Ar livre</h4>O ar entra, mas os micróbios <strong>ficam presos</strong> na curva</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">5</div><h4>Gargalo quebrado</h4>O caldo logo se enche de <strong>micróbios</strong></div>
+    </div>
+    <p class="pequeno centro mt">O frasco ficou aberto ao ar, e mesmo assim o caldo continuou sem micróbios: não havia geração espontânea.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Por volta de 1860; em 1862 Pasteur recebeu o prêmio da Academia de Ciências de Paris. O frasco aberto derrubou o argumento da "força vital" e da falta de ar. Fontes: Amabis v.1, Figura 2.4; OpenStax Microbiology 3.1.</aside>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Abiogênese x biogênese</div><h2>Pasteur e o fim da abiogênese</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>O ar entrava no frasco, então a <strong>"força vital" não fazia falta</strong></li><li>Os micróbios do caldo vinham do <strong>ambiente</strong>, e não da matéria sem vida</li><li>A <strong>biogênese</strong> foi aceita: "todo ser vivo vem de outro ser vivo"</li><li>Legado: a <strong>pasteurização</strong>, aquecimento brando que elimina micróbios dos alimentos</li></ul>
+      <div><div class="quad verde">{{svg:pasteur}}</div><div class="legenda">Frasco com pescoço de cisne</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Pasteur também ajudou a fundar a microbiologia e criou formas de vacina (antraz, raiva). Mas a biogênese gerou uma nova pergunta: e o primeiro ser vivo? Fonte: Amabis v.1, seção 2.1.</aside>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Evolução química</div><h2>A hipótese de Oparin e Haldane</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="fluxo">
+      <div class="passo g"><div class="n">1</div><h4>Atmosfera primitiva</h4>Gases como metano, amônia, hidrogênio e vapor-d'água, <strong>sem O₂ livre</strong></div>
+      <div class="seta">→</div>
+      <div class="passo g"><div class="n">2</div><h4>Energia</h4><strong>Descargas elétricas</strong>, raios UV e calor dos vulcões</div>
+      <div class="seta">→</div>
+      <div class="passo g"><div class="n">3</div><h4>Moléculas orgânicas</h4>Formação de <strong>aminoácidos</strong> e outras moléculas simples</div>
+      <div class="seta">→</div>
+      <div class="passo g"><div class="n">4</div><h4>"Sopa" orgânica</h4>As chuvas levaram as moléculas para os <strong>mares quentes</strong></div>
+      <div class="seta">→</div>
+      <div class="passo g"><div class="n">5</div><h4>Coacervados</h4>Moléculas se agrupam em gotas isoladas do meio</div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Oparin publicou a ideia em 1924 e Haldane, de forma independente, em 1929. A composição exata da atmosfera primitiva ainda é discutida. Fontes: Amabis v.1, seção 2.2; Biologia Total (Jubilut).</aside>
+</section>
+
+<!-- 12 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Evolução química</div><h2>Coacervados</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li><strong>Aglomerados de proteínas</strong> e outras moléculas, envoltos por uma <strong>película de água</strong></li><li>Separam um <strong>meio interno</strong> do ambiente externo</li><li>Dentro deles, reações químicas podem ocorrer de forma diferente do meio</li><li>Seriam um passo rumo às <strong>primeiras células</strong> (protocélulas)</li></ul>
+      <div><div class="quad ">{{svg:coacervado}}</div><div class="legenda">Aglomerado envolto por água</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Coacervados podem ser produzidos em laboratório, mas não são seres vivos: não têm material genético nem se reproduzem. Fonte: Biologia Total (Jubilut), Origem da Vida, questão UECE 2010.</aside>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Evolução química</div><h2>O experimento de Miller (1953)</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Stanley <strong>Miller</strong>, aluno de Harold <strong>Urey</strong>, simulou a atmosfera primitiva</li><li>Gases: <strong>metano, amônia, hidrogênio e vapor-d'água</strong></li><li><strong>Faíscas elétricas</strong> imitavam os raios; um condensador imitava a chuva</li><li>Após cerca de <strong>uma semana</strong>, havia <strong>aminoácidos</strong> na água</li></ul>
+      <div><div class="quad ">{{svg:miller}}</div><div class="legenda">Simulador de Miller e Urey</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Foi a primeira demonstração de que moléculas orgânicas podem se formar sem seres vivos, em condições simuladas. Publicado na revista Science em 1953. Fontes: Amabis v.1, seção 2.2; Wikipedia (Miller–Urey).</aside>
+</section>
+
+<!-- 14 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Evolução química</div><h2>O que Miller provou</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="alerta">
+      <span class="tag">Atenção</span>
+      <p style="margin:0 0 20px">Miller <strong>provou</strong> que <strong>moléculas orgânicas</strong>, como aminoácidos, podem se formar <strong>sem a participação de seres vivos</strong>. Ele <strong>não criou vida</strong> nem provou como surgiu a primeira célula.</p>
+      <p style="margin:0">Hoje se pensa que a atmosfera primitiva era <strong>menos redutora</strong> (mais CO₂ e N₂). Mesmo assim, aminoácidos foram achados em <strong>meteoritos</strong>, o que mostra que essas moléculas também se formam no espaço.</p>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Em 1969 caiu na Austrália o meteorito de Murchison, com aminoácidos semelhantes aos do experimento. Fonte: Amabis v.1, seção 2.2.</aside>
+</section>
+
+<!-- 15 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Primeiros seres vivos</div><h2>Da molécula à célula</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c2">
+      <div class="card"><h3>Mundo do RNA</h3><ul class="top"><li>O <strong>RNA</strong> pode guardar informação genética e também <strong>acelerar reações</strong> (ribozimas)</li><li>Pode ter sido o <strong>primeiro material genético</strong>, antes do DNA</li><li>Moléculas que se copiavam melhor se tornaram mais comuns: começa a <strong>seleção natural</strong></li></ul></div>
+      <div class="card dest"><h3>Membranas</h3><ul class="top verde"><li>Uma <strong>membrana</strong> separou as reações químicas do ambiente</li><li>Surgiram sistemas que se <strong>alimentavam, cresciam e se reproduziam</strong></li><li>Os primeiros seres eram <strong>unicelulares</strong>, simples e <strong>procariontes</strong></li></ul></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">As ribozimas foram descobertas por Thomas Cech nos anos 1980 (Nobel de Química em 1989). Fonte: Amabis v.1, seção 2.2 (O "mundo do RNA").</aside>
+</section>
+
+<!-- 16 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Primeiros seres vivos</div><h2>Heterotrófica x autotrófica</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table>
+      <thead><tr><th style="width:22%"></th><th style="width:39%">Heterotrófica</th><th style="width:39%">Autotrófica</th></tr></thead>
+      <tbody>
+        <tr><td>Primeiro ser</td><td><strong>Heterótrofo</strong>: usava a matéria orgânica da "sopa"</td><td><strong>Quimiolitoautótrofo</strong>: fabricava seu alimento</td></tr>
+        <tr><td>Energia</td><td><strong>Fermentação</strong> de moléculas orgânicas</td><td>Reações químicas entre substâncias <strong>inorgânicas</strong> (ferro, enxofre)</td></tr>
+        <tr><td>Sequência</td><td>Fermentação → fotossíntese → respiração aeróbia</td><td>Quimiossíntese → fermentação → fotossíntese → respiração aeróbia</td></tr>
+        <tr><td>Hoje</td><td>Hipótese <strong>clássica</strong>, muito cobrada em provas</td><td>Tende a ser a <strong>mais aceita</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Argumento da autotrófica: não haveria matéria orgânica suficiente na Terra primitiva; arqueas atuais de fontes termais obtêm energia de reações como FeS + H2S → FeS2 + H2. Nas questões, leia com atenção qual hipótese o enunciado usa. Fonte: Amabis v.1, seção 2.2.</aside>
+</section>
+
+<!-- 17 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Primeiros seres vivos</div><h2>A fotossíntese muda o planeta</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Os vestígios de vida mais antigos têm cerca de <strong>3,5 bilhões de anos</strong> (estromatólitos)</li><li>Ancestrais das <strong>cianobactérias</strong> passaram a fazer fotossíntese com <strong>água</strong>, liberando <strong>O₂</strong></li><li>Há cerca de <strong>2,4 bilhões de anos</strong>, o O₂ começou a se acumular na atmosfera</li><li>O O₂ formou a <strong>camada de ozônio</strong>, que filtra os raios UV e permitiu a vida em <strong>terra firme</strong></li></ul>
+      <div><div class="quad verde">{{svg:cianobacteria}}</div><div class="legenda">Cianobactérias liberam O₂</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Estromatólitos são rochas em camadas formadas por comunidades de micróbios; os de cerca de 3,48 bilhões de anos estão na Austrália. O acúmulo de O2 é chamado de Grande Evento de Oxidação. O O2 foi tóxico para muitos anaeróbios. Fontes: Amabis v.1; Live Science; Wikipedia (Great Oxidation Event).</aside>
+</section>
+
+<!-- 18 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Diversificação da vida</div><h2>Hipótese endossimbiótica</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li><strong>Mitocôndrias</strong> vieram de <strong>bactérias aeróbias</strong> englobadas por uma célula maior</li><li><strong>Cloroplastos</strong> vieram de <strong>bactérias fotossintetizantes</strong> (como cianobactérias)</li><li>Proposta por <strong>Lynn Margulis</strong> (1967)</li><li>Evidências: <strong>DNA próprio</strong>, ribossomos parecidos com os de bactérias, <strong>duas membranas</strong> e divisão própria</li></ul>
+      <div><div class="quad ">{{svg:endossimbiose}}</div><div class="legenda">Célula hospedeira com bactéria</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">A associação trouxe benefício mútuo: abrigo e alimento para a bactéria, energia para a célula. Células com mitocôndrias deram origem a protozoários, fungos e animais; com mitocôndrias e cloroplastos, a algas e plantas. Fontes: Amabis v.1, seção 2.3; Wikipedia (Symbiogenesis).</aside>
+</section>
+
+<!-- 19 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Diversificação da vida</div><h2>Linha do tempo da vida</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table>
+      <thead><tr><th style="width:30%">Há cerca de</th><th style="width:70%">Acontecimento</th></tr></thead>
+      <tbody>
+        <tr><td>13,8 bilhões de anos</td><td><strong>Big Bang</strong>: origem do Universo</td></tr>
+        <tr><td>4,5 bilhões de anos</td><td>Formação da <strong>Terra</strong></td></tr>
+        <tr><td>3,5 bilhões de anos</td><td>Vestígios mais antigos de vida: <strong>procariontes</strong></td></tr>
+        <tr><td>2,4 bilhões de anos</td><td>O <strong>O₂</strong> começa a se acumular na atmosfera</td></tr>
+        <tr><td>2 a 1,6 bilhão de anos</td><td>Surgem as células <strong>eucarióticas</strong></td></tr>
+        <tr><td>1 bilhão de anos</td><td>Fósseis de seres <strong>multicelulares</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">As datas são aproximadas e mudam com novas descobertas. Fontes: NASA (idade do Universo); Wikipedia (Age of Earth, Great Oxidation Event, Eukaryote); Amabis v.1, seção 2.3.</aside>
+</section>
+
+<!-- 20 -->
+<section class="slide revisao">
+  <div class="topo"><div><div class="rot">Revisão</div><h2>Pegadinhas de prova</h2></div><div class="logo-branca"><img src="{{logo}}" alt=""></div></div>
+  <div class="corpo">
+    <ul class="top"><li>Pasteur derrubou a <strong>abiogênese</strong>; não explicou a origem da vida</li><li>Miller produziu <strong>aminoácidos</strong>, e não seres vivos</li><li><strong>Coacervados</strong> não são seres vivos</li><li>Atmosfera primitiva: <strong>sem O₂ livre</strong></li><li>O O₂ veio da <strong>fotossíntese</strong>; o ozônio protegeu a vida em terra</li><li>Mitocôndrias e cloroplastos: <strong>endossimbiose</strong></li></ul>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Revisar com perguntas rápidas. Indicar os flashcards e o mapa mental de Origem da vida no site Biochamps.</aside>
+</section>
+
+<!-- 21 · ENCERRAMENTO -->
+<section class="slide final">
+  <div class="fio"></div>
+  <div class="anel"></div>
+  <div class="conteudo">
+    <img src="{{logo}}" alt="Deschamps Biologia">
+    <p>@deschamps.bio</p>
+  </div>
+</section>
+
+</body>
+</html>

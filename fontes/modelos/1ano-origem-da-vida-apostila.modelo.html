@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Origem da vida · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:terra-primitiva}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:46pt">Origem da vida</h1>
+    <div class="barra">Do Big Bang às primeiras células</div>
+    <p class="sub">Como surgiram o Universo e a Terra, como a ciência derrubou a geração espontânea e o que sabemos sobre os primeiros seres vivos.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>A origem do Universo e da Terra</li>
+    <li>Explicações para a origem da vida</li>
+    <li>Abiogênese x biogênese</li>
+    <li>A polêmica dos microrganismos</li>
+    <li>Pasteur e o fim da geração espontânea</li>
+    <li>A hipótese de Oparin e Haldane</li>
+    <li>O experimento de Miller</li>
+    <li>Os primeiros seres vivos</li>
+    <li>Fotossíntese, oxigênio e ozônio</li>
+    <li>Células eucarióticas e multicelularidade</li>
+    <li>Resumo, exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Este tema usa muito o método científico. Em cada experimento, tente identificar a <strong>hipótese</strong>, o <strong>grupo controle</strong> e a <strong>conclusão</strong>. No site Biochamps você encontra também os <strong>slides</strong>, os <strong>flashcards</strong> e o <strong>mapa mental</strong> deste tema.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>A origem do Universo e da Terra</h2></div>
+  <p>Para entender como a vida surgiu, precisamos voltar muito no tempo. A explicação científica mais aceita para a origem do Universo é a teoria do <strong>Big Bang</strong>. Segundo ela, o Universo começou há cerca de <strong>13,8 bilhões de anos</strong>, num estado extremamente quente e denso, e <strong>vem se expandindo</strong> desde então.</p>
+  <p>Uma das evidências dessa expansão é que as galáxias estão <strong>se afastando</strong> umas das outras, como mostrou o astrônomo Edwin Hubble em 1929. Os primeiros elementos químicos formados foram os mais leves, o <strong>hidrogênio</strong> e o <strong>hélio</strong>. Com o tempo, a matéria se agrupou em estrelas e galáxias, e no interior das estrelas se formaram os elementos mais pesados, como o carbono e o oxigênio, que hoje fazem parte do nosso corpo.</p>
+  <div class="fig">
+    <div class="arte">{{svg:bigbang}}</div>
+    <div class="leg"><strong>Um Universo em expansão.</strong> As galáxias se afastam umas das outras. Voltando no tempo, toda a matéria estaria concentrada num estado muito quente e denso.</div>
+  </div>
+  <h3>A formação da Terra</h3>
+  <p>O Sistema Solar se formou a partir de uma nuvem de gás e poeira. A <strong>Terra</strong> surgiu há cerca de <strong>4,5 bilhões de anos</strong>, pela aglomeração de poeira, rochas e gases que giravam ao redor do Sol jovem. No começo, era uma esfera <strong>incandescente</strong>, bombardeada por asteroides e cometas.</p>
+  <p>Aos poucos a superfície esfriou e formou a <strong>crosta</strong>. O vapor-d'água liberado pelos vulcões se condensou e caiu como <strong>chuvas torrenciais</strong>, que duraram muito tempo. A água se acumulou nas depressões do terreno e formou os <strong>oceanos primitivos</strong>, onde a vida teria surgido.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:terra-primitiva}}</div>
+    <div class="leg"><strong>A Terra primitiva.</strong> Vulcões ativos, raios, radiação ultravioleta intensa e chuvas fortes. Não havia gás oxigênio (O₂) livre na atmosfera.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>A idade da Terra foi calculada pela <strong>datação radioativa</strong> de rochas e de meteoritos, que se formaram junto com o Sistema Solar. O resultado mais aceito é de cerca de 4,54 bilhões de anos, com margem de erro de 50 milhões de anos.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Explicações para a origem da vida</h2></div>
+  <p>Como e quando surgiu o primeiro ser vivo? Essa é uma das perguntas mais antigas da humanidade. Ao longo da história surgiram várias explicações, que podem ser reunidas em três grupos.</p>
+  <table>
+    <thead><tr><th style="width:24%">Explicação</th><th>Ideia central</th></tr></thead>
+    <tbody>
+      <tr><td>Criacionismo</td><td>A vida foi criada por uma <strong>divindade</strong>. É uma explicação religiosa, baseada na fé, e por isso <strong>não pode ser testada</strong> pelo método científico. Está ligada ao fixismo, a ideia de que as espécies não mudam.</td></tr>
+      <tr><td>Panspermia</td><td>A vida, ou as moléculas que a formaram, teria chegado <strong>do espaço</strong>, em meteoritos e cometas. Foi defendida no século XIX por cientistas como Lord Kelvin e Svante Arrhenius.</td></tr>
+      <tr><td>Evolução química</td><td>Substâncias simples da Terra primitiva teriam reagido e formado <strong>moléculas orgânicas</strong> cada vez mais complexas, até surgirem os primeiros seres vivos. É a explicação mais aceita pela ciência.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte laranja">{{svg:meteorito}}</div>
+    <div class="leg"><strong>Panspermia.</strong> Meteoritos podem trazer moléculas orgânicas do espaço. Mas a ideia não explica como a vida surgiu: apenas desloca a pergunta para outro lugar do Universo.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Ciência e religião respondem a perguntas diferentes. Nas provas de Biologia, a origem da vida é estudada pelas <strong>explicações científicas</strong>, que se apoiam em evidências e podem ser testadas.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Abiogênese x biogênese</h2></div>
+  <p>Durante mais de 2 mil anos, a maioria das pessoas, inclusive grandes estudiosos como Aristóteles, Descartes e Newton, acreditou que seres vivos podiam surgir da <strong>matéria sem vida</strong>. Essa ideia é a <strong>abiogênese</strong>, ou <strong>geração espontânea</strong>. Sapos e cobras nasceriam da lama; larvas, da carne podre. Para isso, bastaria um <strong>"princípio ativo"</strong>, uma força capaz de dar vida à matéria bruta.</p>
+  <p>A ideia oposta é a <strong>biogênese</strong>: todo ser vivo surge da <strong>reprodução de outro ser vivo</strong>. Foi preciso uma série de experimentos, do século XVII ao século XIX, para que a biogênese fosse aceita.</p>
+  <h3>A "receita" de Van Helmont</h3>
+  <p>No século XVII, o médico Jan Baptista van Helmont publicou uma "receita" para produzir ratos: bastava deixar uma <strong>camisa suja</strong> e <strong>grãos de trigo</strong> num canto escuro, e em cerca de <strong>21 dias</strong> surgiriam ratos. Para ele, o suor da camisa seria o princípio ativo.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O erro de Van Helmont foi <strong>não usar grupo controle</strong>. Os ratos não "nasciam" da camisa: eram <strong>atraídos</strong> pelo abrigo e pelo alimento. Um recipiente fechado, comparado com um aberto, teria mostrado isso.</p>
+  </div>
+  <h3>O experimento de Redi (1668)</h3>
+  <p>O médico italiano <strong>Francesco Redi</strong> observou que moscas pousavam na carne em decomposição e levantou a <strong>hipótese</strong> de que os "vermes" da carne eram, na verdade, <strong>larvas de moscas</strong>, nascidas de ovos. Para testar, colocou pedaços de carne em frascos: alguns ficaram <strong>abertos</strong> e outros foram cobertos com <strong>gaze</strong>, um tecido fino que deixa o ar passar, mas não as moscas.</p>
+  <div class="fig">
+    <div class="arte">{{svg:redi}}</div>
+    <div class="leg"><strong>Frasco aberto x frasco com gaze.</strong> As larvas apareceram só nos frascos abertos, onde as moscas podiam pôr ovos. Na gaze, os ovos ficavam do lado de fora.</div>
+  </div>
+  <p>Larvas surgiram apenas nos frascos abertos. Redi concluiu que elas vinham de <strong>ovos de moscas</strong>, e não da carne. A gaze foi um detalhe importante: como o ar entrava, ninguém podia dizer que a falta de ar havia impedido a geração espontânea.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>No experimento de Redi, os frascos abertos são o <strong>grupo controle</strong> e os frascos com gaze são o <strong>grupo experimental</strong>. A variável testada é o acesso das moscas à carne.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>A polêmica dos microrganismos</h2></div>
+  <p>Ainda no século XVII, o holandês <strong>Antonie van Leeuwenhoek</strong> observou ao microscópio seres minúsculos na água, na saliva e em caldos. A descoberta dos <strong>microrganismos</strong> reabriu o debate: se os animais grandes vinham de outros animais, talvez esses seres tão simples surgissem da matéria sem vida.</p>
+  <h3>Joblot (1711)</h3>
+  <p>O francês Louis Joblot ferveu um caldo nutritivo de carne e o distribuiu em frascos limpos. Alguns ficaram <strong>abertos</strong> e outros foram <strong>tapados</strong> com pergaminho. Dias depois, só os caldos abertos tinham microrganismos. Joblot concluiu que eles vinham de "sementes" trazidas pelo ar.</p>
+  <h3>Needham x Spallanzani</h3>
+  <table>
+    <thead><tr><th style="width:22%">Cientista</th><th>O que fez</th><th style="width:26%">Conclusão</th></tr></thead>
+    <tbody>
+      <tr><td>John Needham (1745)</td><td>Ferveu caldos nutritivos por cerca de 30 minutos e fechou os frascos com <strong>rolhas de cortiça</strong>. Dias depois, os caldos estavam cheios de microrganismos.</td><td>Defendeu a <strong>abiogênese</strong>.</td></tr>
+      <tr><td>Lazzaro Spallanzani</td><td>Ferveu os caldos <strong>por mais tempo</strong> e <strong>derreteu os gargalos no fogo</strong>, fechando-os completamente. Nesses frascos não surgiram microrganismos; nos fechados com cortiça, sim.</td><td>Defendeu a <strong>biogênese</strong>: a vedação ou a fervura de Needham tinham falhado.</td></tr>
+      <tr><td>Needham (resposta)</td><td>Disse que a fervura longa havia destruído a <strong>"força vital"</strong> do caldo.</td><td>A polêmica continuou.</td></tr>
+    </tbody>
+  </table>
+  <p>Spallanzani, então, quebrou o gargalo de alguns frascos ainda livres de micróbios. Em pouco tempo os caldos se contaminaram, sinal de que a fervura não havia estragado o caldo. Needham respondeu que o ar fresco tinha <strong>restabelecido</strong> a força vital, e Spallanzani não conseguiu criar um experimento que descartasse esse argumento.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p><strong>Os enlatados nasceram dessa polêmica.</strong> Sabendo que caldos fervidos e bem vedados não estragavam, o confeiteiro francês Nicolas Appert criou um método para conservar alimentos em recipientes fechados e aquecidos. Ciência gerando tecnologia!</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Pasteur e o fim da geração espontânea</h2></div>
+  <p>Por volta de 1860, o químico francês <strong>Louis Pasteur</strong> realizou o experimento que encerrou a polêmica. A grande ideia foi deixar o frasco <strong>aberto ao ar</strong>, para responder ao argumento da força vital.</p>
+  <ol class="etapas">
+    <li>Colocou um <strong>caldo nutritivo</strong> num frasco de vidro.</li>
+    <li>Aqueceu e <strong>esticou o gargalo</strong>, curvando-o em forma de <strong>pescoço de cisne</strong>.</li>
+    <li><strong>Ferveu</strong> o caldo, eliminando os microrganismos.</li>
+    <li>Deixou o frasco esfriar <strong>aberto</strong>: o ar entrava, mas as partículas de poeira e os micróbios <strong>ficavam presos</strong> nas gotas de água da curva do gargalo. O caldo continuou estéril.</li>
+    <li>Quando o gargalo era <strong>quebrado</strong>, ou o caldo encostava na curva, ele logo se enchia de microrganismos.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte verde">{{svg:pasteur}}</div>
+    <div class="leg"><strong>O frasco com pescoço de cisne.</strong> O ar circulava livremente, então não faltava "força vital". Ainda assim, o caldo não se contaminava enquanto o gargalo estivesse intacto.</div>
+  </div>
+  <p>Pasteur mostrou que os microrganismos do caldo vinham do <strong>ambiente</strong>, e não da matéria sem vida. Em 1862, ele recebeu um prêmio da Academia de Ciências de Paris por esses trabalhos, e a <strong>biogênese</strong> passou a ser aceita: todo ser vivo se origina de outro ser vivo.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Pasteur também criou a <strong>pasteurização</strong>, um aquecimento brando que elimina grande parte dos micróbios de alimentos como o leite, sem cozinhá-los. Ele ajudou a fundar a Microbiologia e desenvolveu vacinas, como a da raiva.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Pasteur derrubou a <strong>abiogênese</strong>, mas <strong>não explicou a origem da vida</strong>. Se todo ser vivo vem de outro, de onde veio o primeiro? Essa pergunta é respondida pela hipótese da evolução química.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>A hipótese de Oparin e Haldane</h2></div>
+  <p>Na década de 1920, o russo <strong>Aleksandr Oparin</strong> (1924) e o britânico <strong>John Haldane</strong> (1929), de forma independente, propuseram que a vida surgiu por <strong>evolução química</strong>, num processo lento que durou milhões de anos. Em resumo:</p>
+  <ol class="etapas">
+    <li><strong>Atmosfera primitiva</strong>: formada por gases como metano (CH₄), amônia (NH₃), hidrogênio (H₂) e vapor-d'água (H₂O), <strong>sem gás oxigênio livre</strong>.</li>
+    <li><strong>Energia</strong>: descargas elétricas dos raios, radiação ultravioleta do Sol e calor dos vulcões.</li>
+    <li><strong>Moléculas orgânicas</strong>: a energia fez os gases reagirem, formando moléculas simples como os <strong>aminoácidos</strong>.</li>
+    <li><strong>"Sopa" orgânica</strong>: as chuvas arrastaram essas moléculas para os mares quentes, onde se acumularam e se uniram em moléculas maiores, como as proteínas.</li>
+    <li><strong>Coacervados</strong>: as moléculas se agruparam em pequenas gotas, isoladas do meio.</li>
+  </ol>
+  <h3>Coacervados</h3>
+  <p><strong>Coacervados</strong> são aglomerados de proteínas e outras moléculas, envoltos por uma <strong>película de água</strong>. Eles separam um meio interno do ambiente externo, e dentro deles certas reações químicas podem acontecer de modo diferente do meio. Para Oparin, sistemas assim seriam um passo rumo às primeiras células.</p>
+  <div class="fig">
+    <div class="arte">{{svg:coacervado}}</div>
+    <div class="leg"><strong>Um coacervado.</strong> Pode ser produzido em laboratório misturando certas proteínas em água. Separa um "dentro" de um "fora", mas não é um ser vivo.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Coacervados não são seres vivos.</strong> Eles não têm material genético e não se reproduzem. São apenas um modelo de como as moléculas poderiam ter se isolado do ambiente.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>O experimento de Miller</h2></div>
+  <p>Em 1952, o estudante norte-americano <strong>Stanley Miller</strong>, orientado por <strong>Harold Urey</strong>, decidiu testar a hipótese de Oparin e Haldane. Ele montou um aparelho de vidro que simulava as condições da Terra primitiva. Os resultados foram publicados em 1953, na revista <em>Science</em>.</p>
+  <div class="fig">
+    <div class="arte">{{svg:miller}}</div>
+    <div class="leg"><strong>O simulador de Miller e Urey.</strong> Água aquecida, gases, faíscas elétricas e um condensador formavam um ciclo fechado, como a evaporação e a chuva.</div>
+  </div>
+  <ul class="marcadores">
+    <li>Num balão, Miller colocou <strong>metano, amônia, hidrogênio e vapor-d'água</strong>, os gases da atmosfera proposta por Oparin.</li>
+    <li><strong>Faíscas elétricas</strong> imitavam os raios.</li>
+    <li>Um <strong>condensador</strong> resfriava os gases, formando gotas, como a chuva; a água aquecida voltava a evaporar.</li>
+    <li>Depois de cerca de <strong>uma semana</strong>, a água do aparelho continha <strong>aminoácidos</strong> e outras moléculas orgânicas.</li>
+  </ul>
+  <p>Foi a primeira demonstração de que <strong>moléculas orgânicas podem se formar sem a participação de seres vivos</strong>, em condições parecidas com as da Terra primitiva. Isso deu um forte apoio à hipótese da evolução química.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Miller <strong>não criou vida</strong> nem provou como surgiu a primeira célula. Ele obteve <strong>aminoácidos</strong>, que são moléculas, e não seres vivos. Essa é uma das pegadinhas mais comuns nas provas.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Hoje se pensa que a atmosfera primitiva era <strong>menos rica</strong> em metano e amônia e tinha mais gás carbônico (CO₂) e nitrogênio (N₂). Mesmo assim, aminoácidos foram encontrados em <strong>meteoritos</strong>, como o de Murchison, que caiu na Austrália em 1969. Essas moléculas se formam com facilidade, até no espaço.</p>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>Os primeiros seres vivos</h2></div>
+  <h3>Do RNA à membrana</h3>
+  <p>Para existir vida, era preciso uma molécula capaz de guardar informação e de <strong>fazer cópias de si mesma</strong>. Muitos cientistas pensam que essa molécula foi o <strong>RNA</strong>. Na década de 1980, Thomas Cech descobriu que certas moléculas de RNA, as <strong>ribozimas</strong>, conseguem <strong>acelerar reações químicas</strong>. Assim, o RNA pode guardar informação e também trabalhar como as proteínas. Essa ideia é chamada de <strong>mundo do RNA</strong>.</p>
+  <p>Moléculas que se copiavam com mais eficiência se tornavam mais comuns, numa forma inicial de <strong>seleção natural</strong>. Quando esses sistemas ficaram envoltos por uma <strong>membrana</strong>, que separava as reações do ambiente, surgiram as primeiras células. Elas eram <strong>unicelulares</strong>, muito simples e <strong>procarióticas</strong> (sem núcleo).</p>
+  <h3>Como os primeiros seres se alimentavam?</h3>
+  <p>Existem duas hipóteses para a nutrição dos primeiros seres vivos.</p>
+  <table>
+    <thead><tr><th style="width:18%"></th><th>Hipótese heterotrófica</th><th>Hipótese autotrófica</th></tr></thead>
+    <tbody>
+      <tr><td>Ideia</td><td>Os primeiros seres eram <strong>heterótrofos</strong>: muito simples, usavam a matéria orgânica da "sopa" como alimento.</td><td>Os primeiros seres eram <strong>quimiolitoautótrofos</strong>: fabricavam o próprio alimento com a energia de reações entre substâncias <strong>inorgânicas</strong>.</td></tr>
+      <tr><td>Energia</td><td><strong>Fermentação</strong>: glicose → álcool etílico + CO₂ + energia.</td><td>Reações com compostos de <strong>ferro e enxofre</strong>, como FeS + H₂S → FeS₂ + H₂ + energia.</td></tr>
+      <tr><td>Sequência</td><td>Fermentação → fotossíntese → respiração aeróbia.</td><td>Quimiossíntese → fermentação → fotossíntese → respiração aeróbia.</td></tr>
+      <tr><td>Argumento</td><td>Seres tão simples ainda não saberiam produzir alimento.</td><td>Não haveria matéria orgânica suficiente na Terra primitiva. Hoje existem <strong>arqueas</strong> que vivem assim em fontes termais.</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A hipótese <strong>heterotrófica</strong> é a clássica e aparece muito nas provas. Segundo o livro de Amabis e Martho, a <strong>autotrófica</strong> tende a ser a mais aceita hoje. Leia o enunciado com atenção para saber de qual hipótese a questão está falando.</p>
+  </div>
+</section>
+
+<!-- ============ 09 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">09</span><h2>Fotossíntese, oxigênio e ozônio</h2></div>
+  <p>Os vestígios de vida mais antigos conhecidos são os <strong>estromatólitos</strong>, rochas em camadas formadas por comunidades de microrganismos, com cerca de <strong>3,5 bilhões de anos</strong>, encontrados na Austrália.</p>
+  <p>Um passo decisivo foi a <strong>fotossíntese</strong>: a produção de alimento usando a <strong>luz</strong> como fonte de energia. No início, ela provavelmente usava sulfeto de hidrogênio (H₂S), como fazem algumas bactérias atuais. Depois, os ancestrais das <strong>cianobactérias</strong> passaram a usar a <strong>água</strong> e a liberar <strong>gás oxigênio (O₂)</strong>:</p>
+  <p style="text-align:center"><strong>6 CO₂ + 6 H₂O + luz → C₆H₁₂O₆ (glicose) + 6 O₂</strong></p>
+  <div class="fig">
+    <div class="arte verde">{{svg:cianobacteria}}</div>
+    <div class="leg"><strong>Cianobactérias.</strong> Ao fazer fotossíntese com água, liberavam O₂. Há cerca de 2,4 bilhões de anos, esse gás começou a se acumular na atmosfera.</div>
+  </div>
+  <h3>As consequências do oxigênio</h3>
+  <ul class="marcadores">
+    <li><strong>Respiração aeróbia</strong>: surgiram seres que usam O₂ para obter energia dos alimentos, com rendimento muito maior que o da fermentação. A respiração é praticamente o inverso da fotossíntese.</li>
+    <li><strong>Camada de ozônio</strong>: parte do O₂ se transformou em <strong>ozônio (O₃)</strong> na alta atmosfera. O ozônio bloqueia a maior parte da <strong>radiação ultravioleta</strong>, que é prejudicial aos seres vivos.</li>
+    <li><strong>Vida em terra firme</strong>: protegidos pelo ozônio, os seres vivos puderam sair dos lagos e mares e ocupar os continentes.</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A atmosfera primitiva <strong>não tinha O₂ livre</strong>. Todo o gás oxigênio da atmosfera atual foi produzido pela <strong>fotossíntese</strong>. Para muitos seres anaeróbios da época, o O₂ era tóxico.</p>
+  </div>
+</section>
+
+<!-- ============ 10 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">10</span><h2>Células eucarióticas e multicelularidade</h2></div>
+  <p>As células <strong>eucarióticas</strong>, que têm núcleo e organelas, surgiram depois das procarióticas, há cerca de 2 a 1,6 bilhão de anos. A explicação mais aceita para a origem de duas de suas organelas é a <strong>hipótese endossimbiótica</strong>, defendida pela bióloga norte-americana <strong>Lynn Margulis</strong> a partir de 1967.</p>
+  <ul class="marcadores">
+    <li>As <strong>mitocôndrias</strong> vieram de <strong>bactérias aeróbias</strong> englobadas por uma célula maior, que passaram a viver dentro dela.</li>
+    <li>Os <strong>cloroplastos</strong> vieram de <strong>bactérias fotossintetizantes</strong>, parecidas com as cianobactérias.</li>
+    <li>A associação beneficiava os dois lados: a bactéria recebia abrigo e alimento, e a célula ganhava energia ou capacidade de fazer fotossíntese.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte">{{svg:endossimbiose}}</div>
+    <div class="leg"><strong>Endossimbiose.</strong> Uma célula maior engloba uma bactéria, que não é digerida e passa a viver dentro dela. Com o tempo, a bactéria se torna uma organela.</div>
+  </div>
+  <h3>As evidências</h3>
+  <p>Mitocôndrias e cloroplastos têm <strong>DNA próprio</strong>, circular como o das bactérias; têm <strong>ribossomos</strong> parecidos com os bacterianos; são envoltos por <strong>duas membranas</strong>; e se multiplicam por <strong>divisão</strong> dentro da célula, de forma parecida com a das bactérias.</p>
+  <h3>A multicelularidade</h3>
+  <p>Nos seres <strong>multicelulares</strong>, as células que se originam de uma célula inicial permanecem juntas e <strong>dividem as tarefas</strong>, formando tecidos e órgãos. Fósseis de seres multicelulares, como algas filamentosas e animais parecidos com águas-vivas e vermes, aparecem em rochas com cerca de <strong>1 bilhão de anos</strong>.</p>
+  <table>
+    <thead><tr><th style="width:30%">Há cerca de</th><th>Acontecimento</th></tr></thead>
+    <tbody>
+      <tr><td>13,8 bilhões de anos</td><td><strong>Big Bang</strong>: origem do Universo</td></tr>
+      <tr><td>4,5 bilhões de anos</td><td>Formação da <strong>Terra</strong></td></tr>
+      <tr><td>3,5 bilhões de anos</td><td>Vestígios mais antigos de vida: <strong>procariontes</strong> (estromatólitos)</td></tr>
+      <tr><td>2,4 bilhões de anos</td><td>O <strong>O₂</strong> começa a se acumular na atmosfera</td></tr>
+      <tr><td>2 a 1,6 bilhão de anos</td><td>Surgem as células <strong>eucarióticas</strong></td></tr>
+      <tr><td>1 bilhão de anos</td><td>Fósseis de seres <strong>multicelulares</strong></td></tr>
+    </tbody>
+  </table>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>As datas da história da vida são <strong>aproximadas</strong> e mudam quando novos fósseis são descobertos ou quando os métodos de datação melhoram. É a ciência sendo provisória, como vimos na apostila de método científico.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Big Bang</strong>: o Universo surgiu há cerca de 13,8 bilhões de anos e se expande; a Terra tem cerca de 4,5 bilhões de anos.</li>
+      <li>Explicações: criacionismo (religiosa), panspermia (vida vinda do espaço) e <strong>evolução química</strong> (a mais aceita).</li>
+      <li><strong>Abiogênese</strong>: vida a partir da matéria bruta. <strong>Biogênese</strong>: vida a partir de outro ser vivo.</li>
+      <li><strong>Redi</strong> (1668): larvas vêm de ovos de moscas. <strong>Needham</strong> defendia a abiogênese; <strong>Spallanzani</strong>, a biogênese.</li>
+      <li><strong>Pasteur</strong>: frasco com pescoço de cisne, aberto ao ar e sem contaminação. Fim da abiogênese.</li>
+      <li><strong>Oparin e Haldane</strong>: atmosfera sem O₂ + energia → moléculas orgânicas → "sopa" → <strong>coacervados</strong>.</li>
+      <li><strong>Miller</strong> (1953): produziu <strong>aminoácidos</strong> sem seres vivos; não criou vida.</li>
+      <li>Hipótese <strong>heterotrófica</strong> (fermentação primeiro) x <strong>autotrófica</strong> (quimiossíntese primeiro).</li>
+      <li>A <strong>fotossíntese</strong> liberou O₂, que permitiu a respiração aeróbia e formou a <strong>camada de ozônio</strong>.</li>
+      <li><strong>Endossimbiose</strong> (Margulis): mitocôndrias e cloroplastos vieram de bactérias englobadas.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>No experimento de Redi, alguns frascos com carne foram cobertos com gaze, em vez de serem fechados completamente. A principal vantagem da gaze foi</p>
+    <ol class="longas">
+      <li>a) impedir a entrada de ar, eliminando o princípio ativo.</li>
+      <li>b) acelerar a decomposição da carne.</li>
+      <li>c) permitir que as moscas pusessem ovos dentro do frasco.</li>
+      <li>d) deixar o ar entrar e, ao mesmo tempo, impedir o contato das moscas com a carne.</li>
+      <li>e) manter a carne fervida e estéril.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span>O frasco com pescoço de cisne foi decisivo para derrubar a abiogênese porque</p>
+    <ol class="longas">
+      <li>a) mantinha o caldo em contato com o ar, mas retinha os microrganismos na curva do gargalo.</li>
+      <li>b) impedia completamente a entrada de ar no frasco.</li>
+      <li>c) permitia ferver o caldo sem aquecê-lo demais.</li>
+      <li>d) produzia microrganismos a partir do caldo.</li>
+      <li>e) mostrava que a força vital existe e vem do ar.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span>O experimento de Miller, publicado em 1953, mostrou que</p>
+    <ol class="longas">
+      <li>a) os primeiros seres vivos eram autótrofos.</li>
+      <li>b) a vida pode surgir em poucos dias a partir de gases.</li>
+      <li>c) moléculas orgânicas, como aminoácidos, podem se formar sem a participação de seres vivos.</li>
+      <li>d) a atmosfera primitiva era rica em gás oxigênio.</li>
+      <li>e) os coacervados são capazes de se reproduzir.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span>No aparelho de Miller, as faíscas elétricas e o condensador simulavam, respectivamente,</p>
+    <ol>
+      <li>a) o Sol e os vulcões.</li>
+      <li>b) a fotossíntese e a respiração.</li>
+      <li>c) os oceanos e as rochas.</li>
+      <li>d) os raios e as chuvas.</li>
+      <li>e) os meteoritos e os ventos.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span>Sobre os coacervados, é correto afirmar que</p>
+    <ol class="longas">
+      <li>a) são as bactérias mais antigas que se conhecem.</li>
+      <li>b) são aglomerados de proteínas envoltos por água, que separam um meio interno do externo, mas não são seres vivos.</li>
+      <li>c) têm DNA e se reproduzem por divisão.</li>
+      <li>d) foram descobertos por Pasteur em caldos nutritivos.</li>
+      <li>e) produziram o gás oxigênio da atmosfera.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span>De acordo com a hipótese heterotrófica, a ordem de surgimento dos processos de obtenção de energia foi</p>
+    <ol class="longas">
+      <li>a) respiração aeróbia → fotossíntese → fermentação.</li>
+      <li>b) fotossíntese → fermentação → respiração aeróbia.</li>
+      <li>c) quimiossíntese → respiração aeróbia → fotossíntese.</li>
+      <li>d) fermentação → fotossíntese → respiração aeróbia.</li>
+      <li>e) fermentação → respiração aeróbia → fotossíntese.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>Um dos argumentos a favor da hipótese autotrófica é que</p>
+    <ol class="longas">
+      <li>a) a atmosfera primitiva tinha muito gás oxigênio.</li>
+      <li>b) os primeiros seres vivos faziam respiração aeróbia.</li>
+      <li>c) talvez não houvesse matéria orgânica suficiente na Terra primitiva, e hoje existem arqueas que obtêm energia de reações com substâncias inorgânicas.</li>
+      <li>d) Miller encontrou células autótrofas no seu aparelho.</li>
+      <li>e) a fermentação produz gás oxigênio.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>O acúmulo de gás oxigênio na atmosfera permitiu que os seres vivos ocupassem a terra firme, principalmente porque</p>
+    <ol class="longas">
+      <li>a) deu origem à camada de ozônio, que filtra grande parte da radiação ultravioleta.</li>
+      <li>b) aumentou a quantidade de metano e amônia no ar.</li>
+      <li>c) tornou os oceanos mais quentes.</li>
+      <li>d) acabou com a fotossíntese.</li>
+      <li>e) eliminou todos os seres aeróbios.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>Qual das características abaixo <strong>não</strong> é usada como evidência da hipótese endossimbiótica?</p>
+    <ol class="longas">
+      <li>a) Mitocôndrias e cloroplastos têm DNA próprio.</li>
+      <li>b) Essas organelas são envoltas por duas membranas.</li>
+      <li>c) Seus ribossomos são parecidos com os das bactérias.</li>
+      <li>d) Elas se multiplicam por divisão dentro da célula.</li>
+      <li>e) Elas são produzidas pelo núcleo da célula a partir do zero.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>Associe os pesquisadores às ideias: (I) Van Helmont; (II) Spallanzani; (III) Oparin; (IV) Lynn Margulis.<br>( ) frascos fervidos por longo tempo e fechados no fogo não se contaminam; ( ) mitocôndrias e cloroplastos vieram de bactérias; ( ) ratos surgiriam de camisas sujas e trigo; ( ) a vida surgiu por evolução química na Terra primitiva. A sequência correta é</p>
+    <ol>
+      <li>a) I, III, II, IV.</li>
+      <li>b) II, IV, I, III.</li>
+      <li>c) II, III, I, IV.</li>
+      <li>d) IV, II, III, I.</li>
+      <li>e) III, IV, II, I.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Planeje um experimento controlado para testar a "receita" de Van Helmont. Indique o grupo controle, o grupo experimental e o resultado esperado se a biogênese estiver correta.</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">12</span>(Discursiva) A fotossíntese das cianobactérias mudou a história da vida na Terra. Cite duas consequências da liberação de gás oxigênio para a atmosfera.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. D.</strong> A gaze deixava o ar passar, mas não as moscas. Assim, ninguém podia dizer que a falta de ar impediu o surgimento das larvas.</div>
+  <div class="item"><strong>2. A.</strong> O ar entrava livremente, o que derrubava o argumento da força vital. Os micróbios ficavam presos na curva, e o caldo continuava estéril.</div>
+  <div class="item"><strong>3. C.</strong> Miller obteve aminoácidos a partir de gases e energia, sem seres vivos. Ele não criou vida, e a atmosfera simulada não tinha O₂.</div>
+  <div class="item"><strong>4. D.</strong> As faíscas imitavam os raios (energia) e o condensador resfriava o vapor, formando gotas, como a chuva.</div>
+  <div class="item"><strong>5. B.</strong> Coacervados são gotas de proteínas envoltas por água. Não têm material genético nem se reproduzem, então não são seres vivos.</div>
+  <div class="item"><strong>6. D.</strong> Os primeiros heterótrofos fermentavam a matéria orgânica da sopa; depois surgiu a fotossíntese, que liberou O₂, permitindo a respiração aeróbia.</div>
+  <div class="item"><strong>7. C.</strong> A hipótese autotrófica argumenta que faltaria alimento orgânico e se apoia na existência de arqueas quimiolitoautótrofas em fontes termais.</div>
+  <div class="item"><strong>8. A.</strong> O O₂ formou o ozônio (O₃) na alta atmosfera, que bloqueia a maior parte da radiação ultravioleta e protegeu a vida fora da água.</div>
+  <div class="item"><strong>9. E.</strong> Mitocôndrias e cloroplastos não são produzidos do zero pelo núcleo: originam-se da divisão de organelas já existentes. As demais alternativas são evidências.</div>
+  <div class="item"><strong>10. B.</strong> Spallanzani (II): gargalos fechados no fogo; Margulis (IV): endossimbiose; Van Helmont (I): ratos; Oparin (III): evolução química.</div>
+  <div class="item"><strong>11.</strong> Montar dois recipientes iguais com camisa suja e trigo, no mesmo local. Controle: recipiente aberto, como na receita. Experimental: recipiente bem fechado (ou com tela fina), impedindo a entrada de ratos. Se a biogênese estiver certa, só aparecerão ratos no recipiente aberto, porque eles vêm de fora.</div>
+  <div class="item"><strong>12.</strong> Possíveis respostas: surgimento da respiração aeróbia, que libera mais energia; formação da camada de ozônio, que filtra a radiação ultravioleta e permitiu a ocupação da terra firme; morte ou restrição de muitos seres anaeróbios, para os quais o O₂ era tóxico.</div>
+  </div>
+</section>
+
+</body>
+</html>

@@ -17,6 +17,15 @@ Seguem a identidade "Deschamps | Biologia" (apostila A4 de 10 a 16 páginas; sli
 - `python3 fontes/montar.py <tema> fontes/modelos/<nome>.modelo.html fontes/<apostilas|slides>/<nome>.html` gera o HTML final, com os SVG e a logo embutidos
 - `node fontes/gerar-pdf.js <apostila|slides> fontes/<...>/<nome>.html materiais/<nome>.pdf "Título"` gera o PDF (a apostila sai com rodapé e número de página)
 
+### Slides a partir de roteiro (PDF e PowerPoint editável)
+
+Desde o 1º ano, os slides são escritos como roteiro JSON em `fontes/roteiros/<nome>.json` (tipos de slide: `capa`, `l1`, `cards`, `fluxo`, `tabela`, `grade`, `alerta`, `revisao`, `final`; `**negrito**` e `*itálico*`; `notas` vira nota do apresentador).
+
+- `python3 fontes/slides.py html fontes/roteiros/<nome>.json` gera `fontes/modelos/<nome>.modelo.html`; depois use `montar.py` e `gerar-pdf.js` como acima
+- `node fontes/svg-png.js <tema> <pasta>` converte os SVG do tema em PNG e `python3 fontes/slides.py pptx fontes/roteiros/<nome>.json <pasta> <saida>.pptx` gera o PowerPoint editável (abre no Google Slides)
+
+Um tema do planejamento pode ter vários assuntos, cada um com seus próprios arquivos e ilustrações (ex.: o tema `origem-da-vida` do 1º ano tem `metodo-cientifico`, `origem-da-vida` e `seres-vivos`).
+
 ## Estrutura
 
 - `index.html`, `serie.html`, `materiais.html`, `material.html`: páginas
