@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Slides · Vírus · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: 1920px 1080px; margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --fundo:#F3F3F6; --fundo2:#FCFCFE; --borda:#DCDCE2; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; background: #888; font-family: "Open Sans", Arial, sans-serif; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; margin: 0; letter-spacing: -.01em; }
+  strong { font-weight: 700; }
+  em { font-style: italic; }
+  .notas { display: none; }
+
+  .slide { width: 1920px; height: 1080px; position: relative; overflow: hidden; background: var(--fundo2); page-break-after: always; break-after: page; display: flex; flex-direction: column; padding: 56px 96px 0; font-size: 36px; line-height: 1.38; }
+  @media screen { .slide { margin: 0 auto 30px; box-shadow: 0 10px 40px rgba(0,0,0,.25); } }
+
+  /* Cabeçalho dos slides de conteúdo */
+  .topo { display: flex; justify-content: space-between; align-items: flex-start; height: 190px; flex: 0 0 auto; }
+  .topo .rot { font-family: "Archivo"; font-weight: 800; font-size: 26px; letter-spacing: .14em; text-transform: uppercase; color: var(--verde); margin: 6px 0 14px; }
+  .topo h2 { display: inline-block; font-size: 64px; line-height: 1.1; text-transform: uppercase; background: var(--menta); padding: 10px 30px 12px; border-radius: 18px; max-width: 1400px; }
+  .topo img { width: 250px; margin-top: -14px; }
+  .corpo { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; padding: 10px 0 30px; min-height: 0; }
+  .rodape { flex: 0 0 auto; height: 86px; border-top: 4px solid var(--roxo); display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: var(--cinza); }
+  .rodape b { color: var(--roxo); }
+
+  /* Tópicos */
+  ul.top { list-style: none; margin: 0; padding: 0; }
+  ul.top > li { position: relative; padding-left: 50px; margin-bottom: 20px; }
+  ul.top > li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 20px; height: 20px; border-radius: 50%; background: var(--roxo); }
+  ul.top.verde > li::before { background: var(--verde); }
+  ul.top ul { list-style: none; padding: 0; margin: 8px 0 0; font-size: 32px; color: var(--cinza); }
+  ul.top ul li { padding-left: 34px; position: relative; margin-bottom: 4px; }
+  ul.top ul li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 13px; height: 13px; border-radius: 50%; border: 3px solid var(--verde); }
+
+  /* Layout 1: texto + ilustração */
+  .l1 { display: grid; grid-template-columns: 1fr 440px; gap: 80px; align-items: center; }
+  .quad { width: 440px; height: 440px; border-radius: 40px; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 60px; position: relative; overflow: hidden; }
+  .quad::after { content: ""; position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .quad.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .quad.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .quad svg { width: 100%; height: 100%; display: block; position: relative; z-index: 1; }
+  .legenda { font-size: 24px; color: var(--cinza); text-align: center; margin-top: 14px; }
+
+  /* Layout 2: cards */
+  .cards { display: grid; gap: 40px; }
+  .cards.c2 { grid-template-columns: 1fr 1fr; }
+  .cards.c3 { grid-template-columns: 1fr 1fr 1fr; }
+  .cards.c4 { grid-template-columns: repeat(4, 1fr); gap: 30px; }
+  .card { background: var(--fundo); border-top: 10px solid var(--roxo); border-radius: 26px; padding: 40px 40px; font-size: 33px; line-height: 1.35; }
+  .card h3 { font-size: 38px; color: var(--roxo); margin-bottom: 14px; }
+  .card.dest { background: var(--menta2); border-top-color: var(--verde); }
+  .card.dest h3 { color: var(--verde); }
+  .card .ic { width: 150px; height: 150px; color: var(--roxo); --acento: var(--verde); margin-bottom: 14px; }
+  .card .ic svg { width: 100%; height: 100%; }
+  .card ul.top > li { padding-left: 38px; margin-bottom: 10px; }
+  .card ul.top > li::before { width: 15px; height: 15px; top: 15px; }
+
+  /* Layout 3: fluxo de etapas */
+  .fluxo { display: flex; align-items: stretch; gap: 0; }
+  .passo { flex: 1; background: var(--fundo); border-radius: 26px; padding: 34px 22px; font-size: 29px; line-height: 1.32; text-align: center; }
+  .passo .n { width: 78px; height: 78px; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 40px; display: grid; place-items: center; margin: 0 auto 16px; }
+  .passo h4 { font-size: 33px; color: var(--roxo); margin-bottom: 10px; }
+  .passo.g .n { background: var(--verde); }
+  .passo.g h4 { color: var(--verde); }
+  .seta { flex: 0 0 54px; display: grid; place-items: center; color: var(--roxo); font-size: 48px; font-weight: 800; }
+
+  /* Layout 4: tabela */
+  table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 31px; line-height: 1.3; }
+  th { background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; text-align: left; padding: 16px 22px; }
+  th:first-child { border-top-left-radius: 18px; }
+  th:last-child { border-top-right-radius: 18px; }
+  td { padding: 14px 22px; border-bottom: 2px solid var(--borda); vertical-align: top; }
+  td:first-child { font-weight: 700; }
+  tbody tr:nth-child(even) td { background: #EEEEF3; }
+  table.peq { font-size: 28px; }
+  table.peq td { padding: 10px 18px; }
+
+  /* Layout 5: grade 4x2 */
+  .grade { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+  .mini { background: var(--fundo); border-left: 10px solid var(--roxo); border-radius: 20px; padding: 30px 30px; font-size: 30px; line-height: 1.3; min-height: 210px; }
+  .mini:nth-child(even) { border-left-color: var(--verde); }
+  .mini h4 { font-size: 34px; margin-bottom: 8px; color: var(--preto); }
+
+  /* Layout 6: alerta */
+  .alerta { background: #FFF2E2; border-left: 16px solid var(--laranja); border-radius: 26px; padding: 40px 50px; font-size: 34px; }
+  .alerta .tag { display: inline-block; background: var(--laranja); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 24px; letter-spacing: .12em; text-transform: uppercase; padding: 6px 18px; border-radius: 40px; margin-bottom: 18px; }
+  .destaque { background: #EEEBFF; border-left: 16px solid var(--roxo); border-radius: 26px; padding: 30px 44px; font-size: 32px; }
+
+  /* Layout 7: revisão (fundo roxo) */
+  .slide.revisao { background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; }
+  .slide.revisao::after { content: ""; position: absolute; right: -200px; top: -200px; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .slide.revisao .topo .rot { color: var(--menta); }
+  .slide.revisao .topo h2 { color: var(--preto); }
+  .slide.revisao .rodape { border-top-color: var(--menta); color: rgba(255,255,255,.8); }
+  .slide.revisao .rodape b { color: var(--menta); }
+  .slide.revisao ul.top > li::before { background: var(--menta); }
+  .slide.revisao strong { color: var(--menta); }
+  .logo-branca { width: 250px; height: 190px; margin-top: -14px; border-radius: 24px; background: #fff; display: grid; place-items: center; }
+  .logo-branca img { width: 220px; margin: 0; }
+
+  /* Capa */
+  .slide.capa { padding: 0; background: var(--fundo); }
+  .capa .faixa { position: absolute; left: 0; top: 0; bottom: 0; width: 640px; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa::after { content: ""; position: absolute; left: -160px; top: -160px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 70px; top: 250px; width: 580px; height: 580px; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .anel { position: absolute; right: -210px; bottom: -210px; width: 500px; height: 500px; border-radius: 50%; border: 76px solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 120px; top: 90px; width: 110px; height: 110px; border-radius: 50%; border: 24px solid var(--menta); }
+  .capa .logo { position: absolute; left: 640px; right: 0; top: 70px; text-align: center; }
+  .capa .logo img { width: 400px; }
+  .capa .texto { position: absolute; left: 790px; right: 120px; top: 450px; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; font-size: 30px; letter-spacing: .16em; text-transform: uppercase; color: var(--verde); margin-bottom: 12px; }
+  .capa h1 { font-size: 130px; line-height: 1; margin-bottom: 30px; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 38px; padding: 14px 30px; border-radius: 14px; }
+  .capa .insta { position: absolute; left: 60px; bottom: 50px; color: #fff; font-weight: 700; font-size: 30px; }
+
+  /* Encerramento */
+  .slide.final { padding: 0; display: grid; place-items: center; background: var(--fundo); }
+  .final .fio { position: absolute; left: 300px; top: 0; bottom: 0; width: 10px; background: var(--menta); border-radius: 10px; }
+  .final .conteudo { text-align: center; position: relative; }
+  .final img { width: 560px; }
+  .final p { font-size: 36px; color: var(--cinza); margin: 20px 0 0; }
+  .final p b { color: var(--roxo); }
+  .final .anel { position: absolute; right: -160px; bottom: -160px; width: 480px; height: 480px; border-radius: 50%; border: 76px solid var(--roxo); }
+
+  .pequeno { font-size: 29px; color: var(--cinza); }
+  .centro { text-align: center; }
+  .mt { margin-top: 34px; }
+
+  /* Animação suave de entrada (só na tela) */
+  @media screen {
+    .card, .mini, .passo { animation: entra .6s ease both; }
+    .card:nth-child(2), .mini:nth-child(2), .passo:nth-child(3) { animation-delay: .12s; }
+    .card:nth-child(3), .mini:nth-child(3), .passo:nth-child(5) { animation-delay: .24s; }
+    .card:nth-child(4), .mini:nth-child(4), .passo:nth-child(7) { animation-delay: .36s; }
+    @keyframes entra { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+</head>
+<body>
+
+<!-- 1 · CAPA -->
+<section class="slide capa">
+  <div class="faixa"></div>
+  <div class="arte">{{svg:virion}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="logo"><img src="{{logo}}" alt="Deschamps Biologia"></div>
+  <div class="texto">
+    <div class="tipo">Aulas · 2º ano</div>
+    <h1>Vírus</h1>
+    <div class="barra">Características, classificação e viroses</div>
+  </div>
+  <div class="insta">@deschamps.bio</div>
+  <aside class="notas">Abrir perguntando: "Quem aqui já teve gripe, catapora ou dengue?". Todas são viroses. Objetivo da aula: entender o que é um vírus, como ele se multiplica e como as viroses se espalham e são prevenidas. Currículo de PE, 2º ano, 1º trimestre.</aside>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Características gerais</div><h2>O que são os vírus</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top">
+        <li><strong>Acelulares</strong>: organização apenas molecular</li>
+        <li><strong>DNA ou RNA</strong> (nunca os dois) + capsídio de proteínas</li>
+        <li><strong>Sem metabolismo próprio</strong></li>
+        <li><strong>Parasitas intracelulares obrigatórios</strong></li>
+        <li><strong>Autoduplicação</strong> dentro da célula hospedeira</li>
+        <li><strong>Sofrem mutações</strong> e evoluem</li>
+      </ul>
+      <div><div class="quad">{{svg:virion}}</div><div class="legenda">Vírion: a partícula viral completa</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Fora da célula, o vírion é inerte: não se alimenta, não respira, não cresce. Tamanho: a maioria entre 15 e 300 nm, só visível ao microscópio eletrônico (bactéria: 1 000 a 2 000 nm). Fonte: Amabis, Biologia Moderna v.2, cap. 2.</aside>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Características gerais</div><h2>Vírus são seres vivos?</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c2">
+      <div class="card"><h3>Argumentos para "não"</h3>
+        <ul class="top"><li>Não têm células</li><li>Não têm metabolismo próprio</li><li>Fora da célula são partículas inertes</li></ul></div>
+      <div class="card dest"><h3>Argumentos para "sim"</h3>
+        <ul class="top verde"><li>Têm material genético e o mesmo código genético dos seres vivos</li><li>Reproduzem-se dentro das células</li><li>Sofrem mutações e evoluem</li></ul></div>
+    </div>
+    <p class="pequeno centro mt">Não há consenso. Na prova, saiba justificar os dois lados.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Propor debate rápido de 2 minutos: metade da turma defende "sim", metade "não". Fechar dizendo que a maioria dos biólogos os trata como sistemas biológicos, porque têm ácidos nucleicos e evoluem.</aside>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Estrutura e organização</div><h2>Estrutura viral</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top">
+        <li><strong>Ácido nucleico</strong>: DNA ou RNA, de fita simples ou dupla</li>
+        <li><strong>Capsídio</strong>: cápsula de proteínas formada por <strong>capsômeros</strong></li>
+        <li>Capsídio + ácido nucleico = <strong>nucleocapsídio</strong></li>
+        <li><strong>Envelope</strong> (só em alguns): membrana lipoproteica vinda da célula hospedeira, com <strong>espículas</strong> virais</li>
+      </ul>
+      <div><div class="quad verde">{{svg:envelopado}}</div><div class="legenda">Vírus envelopado</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Envelopados: gripe, HIV, herpes, sarampo, dengue, SARS-CoV-2. Não envelopados: adenovírus, poliovírus, HPV, rotavírus. Ligar com álcool 70% e sabão: desorganizam os lipídios do envelope.</aside>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Estrutura e organização</div><h2>Formas do capsídio</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c3">
+      <div class="card"><div class="ic">{{svg:helicoidal}}</div><h3>Helicoidal</h3>Capsômeros em espiral ao redor do ácido nucleico.<br><span class="pequeno">Ex.: vírus do mosaico do tabaco</span></div>
+      <div class="card"><div class="ic">{{svg:icosaedrico}}</div><h3>Poliédrica</h3>Em geral um icosaedro (20 faces).<br><span class="pequeno">Ex.: adenovírus, poliovírus, herpes</span></div>
+      <div class="card dest"><div class="ic">{{svg:bacteriofago}}</div><h3>Complexa</h3>Combina formas: cabeça poliédrica + cauda.<br><span class="pequeno">Ex.: bacteriófago T4</span></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">O vírus do mosaico do tabaco foi o primeiro vírus descoberto (Ivanovsky, 1892): o extrato de folhas doentes continuava infectante depois de filtrado.</aside>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Classificação</div><h2>Tipos de vírus</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table>
+      <thead><tr><th style="width:24%">Grupo</th><th style="width:36%">Material genético</th><th>Exemplos</th></tr></thead>
+      <tbody>
+        <tr><td>Desoxivírus</td><td>DNA fita dupla</td><td>Herpes, catapora, HPV, adenovírus, fago T4</td></tr>
+        <tr><td>Desoxivírus</td><td>DNA fita simples</td><td>Parvovírus B19</td></tr>
+        <tr><td>Ribovírus</td><td>RNA fita simples senso +</td><td>Pólio, dengue, zika, febre amarela, SARS-CoV-2</td></tr>
+        <tr><td>Ribovírus</td><td>RNA fita simples senso −</td><td>Gripe, raiva, sarampo, caxumba</td></tr>
+        <tr><td>Ribovírus</td><td>RNA fita dupla</td><td>Rotavírus</td></tr>
+        <tr><td>Retrovírus</td><td>RNA + transcriptase reversa</td><td>HIV, HTLV</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">O critério principal é o tipo de ácido nucleico. Reforçar: um vírus tem DNA ou RNA, nunca os dois.</aside>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Classificação</div><h2>Vírus de RNA de fita simples</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c3">
+      <div class="card"><h3>Senso +</h3>O RNA viral <strong>já funciona como RNA mensageiro</strong>: os ribossomos o leem direto.<br><span class="pequeno">Ex.: pólio, dengue, SARS-CoV-2</span></div>
+      <div class="card"><h3>Senso −</h3>O RNA viral precisa <strong>primeiro ser copiado</strong> numa fita +, por uma enzima que o vírus traz.<br><span class="pequeno">Ex.: gripe, raiva, sarampo</span></div>
+      <div class="card dest"><h3>Retrovírus</h3>A <strong>transcriptase reversa</strong> faz DNA a partir do RNA; a <strong>integrase</strong> insere esse DNA no cromossomo.<br><span class="pequeno">Ex.: HIV</span></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Retrovírus são a exceção ao dogma central (DNA → RNA → proteína): fazem RNA → DNA. Vírus de RNA mutam muito porque as enzimas que copiam o RNA erram mais e quase não corrigem.</aside>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Classificação</div><h2>Outras classificações</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="grade">
+      <div class="mini"><h4>Envelopados</h4>Têm envelope lipoproteico. Ex.: gripe, HIV</div>
+      <div class="mini"><h4>Não envelopados</h4>Só o nucleocapsídio. Ex.: HPV, rotavírus</div>
+      <div class="mini"><h4>Bacteriófagos</h4>Infectam bactérias. Ex.: fago T4</div>
+      <div class="mini"><h4>Arbovírus</h4>Transmitidos por artrópodes, como mosquitos</div>
+      <div class="mini"><h4>Desoxivírus</h4>Material genético: DNA</div>
+      <div class="mini"><h4>Ribovírus</h4>Material genético: RNA</div>
+      <div class="mini"><h4>Retrovírus</h4>RNA → DNA pela transcriptase reversa</div>
+      <div class="mini"><h4>Zoonoses virais</h4>Passam de animais para humanos. Ex.: raiva</div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Arbovírus vem de "arthropod-borne virus": a classificação é pela forma de transmissão, não pelo material genético. Exemplos: dengue, zika, chikungunya, febre amarela, Oropouche.</aside>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Invasão viral</div><h2>Especificidade</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <div>
+        <p style="margin:0 0 26px">Os <strong>ligantes</strong> do vírus se encaixam nos <strong>receptores</strong> da célula, como <strong>chave e fechadura</strong>.</p>
+        <ul class="top">
+          <li><strong>HIV</strong> → proteína CD4 dos linfócitos T auxiliares</li>
+          <li><strong>Gripe</strong> → hemaglutinina se liga às vias respiratórias</li>
+          <li><strong>SARS-CoV-2</strong> → espícula se liga ao receptor ECA2</li>
+          <li><strong>Raiva</strong> → células nervosas de mamíferos</li>
+        </ul>
+      </div>
+      <div><div class="quad laranja">{{svg:hiv}}</div><div class="legenda">HIV e suas glicoproteínas</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Sem o receptor certo não há infecção. Isso explica por que cada vírus ataca certas espécies e certos tecidos.</aside>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Invasão viral</div><h2>Formas de invasão viral</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c3">
+      <div class="card"><h3>Injeção</h3>Só o ácido nucleico entra; o capsídio fica do lado de fora.<br><span class="pequeno">Ex.: bacteriófagos</span></div>
+      <div class="card"><h3>Fusão</h3>O envelope se funde à membrana e o nucleocapsídio entra no citoplasma.<br><span class="pequeno">Ex.: HIV</span></div>
+      <div class="card dest"><h3>Endocitose</h3>A membrana engloba o vírus numa vesícula; depois o material genético é liberado.<br><span class="pequeno">Ex.: gripe</span></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Em todos os casos, o capsídio é desmontado e o ácido nucleico passa a comandar a célula. Fonte: Amabis, fig. 2.3.</aside>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Reprodução</div><h2>Ciclo lítico</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="fluxo">
+      <div class="passo"><div class="n">1</div><h4>Adsorção</h4>ou ancoragem: o fago se prende à bactéria</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">2</div><h4>Penetração</h4>o DNA viral é injetado</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">3</div><h4>Replicação</h4>ou biossíntese: cópias do DNA e proteínas virais</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">4</div><h4>Montagem</h4>ou maturação: novos fagos completos</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">5</div><h4>Lise</h4>e liberação: a bactéria se rompe</div>
+    </div>
+    <p class="pequeno centro mt">No fago T4, o ciclo leva cerca de 30 minutos e libera dezenas a centenas de novos fagos.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">A lise é feita pela lisozima, enzima codificada pelo vírus, que degrada a parede bacteriana. Sugestão: usar a ficha 3D do bacteriófago do site para mostrar as etapas.</aside>
+</section>
+
+<!-- 12 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Reprodução</div><h2>Ciclo lisogênico</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="fluxo">
+      <div class="passo g"><div class="n">1</div><h4>Adsorção</h4>ou ancoragem</div>
+      <div class="seta">→</div>
+      <div class="passo g"><div class="n">2</div><h4>Penetração</h4>do DNA viral</div>
+      <div class="seta">→</div>
+      <div class="passo g"><div class="n">3</div><h4>Recombinação</h4>o DNA viral se integra ao cromossomo: <strong>prófago</strong></div>
+      <div class="seta">→</div>
+      <div class="passo g"><div class="n">4</div><h4>Replicação</h4>o prófago é copiado a cada divisão da bactéria</div>
+      <div class="seta">→</div>
+      <div class="passo g"><div class="n">5</div><h4>Ativação</h4>do prófago (ex.: luz UV): começa o ciclo lítico</div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Exemplo clássico: fago lambda. Em humanos, algo parecido: o DNA do HIV integrado ao cromossomo é o provírus; o herpes fica latente em neurônios e pode reativar.</aside>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Reprodução</div><h2>Lítico × lisogênico</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table>
+      <thead><tr><th style="width:30%"></th><th>Ciclo lítico</th><th>Ciclo lisogênico</th></tr></thead>
+      <tbody>
+        <tr><td>DNA viral</td><td>Fica livre e comanda a célula</td><td>Integra-se ao cromossomo (prófago)</td></tr>
+        <tr><td>Célula hospedeira</td><td>É destruída (lise)</td><td>Continua viva e se dividindo</td></tr>
+        <tr><td>Novos vírus</td><td>Produzidos rapidamente</td><td>Só após a ativação do prófago</td></tr>
+        <tr><td>Palavra-chave</td><td><strong>Lise</strong></td><td><strong>Integração</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Pergunta para a turma: num ciclo lisogênico, por que todas as bactérias-filhas carregam o vírus? (Porque o prófago é copiado junto com o cromossomo bacteriano.)</aside>
+</section>
+
+<!-- 14 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Vírus de RNA</div><h2>Ciclo do HIV</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="fluxo">
+      <div class="passo"><div class="n">1</div><h4>Adesão</h4>à proteína CD4</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">2</div><h4>Fusão</h4>do envelope à membrana</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">3</div><h4>Transcrição reversa</h4>RNA → DNA</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">4</div><h4>Integração</h4>DNA no cromossomo (provírus)</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">5</div><h4>Síntese</h4>RNAs e proteínas virais</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">6</div><h4>Brotamento</h4>novos vírus saem</div>
+    </div>
+    <div class="destaque mt">Os <strong>antirretrovirais</strong> bloqueiam enzimas do ciclo: transcriptase reversa, integrase e protease.</div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Ao destruir os linfócitos T CD4, o HIV enfraquece a defesa do corpo; sem tratamento, surge a aids, com doenças oportunistas. O tratamento não cura, mas com carga viral indetectável a pessoa não transmite o HIV por via sexual (Ministério da Saúde).</aside>
+</section>
+
+<!-- 15 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Vírus de RNA</div><h2>Gripe: por que vacinar todo ano?</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top">
+        <li>Vírus envelopado com RNA senso − em <strong>8 segmentos</strong></li>
+        <li>Espículas <strong>H</strong> (hemaglutinina) e <strong>N</strong> (neuraminidase) dão nome às variedades: H1N1, H3N2</li>
+        <li><strong>Mutações</strong> em H e N: os anticorpos antigos deixam de reconhecer o vírus</li>
+        <li><strong>Mistura de segmentos</strong> entre vírus de aves, porcos e humanos pode gerar pandemias</li>
+      </ul>
+      <div><div class="quad">{{svg:envelopado}}</div><div class="legenda">Vírus da gripe</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Entrada por endocitose; o RNA viral é copiado no núcleo; os novos vírus saem por brotamento. Pandemias de 1957 (H2N2) e 1968 (H3N2) vieram de mistura de segmentos. Fonte: Amabis, cap. 2.</aside>
+</section>
+
+<!-- 16 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Processos infectocontagiosos</div><h2>Como os vírus se transmitem</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="grade">
+      <div class="mini"><h4>Gotículas e aerossóis</h4>Gripe, covid-19, sarampo</div>
+      <div class="mini"><h4>Contato direto</h4>Herpes, catapora</div>
+      <div class="mini"><h4>Relação sexual</h4>HIV, HPV, hepatite B</div>
+      <div class="mini"><h4>Sangue</h4>HIV, hepatites B e C</div>
+      <div class="mini"><h4>Vertical (mãe → filho)</h4>HIV, zika, rubéola</div>
+      <div class="mini"><h4>Água e alimentos</h4>Hepatite A, pólio, rotavírus</div>
+      <div class="mini"><h4>Vetores</h4>Dengue, zika, chikungunya, febre amarela</div>
+      <div class="mini"><h4>Mordedura</h4>Raiva</div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Reservatório: onde o vírus se mantém na natureza. Zoonose: doença que passa de outros animais para humanos (raiva: morcegos, cães, gatos).</aside>
+</section>
+
+<!-- 17 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Processos infectocontagiosos</div><h2>Endemia, epidemia e pandemia</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c4">
+      <div class="card"><h3>Endemia</h3>Casos constantes numa região.<br><span class="pequeno">Dengue em várias regiões do Brasil</span></div>
+      <div class="card"><h3>Epidemia</h3>Aumento repentino e acima do esperado.<br><span class="pequeno">Um ano de muitos casos de dengue</span></div>
+      <div class="card dest"><h3>Pandemia</h3>Epidemia em vários continentes.<br><span class="pequeno">Covid-19 (OMS, 2020)</span></div>
+      <div class="card"><h3>Surto</h3>Casos ligados entre si, numa área delimitada.<br><span class="pequeno">Gripe numa mesma escola</span></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Uma mesma doença pode ser endêmica numa região, epidêmica em outra e ausente numa terceira. Fonte: Amabis, cap. 2.</aside>
+</section>
+
+<!-- 18 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Viroses humanas</div><h2>Principais viroses</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table class="peq">
+      <thead><tr><th style="width:17%">Virose</th><th style="width:27%">Transmissão</th><th style="width:31%">Sinais</th><th>Prevenção</th></tr></thead>
+      <tbody>
+        <tr><td>Gripe</td><td>Gotículas e aerossóis</td><td>Febre, tosse, dores no corpo</td><td>Vacina anual</td></tr>
+        <tr><td>Sarampo</td><td>Gotículas e aerossóis</td><td>Febre alta e manchas vermelhas</td><td>Tríplice viral</td></tr>
+        <tr><td>Caxumba</td><td>Saliva; contato</td><td>Inchaço das parótidas</td><td>Tríplice viral</td></tr>
+        <tr><td>Catapora</td><td>Gotículas; lesões</td><td>Bolhas que coçam</td><td>Vacina</td></tr>
+        <tr><td>Hepatite A</td><td>Água e alimentos</td><td>Icterícia</td><td>Vacina; saneamento</td></tr>
+        <tr><td>Hepatite B</td><td>Sexo, sangue, vertical</td><td>Pode ficar crônica</td><td>Vacina; preservativo</td></tr>
+        <tr><td>HPV</td><td>Sexual</td><td>Verrugas; câncer do colo do útero</td><td>Vacina; preservativo</td></tr>
+        <tr><td>HIV / aids</td><td>Sexo, sangue, vertical</td><td>Destrói linfócitos T CD4</td><td>Preservativo; PrEP e PEP</td></tr>
+        <tr><td>Raiva</td><td>Mordedura de mamífero</td><td>Ataca o sistema nervoso</td><td>Vacinar cães e gatos; vacina e soro</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Tabela completa (com covid-19, rubéola, poliomielite e herpes) na apostila de Vírus do site.</aside>
+</section>
+
+<!-- 19 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Viroses humanas</div><h2>Arboviroses</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <table class="peq">
+        <thead><tr><th style="width:24%">Virose</th><th style="width:36%">Vetor</th><th>Destaque</th></tr></thead>
+        <tbody>
+          <tr><td>Dengue</td><td><em>Aedes aegypti</em></td><td>Febre alta, dor atrás dos olhos; pode ficar grave</td></tr>
+          <tr><td>Zika</td><td><em>Aedes aegypti</em></td><td>Na gestação: microcefalia</td></tr>
+          <tr><td>Chikungunya</td><td><em>Aedes aegypti</em></td><td>Dor forte e longa nas articulações</td></tr>
+          <tr><td>Febre amarela</td><td><em>Haemagogus</em>, <em>Sabethes</em>; <em>Aedes</em></td><td>Icterícia; há vacina</td></tr>
+          <tr><td>Oropouche</td><td>Maruim (<em>Culicoides paraensis</em>)</td><td>Febre e dores no corpo</td></tr>
+        </tbody>
+      </table>
+      <div><div class="quad laranja">{{svg:mosquito}}</div><div class="legenda">Eliminar água parada</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Pernambuco foi o estado com mais bebês nascidos com microcefalia ligada ao zika em 2015. Eliminar criadouros combate dengue, zika e chikungunya ao mesmo tempo. Oropouche: Ministério da Saúde (gov.br/saude).</aside>
+</section>
+
+<!-- 20 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Prevenção</div><h2>Vacina × soro</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c2">
+      <div class="card"><h3>Vacina</h3>
+        <ul class="top"><li>Contém <strong>antígenos</strong></li><li>Imunização <strong>ativa</strong></li><li>Gera <strong>memória</strong>, proteção duradoura</li><li>Lenta · usada na <strong>prevenção</strong></li></ul></div>
+      <div class="card dest"><h3>Soro</h3>
+        <ul class="top verde"><li>Contém <strong>anticorpos prontos</strong></li><li>Imunização <strong>passiva</strong></li><li><strong>Sem memória</strong>, proteção temporária</li><li>Imediato · usado no <strong>tratamento</strong></li></ul></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Exemplo: mordida de animal suspeito de raiva, a pessoa recebe vacina e soro antirrábico ao mesmo tempo. A vacinação em massa erradicou a varíola, e o Brasil não registra pólio desde 1989.</aside>
+</section>
+
+<!-- 21 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Tratamento</div><h2>Antibiótico não mata vírus</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="alerta">
+      <span class="tag">Atenção</span>
+      <p style="margin:0 0 20px">Antibióticos atacam estruturas que <strong>só as bactérias têm</strong>, como a parede celular e os ribossomos bacterianos. Os vírus não têm nenhuma delas.</p>
+      <p style="margin:0">Tomar antibiótico para gripe não ajuda e ainda <strong>seleciona bactérias resistentes</strong>. Contra vírus, usam-se <strong>antivirais</strong> (ex.: aciclovir, oseltamivir, antirretrovirais) e, principalmente, a prevenção.</p>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Erro muito comum em prova e no dia a dia. O antibiótico só entra quando há infecção bacteriana junto com a virose.</aside>
+</section>
+
+<!-- 22 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Biotecnologia</div><h2>Vírus a favor da ciência</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c3">
+      <div class="card"><div class="ic">{{svg:vacina}}</div><h3>Vetores virais</h3>Vírus modificados levam genes para as células: vacinas e terapia gênica.</div>
+      <div class="card"><div class="ic">{{svg:bacteriofago}}</div><h3>Fagoterapia</h3>Bacteriófagos contra bactérias resistentes a antibióticos.</div>
+      <div class="card dest"><div class="ic">{{svg:transcricao-reversa}}</div><h3>RT-PCR</h3>A transcriptase reversa transforma RNA viral em DNA para o diagnóstico.</div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">O exame RT-PCR da covid-19 usa a enzima dos retrovírus. Algumas vacinas de covid-19 usaram adenovírus modificado como vetor.</aside>
+</section>
+
+<!-- 23 · REVISÃO -->
+<section class="slide revisao">
+  <div class="topo"><div><div class="rot">Revisão</div><h2>Pegadinhas de prova</h2></div><div class="logo-branca"><img src="{{logo}}" alt=""></div></div>
+  <div class="corpo">
+    <ul class="top">
+      <li>Vírus têm <strong>DNA ou RNA</strong>, nunca os dois</li>
+      <li>O <strong>envelope</strong> vem da membrana da célula hospedeira</li>
+      <li>Retrovírus fazem <strong>RNA → DNA</strong> (transcriptase reversa)</li>
+      <li>Lisogênico = <strong>integração</strong> (prófago); lítico = <strong>lise</strong></li>
+      <li><strong>Macacos não transmitem</strong> febre amarela: são sentinelas</li>
+      <li><strong>Vacina previne</strong>, soro trata; <strong>antibiótico não age</strong> sobre vírus</li>
+    </ul>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Revisar com perguntas rápidas de verdadeiro ou falso. Indicar os flashcards e o mapa mental de Vírus no site Biochamps.</aside>
+</section>
+
+<!-- 24 · ENCERRAMENTO -->
+<section class="slide final">
+  <div class="fio"></div>
+  <div class="anel"></div>
+  <div class="conteudo">
+    <img src="{{logo}}" alt="Deschamps Biologia">
+    <p>Apostila, flashcards e mapa mental no site <b>Biochamps</b> · @deschamps.bio</p>
+  </div>
+</section>
+
+</body>
+</html>

@@ -241,28 +241,28 @@
   ],
   "materiais": [
     {
-      "id": "2ano-apostila-virus",
+      "id": "2ano-virus-apostila",
       "titulo": "Apostila: Vírus",
       "tipo": "Apostila",
       "serie": "2ano",
       "tema": "virus",
-      "descricao": "Teoria completa sobre vírus: estrutura, tipos, invasão da célula, ciclos lítico e lisogênico, viroses humanas, vacina e soro, com resumo e 10 exercícios com gabarito comentado.",
-      "arquivo": "materiais/2ano-apostila-virus.pdf",
-      "capa": "materiais/capas/2ano-apostila-virus.jpg",
-      "paginas": 13,
-      "data": "2026-12-15"
+      "descricao": "Características gerais, estrutura, classificação, invasão da célula, ciclos lítico e lisogênico, gripe e HIV, transmissão, viroses humanas e arboviroses, vacina e soro, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-virus-apostila.pdf",
+      "capa": "materiais/capas/2ano-virus-apostila.jpg",
+      "paginas": 16,
+      "data": "2026-12-17"
     },
     {
-      "id": "2ano-virus",
+      "id": "2ano-virus-slides",
       "titulo": "Vírus",
       "tipo": "Slides",
       "serie": "2ano",
       "tema": "virus",
-      "descricao": "Estrutura e organização, tipos de vírus, vírus de RNA, formas de invasão viral e os ciclos lítico e lisogênico.",
-      "arquivo": "materiais/2ano-virus.pdf",
-      "capa": "materiais/capas/2ano-virus.jpg",
-      "paginas": 8,
-      "data": "2026-12-15"
+      "descricao": "Aula completa: o que são os vírus, estrutura, tipos, invasão viral, ciclos lítico e lisogênico, HIV e gripe, transmissão, viroses, vacina e soro.",
+      "arquivo": "materiais/2ano-virus-slides.pdf",
+      "capa": "materiais/capas/2ano-virus-slides.jpg",
+      "paginas": 24,
+      "data": "2026-12-17"
     }
   ]
 }
