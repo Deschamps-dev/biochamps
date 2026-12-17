@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Vírus · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:virion}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1>Vírus</h1>
+    <div class="barra">Características, classificação e viroses</div>
+    <p class="sub">Da estrutura do vírion às doenças virais: teoria, quadros de revisão e exercícios com gabarito comentado.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que são os vírus</li>
+    <li>Estrutura viral</li>
+    <li>Classificação dos vírus</li>
+    <li>Especificidade e formas de invasão</li>
+    <li>Reprodução: ciclos lítico e lisogênico</li>
+    <li>Vírus de RNA: gripe e HIV</li>
+    <li>Processos infectocontagiosos</li>
+    <li>Viroses humanas</li>
+    <li>Prevenção e tratamento</li>
+    <li>Vírus a favor da ciência</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>No fim, leia o resumo, resolva os exercícios sem consultar o texto e só depois confira o gabarito comentado. No site Biochamps você encontra também os <strong>slides</strong>, os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha 3D do bacteriófago</strong> deste tema.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que são os vírus</h2></div>
+  <p>Os <strong>vírus</strong> são as menores entidades biológicas conhecidas. A maioria mede entre <strong>15 e 300 nanômetros</strong> (1 nm é a milionésima parte do milímetro) e só pode ser vista ao <strong>microscópio eletrônico</strong>. Para comparar, uma bactéria comum mede de 1 a 2 micrômetros, ou seja, de 1.000 a 2.000 nm.</p>
+  <p>Diferentemente de todos os outros seres vivos, os vírus são <strong>acelulares</strong>: não têm membrana plasmática, citoplasma nem ribossomos. Eles apresentam apenas uma <strong>organização molecular</strong>, formada por ácido nucleico e proteínas. Fora de uma célula, o vírus é uma partícula inerte, chamada <strong>vírion</strong>, que não se alimenta, não produz energia e não cresce.</p>
+  <p>Para se multiplicar, o vírus precisa entrar numa célula e usar a "maquinaria" dela: ribossomos, enzimas, nucleotídeos, aminoácidos e ATP. Por isso, todos os vírus são <strong>parasitas intracelulares obrigatórios</strong>. Eles atacam células de todos os grupos de seres vivos: bactérias, protozoários, algas, fungos, plantas e animais.</p>
+  <div class="fig">
+    <div class="arte">{{svg:virion}}</div>
+    <div class="leg"><strong>Vírion.</strong> É a partícula viral completa, fora da célula. Ela leva o material genético protegido por uma cápsula de proteínas e só "ganha vida" quando encontra a célula certa para invadir.</div>
+  </div>
+  <h3>Características gerais</h3>
+  <ul class="marcadores">
+    <li><strong>Acelulares</strong>, com organização apenas molecular.</li>
+    <li><strong>Um só tipo de ácido nucleico</strong>: DNA <em>ou</em> RNA, nunca os dois no mesmo vírion.</li>
+    <li><strong>Sem metabolismo próprio</strong>: não produzem energia nem fabricam proteínas sozinhos.</li>
+    <li><strong>Parasitas intracelulares obrigatórios</strong>: só se reproduzem dentro de uma célula hospedeira.</li>
+    <li><strong>Autoduplicação</strong>: dentro da célula, o material genético viral comanda a produção de cópias do próprio vírus.</li>
+    <li><strong>Sofrem mutações</strong>: o material genético muda e surgem novas variantes, o que permite a evolução por seleção natural.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Vírus são seres vivos?</strong> Não há consenso. Quem diz que <em>não</em> lembra que eles não têm células nem metabolismo próprio. Quem diz que <em>sim</em> argumenta que eles têm material genético, usam o mesmo código genético dos demais seres vivos, se reproduzem (dentro das células) e sofrem mutações, evoluindo por seleção natural. Na prova, saiba justificar os dois lados.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O primeiro vírus descoberto foi o <strong>vírus do mosaico do tabaco</strong>, que ataca as folhas dessa planta. Em 1892, o russo Dmitri Ivanovsky percebeu que o "suco" de folhas doentes continuava infectante mesmo depois de passar por filtros que retinham bactérias. Hoje se conhecem também <strong>vírus gigantes</strong>, como o mimivírus, que passa de 400 nm e chega a ser visto ao microscópio óptico.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Estrutura viral</h2></div>
+  <p>Apesar da grande diversidade, todo vírus tem pelo menos duas partes: o <strong>ácido nucleico</strong> e o <strong>capsídio</strong> (também escrito capsídeo). Juntos, eles formam o <strong>nucleocapsídio</strong>. Alguns vírus têm ainda um <strong>envelope</strong> por fora.</p>
+  <ul class="marcadores">
+    <li><strong>Ácido nucleico:</strong> é o material genético, DNA ou RNA, com as instruções para fabricar novos vírus. Pode ser de fita simples ou de fita dupla.</li>
+    <li><strong>Capsídio:</strong> cápsula de proteínas que envolve e protege o ácido nucleico. É formado por muitas subunidades repetidas, os <strong>capsômeros</strong>.</li>
+    <li><strong>Envelope:</strong> membrana lipoproteica presente só nos <strong>vírus envelopados</strong>. Os lipídios vêm da membrana da célula hospedeira, que o vírus "leva junto" ao sair dela. No envelope ficam as <strong>espículas</strong>, glicoproteínas virais que reconhecem a próxima célula.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte verde">{{svg:envelopado}}</div>
+    <div class="leg"><strong>Vírus envelopado.</strong> O nucleocapsídio fica dentro de um envelope de lipídios com espículas de proteína. São envelopados, por exemplo, os vírus da gripe, do HIV, do herpes, do sarampo, da dengue e o SARS-CoV-2. Não têm envelope o adenovírus, o poliovírus, o HPV e o rotavírus.</div>
+  </div>
+  <h3>Formas do capsídio</h3>
+  <p>O arranjo dos capsômeros define a forma do capsídio. Há três formas básicas:</p>
+  <div class="figs3">
+    <div><div class="arte">{{svg:helicoidal}}</div><strong>Helicoidal</strong>Capsômeros em espiral ao redor do ácido nucleico. Ex.: vírus do mosaico do tabaco.</div>
+    <div><div class="arte">{{svg:icosaedrico}}</div><strong>Poliédrica</strong>Em geral um icosaedro, sólido de 20 faces. Ex.: adenovírus, poliovírus, herpes.</div>
+    <div><div class="arte">{{svg:bacteriofago}}</div><strong>Complexa</strong>Combina formas, como a "cabeça" poliédrica e a cauda do bacteriófago T4.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O envelope <strong>não</strong> é fabricado pelo vírus a partir do nada: é um pedaço da membrana da célula infectada, com proteínas virais inseridas. Por isso, sabão e álcool 70%, que desorganizam os lipídios, inativam com facilidade os vírus envelopados. Os vírus sem envelope, como o rotavírus, costumam ser mais resistentes no ambiente.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Classificação dos vírus</h2></div>
+  <p>O critério mais usado para classificar os vírus é o <strong>tipo de ácido nucleico</strong> e a forma como ele é usado na célula. Assim, temos os <strong>desoxivírus</strong> (vírus de DNA), os <strong>ribovírus</strong> (vírus de RNA) e os <strong>retrovírus</strong>, que são vírus de RNA com uma estratégia especial.</p>
+  <table>
+    <thead><tr><th>Grupo</th><th>Material genético</th><th>Exemplos</th></tr></thead>
+    <tbody>
+      <tr><td>Desoxivírus</td><td>DNA de fita dupla</td><td>Herpes, varicela (catapora), varíola, adenovírus, HPV, bacteriófago T4</td></tr>
+      <tr><td>Desoxivírus</td><td>DNA de fita simples</td><td>Parvovírus B19</td></tr>
+      <tr><td>Ribovírus (senso +)</td><td>RNA de fita simples, que funciona como RNA mensageiro</td><td>Poliovírus, hepatite A, dengue, zika, febre amarela, chikungunya, SARS-CoV-2</td></tr>
+      <tr><td>Ribovírus (senso −)</td><td>RNA de fita simples, que precisa ser copiado antes</td><td>Gripe (<em>Influenza</em>), raiva, sarampo, caxumba, ebola</td></tr>
+      <tr><td>Ribovírus</td><td>RNA de fita dupla</td><td>Rotavírus</td></tr>
+      <tr><td>Retrovírus</td><td>RNA de fita simples + enzima transcriptase reversa</td><td>HIV, HTLV</td></tr>
+    </tbody>
+  </table>
+  <h3>RNA senso positivo, senso negativo e retrovírus</h3>
+  <ul class="marcadores">
+    <li><strong>RNA senso positivo (+):</strong> o próprio RNA viral funciona como RNA mensageiro. Assim que entra na célula, ele é lido pelos ribossomos e começa a produzir proteínas virais.</li>
+    <li><strong>RNA senso negativo (−):</strong> o RNA viral é complementar ao mensageiro. Primeiro ele precisa ser copiado numa fita (+), por uma enzima que o próprio vírus traz no vírion (a RNA polimerase dependente de RNA). Só a cópia funciona como mensageiro.</li>
+    <li><strong>Retrovírus:</strong> usam a enzima <strong>transcriptase reversa</strong> para fazer DNA a partir do RNA viral, o caminho "ao contrário" da transcrição. Esse DNA se integra ao cromossomo da célula com a ajuda da enzima <strong>integrase</strong>.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte laranja">{{svg:transcricao-reversa}}</div>
+    <div class="leg"><strong>Transcrição reversa.</strong> No HIV, a transcriptase reversa lê o RNA viral e produz DNA. É por isso que o HIV é chamado de retrovírus ("retro" significa para trás).</div>
+  </div>
+  <h3>Outras classificações úteis</h3>
+  <ul class="marcadores">
+    <li><strong>Envelopados × não envelopados:</strong> conforme tenham ou não o envelope lipoproteico.</li>
+    <li><strong>Bacteriófagos</strong> (ou fagos): vírus que infectam bactérias.</li>
+    <li><strong>Arbovírus</strong> (do inglês <em>arthropod-borne virus</em>): vírus transmitidos por artrópodes, como mosquitos. Ex.: dengue, zika, chikungunya, febre amarela e Oropouche. Essa classificação se baseia na forma de transmissão, e não no material genético.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O <strong>dogma central</strong> da Biologia diz que a informação genética segue o caminho DNA → RNA → proteína. Os retrovírus são a exceção mais cobrada: com a transcriptase reversa, fazem <strong>RNA → DNA</strong>. Os vírus de RNA, em geral, também sofrem muitas mutações, porque as enzimas que copiam o RNA erram mais e quase não corrigem os erros.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Especificidade e formas de invasão</h2></div>
+  <p>Todo ciclo viral começa com um encaixe. As proteínas da superfície do vírus, chamadas <strong>ligantes</strong>, se encaixam em proteínas da membrana da célula, os <strong>receptores</strong>, como uma chave na fechadura. Um vírus só consegue infectar as células que têm o receptor certo. É isso que explica a <strong>especificidade</strong> viral: cada vírus ataca determinadas espécies e determinados tecidos.</p>
+  <ul class="marcadores">
+    <li>O <strong>HIV</strong> se liga à proteína <strong>CD4</strong>, presente principalmente nos linfócitos T auxiliares do sistema imunitário.</li>
+    <li>O vírus da <strong>gripe</strong> se liga, pela <strong>hemaglutinina</strong>, a receptores das células das vias respiratórias.</li>
+    <li>O <strong>SARS-CoV-2</strong>, causador da covid-19, usa a proteína da espícula (<em>spike</em>) para se ligar ao receptor <strong>ECA2</strong>, comum nas células das vias respiratórias.</li>
+    <li>O vírus da <strong>raiva</strong> se liga a receptores de células nervosas de vários mamíferos, como cães, morcegos e seres humanos.</li>
+  </ul>
+  <h3>Três formas de entrar na célula</h3>
+  <ol class="etapas">
+    <li><strong>Injeção do ácido nucleico:</strong> o vírus fica do lado de fora e injeta apenas o material genético. É o caso dos bacteriófagos.</li>
+    <li><strong>Fusão do envelope:</strong> o envelope viral se funde à membrana plasmática e só o nucleocapsídio entra no citoplasma. Ex.: HIV.</li>
+    <li><strong>Endocitose:</strong> a membrana da célula engloba o vírus numa vesícula. Depois, o material genético é liberado no citoplasma. Ex.: vírus da gripe.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte">{{svg:invasao}}</div>
+    <div class="leg"><strong>Invasão.</strong> Depois de se encaixar no receptor, o vírus entra (ou injeta seu material genético) e o capsídio é desmontado, liberando o ácido nucleico, que passa a comandar a célula.</div>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Reprodução: ciclos lítico e lisogênico</h2></div>
+  <p>Os ciclos de reprodução viral são estudados principalmente nos <strong>bacteriófagos</strong>, como o fago T4, que infecta a bactéria <em>Escherichia coli</em>. Depois de infectar a bactéria, o fago pode seguir dois caminhos.</p>
+  <div class="ciclos">
+    <div class="ciclo">
+      <h4>Ciclo lítico</h4>
+      <ol>
+        <li><strong>Adsorção</strong> (ancoragem): o fago se prende à parede da bactéria pelas fibras da cauda.</li>
+        <li><strong>Penetração:</strong> a cauda se contrai e o DNA viral é injetado; o capsídio fica do lado de fora.</li>
+        <li><strong>Replicação</strong> (biossíntese): o DNA viral comanda a célula, que copia esse DNA e fabrica proteínas do vírus.</li>
+        <li><strong>Montagem</strong> (maturação): as peças se juntam e formam novos fagos completos.</li>
+        <li><strong>Lise e liberação:</strong> a enzima lisozima rompe a parede; a bactéria se rompe e libera dezenas a centenas de novos fagos.</li>
+      </ol>
+    </div>
+    <div class="ciclo g">
+      <h4>Ciclo lisogênico</h4>
+      <ol>
+        <li><strong>Adsorção</strong> (ancoragem).</li>
+        <li><strong>Penetração</strong> do DNA viral.</li>
+        <li><strong>Recombinação:</strong> o DNA do vírus se integra ao cromossomo bacteriano e passa a se chamar <strong>prófago</strong>.</li>
+        <li><strong>Replicação:</strong> a bactéria vive e se divide normalmente; a cada divisão, o prófago é copiado junto e passa às células-filhas.</li>
+        <li><strong>Ativação do prófago:</strong> um estímulo, como radiação ultravioleta, faz o prófago se soltar e iniciar o ciclo lítico.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="fig">
+    <div class="arte verde">{{svg:profago}}</div>
+    <div class="leg"><strong>Prófago.</strong> No ciclo lisogênico, o DNA do vírus fica "escondido" dentro do cromossomo da bactéria (o fago λ é o exemplo clássico). Algo parecido acontece em vírus que infectam pessoas: o DNA do HIV integrado ao cromossomo é chamado de <strong>provírus</strong>, e o vírus do herpes fica latente ("adormecido") em neurônios, podendo reativar.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>No ciclo <strong>lítico</strong> a célula é destruída rapidamente (no fago T4, cerca de 30 minutos após a infecção). No ciclo <strong>lisogênico</strong> a célula continua viva e se reproduzindo, carregando o material genético viral. A palavra-chave do lisogênico é <strong>integração</strong>; a do lítico é <strong>lise</strong>.</p>
+  </div>
+  
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Vírus de RNA: gripe e HIV</h2></div>
+  <h3>Ciclo do vírus da gripe</h3>
+  <p>O vírus da gripe (gênero <em>Influenza</em>) é envelopado e tem RNA de senso negativo dividido em <strong>oito segmentos</strong>. No envelope há dois tipos de espícula: a <strong>hemaglutinina (H)</strong>, que liga o vírus à célula, e a <strong>neuraminidase (N)</strong>, que ajuda os novos vírus a se soltarem da célula. As variedades são nomeadas por esses tipos, como H1N1 e H3N2.</p>
+  <ol class="etapas">
+    <li>O vírus se liga aos receptores das células das vias respiratórias e entra por <strong>endocitose</strong>.</li>
+    <li>O RNA viral é liberado e vai para o <strong>núcleo</strong>, onde é copiado em fitas (+), que funcionam como RNA mensageiro.</li>
+    <li>Os ribossomos da célula fabricam as proteínas virais; outras cópias de RNA formam o material genético dos novos vírus.</li>
+    <li>Os novos nucleocapsídios saem por <strong>brotamento</strong>, levando um pedaço da membrana como envelope.</li>
+  </ol>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Por que a vacina da gripe é anual?</strong> O vírus sofre mutações frequentes nos genes da hemaglutinina e da neuraminidase. Os anticorpos produzidos contra a variedade antiga deixam de reconhecer bem a nova. Além disso, quando uma célula é infectada por dois vírus diferentes (por exemplo, de ave e humano), os segmentos de RNA podem se misturar e originar uma variedade nova. Foi assim que surgiram vírus de grandes pandemias, como a de 1957 (H2N2) e a de 1968 (H3N2).</p>
+  </div>
+  <h3>Ciclo do HIV</h3>
+  <p>O HIV (vírus da imunodeficiência humana) é um <strong>retrovírus</strong> envelopado. Seu nucleocapsídio guarda duas moléculas iguais de RNA e as enzimas <strong>transcriptase reversa</strong>, <strong>integrase</strong> e <strong>protease</strong>.</p>
+  <ol class="etapas">
+    <li><strong>Adesão:</strong> glicoproteínas do envelope se ligam à proteína CD4 do linfócito T auxiliar.</li>
+    <li><strong>Fusão:</strong> o envelope se funde à membrana e o nucleocapsídio entra no citoplasma.</li>
+    <li><strong>Transcrição reversa:</strong> a transcriptase reversa produz DNA a partir do RNA viral.</li>
+    <li><strong>Integração:</strong> o DNA viral entra no núcleo e a integrase o insere num cromossomo (provírus).</li>
+    <li><strong>Síntese:</strong> o provírus é transcrito; os RNAs formam novos genomas e são traduzidos em proteínas, que a protease corta no tamanho certo.</li>
+    <li><strong>Montagem e brotamento:</strong> os novos vírus saem da célula envolvidos pela membrana dela.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte laranja">{{svg:hiv}}</div>
+    <div class="leg"><strong>HIV.</strong> Ao destruir os linfócitos T CD4, que coordenam a defesa do corpo, o HIV enfraquece o sistema imunitário. Sem tratamento, a pessoa pode desenvolver a <strong>aids</strong> (síndrome da imunodeficiência adquirida), quando surgem doenças oportunistas. Os remédios antirretrovirais atacam justamente as enzimas do ciclo, como a transcriptase reversa, a integrase e a protease.</div>
+  </div>
+  
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Processos infectocontagiosos</h2></div>
+  <p>As doenças causadas por vírus são chamadas <strong>viroses</strong>. Para que uma virose se espalhe, é preciso que o vírus saia de um hospedeiro e chegue a outro. Conhecer as formas de transmissão é o primeiro passo para a prevenção.</p>
+  <h3>Formas de transmissão</h3>
+  <ul class="marcadores">
+    <li><strong>Gotículas e aerossóis</strong> eliminados ao tossir, espirrar, falar ou respirar: gripe, covid-19, sarampo, caxumba, rubéola, catapora.</li>
+    <li><strong>Contato direto</strong> com lesões, pele ou mucosas: herpes, catapora.</li>
+    <li><strong>Relação sexual</strong> sem preservativo: HIV, HPV, hepatite B, herpes genital.</li>
+    <li><strong>Sangue</strong> contaminado (seringas compartilhadas, transfusões não testadas): HIV, hepatites B e C.</li>
+    <li><strong>Transmissão vertical</strong>, da mãe para o filho na gestação, no parto ou na amamentação: HIV, zika, rubéola, hepatite B.</li>
+    <li><strong>Água e alimentos</strong> contaminados por fezes (via fecal-oral): hepatite A, poliomielite, rotavírus.</li>
+    <li><strong>Vetores</strong>, principalmente mosquitos (arboviroses): dengue, zika, chikungunya, febre amarela, Oropouche.</li>
+    <li><strong>Mordedura, arranhadura ou lambedura</strong> de mamífero infectado: raiva.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte verde">{{svg:goticulas}}</div>
+    <div class="leg"><strong>Gotículas.</strong> Muitos vírus respiratórios viajam em gotículas de saliva e muco. Lavar as mãos, cobrir a boca ao tossir e manter ambientes ventilados reduz a transmissão.</div>
+  </div>
+  <h3>Reservatórios e zoonoses</h3>
+  <p><strong>Reservatório</strong> é o ser vivo (ou ambiente) onde o vírus se mantém na natureza. Quando um vírus passa de outros animais para o ser humano, a doença é chamada de <strong>zoonose</strong>. A raiva é um exemplo: o vírus circula em morcegos e pode chegar às pessoas por eles ou por cães, gatos e outros mamíferos infectados. O HIV também teve origem em vírus de primatas africanos.</p>
+  <h3>Epidemia, endemia, pandemia e surto</h3>
+  <table>
+    <thead><tr><th>Termo</th><th>Significado</th><th>Exemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Endemia</td><td>Doença que se mantém com número de casos mais ou menos constante numa região.</td><td>Dengue em várias regiões do Brasil</td></tr>
+      <tr><td>Epidemia</td><td>Aumento repentino e acima do esperado de casos numa população.</td><td>Ano de muitos casos de dengue numa cidade</td></tr>
+      <tr><td>Pandemia</td><td>Epidemia que se espalha por vários continentes.</td><td>Covid-19 (declarada pela OMS em 2020)</td></tr>
+      <tr><td>Surto</td><td>Aumento de casos ligados entre si, numa área bem delimitada.</td><td>Casos de gripe numa mesma escola</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Na febre amarela silvestre, os <strong>macacos não transmitem</strong> a doença para as pessoas: quem transmite são os mosquitos (<em>Haemagogus</em> e <em>Sabethes</em> na mata; <em>Aedes aegypti</em> na cidade). Os macacos adoecem como nós e servem de <strong>sentinela</strong>: a morte de macacos alerta que o vírus está circulando. Matar macacos não ajuda e é crime ambiental.</p>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>Viroses humanas</h2></div>
+    <table>
+    <thead><tr><th style="width:17%">Virose</th><th style="width:26%">Transmissão</th><th style="width:31%">Sinais e características</th><th>Prevenção</th></tr></thead>
+    <tbody>
+      <tr><td>Gripe</td><td>Gotículas e aerossóis; mãos e objetos contaminados</td><td>Febre, tosse, dor de garganta e no corpo</td><td>Vacina anual; higiene das mãos; etiqueta respiratória</td></tr>
+      <tr><td>Covid-19</td><td>Gotículas e aerossóis</td><td>Febre, tosse, perda de olfato e paladar; pode causar pneumonia grave</td><td>Vacina; ambientes ventilados; máscara em situações de risco</td></tr>
+      <tr><td>Sarampo</td><td>Gotículas e aerossóis; muito contagioso</td><td>Febre alta, tosse, olhos vermelhos e manchas vermelhas pelo corpo</td><td>Vacina tríplice viral</td></tr>
+      <tr><td>Rubéola</td><td>Gotículas; vertical</td><td>Manchas avermelhadas e ínguas; na gestação, pode causar malformações no bebê</td><td>Vacina tríplice viral</td></tr>
+      <tr><td>Caxumba</td><td>Gotículas de saliva; contato direto</td><td>Inchaço das glândulas parótidas (perto das orelhas)</td><td>Vacina tríplice viral</td></tr>
+      <tr><td>Catapora</td><td>Gotículas e contato com as lesões</td><td>Febre e bolhas que coçam; o vírus pode reativar mais tarde como herpes-zóster</td><td>Vacina contra varicela</td></tr>
+      <tr><td>Poliomielite</td><td>Fecal-oral (água e alimentos)</td><td>Pode lesar neurônios da medula e causar paralisia</td><td>Vacina; saneamento básico</td></tr>
+      <tr><td>Hepatite A</td><td>Fecal-oral (água e alimentos)</td><td>Inflamação do fígado; pele e olhos amarelados (icterícia)</td><td>Vacina; saneamento; higiene dos alimentos</td></tr>
+      <tr><td>Hepatite B</td><td>Sexual, sangue e vertical</td><td>Inflamação do fígado; pode ficar crônica e levar a cirrose e câncer de fígado</td><td>Vacina; preservativo; não compartilhar seringas e alicates</td></tr>
+      <tr><td>HPV</td><td>Sexual (contato com pele e mucosas)</td><td>Verrugas genitais; alguns tipos causam câncer do colo do útero e outros cânceres</td><td>Vacina; preservativo; exame preventivo</td></tr>
+      <tr><td>HIV / aids</td><td>Sexual, sangue e vertical</td><td>Destrói linfócitos T CD4; sem tratamento, surgem doenças oportunistas</td><td>Preservativo; testagem; PrEP e PEP; tratamento evita a transmissão</td></tr>
+      <tr><td>Herpes simples</td><td>Contato direto com lesões e saliva; sexual</td><td>Bolhas na boca ou nos genitais; o vírus fica latente e pode voltar</td><td>Evitar contato com as lesões; preservativo</td></tr>
+      <tr><td>Raiva</td><td>Mordedura, arranhadura ou lambedura de mamífero infectado</td><td>Ataca o sistema nervoso; quase sempre fatal após os sintomas</td><td>Vacinar cães e gatos; após a agressão, lavar o ferimento e procurar vacina e soro</td></tr>
+    </tbody>
+  </table>
+  <h3>Arboviroses</h3>
+  <table>
+    <thead><tr><th style="width:17%">Virose</th><th style="width:26%">Vetor</th><th style="width:31%">Sinais e características</th><th>Prevenção</th></tr></thead>
+    <tbody>
+      <tr><td>Dengue</td><td><em>Aedes aegypti</em></td><td>Febre alta, dor atrás dos olhos, dores no corpo e manchas; pode evoluir para dengue grave</td><td>Eliminar água parada; repelente; vacina para os grupos indicados</td></tr>
+      <tr><td>Zika</td><td><em>Aedes aegypti</em>; também sexual e vertical</td><td>Febre baixa, manchas e coceira; na gestação, pode causar microcefalia no bebê</td><td>Eliminar água parada; repelente; preservativo</td></tr>
+      <tr><td>Chikungunya</td><td><em>Aedes aegypti</em> e <em>Aedes albopictus</em></td><td>Febre e dor forte nas articulações, que pode durar meses</td><td>Eliminar água parada; repelente</td></tr>
+      <tr><td>Febre amarela</td><td><em>Haemagogus</em> e <em>Sabethes</em> (silvestre); <em>Aedes aegypti</em> (urbano)</td><td>Febre, dor, icterícia e sangramentos nos casos graves</td><td>Vacina; repelente</td></tr>
+      <tr><td>Oropouche</td><td>Maruim ou mosquito-pólvora (<em>Culicoides paraensis</em>)</td><td>Febre, dor de cabeça, dores no corpo e nas articulações</td><td>Telas e roupas compridas; limpeza de quintais e terrenos</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte laranja">{{svg:mosquito}}</div>
+    <div class="leg"><strong><em>Aedes aegypti</em>.</strong> As larvas desse mosquito se desenvolvem em água parada e limpa, como pneus, vasos e caixas-d'água abertas. Por isso, eliminar criadouros é a forma mais eficiente de combater dengue, zika e chikungunya ao mesmo tempo.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Em 2015, <strong>Pernambuco</strong> foi o estado com o maior número de bebês nascidos com microcefalia ligada ao vírus zika. Pesquisadores pernambucanos estiveram entre os primeiros a relacionar a infecção na gravidez às malformações, hoje chamadas de síndrome congênita do zika.</p>
+  </div>
+</section>
+
+<!-- ============ 09 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">09</span><h2>Prevenção e tratamento</h2></div>
+  <p>Contra as viroses, a melhor estratégia é a <strong>prevenção</strong>: vacinação, saneamento básico, combate aos vetores, uso de preservativo e cuidados de higiene. Foi graças à vacinação em massa que a <strong>varíola</strong> foi erradicada do mundo, e que o Brasil não registra casos de poliomielite desde 1989.</p>
+  <h3>Vacina × soro</h3>
+  <table>
+    <thead><tr><th></th><th>Vacina</th><th>Soro</th></tr></thead>
+    <tbody>
+      <tr><td>O que contém</td><td>Antígenos: vírus mortos ou atenuados, partes do vírus ou instruções genéticas para produzi-las</td><td>Anticorpos prontos, produzidos por outro organismo</td></tr>
+      <tr><td>Tipo de imunização</td><td>Ativa (o corpo produz os próprios anticorpos)</td><td>Passiva (o corpo recebe anticorpos prontos)</td></tr>
+      <tr><td>Memória imunológica</td><td>Sim, a proteção é duradoura</td><td>Não, a proteção é temporária</td></tr>
+      <tr><td>Velocidade</td><td>Lenta, leva dias ou semanas</td><td>Imediata</td></tr>
+      <tr><td>Uso</td><td>Prevenção</td><td>Tratamento ou emergência</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte">{{svg:vacina}}</div>
+    <div class="leg"><strong>Tipos de vacina.</strong> Há vacinas de vírus <strong>atenuado</strong> (febre amarela, tríplice viral), de vírus <strong>inativado</strong> (gripe, poliomielite injetável), de <strong>partes do vírus</strong> (hepatite B, HPV), de <strong>RNA mensageiro</strong> e de <strong>vetor viral</strong> (algumas vacinas de covid-19).</div>
+  </div>
+  <p>Exemplo clássico: após uma mordida de animal suspeito de raiva, a pessoa pode receber ao mesmo tempo a <strong>vacina</strong> (para produzir anticorpos e memória) e o <strong>soro antirrábico</strong> (anticorpos prontos, que agem enquanto a vacina ainda não fez efeito).</p>
+  <h3>Tratamento</h3>
+  <p>Existem poucos remédios capazes de combater vírus. Os <strong>antivirais</strong> atuam em etapas do ciclo viral, como o aciclovir (herpes), o oseltamivir (gripe, que bloqueia a neuraminidase) e os <strong>antirretrovirais</strong> do HIV. O tratamento do HIV não cura a infecção, mas controla o vírus: a pessoa em tratamento com carga viral indetectável não transmite o HIV por via sexual.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Antibióticos não funcionam contra vírus.</strong> Eles atacam estruturas que só as bactérias têm, como a parede celular e os ribossomos bacterianos, e os vírus não têm nenhuma delas. Tomar antibiótico para gripe ou resfriado não ajuda e ainda favorece a seleção de bactérias resistentes. O antibiótico só é usado quando há uma infecção bacteriana junto com a virose.</p>
+  </div>
+</section>
+
+<!-- ============ 10 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">10</span><h2>Vírus a favor da ciência</h2></div>
+  <p>Os vírus não são só vilões. Por sua capacidade de levar genes para dentro das células, eles se tornaram ferramentas importantes da biotecnologia:</p>
+  <ul class="marcadores">
+    <li><strong>Vetores em vacinas e terapia gênica:</strong> vírus modificados, sem capacidade de causar doença, levam genes para dentro das células, seja para ensinar o sistema imunitário (vacinas de vetor viral), seja para tratar doenças genéticas.</li>
+    <li><strong>Fagoterapia:</strong> uso de bacteriófagos para combater infecções por bactérias resistentes a antibióticos.</li>
+    <li><strong>Diagnóstico:</strong> a transcriptase reversa, a enzima dos retrovírus, é usada no exame <strong>RT-PCR</strong>, que transforma o RNA de vírus como o SARS-CoV-2 em DNA para detectá-lo.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte verde">{{svg:bacteriofago}}</div>
+    <div class="leg"><strong>Bacteriófagos.</strong> Como cada fago infecta só certos tipos de bactéria, eles podem destruir o micróbio causador de uma infecção sem atacar as células humanas.</div>
+  </div>
+</section>
+
+<!-- ============ 11 RESUMO ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">11</span><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>Para revisar antes da prova</h3>
+    <ul>
+      <li>Vírus são <strong>acelulares</strong>, sem metabolismo próprio e <strong>parasitas intracelulares obrigatórios</strong>.</li>
+      <li>Têm <strong>DNA ou RNA</strong>, nunca os dois, protegido pelo <strong>capsídio</strong> (formado por capsômeros). Capsídio + ácido nucleico = nucleocapsídio.</li>
+      <li>Vírus <strong>envelopados</strong> têm membrana lipoproteica vinda da célula hospedeira, com espículas virais; são sensíveis a sabão e álcool.</li>
+      <li>Classificação: <strong>desoxivírus</strong> (DNA), <strong>ribovírus</strong> (RNA senso +, senso − ou fita dupla) e <strong>retrovírus</strong> (RNA → DNA pela transcriptase reversa).</li>
+      <li>A infecção depende do encaixe <strong>ligante–receptor</strong> (especificidade). Entrada por injeção, fusão ou endocitose.</li>
+      <li><strong>Ciclo lítico:</strong> adsorção → penetração → replicação → montagem → lise. <strong>Lisogênico:</strong> o DNA viral se integra ao cromossomo (prófago) e pode ser ativado depois.</li>
+      <li>Gripe: RNA segmentado e mutações em H e N, por isso a vacina é anual. HIV: retrovírus que destrói linfócitos T CD4.</li>
+      <li><strong>Vacina</strong> = imunização ativa, com memória, para prevenir. <strong>Soro</strong> = imunização passiva, imediata e temporária.</li>
+      <li><strong>Antibióticos não matam vírus.</strong> Contra vírus, usam-se antivirais e, principalmente, prevenção.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 12 EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">12</span><h2>Exercícios</h2></div>
+  <div class="lista-q">
+
+  <div class="questao">
+    <p><span class="n">1</span>Um estudante afirmou que os vírus não podem ser considerados seres vivos porque "não são formados por células". Uma colega respondeu que, mesmo assim, eles compartilham com os seres vivos uma característica fundamental. Qual característica a colega pode ter citado?</p>
+    <ol>
+      <li>a) Presença de ribossomos para a síntese de proteínas.</li>
+      <li>b) Metabolismo próprio para produzir ATP.</li>
+      <li>c) Material genético capaz de sofrer mutações e ser transmitido aos descendentes.</li>
+      <li>d) Membrana plasmática que controla a entrada de substâncias.</li>
+      <li>e) Presença simultânea de DNA e RNA.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span>Durante surtos de doenças respiratórias, recomenda-se lavar as mãos com água e sabão ou usar álcool 70%. Essas medidas são especialmente eficientes contra vírus como o da gripe e o SARS-CoV-2 porque esses vírus</p>
+    <ol>
+      <li>a) têm parede celular rica em lipídios.</li>
+      <li>b) possuem envelope lipoproteico, que é desorganizado pelo sabão e pelo álcool.</li>
+      <li>c) não têm capsídio, ficando com o material genético exposto.</li>
+      <li>d) são formados apenas por proteínas, que se dissolvem em água.</li>
+      <li>e) dependem da luz solar para se manter ativos.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span>Ao entrar na célula, o RNA do poliovírus é lido imediatamente pelos ribossomos, que passam a produzir proteínas virais. Já o RNA do vírus do sarampo precisa antes ser copiado numa fita complementar. Com base nisso, os dois vírus são classificados, respectivamente, como</p>
+    <ol>
+      <li>a) retrovírus e desoxivírus.</li>
+      <li>b) vírus de RNA senso negativo e vírus de RNA senso positivo.</li>
+      <li>c) vírus de RNA senso positivo e vírus de RNA senso negativo.</li>
+      <li>d) vírus de DNA de fita simples e vírus de DNA de fita dupla.</li>
+      <li>e) bacteriófagos e arbovírus.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span>O HIV infecta principalmente os linfócitos T auxiliares e não infecta, por exemplo, as células da pele. Essa especificidade se explica porque</p>
+    <ol class="longas">
+      <li>a) as glicoproteínas do envelope do HIV se encaixam na proteína CD4, presente na membrana desses linfócitos.</li>
+      <li>b) os linfócitos não têm membrana plasmática, o que facilita a entrada do vírus.</li>
+      <li>c) o HIV só consegue infectar células sem núcleo.</li>
+      <li>d) as células da pele produzem anticorpos que destroem o HIV antes da infecção.</li>
+      <li>e) o HIV é um bacteriófago e reconhece a parede celular dos linfócitos.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span>Numa cultura de bactérias infectadas por bacteriófagos, observou-se que as bactérias continuaram a se dividir normalmente e que o DNA viral estava presente em todas as células-filhas. Após exposição à radiação ultravioleta, muitas bactérias se romperam e liberaram novos fagos. Esses resultados indicam que os fagos realizavam</p>
+    <ol class="longas">
+      <li>a) apenas o ciclo lítico, pois as bactérias se romperam.</li>
+      <li>b) o ciclo lisogênico, com o DNA viral integrado como prófago, que foi ativado pela radiação e iniciou o ciclo lítico.</li>
+      <li>c) a transcrição reversa, transformando o DNA bacteriano em RNA.</li>
+      <li>d) a endocitose, entrando inteiros nas bactérias.</li>
+      <li>e) a divisão binária, pois os vírus se reproduzem como as bactérias.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span>Todos os anos, o Ministério da Saúde realiza campanha de vacinação contra a gripe, e a composição da vacina é atualizada. Essa atualização é necessária porque o vírus da gripe</p>
+    <ol class="longas">
+      <li>a) é uma bactéria que desenvolve resistência a antibióticos.</li>
+      <li>b) sofre mutações frequentes nas proteínas do envelope, como a hemaglutinina e a neuraminidase, e os anticorpos antigos deixam de reconhecê-lo bem.</li>
+      <li>c) perde o material genético depois de um ano.</li>
+      <li>d) só infecta pessoas com mais de 60 anos.</li>
+      <li>e) é destruído pelos anticorpos produzidos pelo soro antigripal.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>Dengue, zika e chikungunya são arboviroses transmitidas pelo mesmo vetor no ambiente urbano brasileiro. Uma única medida capaz de reduzir a transmissão das três doenças é</p>
+    <ol>
+      <li>a) tomar antibiótico preventivo durante o verão.</li>
+      <li>b) ferver a água antes de beber.</li>
+      <li>c) eliminar recipientes com água parada, onde se desenvolvem as larvas do <em>Aedes aegypti</em>.</li>
+      <li>d) evitar o contato com macacos.</li>
+      <li>e) usar máscara em locais fechados.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>Uma pessoa foi mordida por um cão de rua com suspeita de raiva. No posto de saúde, além de lavar o ferimento, recebeu soro antirrábico e iniciou a vacinação. A aplicação do soro se justifica porque ele</p>
+    <ol>
+      <li>a) estimula o organismo a produzir células de memória.</li>
+      <li>b) contém o vírus da raiva atenuado.</li>
+      <li>c) fornece anticorpos prontos, com ação imediata, enquanto a vacina ainda não fez efeito.</li>
+      <li>d) elimina o vírus por ação antibiótica.</li>
+      <li>e) garante imunidade permanente contra a raiva.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Um paciente com gripe pediu ao médico um antibiótico "para melhorar mais rápido", e o médico recusou. Explique, com base na estrutura dos vírus, por que o médico agiu corretamente e cite um risco do uso desnecessário de antibióticos.</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) A dengue é considerada uma doença endêmica em várias regiões do Brasil, mas em certos anos ocorrem epidemias. Já a covid-19 foi classificada como pandemia. Diferencie endemia, epidemia e pandemia usando esses exemplos.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. C.</strong> Vírus têm material genético (DNA ou RNA) que se replica dentro das células e sofre mutações, o que permite a evolução. Eles não têm ribossomos, metabolismo próprio nem membrana plasmática, e nunca têm DNA e RNA juntos.</div>
+  <div class="item"><strong>2. B.</strong> Os vírus da gripe e o SARS-CoV-2 são envelopados. O envelope é formado por lipídios da membrana da célula hospedeira, e o sabão e o álcool 70% desorganizam esses lipídios, inativando o vírus. Vírus não têm parede celular.</div>
+  <div class="item"><strong>3. C.</strong> O RNA que funciona diretamente como mensageiro é de senso positivo (poliovírus). O que precisa ser copiado antes é de senso negativo (sarampo).</div>
+  <div class="item"><strong>4. A.</strong> A especificidade depende do encaixe entre os ligantes do vírus e os receptores da célula. As glicoproteínas do HIV se ligam à proteína CD4, abundante nos linfócitos T auxiliares.</div>
+  <div class="item"><strong>5. B.</strong> No ciclo lisogênico, o DNA do fago se integra ao cromossomo (prófago) e é copiado a cada divisão da bactéria. Estímulos como a radiação ultravioleta ativam o prófago, que inicia o ciclo lítico e provoca a lise.</div>
+  <div class="item"><strong>6. B.</strong> O vírus da gripe tem RNA e sofre mutações frequentes nos genes das proteínas H e N. Os anticorpos gerados contra variedades antigas reconhecem mal as novas, por isso a vacina é atualizada todo ano.</div>
+  <div class="item"><strong>7. C.</strong> As três doenças são transmitidas pelo <em>Aedes aegypti</em>, cujas larvas se desenvolvem em água parada. Antibióticos não agem sobre vírus, e os macacos não transmitem essas doenças.</div>
+  <div class="item"><strong>8. C.</strong> O soro contém anticorpos prontos (imunização passiva), com ação imediata e temporária. A vacina, aplicada junto, estimula a produção de anticorpos e de memória, mas leva mais tempo para agir.</div>
+  <div class="item"><strong>9.</strong> Antibióticos agem em estruturas exclusivas das bactérias, como a parede celular e os ribossomos bacterianos. Vírus são acelulares e não têm essas estruturas, então o antibiótico não age sobre a gripe. O uso desnecessário seleciona bactérias resistentes.</div>
+  <div class="item"><strong>10.</strong> Endemia: casos constantes numa região (dengue em muitas regiões do Brasil). Epidemia: aumento repentino e acima do esperado de casos (anos de muitos casos de dengue). Pandemia: epidemia em vários continentes (covid-19).</div>
+  </div>
+
+  <div class="fontes">
+    <p><strong>Fontes consultadas:</strong> AMABIS, J. M.; MARTHO, G. R. <em>Biologia Moderna</em>, volume 2, capítulo 2 (Vírus e bactérias). Materiais de aula "Vírus" e "Microbiologia" do acervo do professor. Organizador Curricular de Biologia de Pernambuco (2º ano, 1º trimestre). Ministério da Saúde (gov.br/saude e gov.br/aids): páginas sobre Oropouche, poliomielite, HIV ("indetectável = intransmissível") e notas técnicas de vacinação.</p>
+  </div>
+</section>
+
+</body>
+</html>

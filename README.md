@@ -8,6 +8,15 @@ Site de estudos de Biologia de **Deschamps Biologia** para o ensino médio: flas
 2. Gere a capa (primeira página) em `materiais/capas/` com o mesmo nome em `.jpg`.
 3. Acrescente um item na lista `materiais` de `data/materiais.json`, com `serie` e `tema` iguais aos ids definidos em `series`.
 
+## Apostilas e slides feitos aqui
+
+Seguem a identidade "Deschamps | Biologia" (apostila A4 de 10 a 16 páginas; slides 16:9 de 1920×1080). Nomes no padrão `serie-tema-tipo` (ex.: `2ano-virus-apostila`).
+
+- `fontes/modelos/<nome>.modelo.html`: texto editável, com `{{svg:nome}}` e `{{logo}}` no lugar das imagens
+- `assets/img/<tema>/<tema>-<nome>.svg`: ilustrações do tema
+- `python3 fontes/montar.py <tema> fontes/modelos/<nome>.modelo.html fontes/<apostilas|slides>/<nome>.html` gera o HTML final, com os SVG e a logo embutidos
+- `node fontes/gerar-pdf.js <apostila|slides> fontes/<...>/<nome>.html materiais/<nome>.pdf "Título"` gera o PDF (a apostila sai com rodapé e número de página)
+
 ## Estrutura
 
 - `index.html`, `serie.html`, `materiais.html`, `material.html`: páginas
