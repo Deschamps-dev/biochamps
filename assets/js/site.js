@@ -129,7 +129,7 @@ async function paginaSerie() {
   const blocoTema = (t) => {
     const lista = dados.materiais.filter((m) => m.serie === serie.id && m.tema === t.id);
     const conteudos = (t.conteudos ?? []).length
-      ? `<details class="conteudos" open><summary>Conteúdos do currículo</summary><ul>${t.conteudos.map((c) => `<li>${esc(c)}</li>`).join("")}</ul></details>`
+      ? `<ul class="conteudos">${t.conteudos.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`
       : "";
     const materiais = lista.length
       ? `<div class="grade">${lista.map((m) => cartaoMaterial(dados, m)).join("")}</div>`
