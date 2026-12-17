@@ -3,25 +3,21 @@
     {
       "id": "1ano",
       "nome": "1º ano",
-      "descricao": "Origem da vida, química da vida, células, energia e tecidos.",
+      "descricao": "Origem da vida, química da vida, células, energia, reprodução e tecidos.",
+      "trimestres": {
+        "1": "Origem da vida e Bioquímica",
+        "2": "Microscopia, Citologia e Metabolismo energético",
+        "3": "Divisão celular, Reprodução, Embriologia e Histologia"
+      },
       "temas": [
         {
           "id": "origem-da-vida",
-          "nome": "Origem da vida e características dos seres vivos",
+          "nome": "Introdução à Biologia e origem da vida",
           "trimestre": 1,
           "conteudos": [
-            "Hipóteses e teorias da origem do universo, da vida e da Terra",
-            "Introdução ao surgimento dos primeiros seres vivos",
-            "Diversificação biológica",
+            "Introdução à Biologia. Método científico: observação, hipótese, experimento, grupo controle, teoria x lei",
+            "Origem do Universo e da Terra. Abiogênese x biogênese (Redi, Needham, Spallanzani, Pasteur). Hipóteses sobre a origem da vida (Oparin–Haldane, Miller–Urey), heterotrófica x autotrófica. Primeiros seres vivos e diversificação",
             "Características e níveis de organização dos seres vivos"
-          ]
-        },
-        {
-          "id": "metodo-cientifico",
-          "nome": "Método científico",
-          "trimestre": 1,
-          "conteudos": [
-            "Introdução ao método científico"
           ]
         },
         {
@@ -29,7 +25,12 @@
           "nome": "Bioquímica",
           "trimestre": 1,
           "conteudos": [
-            "Composição química da vida: moléculas inorgânicas e orgânicas"
+            "Bioquímica: água e sais minerais",
+            "Carboidratos",
+            "Lipídios",
+            "Proteínas e enzimas (fatores que afetam a atividade enzimática)",
+            "Vitaminas e avitaminoses; alimentação saudável",
+            "Ácidos nucleicos: DNA e RNA (estrutura e diferenças)"
           ]
         },
         {
@@ -37,8 +38,11 @@
           "nome": "Microscopia e citologia",
           "trimestre": 2,
           "conteudos": [
-            "Microscopia",
-            "Citologia"
+            "Microscopia (óptico e eletrônico) e teoria celular",
+            "Células procariótica e eucariótica; célula animal x vegetal",
+            "Membrana plasmática: modelo do mosaico fluido, transporte passivo (difusão, osmose), transporte ativo, endocitose e exocitose. Parede celular e glicocálix",
+            "Citoplasma e organelas: ribossomos, retículos, Golgi, lisossomos, peroxissomos, vacúolos, citoesqueleto, mitocôndrias e cloroplastos",
+            "Núcleo: envoltório, cromatina, cromossomos, nucléolo"
           ]
         },
         {
@@ -46,7 +50,9 @@
           "nome": "Metabolismo energético",
           "trimestre": 2,
           "conteudos": [
-            "Fotossíntese, respiração, quimiossíntese e fermentação como processos de transformação de energia"
+            "Metabolismo energético: ATP, autotrofia e heterotrofia",
+            "Fotossíntese e quimiossíntese",
+            "Respiração celular e fermentação (alcoólica e lática)"
           ]
         },
         {
@@ -54,7 +60,8 @@
           "nome": "Divisão celular",
           "trimestre": 3,
           "conteudos": [
-            "Divisão celular"
+            "Ciclo celular e interfase; duplicação do DNA",
+            "Mitose, meiose e divisão binária; comparação e importância (variabilidade)"
           ]
         },
         {
@@ -62,7 +69,9 @@
           "nome": "Reprodução e embriologia",
           "trimestre": 3,
           "conteudos": [
-            "Reprodução e embriologia"
+            "Reprodução assexuada e sexuada; gametogênese",
+            "Reprodução humana: sistemas genitais, ciclo menstrual, métodos contraceptivos, ISTs",
+            "Embriologia: fecundação, tipos de ovo, segmentação, blastulação, gastrulação, folhetos e organogênese; anexos embrionários"
           ]
         },
         {
@@ -70,7 +79,10 @@
           "nome": "Histologia",
           "trimestre": 3,
           "conteudos": [
-            "Histologia"
+            "Histologia: tecido epitelial",
+            "Tecidos conjuntivos: propriamente dito, adiposo, cartilaginoso, ósseo",
+            "Sangue e tecido hematopoético",
+            "Tecidos muscular e nervoso"
           ]
         }
       ]
@@ -78,15 +90,21 @@
     {
       "id": "2ano",
       "nome": "2º ano",
-      "descricao": "A diversidade dos seres vivos, o corpo humano e a saúde.",
+      "descricao": "A diversidade dos seres vivos, o corpo humano e a saúde coletiva.",
+      "trimestres": {
+        "1": "Sistemática, Diversidade da vida e Vírus",
+        "2": "Reinos biológicos e processos infectocontagiosos",
+        "3": "Anatomia e fisiologia humana e Saúde coletiva"
+      },
       "temas": [
         {
           "id": "sistematica",
-          "nome": "Sistemática e taxonomia",
+          "nome": "Sistemática e diversidade da vida",
           "trimestre": 1,
           "conteudos": [
-            "Diversidade da vida: classificação biológica, regras de nomenclatura e árvores filogenéticas",
-            "Características morfofisiológicas: características gerais, classificação e aspectos evolutivos dos seres vivos"
+            "Sistemática e taxonomia: categorias, regras de nomenclatura",
+            "Árvores filogenéticas e cladogramas",
+            "Características morfofisiológicas e classificação dos grandes grupos (domínios e reinos); aspectos evolutivos"
           ]
         },
         {
@@ -94,24 +112,41 @@
           "nome": "Vírus",
           "trimestre": 1,
           "conteudos": [
-            "Características gerais, classificação e processos infectocontagiosos"
+            "Vírus: estrutura, classificação, ciclos lítico e lisogênico, retrovírus",
+            "Processos infectocontagiosos dos vírus: principais viroses (arboviroses, sarampo, gripe, HIV, HPV, hepatites), transmissão e profilaxia; imunidade e vacinas"
           ]
         },
         {
-          "id": "reinos",
-          "nome": "Reinos biológicos",
+          "id": "bacterias",
+          "nome": "Bactérias e protistas",
           "trimestre": 2,
           "conteudos": [
-            "Características gerais e seus representantes"
+            "Bactérias e arqueas: morfologia, nutrição, reprodução, importância. Bacterioses, antibióticos e resistência",
+            "Protistas: protozoários e algas. Protozooses (Chagas, malária, leishmaniose, amebíase, giardíase)"
           ]
         },
         {
-          "id": "microrganismos-e-saude",
-          "nome": "Microrganismos e saúde",
+          "id": "fungos",
+          "nome": "Fungos",
           "trimestre": 2,
           "conteudos": [
-            "Processos infectocontagiosos dos microrganismos: formas de contágio, transmissão e tratamento",
-            "Importância médica, econômica e ambiental dos grupos de seres vivos"
+            "Fungos: características, importância ecológica e econômica; micoses"
+          ]
+        },
+        {
+          "id": "botanica",
+          "nome": "Botânica",
+          "trimestre": 2,
+          "conteudos": [
+            "Botânica: briófitas, pteridófitas, gimnospermas e angiospermas; evolução da reprodução; morfologia (raiz, caule, folha, flor, fruto, semente) e noções de fisiologia vegetal"
+          ]
+        },
+        {
+          "id": "zoologia",
+          "nome": "Zoologia",
+          "trimestre": 2,
+          "conteudos": [
+            "Zoologia: poríferos, cnidários, platelmintos, nematelmintos (verminoses e ciclos), anelídeos, moluscos, artrópodes, equinodermos e cordados"
           ]
         },
         {
@@ -119,30 +154,23 @@
           "nome": "Anatomia e fisiologia humana",
           "trimestre": 3,
           "conteudos": [
-            "Anatomia e fisiologia humana básica",
-            "Principais danos causados nos sistemas orgânicos por doenças ocupacionais, acidentes de trabalho e domésticos"
+            "Sistema digestório e nutrição",
+            "Sistemas respiratório e cardiovascular",
+            "Sistema urinário e equilíbrio hídrico",
+            "Sistema nervoso e sentidos",
+            "Sistema endócrino",
+            "Sistemas de proteção, sustentação e locomoção (pele, esqueleto e músculos)"
           ]
         },
         {
-          "id": "biosseguranca",
-          "nome": "Biossegurança",
+          "id": "saude-coletiva",
+          "nome": "Saúde coletiva",
           "trimestre": 3,
           "conteudos": [
-            "Definições, tipos de riscos, EPIs, acidentes de trabalho e domésticos"
-          ]
-        },
-        {
-          "id": "saude-publica",
-          "nome": "Saúde pública",
-          "trimestre": 3,
-          "conteudos": [
-            "Indicadores de Desenvolvimento Humano (saúde, educação e renda)",
-            "Indicadores de saúde pública (mortalidade, morbidade e fatores de risco, entre outros)",
-            "Promoção de saúde",
-            "Programa de imunização",
-            "Saneamento básico",
-            "Doenças negligenciadas",
-            "Noções básicas da política do SUS",
+            "Danos aos sistemas causados por doenças ocupacionais e acidentes de trabalho e domésticos. Biossegurança: tipos de risco e EPIs",
+            "Indicadores de desenvolvimento humano (IDH) e de saúde pública (mortalidade, morbidade, fatores de risco)",
+            "Promoção de saúde, Programa Nacional de Imunizações e noções do SUS",
+            "Saneamento básico e doenças negligenciadas (esquistossomose, leishmaniose, Chagas, hanseníase)",
             "Acidentes com animais peçonhentos e zoonoses"
           ]
         }
@@ -152,28 +180,26 @@
       "id": "3ano",
       "nome": "3º ano",
       "descricao": "Hereditariedade, biotecnologia, evolução e as relações dos seres com o ambiente.",
+      "trimestres": {
+        "1": "Genética e Mutações",
+        "2": "Biotecnologia, Bioética e Evolução",
+        "3": "Ecologia e Sustentabilidade"
+      },
       "temas": [
         {
           "id": "genetica",
           "nome": "Genética",
           "trimestre": 1,
           "conteudos": [
-            "Herança mendeliana",
-            "Transmissão dos padrões de herança",
-            "Genética de populações",
-            "Dinâmica de populações"
-          ]
-        },
-        {
-          "id": "mutacoes",
-          "nome": "Mutações e radiação",
-          "trimestre": 1,
-          "conteudos": [
-            "Mutações: alterações gênicas e cromossômicas (estruturais e numéricas)",
-            "Tecidos biológicos humanos e o efeito da exposição excessiva à radiação ultravioleta e aos raios X",
-            "Fatores potencializadores de mutações",
-            "Variabilidade genética e genoma",
-            "Radiação e meio ambiente: efeitos no solo, na água, nas plantas e nos animais"
+            "Conceitos básicos; concepções pré-mendelianas; experimentos de Mendel",
+            "1ª lei de Mendel, probabilidade, heredogramas; dominância incompleta, codominância e genes letais",
+            "Alelos múltiplos; grupos sanguíneos ABO, Rh e MN",
+            "2ª lei de Mendel",
+            "Interação gênica, epistasia e herança quantitativa",
+            "Determinação do sexo e herança ligada ao sexo",
+            "Linkage e mapas genéticos",
+            "Mutações gênicas e cromossômicas (estruturais e numéricas). Fatores mutagênicos; efeitos da radiação UV e dos raios X nos tecidos; radiação e ambiente",
+            "Genética de populações (Hardy-Weinberg), variabilidade genética e genoma"
           ]
         },
         {
@@ -181,16 +207,9 @@
           "nome": "Biotecnologia e bioética",
           "trimestre": 2,
           "conteudos": [
-            "Biotecnologia: organismos transgênicos, engenharia genética, genoma humano, fecundação in vitro",
-            "Nanotecnologia",
-            "Controle de pragas",
-            "Clonagem",
-            "Testes de paternidade",
-            "Melhoramento genético",
-            "Células-tronco",
-            "Eutanásia",
-            "Crescimento populacional x esgotamento dos recursos naturais",
-            "Bioética"
+            "Engenharia genética: DNA recombinante, transgênicos, melhoramento genético, controle de pragas",
+            "Clonagem, células-tronco, fecundação in vitro, testes de paternidade (DNA)",
+            "Genoma humano, nanotecnologia, bioética e eutanásia; crescimento populacional x recursos naturais"
           ]
         },
         {
@@ -198,42 +217,26 @@
           "nome": "Evolução",
           "trimestre": 2,
           "conteudos": [
-            "Teorias clássicas evolutivas e neodarwinismo",
-            "Seleção natural, sexual e variabilidade genética",
-            "Evidências da evolução, especiação, tempo geológico e paleontológico",
-            "Anatomia comparada",
-            "Bioquímica comparada",
-            "Processo evolutivo da espécie humana (evolução e origem do Homo sapiens) e a diversidade étnica existente (abusos da teoria da evolução, holocausto, racismo, darwinismo social)"
+            "Teorias evolutivas: fixismo, Lamarck, Darwin, neodarwinismo",
+            "Evidências da evolução: fósseis, anatomia e bioquímica comparadas",
+            "Seleção natural, sexual e artificial; variabilidade genética",
+            "Especiação e isolamento reprodutivo; tempo geológico e paleontologia",
+            "Evolução humana e diversidade étnica; usos indevidos da teoria (darwinismo social, eugenia, racismo, holocausto)"
           ]
         },
         {
           "id": "ecologia",
-          "nome": "Ecologia",
+          "nome": "Ecologia e sustentabilidade",
           "trimestre": 3,
           "conteudos": [
-            "Introdução à ecologia",
-            "Interações biológicas: fatores bióticos e abióticos, relações intra e interespecíficas, relações harmônicas e desarmônicas",
-            "Fluxo de matéria e energia, cadeias e teias alimentares",
-            "Importância do equilíbrio ecológico para a manutenção da vida",
-            "Desequilíbrios ambientais e seus impactos sobre os ecossistemas"
-          ]
-        },
-        {
-          "id": "ciclos-biogeoquimicos",
-          "nome": "Ciclos biogeoquímicos",
-          "trimestre": 3,
-          "conteudos": [
-            "Ciclos biogeoquímicos",
-            "Interferência humana"
-          ]
-        },
-        {
-          "id": "sustentabilidade",
-          "nome": "Sustentabilidade",
-          "trimestre": 3,
-          "conteudos": [
-            "Tecnologias ambientais e práticas sustentáveis",
-            "Recursos naturais renováveis e não renováveis"
+            "Introdução à ecologia: conceitos, fatores bióticos e abióticos, habitat e nicho",
+            "Cadeias e teias alimentares, níveis tróficos, fluxo de energia e pirâmides",
+            "Relações ecológicas intra e interespecíficas",
+            "Dinâmica de populações e sucessão ecológica",
+            "Ciclos biogeoquímicos (água, carbono, nitrogênio) e interferência humana",
+            "Desequilíbrios ambientais: poluição, eutrofização, bioacumulação e biomagnificação",
+            "Mudanças climáticas, desmatamento, espécies exóticas; biomas (Caatinga, Mata Atlântica, manguezais)",
+            "Recursos renováveis e não renováveis; tecnologias ambientais e práticas sustentáveis"
           ]
         }
       ]

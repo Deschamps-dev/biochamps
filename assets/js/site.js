@@ -138,10 +138,11 @@ async function paginaSerie() {
   };
   const trimestres = [...new Set(serie.temas.map((t) => t.trimestre ?? 0))].sort();
   document.getElementById("temas").innerHTML =
-    `<p class="nota-curriculo">Conteúdos organizados conforme o Organizador Curricular por Trimestre de Biologia (Formação Geral Básica) do Currículo de Pernambuco.</p>` +
+    `<p class="nota-curriculo">Conteúdos organizados conforme o planejamento anual de Biologia 2027 do professor Thiago Deschamps.</p>` +
     trimestres.map((n) => {
       const temas = serie.temas.filter((t) => (t.trimestre ?? 0) === n);
-      const titulo = n ? `<h2 class="trimestre-titulo">${n}º trimestre</h2>` : "";
+      const nomeTri = serie.trimestres?.[n] ? `<span class="trimestre-nome">${esc(serie.trimestres[n])}</span>` : "";
+      const titulo = n ? `<div class="trimestre-cabeca"><h2 class="trimestre-titulo">${n}º trimestre</h2>${nomeTri}</div>` : "";
       return `<section class="trimestre">${titulo}${temas.map(blocoTema).join("")}</section>`;
     }).join("");
 }
