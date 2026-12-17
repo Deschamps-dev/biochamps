@@ -633,3 +633,6 @@ details[open] > .nos { animation: abrir .25s ease; }
 .trimestre-titulo { font-size: 1rem; text-transform: uppercase; letter-spacing: .06em; color: var(--branco); background: var(--roxo); display: inline-block; padding: .35rem .9rem; border-radius: 999px; margin-bottom: 1.2rem; }
 .conteudos { list-style: disc; background: var(--branco); border: 1px solid var(--borda); border-left: 4px solid var(--verde, #1C8D70); border-radius: var(--raio); padding: .8rem 1.1rem .8rem 2.2rem; margin-bottom: 1rem; }
 .conteudos li { margin: .25rem 0; font-size: .95rem; }
+.trimestre-cabeca { margin-bottom: 1.2rem; }
+.trimestre-cabeca .trimestre-titulo { margin-bottom: .4rem; }
+.trimestre-nome { display: block; font-weight: 700; color: var(--cinza); font-size: .95rem; }
