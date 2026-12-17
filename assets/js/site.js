@@ -126,13 +126,24 @@ async function paginaSerie() {
   document.title = `${serie.nome} · Biochamps | Deschamps Biologia`;
   document.getElementById("serie-nome").textContent = serie.nome;
   document.getElementById("serie-descricao").textContent = serie.descricao;
-  document.getElementById("temas").innerHTML = serie.temas.map((t) => {
+  const blocoTema = (t) => {
     const lista = dados.materiais.filter((m) => m.serie === serie.id && m.tema === t.id);
-    const conteudo = lista.length
+    const conteudos = (t.conteudos ?? []).length
+      ? `<details class="conteudos" open><summary>Conteúdos do currículo</summary><ul>${t.conteudos.map((c) => `<li>${esc(c)}</li>`).join("")}</ul></details>`
+      : "";
+    const materiais = lista.length
       ? `<div class="grade">${lista.map((m) => cartaoMaterial(dados, m)).join("")}</div>`
       : `<p class="vazio">Materiais de ${esc(t.nome)} chegam em breve.</p>`;
-    return `<section class="tema-bloco" id="${t.id}"><h2>${esc(t.nome)}</h2>${conteudo}</section>`;
-  }).join("");
+    return `<section class="tema-bloco" id="${t.id}"><h2>${esc(t.nome)}</h2>${conteudos}${materiais}</section>`;
+  };
+  const trimestres = [...new Set(serie.temas.map((t) => t.trimestre ?? 0))].sort();
+  document.getElementById("temas").innerHTML =
+    `<p class="nota-curriculo">Conteúdos organizados conforme o Organizador Curricular por Trimestre de Biologia (Formação Geral Básica) do Currículo de Pernambuco.</p>` +
+    trimestres.map((n) => {
+      const temas = serie.temas.filter((t) => (t.trimestre ?? 0) === n);
+      const titulo = n ? `<h2 class="trimestre-titulo">${n}º trimestre</h2>` : "";
+      return `<section class="trimestre">${titulo}${temas.map(blocoTema).join("")}</section>`;
+    }).join("");
 }
 
 // Lista de todos os materiais com filtro e busca
