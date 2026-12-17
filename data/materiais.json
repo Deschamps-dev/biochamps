@@ -3,77 +3,238 @@
     {
       "id": "1ano",
       "nome": "1º ano",
-      "descricao": "A base da vida: moléculas, células e tecidos.",
+      "descricao": "Origem da vida, química da vida, células, energia e tecidos.",
       "temas": [
         {
+          "id": "origem-da-vida",
+          "nome": "Origem da vida e características dos seres vivos",
+          "trimestre": 1,
+          "conteudos": [
+            "Hipóteses e teorias da origem do universo, da vida e da Terra",
+            "Introdução ao surgimento dos primeiros seres vivos",
+            "Diversificação biológica",
+            "Características e níveis de organização dos seres vivos"
+          ]
+        },
+        {
+          "id": "metodo-cientifico",
+          "nome": "Método científico",
+          "trimestre": 1,
+          "conteudos": [
+            "Introdução ao método científico"
+          ]
+        },
+        {
           "id": "bioquimica",
-          "nome": "Bioquímica"
+          "nome": "Bioquímica",
+          "trimestre": 1,
+          "conteudos": [
+            "Composição química da vida: moléculas inorgânicas e orgânicas"
+          ]
         },
         {
           "id": "citologia",
-          "nome": "Citologia"
+          "nome": "Microscopia e citologia",
+          "trimestre": 2,
+          "conteudos": [
+            "Microscopia",
+            "Citologia"
+          ]
+        },
+        {
+          "id": "metabolismo-energetico",
+          "nome": "Metabolismo energético",
+          "trimestre": 2,
+          "conteudos": [
+            "Fotossíntese, respiração, quimiossíntese e fermentação como processos de transformação de energia"
+          ]
         },
         {
           "id": "divisao-celular",
-          "nome": "Divisão celular"
+          "nome": "Divisão celular",
+          "trimestre": 3,
+          "conteudos": [
+            "Divisão celular"
+          ]
         },
         {
           "id": "embriologia",
-          "nome": "Embriologia"
+          "nome": "Reprodução e embriologia",
+          "trimestre": 3,
+          "conteudos": [
+            "Reprodução e embriologia"
+          ]
         },
         {
           "id": "histologia",
-          "nome": "Histologia"
+          "nome": "Histologia",
+          "trimestre": 3,
+          "conteudos": [
+            "Histologia"
+          ]
         }
       ]
     },
     {
       "id": "2ano",
       "nome": "2º ano",
-      "descricao": "A diversidade dos seres vivos e o funcionamento do corpo.",
+      "descricao": "A diversidade dos seres vivos, o corpo humano e a saúde.",
       "temas": [
         {
+          "id": "sistematica",
+          "nome": "Sistemática e taxonomia",
+          "trimestre": 1,
+          "conteudos": [
+            "Diversidade da vida: classificação biológica, regras de nomenclatura e árvores filogenéticas",
+            "Características morfofisiológicas: características gerais, classificação e aspectos evolutivos dos seres vivos"
+          ]
+        },
+        {
           "id": "virus",
-          "nome": "Vírus"
+          "nome": "Vírus",
+          "trimestre": 1,
+          "conteudos": [
+            "Características gerais, classificação e processos infectocontagiosos"
+          ]
         },
         {
-          "id": "bacterias",
-          "nome": "Bactérias e protistas"
+          "id": "reinos",
+          "nome": "Reinos biológicos",
+          "trimestre": 2,
+          "conteudos": [
+            "Características gerais e seus representantes"
+          ]
         },
         {
-          "id": "fungos",
-          "nome": "Fungos"
-        },
-        {
-          "id": "botanica",
-          "nome": "Botânica"
-        },
-        {
-          "id": "zoologia",
-          "nome": "Zoologia"
+          "id": "microrganismos-e-saude",
+          "nome": "Microrganismos e saúde",
+          "trimestre": 2,
+          "conteudos": [
+            "Processos infectocontagiosos dos microrganismos: formas de contágio, transmissão e tratamento",
+            "Importância médica, econômica e ambiental dos grupos de seres vivos"
+          ]
         },
         {
           "id": "fisiologia",
-          "nome": "Fisiologia humana"
+          "nome": "Anatomia e fisiologia humana",
+          "trimestre": 3,
+          "conteudos": [
+            "Anatomia e fisiologia humana básica",
+            "Principais danos causados nos sistemas orgânicos por doenças ocupacionais, acidentes de trabalho e domésticos"
+          ]
+        },
+        {
+          "id": "biosseguranca",
+          "nome": "Biossegurança",
+          "trimestre": 3,
+          "conteudos": [
+            "Definições, tipos de riscos, EPIs, acidentes de trabalho e domésticos"
+          ]
+        },
+        {
+          "id": "saude-publica",
+          "nome": "Saúde pública",
+          "trimestre": 3,
+          "conteudos": [
+            "Indicadores de Desenvolvimento Humano (saúde, educação e renda)",
+            "Indicadores de saúde pública (mortalidade, morbidade e fatores de risco, entre outros)",
+            "Promoção de saúde",
+            "Programa de imunização",
+            "Saneamento básico",
+            "Doenças negligenciadas",
+            "Noções básicas da política do SUS",
+            "Acidentes com animais peçonhentos e zoonoses"
+          ]
         }
       ]
     },
     {
       "id": "3ano",
       "nome": "3º ano",
-      "descricao": "Hereditariedade, evolução e as relações dos seres com o ambiente.",
+      "descricao": "Hereditariedade, biotecnologia, evolução e as relações dos seres com o ambiente.",
       "temas": [
         {
           "id": "genetica",
-          "nome": "Genética"
+          "nome": "Genética",
+          "trimestre": 1,
+          "conteudos": [
+            "Herança mendeliana",
+            "Transmissão dos padrões de herança",
+            "Genética de populações",
+            "Dinâmica de populações"
+          ]
+        },
+        {
+          "id": "mutacoes",
+          "nome": "Mutações e radiação",
+          "trimestre": 1,
+          "conteudos": [
+            "Mutações: alterações gênicas e cromossômicas (estruturais e numéricas)",
+            "Tecidos biológicos humanos e o efeito da exposição excessiva à radiação ultravioleta e aos raios X",
+            "Fatores potencializadores de mutações",
+            "Variabilidade genética e genoma",
+            "Radiação e meio ambiente: efeitos no solo, na água, nas plantas e nos animais"
+          ]
+        },
+        {
+          "id": "biotecnologia",
+          "nome": "Biotecnologia e bioética",
+          "trimestre": 2,
+          "conteudos": [
+            "Biotecnologia: organismos transgênicos, engenharia genética, genoma humano, fecundação in vitro",
+            "Nanotecnologia",
+            "Controle de pragas",
+            "Clonagem",
+            "Testes de paternidade",
+            "Melhoramento genético",
+            "Células-tronco",
+            "Eutanásia",
+            "Crescimento populacional x esgotamento dos recursos naturais",
+            "Bioética"
+          ]
         },
         {
           "id": "evolucao",
-          "nome": "Evolução"
+          "nome": "Evolução",
+          "trimestre": 2,
+          "conteudos": [
+            "Teorias clássicas evolutivas e neodarwinismo",
+            "Seleção natural, sexual e variabilidade genética",
+            "Evidências da evolução, especiação, tempo geológico e paleontológico",
+            "Anatomia comparada",
+            "Bioquímica comparada",
+            "Processo evolutivo da espécie humana (evolução e origem do Homo sapiens) e a diversidade étnica existente (abusos da teoria da evolução, holocausto, racismo, darwinismo social)"
+          ]
         },
         {
           "id": "ecologia",
-          "nome": "Ecologia"
+          "nome": "Ecologia",
+          "trimestre": 3,
+          "conteudos": [
+            "Introdução à ecologia",
+            "Interações biológicas: fatores bióticos e abióticos, relações intra e interespecíficas, relações harmônicas e desarmônicas",
+            "Fluxo de matéria e energia, cadeias e teias alimentares",
+            "Importância do equilíbrio ecológico para a manutenção da vida",
+            "Desequilíbrios ambientais e seus impactos sobre os ecossistemas"
+          ]
+        },
+        {
+          "id": "ciclos-biogeoquimicos",
+          "nome": "Ciclos biogeoquímicos",
+          "trimestre": 3,
+          "conteudos": [
+            "Ciclos biogeoquímicos",
+            "Interferência humana"
+          ]
+        },
+        {
+          "id": "sustentabilidade",
+          "nome": "Sustentabilidade",
+          "trimestre": 3,
+          "conteudos": [
+            "Tecnologias ambientais e práticas sustentáveis",
+            "Recursos naturais renováveis e não renováveis"
+          ]
         }
       ]
     }
