@@ -631,7 +631,5 @@ details[open] > .nos { animation: abrir .25s ease; }
 .nota-curriculo { font-size: .9rem; color: var(--cinza); margin-bottom: 1.5rem; }
 .trimestre { margin-bottom: 1rem; }
 .trimestre-titulo { font-size: 1rem; text-transform: uppercase; letter-spacing: .06em; color: var(--branco); background: var(--roxo); display: inline-block; padding: .35rem .9rem; border-radius: 999px; margin-bottom: 1.2rem; }
-.conteudos { background: var(--branco); border: 1px solid var(--borda); border-left: 4px solid var(--verde, #1C8D70); border-radius: var(--raio); padding: .8rem 1.1rem; margin-bottom: 1rem; }
-.conteudos summary { font-weight: 700; cursor: pointer; font-size: .95rem; }
-.conteudos ul { margin: .6rem 0 0; padding-left: 1.2rem; }
+.conteudos { list-style: disc; background: var(--branco); border: 1px solid var(--borda); border-left: 4px solid var(--verde, #1C8D70); border-radius: var(--raio); padding: .8rem 1.1rem .8rem 2.2rem; margin-bottom: 1rem; }
 .conteudos li { margin: .25rem 0; font-size: .95rem; }
