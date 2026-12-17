@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Introdução à Biologia e método científico · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:microscopio}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:40pt">Introdução à Biologia</h1>
+    <div class="barra">Biologia, ciência e método científico</div>
+    <p class="sub">O que a Biologia estuda, como nasceu o pensamento científico e como os cientistas testam suas ideias.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>A Biologia e suas áreas</li>
+    <li>As raízes do pensamento científico</li>
+    <li>Senso comum, ciência e tecnologia</li>
+    <li>O método hipotético-dedutivo</li>
+    <li>O experimento controlado</li>
+    <li>Falseabilidade: a ciência é provisória</li>
+    <li>Fato, hipótese, teoria e lei</li>
+    <li>A comunicação científica</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>No fim, leia o resumo, resolva os exercícios sem consultar o texto e só depois confira o gabarito comentado. No site Biochamps você encontra também os <strong>slides</strong>, os <strong>flashcards</strong> e o <strong>mapa mental</strong> deste tema.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>A Biologia e suas áreas</h2></div>
+  <p>Do alto das montanhas às profundezas dos oceanos, dos desertos às geleiras, a Terra está repleta de vida. O ramo das ciências naturais que estuda a vida em todos os seus aspectos é a <strong>Biologia</strong>, palavra formada pelos termos gregos <em>bios</em> (vida) e <em>logos</em> (estudo).</p>
+  <p>A Biologia investiga como os seres vivos são formados, como funcionam, como se reproduzem, como transmitem características aos descendentes, como se relacionam com o ambiente e como se modificaram ao longo do tempo. Por isso, ela conversa o tempo todo com a Química, a Física, a Geografia e a História.</p>
+  <div class="fig">
+    <div class="arte">{{svg:microscopio}}</div>
+    <div class="leg"><strong>O microscópio</strong> abriu à Biologia o mundo das células e dos microrganismos, invisíveis a olho nu. Instrumentos e métodos novos ampliam o que a ciência consegue observar.</div>
+  </div>
+  <h3>Uma ciência relativamente jovem</h3>
+  <p>O interesse humano pelos seres vivos é muito antigo, mas a Biologia só se firmou como <strong>ciência independente</strong> entre o fim do século XVIII e o início do século XIX. Antes disso, animais e plantas eram estudados separadamente, e a natureza era dividida em três reinos: animal, vegetal e mineral. O naturalista francês <strong>Lamarck</strong> e os alemães <strong>Treviranus</strong> e <strong>Oken</strong> sugeriram, de forma independente, o uso da palavra Biologia para o estudo de todos os seres vivos.</p>
+  <h3>As principais áreas</h3>
+  <p>Para facilitar o estudo, a Biologia costuma ser dividida em áreas. Elas não são isoladas: a Genética ajuda a explicar a Evolução, e a Citologia ajuda a entender a Histologia.</p>
+  <table>
+    <thead><tr><th style="width:24%">Área</th><th>O que estuda</th></tr></thead>
+    <tbody>
+      <tr><td>Citologia</td><td>As células: forma, tamanho, funcionamento e divisão</td></tr>
+      <tr><td>Histologia</td><td>Os tecidos e como eles se organizam para formar os órgãos</td></tr>
+      <tr><td>Embriologia</td><td>O desenvolvimento do embrião e seus anexos</td></tr>
+      <tr><td>Genética</td><td>A hereditariedade, os genes, as mutações e a biotecnologia</td></tr>
+      <tr><td>Evolução</td><td>Como as espécies se modificam ao longo do tempo</td></tr>
+      <tr><td>Ecologia</td><td>As relações entre os seres vivos e o ambiente</td></tr>
+      <tr><td>Zoologia</td><td>Os animais: anatomia, fisiologia e comportamento</td></tr>
+      <tr><td>Botânica</td><td>As plantas: diversidade, estrutura e funcionamento</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p><strong>Biologia é assunto de cidadão.</strong> Vacinas, transgênicos, testes de DNA, clonagem e aquecimento global não estão só nos laboratórios: aparecem no noticiário e em decisões que afetam todo mundo. Quem entende o básico de Biologia consegue avaliar melhor essas informações e participar das decisões da sociedade.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>As raízes do pensamento científico</h2></div>
+  <p>Nas sociedades antigas, os fenômenos naturais eram explicados quase sempre por forças místicas e sobrenaturais. Há cerca de <strong>2 500 anos</strong>, alguns filósofos gregos da região da Jônia, como <strong>Tales de Mileto</strong>, deram um passo decisivo: passaram a explicar a natureza por <strong>causas naturais</strong>, com base na observação e no raciocínio. Essa maneira de pensar é o <strong>racionalismo</strong>, que cerca de 2 mil anos depois daria origem à ciência moderna.</p>
+  <h3>Os gregos e a vida</h3>
+  <ul class="marcadores">
+    <li><strong>Alcméon</strong> (século VI a.C.) foi um dos primeiros a estudar a estrutura do corpo: descreveu o nervo óptico e o desenvolvimento do embrião de galinha dentro do ovo.</li>
+    <li><strong>Hipócrates</strong> (século V a.C.), o "pai da Medicina", explicava as doenças por falhas no funcionamento do corpo, e não por castigo divino. Seu tratamento era repouso, higiene, ar fresco e boa alimentação.</li>
+    <li><strong>Aristóteles</strong> (384–322 a.C.) descreveu cerca de 500 espécies de animais e as agrupou por semelhanças. Percebeu que os golfinhos respiram ar e alimentam o embrião pela placenta, e por isso os aproximou dos mamíferos, e não dos peixes. É considerado o fundador da <strong>Zoologia</strong>; seu discípulo Teofrasto, da <strong>Botânica</strong>.</li>
+  </ul>
+  <h3>Da Idade Média à revolução científica</h3>
+  <p>Depois dos gregos, o estudo da natureza perdeu força na Europa. Os textos antigos e religiosos passaram a ser aceitos como verdades que não podiam ser questionadas. Entre os séculos XV e XVII, porém, a chamada <strong>revolução científica</strong> mudou a forma de estudar a natureza:</p>
+  <table>
+    <thead><tr><th style="width:26%">Estudioso</th><th>Contribuição</th></tr></thead>
+    <tbody>
+      <tr><td>Nicolau Copérnico</td><td>Em 1543, propôs o modelo <strong>heliocêntrico</strong>: o Sol no centro, com os planetas girando ao redor.</td></tr>
+      <tr><td>Andreas Vesalius</td><td>Também em 1543, publicou uma anatomia humana baseada na <strong>dissecação de cadáveres</strong>, corrigindo erros de livros antigos.</td></tr>
+      <tr><td>Francis Bacon</td><td>Defendeu que o estudo da natureza deve começar pela <strong>observação dos fatos</strong>, e não pela fé nos livros.</td></tr>
+      <tr><td>Galileu Galilei</td><td>Valorizou a <strong>experimentação</strong> e a Matemática e defendeu que as explicações precisam ser <strong>testadas</strong>.</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Para Francis Bacon, se você quer saber quantos dentes tem um cavalo, é melhor <strong>contar os dentes do cavalo</strong> do que confiar no número que um sábio antigo escreveu. Parece óbvio hoje, mas foi uma ideia revolucionária.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Senso comum, ciência e tecnologia</h2></div>
+  <p>Conhecemos a natureza de mais de uma forma. O <strong>senso comum</strong> é o conhecimento do dia a dia, aprendido pela experiência e passado entre as pessoas, sem testes rigorosos. Às vezes ele acerta, às vezes não. Dizer que "tomar friagem dá gripe", por exemplo, é um engano: a gripe é causada por vírus, que se multiplicam nas vias respiratórias.</p>
+  <p>A <strong>ciência</strong> busca explicações para os fenômenos naturais por meio de <strong>procedimentos rigorosos</strong>: observação cuidadosa, formulação de hipóteses e testes. Suas conclusões precisam ser públicas, para que outros possam conferir e criticar.</p>
+  <p>A <strong>tecnologia</strong> é o uso de conhecimentos, científicos ou não, para obter <strong>resultados práticos</strong>. Ela é mais antiga que a ciência: as ferramentas de pedra lascada dos nossos ancestrais já eram tecnologia. Hoje, ciência e tecnologia caminham juntas.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:lampada}}</div>
+    <div class="leg"><strong>Do conhecimento à aplicação.</strong> A descoberta de que micróbios do leite morrem quando aquecidos acima de cerca de 65 °C (ciência) permitiu criar a pasteurização (tecnologia), que torna o leite seguro para o consumo.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Ciência produz conhecimento; tecnologia aplica conhecimento.</strong> Fazer pão, iogurte ou bebidas com microrganismos é tecnologia, mesmo quando é feita sem saber o que acontece dentro das células.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A tecnologia traz benefícios, mas também <strong>custos e riscos</strong>, como a poluição e os desequilíbrios ambientais. Avaliar o uso de uma tecnologia envolve ciência, mas também ética, economia e política.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>O método hipotético-dedutivo</h2></div>
+  <p>O objetivo da ciência é explicar os fenômenos da natureza. O procedimento mais importante para isso é o <strong>método hipotético-dedutivo</strong>, também chamado de <strong>método científico</strong>. Ele começa sempre com uma <strong>observação</strong> que gera uma pergunta: por que isso acontece? Em ciência, um <strong>problema</strong> é uma pergunta que ainda não tem resposta no conhecimento atual.</p>
+  <p>Diante do problema, o cientista reúne as informações disponíveis e imagina uma explicação possível: a <strong>hipótese</strong>. Ela não é um palpite qualquer: precisa poder ser <strong>testada</strong>. A partir da hipótese, o cientista faz uma <strong>dedução</strong>, isto é, uma previsão do tipo "se a hipótese estiver certa, então tal coisa deve acontecer". Por fim, testa essa previsão.</p>
+  <ol class="etapas">
+    <li><strong>Problema</strong>: uma observação gera uma pergunta.</li>
+    <li><strong>Hipótese</strong>: uma explicação possível e testável.</li>
+    <li><strong>Dedução</strong>: a previsão "se... então...".</li>
+    <li><strong>Teste</strong>: experimentos ou novas observações.</li>
+    <li><strong>Conclusão</strong>: a hipótese é aceita ou rejeitada. Se for rejeitada, é modificada ou trocada por outra, e o ciclo recomeça.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte">{{svg:ciclo}}</div>
+    <div class="leg"><strong>Um ciclo, não uma receita.</strong> Na prática, os passos se repetem: cada conclusão gera novas perguntas e novas hipóteses.</div>
+  </div>
+  <h3>Um exemplo do dia a dia: o bicho da goiaba</h3>
+  <p>Uma pessoa <strong>observa</strong> moscas pousadas nas goiabas e percebe que muitas frutas ficam "bichadas". Sabendo que todo ser vivo vem de outro ser vivo, ela formula a <strong>hipótese</strong>: os "bichos" são larvas de moscas, nascidas de ovos colocados na fruta. A <strong>dedução</strong>: se as goiabas forem protegidas com saquinhos de papel, as moscas não conseguirão pôr ovos, e as frutas não ficarão bichadas. O <strong>teste</strong>: ensacar algumas goiabas e deixar outras descobertas. Se só as descobertas ficarem bichadas, a previsão se confirma e a hipótese é aceita.</p>
+  <h3>Um exemplo na agricultura</h3>
+  <p>Um pesquisador nota que as folhas de tomateiros de certa região estão amareladas. Ele sabe que a cor verde se deve à clorofila, que contém <strong>magnésio</strong>. Hipótese: falta magnésio no solo. Previsões: a análise do solo mostrará pouco magnésio; e, se for adicionado magnésio, as folhas novas voltarão a ficar verdes.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:lupa}}</div>
+    <div class="leg"><strong>Observar é o começo.</strong> Toda investigação científica começa com uma observação cuidadosa, que leva a uma pergunta bem definida. Definir bem o problema é um dos passos mais difíceis.</div>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>O experimento controlado</h2></div>
+  <p>Um <strong>experimento</strong> é uma situação criada pelo cientista para verificar se as previsões de uma hipótese se confirmam. Para que o resultado seja confiável, o experimento precisa ser <strong>controlado</strong>: compara-se um <strong>grupo experimental</strong> com um <strong>grupo controle</strong>.</p>
+  <ul class="marcadores">
+    <li>Os dois grupos são <strong>iguais em tudo</strong>, exceto em <strong>um único fator</strong>, a <strong>variável experimental</strong> (ou variável testada).</li>
+    <li>O <strong>grupo controle</strong> serve de referência: é com ele que se compara o resultado do grupo experimental.</li>
+    <li>Usar <strong>muitos indivíduos</strong> em cada grupo e <strong>repetir</strong> o experimento reduz o efeito do acaso.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte verde">{{svg:frascos}}</div>
+    <div class="leg"><strong>Controle (C) e teste (T).</strong> Se os frascos diferem apenas em um fator, qualquer diferença no resultado pode ser atribuída a esse fator.</div>
+  </div>
+  <h3>Testando a falta de magnésio</h3>
+  <table>
+    <thead><tr><th style="width:24%">Grupo</th><th>Tratamento</th><th style="width:28%">Resultado esperado</th></tr></thead>
+    <tbody>
+      <tr><td>Controle</td><td>Plantas com mistura <strong>completa</strong> de sais minerais, incluindo magnésio</td><td>Folhas verdes</td></tr>
+      <tr><td>Experimental</td><td>Plantas com a <strong>mesma mistura, sem magnésio</strong></td><td>Folhas amareladas</td></tr>
+    </tbody>
+  </table>
+  <p>Se o pesquisador simplesmente adicionasse vários sais ao solo de uma vez, não saberia qual deles resolveu o problema. Por isso, apenas o magnésio deve variar entre os grupos.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Na prova, procure <strong>o que muda</strong> entre os grupos (a variável) e <strong>qual grupo não recebe o tratamento</strong> (o controle). Exemplo: para testar uma vacina, vacina-se um lote de animais e deixa-se outro, semelhante, sem vacina; depois, todos são expostos ao agente da doença. O lote <strong>não vacinado</strong> é o grupo controle.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Em 1796, o médico inglês <strong>Edward Jenner</strong> testou a hipótese de que quem pegava a varíola bovina (mais branda) ficava protegido da varíola humana. Ele inoculou material da varíola bovina num menino e, meses depois, material da varíola humana: o menino não adoeceu. Desse teste nasceu a palavra <strong>vacina</strong>, de <em>vacca</em>.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Falseabilidade: a ciência é provisória</h2></div>
+  <p>Imagine que você observou um cisne branco, depois outro, e mais mil cisnes brancos. Isso prova que "todos os cisnes são brancos"? Não. Sempre pode existir um cisne de outra cor que você ainda não viu, e basta <strong>um único cisne negro</strong> para derrubar a afirmação. Esse problema da generalização já havia sido apontado pelo filósofo David Hume no século XVIII.</p>
+  <div class="fig">
+    <div class="arte">{{svg:cisne}}</div>
+    <div class="leg"><strong>Muitos casos não provam; um caso contrário derruba.</strong> Cisnes negros existem de verdade: vivem na Austrália.</div>
+  </div>
+  <p>O filósofo austríaco <strong>Karl Popper</strong> (1902–1994) propôs que os testes científicos não servem para <strong>provar</strong> uma hipótese, mas para <strong>tentar derrubá-la</strong>. Uma hipótese é aceita enquanto <strong>resiste aos testes</strong>. Essa ideia é a <strong>falseabilidade</strong>: para ser científica, uma hipótese precisa poder ser testada e, em princípio, mostrar-se falsa.</p>
+  <p>Por isso, em ciência podemos ter certeza de que uma ideia está errada, mas nunca uma certeza definitiva de que está certa. O conhecimento científico é <strong>provisório</strong>: explicações aceitas hoje podem ser corrigidas ou substituídas diante de novas evidências. Isso não é fraqueza, e sim a grande força da ciência: ela se corrige.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>"A ciência muda de ideia" <strong>não significa</strong> que qualquer opinião vale o mesmo que uma conclusão científica. As explicações científicas mudam por causa de <strong>novas evidências</strong> testadas, e não por gosto pessoal.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Fato, hipótese, teoria e lei</h2></div>
+  <p>No dia a dia, essas palavras são usadas sem muita precisão. Na ciência, cada uma tem um papel diferente:</p>
+  <table>
+    <thead><tr><th style="width:16%">Termo</th><th>Significado</th><th style="width:30%">Exemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Fato</td><td>Um dado observado no mundo</td><td>Maçãs caem das árvores</td></tr>
+      <tr><td>Hipótese</td><td>Explicação testável para um fenômeno isolado</td><td>Os "bichos" da goiaba são larvas de mosca</td></tr>
+      <tr><td>Teoria</td><td>Explicação ampla, apoiada por muitas evidências, que explica de forma coerente um conjunto de fatos</td><td>Teoria celular; teoria da evolução</td></tr>
+      <tr><td>Lei</td><td>Descrição da regularidade com que um fenômeno acontece, em certas condições</td><td>Leis de Mendel, sobre a herança</td></tr>
+    </tbody>
+  </table>
+  <p>As teorias dão sentido ao que observamos, e é com base nelas que os cientistas formulam novas hipóteses. A <strong>teoria celular</strong>, por exemplo, explica a vida a partir da estrutura e do funcionamento das células.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Teoria não é "achismo".</strong> Quando alguém diz "isso é só uma teoria", usa a palavra no sentido de palpite. Na ciência, teoria é o nível mais alto de explicação. E <strong>teoria não vira lei</strong> depois de comprovada: a lei descreve <em>como</em> algo acontece; a teoria explica <em>por que</em>. Como escreveu o biólogo Stephen J. Gould, a teoria da gravitação de Einstein substituiu a de Newton, mas as maçãs não ficaram suspensas no ar esperando o resultado.</p>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>A comunicação científica</h2></div>
+  <p>Uma exigência da ciência é que as ideias e os resultados sejam <strong>tornados públicos</strong>, para que possam ser conferidos e criticados. Fatos, hipóteses e teorias só passam a fazer parte da ciência quando publicados como <strong>artigos</strong> em <strong>revistas científicas</strong>.</p>
+  <p>Antes da publicação, o artigo é analisado por outros cientistas da área, que recomendam aceitá-lo, corrigi-lo ou rejeitá-lo. Esse processo é a <strong>avaliação por pares</strong>. Assim, a fama de um pesquisador não basta para que uma ideia seja aceita: iniciantes e cientistas consagrados passam pelo mesmo julgamento.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:artigo}}</div>
+    <div class="leg"><strong>Partes de um artigo científico:</strong> introdução, materiais e métodos, resultados, discussão e referências. Os métodos são descritos em detalhes para que outros possam <strong>repetir</strong> o estudo e conferir os resultados.</div>
+  </div>
+  <p>Jornais, sites, vídeos, podcasts e livros didáticos têm papel importante na <strong>divulgação científica</strong>, mas não produzem conhecimento científico novo, porque não passam pela avaliação por pares. Um exemplo famoso de artigo científico é o de James Watson e Francis Crick, publicado na revista <em>Nature</em> em 1953, que propôs a estrutura em dupla-hélice do DNA.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Como checar uma notícia de ciência?</strong> Procure quem fez o estudo, onde foi publicado, se outros pesquisadores confirmaram o resultado e se a notícia não exagera a conclusão. Desconfie de "cura milagrosa" e de estudos sem fonte.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Biologia</strong> (<em>bios</em> + <em>logos</em>) é o estudo da vida; firmou-se como ciência no início do século XIX.</li>
+      <li>Áreas: Citologia, Histologia, Embriologia, Genética, Evolução, Ecologia, Zoologia e Botânica.</li>
+      <li>O <strong>racionalismo</strong> grego explicou a natureza por causas naturais; Aristóteles é o fundador da Zoologia.</li>
+      <li>Revolução científica: Copérnico, Vesalius, Bacon (observação) e Galileu (experimentação e teste).</li>
+      <li><strong>Ciência</strong> produz conhecimento com métodos rigorosos; <strong>tecnologia</strong> aplica conhecimento.</li>
+      <li>Método hipotético-dedutivo: <strong>problema → hipótese → dedução → teste → conclusão</strong>.</li>
+      <li>Experimento controlado: grupo controle e grupo experimental diferem em <strong>uma só variável</strong>.</li>
+      <li><strong>Falseabilidade</strong> (Popper): hipóteses precisam ser testáveis; a ciência é provisória e se corrige.</li>
+      <li>Teoria é explicação ampla e bem apoiada; lei descreve regularidades; <strong>teoria não vira lei</strong>.</li>
+      <li>A ciência é publicada em revistas com <strong>avaliação por pares</strong>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Um agricultor percebeu que suas alfaces cresciam menos no canteiro perto de um muro alto. Ele pensou: "talvez seja falta de luz". Na linguagem do método científico, a frase do agricultor é</p>
+    <ol>
+      <li>a) uma lei.</li>
+      <li>b) uma teoria.</li>
+      <li>c) uma hipótese.</li>
+      <li>d) um fato.</li>
+      <li>e) uma conclusão.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span>Para testar se um novo adubo aumenta a produção de feijão, uma estudante montou dois canteiros com o mesmo solo, a mesma variedade de feijão, a mesma rega e a mesma exposição ao sol. Apenas um deles recebeu o adubo. O canteiro sem adubo representa</p>
+    <ol>
+      <li>a) a variável experimental.</li>
+      <li>b) o grupo controle.</li>
+      <li>c) a hipótese.</li>
+      <li>d) o grupo experimental.</li>
+      <li>e) a dedução.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span>"Se a dengue é transmitida pela picada do mosquito, então moradores de casas com telas nas janelas devem ter menos casos." A parte que vem depois de "então" corresponde, no método hipotético-dedutivo, a</p>
+    <ol>
+      <li>a) uma observação.</li>
+      <li>b) um problema.</li>
+      <li>c) uma dedução (previsão).</li>
+      <li>d) uma lei.</li>
+      <li>e) um fato.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span>Sobre o conhecimento científico, é correto afirmar que</p>
+    <ol class="longas">
+      <li>a) é definitivo: uma vez comprovada, uma ideia nunca mais muda.</li>
+      <li>b) depende do prestígio do cientista que propôs a ideia.</li>
+      <li>c) é provisório e pode ser corrigido diante de novas evidências.</li>
+      <li>d) dispensa testes quando a explicação parece lógica.</li>
+      <li>e) é produzido principalmente por reportagens de jornais e sites.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span>A produção de iogurte com bactérias, feita há milhares de anos por diferentes povos, é um exemplo de</p>
+    <ol>
+      <li>a) teoria científica.</li>
+      <li>b) tecnologia.</li>
+      <li>c) lei científica.</li>
+      <li>d) experimento controlado.</li>
+      <li>e) avaliação por pares.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span>Um colega diz: "A evolução é só uma teoria, não foi provada, por isso ainda não virou lei". O erro do colega está em</p>
+    <ol class="longas">
+      <li>a) considerar a evolução um fato observado.</li>
+      <li>b) achar que teoria é um palpite e que teorias se transformam em leis.</li>
+      <li>c) afirmar que a evolução é estudada pela Biologia.</li>
+      <li>d) acreditar que leis descrevem regularidades.</li>
+      <li>e) dizer que teorias são apoiadas por evidências.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>Associe os estudiosos às contribuições: (I) Aristóteles; (II) Vesalius; (III) Francis Bacon; (IV) Karl Popper.<br>( ) anatomia humana baseada na dissecação de cadáveres; ( ) falseabilidade das hipóteses; ( ) classificação de cerca de 500 espécies de animais; ( ) observação dos fatos como ponto de partida. A sequência correta é</p>
+    <ol>
+      <li>a) II, IV, I, III.</li>
+      <li>b) I, III, II, IV.</li>
+      <li>c) II, III, I, IV.</li>
+      <li>d) IV, II, III, I.</li>
+      <li>e) III, IV, I, II.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>Uma pesquisa com um novo remédio foi divulgada num vídeo que viralizou, mas nunca foi publicada em revista científica. Do ponto de vista da ciência, o principal problema é que</p>
+    <ol class="longas">
+      <li>a) vídeos não podem falar de Medicina.</li>
+      <li>b) os resultados não passaram pela avaliação de outros cientistas (avaliação por pares).</li>
+      <li>c) remédios não podem ser estudados pelo método científico.</li>
+      <li>d) só revistas estrangeiras publicam ciência.</li>
+      <li>e) toda pesquisa nova é automaticamente falsa.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Um estudante quer saber se a temperatura influencia a germinação de sementes de feijão. Descreva um experimento controlado para testar isso, indicando a hipótese, o grupo controle, o grupo experimental e a variável.</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Explique, com o exemplo dos cisnes, por que a ciência consegue mostrar que uma hipótese é falsa, mas não consegue provar de forma definitiva que ela é verdadeira.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. C.</strong> É uma explicação possível e testável para o fato observado (as alfaces crescem menos perto do muro). Ainda não foi testada, então não é conclusão.</div>
+  <div class="item"><strong>2. B.</strong> O canteiro sem adubo é a referência de comparação: é o grupo controle. O adubo é a variável experimental, e o canteiro adubado é o grupo experimental.</div>
+  <div class="item"><strong>3. C.</strong> A parte "se... então" que prevê um resultado a partir da hipótese é a dedução. Ela será conferida por novas observações.</div>
+  <div class="item"><strong>4. C.</strong> A ciência é provisória: as explicações são aceitas enquanto resistem aos testes e podem mudar com novas evidências. A aceitação não depende da fama do cientista.</div>
+  <div class="item"><strong>5. B.</strong> Usar microrganismos para obter um produto é tecnologia, mesmo quando feito sem conhecimento científico sobre o processo.</div>
+  <div class="item"><strong>6. B.</strong> Na ciência, teoria é uma explicação ampla e apoiada por muitas evidências, e não um palpite. Teorias e leis têm papéis diferentes; uma não se transforma na outra.</div>
+  <div class="item"><strong>7. A.</strong> Vesalius (II): anatomia por dissecação; Popper (IV): falseabilidade; Aristóteles (I): classificação dos animais; Bacon (III): observação dos fatos.</div>
+  <div class="item"><strong>8. B.</strong> Resultados só são aceitos pela ciência depois de publicados com avaliação por pares, que confere métodos e conclusões.</div>
+  <div class="item"><strong>9.</strong> Hipótese: a temperatura influencia a germinação. Montar grupos iguais de sementes (mesmo número, tipo, água, luz e substrato). Controle: temperatura ambiente (por exemplo, 25 °C). Experimental: outra temperatura (por exemplo, 10 °C). Variável: a temperatura. Comparar o número de sementes germinadas e repetir o experimento.</div>
+  <div class="item"><strong>10.</strong> Observar muitos cisnes brancos não garante que todos sejam brancos, porque sempre pode haver um que não foi visto. Mas um único cisne negro basta para mostrar que a afirmação é falsa. Da mesma forma, uma hipótese aceita pode cair diante de um novo resultado contrário.</div>
+  </div>
+
+  <div class="fontes">
+    <p><strong>Fontes consultadas:</strong> AMABIS, J. M.; MARTHO, G. R. <em>Biologia</em>, volume 1, capítulo 1 (Biologia: ciência e vida). São Paulo: Moderna, 2010. Materiais de aula "Introdução à Biologia" (Biologia Total) e mapa de conceitos "Metodologia científica" do acervo do professor. Planejamento anual de Biologia 2027, 1º ano, 1º trimestre (habilidades EM13CNT201 e EM13CNT301 do Currículo de Pernambuco).</p>
+  </div>
+</section>
+
+</body>
+</html>

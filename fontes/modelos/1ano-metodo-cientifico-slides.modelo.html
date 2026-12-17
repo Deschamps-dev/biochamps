@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Slides · Introdução à Biologia e método científico · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: 1920px 1080px; margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --fundo:#F3F3F6; --fundo2:#FCFCFE; --borda:#DCDCE2; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; background: #888; font-family: "Open Sans", Arial, sans-serif; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; margin: 0; letter-spacing: -.01em; }
+  strong { font-weight: 700; }
+  em { font-style: italic; }
+  .notas { display: none; }
+
+  .slide { width: 1920px; height: 1080px; position: relative; overflow: hidden; background: var(--fundo2); page-break-after: always; break-after: page; display: flex; flex-direction: column; padding: 56px 96px 0; font-size: 36px; line-height: 1.38; }
+  @media screen { .slide { margin: 0 auto 30px; box-shadow: 0 10px 40px rgba(0,0,0,.25); } }
+
+  /* Cabeçalho dos slides de conteúdo */
+  .topo { display: flex; justify-content: space-between; align-items: flex-start; height: 190px; flex: 0 0 auto; }
+  .topo .rot { font-family: "Archivo"; font-weight: 800; font-size: 26px; letter-spacing: .14em; text-transform: uppercase; color: var(--verde); margin: 6px 0 14px; }
+  .topo h2 { display: inline-block; font-size: 64px; line-height: 1.1; text-transform: uppercase; background: var(--menta); padding: 10px 30px 12px; border-radius: 18px; max-width: 1400px; }
+  .topo img { width: 250px; margin-top: -14px; }
+  .corpo { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; padding: 10px 0 30px; min-height: 0; }
+  .rodape { flex: 0 0 auto; height: 86px; border-top: 4px solid var(--roxo); display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: var(--cinza); }
+  .rodape b { color: var(--roxo); }
+
+  /* Tópicos */
+  ul.top { list-style: none; margin: 0; padding: 0; }
+  ul.top > li { position: relative; padding-left: 50px; margin-bottom: 20px; }
+  ul.top > li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 20px; height: 20px; border-radius: 50%; background: var(--roxo); }
+  ul.top.verde > li::before { background: var(--verde); }
+  ul.top ul { list-style: none; padding: 0; margin: 8px 0 0; font-size: 32px; color: var(--cinza); }
+  ul.top ul li { padding-left: 34px; position: relative; margin-bottom: 4px; }
+  ul.top ul li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 13px; height: 13px; border-radius: 50%; border: 3px solid var(--verde); }
+
+  /* Layout 1: texto + ilustração */
+  .l1 { display: grid; grid-template-columns: 1fr 440px; gap: 80px; align-items: center; }
+  .quad { width: 440px; height: 440px; border-radius: 40px; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 60px; position: relative; overflow: hidden; }
+  .quad::after { content: ""; position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .quad.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .quad.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .quad svg { width: 100%; height: 100%; display: block; position: relative; z-index: 1; }
+  .legenda { font-size: 24px; color: var(--cinza); text-align: center; margin-top: 14px; }
+
+  /* Layout 2: cards */
+  .cards { display: grid; gap: 40px; }
+  .cards.c2 { grid-template-columns: 1fr 1fr; }
+  .cards.c3 { grid-template-columns: 1fr 1fr 1fr; }
+  .cards.c4 { grid-template-columns: repeat(4, 1fr); gap: 30px; }
+  .card { background: var(--fundo); border-top: 10px solid var(--roxo); border-radius: 26px; padding: 40px 40px; font-size: 33px; line-height: 1.35; }
+  .card h3 { font-size: 38px; color: var(--roxo); margin-bottom: 14px; }
+  .card.dest { background: var(--menta2); border-top-color: var(--verde); }
+  .card.dest h3 { color: var(--verde); }
+  .card .ic { width: 150px; height: 150px; color: var(--roxo); --acento: var(--verde); margin-bottom: 14px; }
+  .card .ic svg { width: 100%; height: 100%; }
+  .card ul.top > li { padding-left: 38px; margin-bottom: 10px; }
+  .card ul.top > li::before { width: 15px; height: 15px; top: 15px; }
+
+  /* Layout 3: fluxo de etapas */
+  .fluxo { display: flex; align-items: stretch; gap: 0; }
+  .passo { flex: 1; background: var(--fundo); border-radius: 26px; padding: 34px 22px; font-size: 29px; line-height: 1.32; text-align: center; }
+  .passo .n { width: 78px; height: 78px; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 40px; display: grid; place-items: center; margin: 0 auto 16px; }
+  .passo h4 { font-size: 33px; color: var(--roxo); margin-bottom: 10px; }
+  .passo.g .n { background: var(--verde); }
+  .passo.g h4 { color: var(--verde); }
+  .seta { flex: 0 0 54px; display: grid; place-items: center; color: var(--roxo); font-size: 48px; font-weight: 800; }
+
+  /* Layout 4: tabela */
+  table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 31px; line-height: 1.3; }
+  th { background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; text-align: left; padding: 16px 22px; }
+  th:first-child { border-top-left-radius: 18px; }
+  th:last-child { border-top-right-radius: 18px; }
+  td { padding: 14px 22px; border-bottom: 2px solid var(--borda); vertical-align: top; }
+  td:first-child { font-weight: 700; }
+  tbody tr:nth-child(even) td { background: #EEEEF3; }
+  table.peq { font-size: 28px; }
+  table.peq td { padding: 10px 18px; }
+
+  /* Layout 5: grade 4x2 */
+  .grade { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+  .mini { background: var(--fundo); border-left: 10px solid var(--roxo); border-radius: 20px; padding: 30px 30px; font-size: 30px; line-height: 1.3; min-height: 210px; }
+  .mini:nth-child(even) { border-left-color: var(--verde); }
+  .mini h4 { font-size: 34px; margin-bottom: 8px; color: var(--preto); }
+
+  /* Layout 6: alerta */
+  .alerta { background: #FFF2E2; border-left: 16px solid var(--laranja); border-radius: 26px; padding: 40px 50px; font-size: 34px; }
+  .alerta .tag { display: inline-block; background: var(--laranja); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 24px; letter-spacing: .12em; text-transform: uppercase; padding: 6px 18px; border-radius: 40px; margin-bottom: 18px; }
+  .destaque { background: #EEEBFF; border-left: 16px solid var(--roxo); border-radius: 26px; padding: 30px 44px; font-size: 32px; }
+
+  /* Layout 7: revisão (fundo roxo) */
+  .slide.revisao { background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; }
+  .slide.revisao::after { content: ""; position: absolute; right: -200px; top: -200px; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .slide.revisao .topo .rot { color: var(--menta); }
+  .slide.revisao .topo h2 { color: var(--preto); }
+  .slide.revisao .rodape { border-top-color: var(--menta); color: rgba(255,255,255,.8); }
+  .slide.revisao .rodape b { color: var(--menta); }
+  .slide.revisao ul.top > li::before { background: var(--menta); }
+  .slide.revisao strong { color: var(--menta); }
+  .logo-branca { width: 250px; height: 190px; margin-top: -14px; border-radius: 24px; background: #fff; display: grid; place-items: center; }
+  .logo-branca img { width: 220px; margin: 0; }
+
+  /* Capa */
+  .slide.capa { padding: 0; background: var(--fundo); }
+  .capa .faixa { position: absolute; left: 0; top: 0; bottom: 0; width: 640px; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa::after { content: ""; position: absolute; left: -160px; top: -160px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 70px; top: 250px; width: 580px; height: 580px; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .anel { position: absolute; right: -210px; bottom: -210px; width: 500px; height: 500px; border-radius: 50%; border: 76px solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 120px; top: 90px; width: 110px; height: 110px; border-radius: 50%; border: 24px solid var(--menta); }
+  .capa .logo { position: absolute; left: 640px; right: 0; top: 70px; text-align: center; }
+  .capa .logo img { width: 400px; }
+  .capa .texto { position: absolute; left: 790px; right: 120px; top: 450px; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; font-size: 30px; letter-spacing: .16em; text-transform: uppercase; color: var(--verde); margin-bottom: 12px; }
+  .capa h1 { font-size: 130px; line-height: 1; margin-bottom: 30px; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 38px; padding: 14px 30px; border-radius: 14px; }
+  .capa .insta { position: absolute; left: 60px; bottom: 50px; color: #fff; font-weight: 700; font-size: 30px; }
+
+  /* Encerramento */
+  .slide.final { padding: 0; display: grid; place-items: center; background: var(--fundo); }
+  .final .fio { position: absolute; left: 300px; top: 0; bottom: 0; width: 10px; background: var(--menta); border-radius: 10px; }
+  .final .conteudo { text-align: center; position: relative; }
+  .final img { width: 560px; }
+  .final p { font-size: 36px; color: var(--cinza); margin: 20px 0 0; }
+  .final p b { color: var(--roxo); }
+  .final .anel { position: absolute; right: -160px; bottom: -160px; width: 480px; height: 480px; border-radius: 50%; border: 76px solid var(--roxo); }
+
+  .pequeno { font-size: 29px; color: var(--cinza); }
+  .centro { text-align: center; }
+  .mt { margin-top: 34px; }
+
+  /* Animação suave de entrada (só na tela) */
+  @media screen {
+    .card, .mini, .passo { animation: entra .6s ease both; }
+    .card:nth-child(2), .mini:nth-child(2), .passo:nth-child(3) { animation-delay: .12s; }
+    .card:nth-child(3), .mini:nth-child(3), .passo:nth-child(5) { animation-delay: .24s; }
+    .card:nth-child(4), .mini:nth-child(4), .passo:nth-child(7) { animation-delay: .36s; }
+    @keyframes entra { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+</head>
+<body>
+
+<!-- 1 · CAPA -->
+<section class="slide capa">
+  <div class="faixa"></div>
+  <div class="arte">{{svg:microscopio}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="logo"><img src="{{logo}}" alt="Deschamps Biologia"></div>
+  <div class="texto">
+    <div class="tipo">Aulas · 1º ano</div>
+    <h1 style="font-size:104px">Introdução à Biologia</h1>
+    <div class="barra">Biologia, ciência e método científico</div>
+  </div>
+  <div class="insta">@deschamps.bio</div>
+  <aside class="notas">Abrir perguntando: "Como sabemos que uma vacina funciona?" ou "Por que confiamos no que a ciência diz?". Objetivo da aula: entender o que a Biologia estuda e como a ciência produz conhecimento. Planejamento 2027, 1º trimestre, semana 1. Fonte: Amabis e Martho, Biologia Moderna v.1, cap. 1.</aside>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Introdução à Biologia</div><h2>O que é Biologia</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Do grego <em>bios</em> (vida) + <em>logos</em> (estudo): <strong>o estudo da vida</strong></li><li>Estuda os seres vivos em todos os aspectos: estrutura, funcionamento, hereditariedade, evolução e relações com o ambiente</li><li>É uma <strong>ciência natural</strong>: explica a natureza pela observação e pela razão</li><li>Firmou-se como ciência entre o fim do <strong>século XVIII</strong> e o início do <strong>XIX</strong></li></ul>
+      <div><div class="quad ">{{svg:microscopio}}</div><div class="legenda">Ciência que estuda a vida</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">O termo Biologia foi sugerido por Lamarck e, de forma independente, pelos alemães Treviranus e Oken, no início do século XIX. Antes disso, estudavam-se animais e plantas separadamente. Fonte: Amabis v.1, seção 1.1.</aside>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Introdução à Biologia</div><h2>Áreas da Biologia</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="grade">
+      <div class="mini"><h4>Citologia</h4>Estuda as células</div>
+      <div class="mini"><h4>Histologia</h4>Estuda os tecidos</div>
+      <div class="mini"><h4>Embriologia</h4>Desenvolvimento do embrião</div>
+      <div class="mini"><h4>Genética</h4>Hereditariedade e genes</div>
+      <div class="mini"><h4>Evolução</h4>Como as espécies se modificam</div>
+      <div class="mini"><h4>Ecologia</h4>Seres vivos e ambiente</div>
+      <div class="mini"><h4>Zoologia</h4>Estuda os animais</div>
+      <div class="mini"><h4>Botânica</h4>Estuda as plantas</div>
+    </div>
+    <p class="pequeno centro mt">Neste ano: Bioquímica, Citologia, Divisão celular, Embriologia e Histologia.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Mostrar que as áreas se conectam: a Genética explica a Evolução, a Citologia explica a Histologia. Fonte: Biologia Total (Jubilut), Introdução à Biologia.</aside>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">História da ciência</div><h2>As raízes da ciência</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c3">
+      <div class="card"><h3>Filósofos gregos</h3>Há cerca de 2 500 anos, separaram o estudo da natureza das explicações sobrenaturais: o <strong>racionalismo</strong>.<br><span class="pequeno">Ex.: Tales de Mileto; Alcméon estudou o nervo óptico</span></div>
+      <div class="card"><h3>Hipócrates</h3>O "pai da Medicina" explicava as doenças por <strong>causas naturais</strong>, e não por castigo dos deuses.<br><span class="pequeno">Tratamento: repouso, higiene e boa alimentação</span></div>
+      <div class="card dest"><h3>Aristóteles</h3>Descreveu cerca de <strong>500 espécies</strong> de animais e as classificou por semelhanças.<br><span class="pequeno">Já agrupava os golfinhos com os mamíferos</span></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Aristóteles é considerado o fundador da Zoologia; seu discípulo Teofrasto, o fundador da Botânica. Fonte: Amabis v.1, seção 1.1.</aside>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">História da ciência</div><h2>A revolução científica</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table>
+      <thead><tr><th style="width:26%">Cientista</th><th style="width:18%">Época</th><th style="width:56%">Contribuição</th></tr></thead>
+      <tbody>
+        <tr><td>Nicolau Copérnico</td><td>1543</td><td>Modelo <strong>heliocêntrico</strong>: o Sol no centro, e não a Terra</td></tr>
+        <tr><td>Andreas Vesalius</td><td>1543</td><td>Anatomia humana baseada em <strong>dissecação de cadáveres</strong>, corrigindo erros antigos</td></tr>
+        <tr><td>Francis Bacon</td><td>1606–1626</td><td>O estudo da natureza deve começar pela <strong>observação dos fatos</strong>, não pelos livros</td></tr>
+        <tr><td>Galileu Galilei</td><td>1564–1642</td><td><strong>Experimentação</strong> e Matemática; as explicações devem ser <strong>testadas</strong></td></tr>
+        <tr><td>Karl Popper</td><td>século XX</td><td>Uma hipótese científica precisa poder ser <strong>falseada</strong> (testada)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Bacon: para saber quantos dentes tem o cavalo, conte os dentes do cavalo, em vez de confiar no que Aristóteles escreveu. Fonte: Amabis v.1, seções 1.1 e 1.2.</aside>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Ciência e sociedade</div><h2>Senso comum, ciência e tecnologia</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c3">
+      <div class="card"><h3>Senso comum</h3>Conhecimento do dia a dia, passado entre as pessoas, <strong>sem teste rigoroso</strong>.<br><span class="pequeno">Ex.: "friagem dá gripe" (gripe é causada por vírus)</span></div>
+      <div class="card"><h3>Ciência</h3>Busca explicações para os fenômenos naturais por <strong>métodos rigorosos</strong>, com observação e teste de hipóteses.<br><span class="pequeno">Ex.: descobrir que micróbios do leite morrem acima de 65 °C</span></div>
+      <div class="card dest"><h3>Tecnologia</h3><strong>Uso do conhecimento</strong> para obter resultados práticos.<br><span class="pequeno">Ex.: a pasteurização do leite</span></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">A tecnologia é mais antiga que a ciência: ferramentas de pedra lascada já eram tecnologia. Hoje ciência e tecnologia caminham juntas, com benefícios e riscos. Fontes: Amabis v.1 (Ciência e tecnologia); Biologia Total, questão UEMG 2010.</aside>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Método científico</div><h2>O método hipotético-dedutivo</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="fluxo">
+      <div class="passo"><div class="n">1</div><h4>Problema</h4>Uma <strong>observação</strong> gera uma pergunta sem resposta</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">2</div><h4>Hipótese</h4>Uma <strong>explicação possível</strong> que pode ser testada</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">3</div><h4>Dedução</h4>Uma previsão: "<strong>se</strong> a hipótese vale, <strong>então</strong>..."</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">4</div><h4>Teste</h4><strong>Experimento</strong> ou novas observações</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">5</div><h4>Conclusão</h4>A hipótese é <strong>aceita</strong> ou <strong>rejeitada</strong></div>
+    </div>
+    <p class="pequeno centro mt">Se a previsão falhar, o cientista modifica a hipótese ou cria outra, e o ciclo recomeça.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Também chamado de método científico. Ressaltar que, na prática, a ciência não é uma receita rígida: os passos se repetem e se misturam. Fonte: Amabis v.1, seção 1.2.</aside>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Método científico</div><h2>Exemplo: o bicho da goiaba</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li><strong>Observação</strong>: moscas pousam nas goiabas, e muitas goiabas ficam "bichadas"</li><li><strong>Hipótese</strong>: os "bichos" são larvas de moscas</li><li><strong>Dedução</strong>: se as goiabas forem protegidas com saquinhos de papel, não terão "bichos"</li><li><strong>Teste</strong>: ensacar parte das goiabas e deixar outras descobertas</li><li><strong>Conclusão</strong>: a previsão se confirmou, e a hipótese foi aceita</li></ul>
+      <div><div class="quad verde">{{svg:lupa}}</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Exemplo da Figura 1.10 do Amabis v.1. Perguntar: qual é o grupo controle aqui? (as goiabas sem saquinho).</aside>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Método científico</div><h2>Experimento controlado</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Compara um <strong>grupo experimental</strong> com um <strong>grupo controle</strong></li><li>Os dois grupos são <strong>iguais em tudo</strong>, menos em <strong>uma variável</strong>: a <strong>variável experimental</strong></li><li>O <strong>grupo controle</strong> serve de referência para comparar o resultado</li><li>Muitos indivíduos por grupo e <strong>repetição</strong> dão mais confiança</li></ul>
+      <div><div class="quad ">{{svg:frascos}}</div><div class="legenda">C = controle; T = teste</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Exemplo do Amabis: testar uma vacina contra febre aftosa vacinando 20 vacas e deixando outras 20 sem vacina; depois, todas recebem o vírus. O lote não vacinado é o controle.</aside>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Método científico</div><h2>Montando o experimento</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table>
+      <thead><tr><th style="width:28%">Grupo</th><th style="width:42%">Tratamento</th><th style="width:30%">Resultado esperado</th></tr></thead>
+      <tbody>
+        <tr><td>Controle</td><td>Mistura <strong>completa</strong> de sais minerais, com magnésio</td><td>Folhas verdes</td></tr>
+        <tr><td>Experimental</td><td>A <strong>mesma</strong> mistura, <strong>sem magnésio</strong></td><td>Folhas amareladas</td></tr>
+      </tbody>
+    </table>
+    <p class="pequeno centro mt">Hipótese: "as folhas amarelam quando falta magnésio no solo" (a clorofila contém magnésio).</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Baseado na questão da Fuvest citada no Amabis v.1: a única diferença entre os grupos deve ser o magnésio. Pedir aos alunos que expliquem por que adicionar vários sais ao mesmo tempo não serviria.</aside>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Natureza da ciência</div><h2>Falseabilidade</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Ver mil cisnes brancos <strong>não prova</strong> que "todos os cisnes são brancos"</li><li>Basta <strong>um cisne negro</strong> para mostrar que a ideia é falsa</li><li>Para Karl Popper, a ciência testa hipóteses <strong>tentando derrubá-las</strong></li><li>A ciência pode ter certeza de um erro, mas <strong>nunca uma certeza definitiva</strong> de um acerto</li></ul>
+      <div><div class="quad verde">{{svg:cisne}}</div><div class="legenda">Um só cisne negro derruba a ideia</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Por isso o conhecimento científico é provisório e muda com novas evidências. Hipóteses que não podem ser testadas não são científicas. Fonte: Amabis v.1, seção 1.2 (Falseabilidade de uma hipótese).</aside>
+</section>
+
+<!-- 12 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Natureza da ciência</div><h2>Fato, hipótese, teoria e lei</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table>
+      <thead><tr><th style="width:18%">Termo</th><th style="width:47%">O que é</th><th style="width:35%">Exemplo</th></tr></thead>
+      <tbody>
+        <tr><td>Fato</td><td>Um dado observado no mundo</td><td>Maçãs caem das árvores</td></tr>
+        <tr><td>Hipótese</td><td>Explicação <strong>testável</strong> para um fenômeno isolado</td><td>Os "bichos" da goiaba são larvas de mosca</td></tr>
+        <tr><td>Teoria</td><td>Explicação <strong>ampla</strong>, apoiada por muitas evidências, que explica um conjunto de fatos</td><td>Teoria celular; teoria da evolução</td></tr>
+        <tr><td>Lei</td><td>Descreve a <strong>regularidade</strong> com que um fenômeno acontece</td><td>Leis de Mendel</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Stephen J. Gould: fatos e teorias não são degraus de certeza; a teoria da gravitação de Einstein substituiu a de Newton, mas as maçãs não ficaram suspensas no ar esperando o resultado. Fonte: Amabis v.1, seção 1.2.</aside>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Natureza da ciência</div><h2>Teoria não é "achismo"</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="alerta">
+      <span class="tag">Atenção</span>
+      <p style="margin:0 0 20px">No dia a dia, "é só uma teoria" quer dizer um palpite. <strong>Na ciência, teoria é o nível mais alto de explicação</strong>: ela reúne muitos fatos e hipóteses já testadas.</p>
+      <p style="margin:0">Teorias <strong>não viram leis</strong> com o tempo: as duas têm papéis diferentes. A lei descreve <strong>como</strong> algo acontece; a teoria explica <strong>por que</strong> acontece. E ambas podem ser corrigidas diante de novas evidências.</p>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Erro comum em prova: dizer que uma teoria comprovada vira lei. Algumas apostilas antigas trazem essa ideia; o Amabis v.1 e a filosofia da ciência atual não a aceitam.</aside>
+</section>
+
+<!-- 14 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Comunicação científica</div><h2>A ciência precisa ser publicada</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Resultados viram ciência quando publicados em <strong>revistas científicas</strong></li><li>Antes, o artigo passa pela <strong>avaliação por pares</strong>: outros cientistas o analisam</li><li>Partes do artigo: introdução, <strong>materiais e métodos</strong>, resultados, discussão e referências</li><li>Os métodos precisam permitir que outros <strong>repitam</strong> o experimento</li></ul>
+      <div><div class="quad ">{{svg:artigo}}</div><div class="legenda">Artigo científico</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Jornais, sites, vídeos e livros didáticos divulgam a ciência, mas não produzem conhecimento novo, porque não passam por avaliação por pares. Exemplo: o artigo de Watson e Crick sobre o DNA (Nature, 1953). Fonte: Amabis v.1, seção 1.2.</aside>
+</section>
+
+<!-- 15 -->
+<section class="slide revisao">
+  <div class="topo"><div><div class="rot">Revisão</div><h2>Pegadinhas de prova</h2></div><div class="logo-branca"><img src="{{logo}}" alt=""></div></div>
+  <div class="corpo">
+    <ul class="top"><li>Biologia = <strong>estudo da vida</strong> (<em>bios</em> + <em>logos</em>)</li><li>Hipótese precisa ser <strong>testável</strong> (falseável)</li><li><strong>Grupo controle</strong> e grupo experimental diferem em <strong>uma só variável</strong></li><li>Teoria <strong>não é palpite</strong> e <strong>não vira lei</strong></li><li>A ciência é <strong>provisória</strong>: muda com novas evidências</li><li>Ciência gera conhecimento; <strong>tecnologia aplica</strong> o conhecimento</li></ul>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Revisar com perguntas rápidas de verdadeiro ou falso. Indicar os flashcards e o mapa mental do tema no site Biochamps.</aside>
+</section>
+
+<!-- 16 · ENCERRAMENTO -->
+<section class="slide final">
+  <div class="fio"></div>
+  <div class="anel"></div>
+  <div class="conteudo">
+    <img src="{{logo}}" alt="Deschamps Biologia">
+    <p>@deschamps.bio</p>
+  </div>
+</section>
+
+</body>
+</html>
