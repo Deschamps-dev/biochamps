@@ -1,0 +1,333 @@
+{
+ "nome": "2ano-taxonomia-slides",
+ "titulo": "Taxonomia: categorias e regras de nomenclatura",
+ "serie": "2º ano",
+ "tema": "taxonomia",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Taxonomia",
+   "tam": 124,
+   "sub": "Categorias e regras de nomenclatura",
+   "svg": "categorias",
+   "notas": "Abrir perguntando: \"Como organizar cerca de 2 milhões de espécies conhecidas?\". Objetivo: entender as categorias taxonômicas, o conceito biológico de espécie e as regras do nome científico. Planejamento 2027, 2º ano, 1º trimestre, semanas 1–2. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Por que classificar?",
+   "titulo": "Organizar a diversidade",
+   "svg": "categorias",
+   "legenda": "Grupos dentro de grupos",
+   "itens": [
+    "Já foram descritas cerca de **2 milhões de espécies**, e há muitas outras por descobrir",
+    "A diversidade se organiza em **padrões**: mais de 1 milhão de espécies de artrópodes têm exoesqueleto e pernas articuladas",
+    "**Taxonomia**: classifica os seres em grupos hierárquicos (**táxons**) e dá nome a eles",
+    "**Táxon**: qualquer grupo de organismos reunidos por semelhanças"
+   ],
+   "notas": "Comparar com a organização de um supermercado ou biblioteca: a diferença é que a classificação biológica atual busca refletir o parentesco evolutivo. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "cards",
+   "rot": "História",
+   "titulo": "De Aristóteles a Lineu",
+   "cols": 2,
+   "cards": [
+    {
+     "t": "Aristóteles (384–322 a.C.)",
+     "svg": "nomes",
+     "itens": [
+      "Animais \"com sangue vermelho\" e \"sem sangue vermelho\"",
+      "Percebeu que baleias e golfinhos lembram mamíferos",
+      "Por séculos: **sistemas artificiais** (aquáticos, terrestres, aéreos)"
+     ]
+    },
+    {
+     "t": "Lineu (1707–1778)",
+     "svg": "livro",
+     "dest": true,
+     "itens": [
+      "*Systema Naturae* (1ª ed. 1735)",
+      "**Sistema natural**: agrupa pela anatomia",
+      "Criou as **categorias hierárquicas** e a **nomenclatura binomial**"
+     ]
+    }
+   ],
+   "notas": "Sistema artificial junta seres muito diferentes: mosca, morcego e gaivota seriam todos \"aéreos\". Marcos da nomenclatura: Species Plantarum (1753) para plantas e a 10ª edição do Systema Naturae (1758) para animais. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "História",
+   "titulo": "Lineu era fixista",
+   "tag": "Atenção",
+   "paragrafos": [
+    "Lineu viveu **antes de Darwin**. Para ele, as espécies eram **fixas e imutáveis** (fixismo), e a classificação se baseava só em **semelhanças**.",
+    "A ideia de que os grupos refletem o **parentesco evolutivo** só veio depois de **1859**, com a teoria de Darwin."
+   ],
+   "notas": "Pegadinha frequente: dizer que Lineu classificava pelo parentesco evolutivo. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Categorias taxonômicas",
+   "titulo": "Gato, cão e ser humano",
+   "larg": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "cab": [
+    "Categoria",
+    "Gato",
+    "Cão",
+    "Ser humano"
+   ],
+   "linhas": [
+    [
+     "Domínio",
+     "Eukarya",
+     "Eukarya",
+     "Eukarya"
+    ],
+    [
+     "Reino",
+     "Animalia",
+     "Animalia",
+     "Animalia"
+    ],
+    [
+     "Filo",
+     "Chordata",
+     "Chordata",
+     "Chordata"
+    ],
+    [
+     "Classe",
+     "Mammalia",
+     "Mammalia",
+     "Mammalia"
+    ],
+    [
+     "Ordem",
+     "Carnivora",
+     "Carnivora",
+     "Primates"
+    ],
+    [
+     "Família",
+     "Felidae",
+     "Canidae",
+     "Hominidae"
+    ],
+    [
+     "Gênero",
+     "*Felis*",
+     "*Canis*",
+     "*Homo*"
+    ],
+    [
+     "Espécie",
+     "*Felis catus*",
+     "*Canis lupus*",
+     "*Homo sapiens*"
+    ]
+   ],
+   "peq": true,
+   "nota": "Gato e cão estão juntos até a **ordem**; o ser humano se separa dos dois na ordem.",
+   "notas": "Quanto mais categorias dois seres compartilham, mais parecidos (e, na classificação atual, mais aparentados) eles são. Família e filo foram acrescentados depois de Lineu; domínio é recente (Woese, 1990). Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Categorias taxonômicas",
+   "titulo": "Do geral ao específico",
+   "svg": "categorias",
+   "cor": "verde",
+   "legenda": "Caixas dentro de caixas",
+   "itens": [
+    "**Domínio → Reino → Filo → Classe → Ordem → Família → Gênero → Espécie**",
+    "Rumo à espécie: **menos seres** e **mais semelhanças**",
+    "Mesma família ⇒ mesma ordem, classe, filo, reino e domínio (o contrário não vale)",
+    "Macete: \"**D**ona **R**ita **F**oi **C**om **O** **F**ilho **G**anhar **E**xperiência\""
+   ],
+   "notas": "Existem categorias intermediárias com sub e super (subfilo, superfamília, subespécie). Em plantas, alguns livros usam divisão no lugar de filo. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Espécie",
+   "titulo": "O que é uma espécie?",
+   "svg": "cruzamento",
+   "legenda": "Critério reprodutivo",
+   "itens": [
+    "**Conceito biológico** (Dobzhansky e Mayr, décadas de 1930–40)",
+    "Grupo de populações que se cruzam **em condições naturais**",
+    "e produzem **descendentes férteis**",
+    "Ficam **reprodutivamente isoladas** de outras espécies"
+   ],
+   "notas": "Para Lineu, espécie era definida pela aparência (critério morfológico), que falha com machos e fêmeas muito diferentes ou espécies quase idênticas. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Espécie",
+   "titulo": "Híbridos e cativeiro",
+   "cols": 2,
+   "cards": [
+    {
+     "t": "Mula e bardoto",
+     "itens": [
+      "Égua (*Equus caballus*) × jumento (*Equus asinus*) = **mula/burro**",
+      "Cavalo × jumenta = **bardoto**",
+      "Híbridos **estéreis**: são espécies diferentes"
+     ]
+    },
+    {
+     "t": "Ligre e tigreão",
+     "dest": true,
+     "itens": [
+      "Leão × tigre só cruzam em **cativeiro**",
+      "Na natureza vivem em continentes diferentes",
+      "Continuam sendo **espécies distintas**"
+     ]
+    }
+   ],
+   "nota": "Limite do conceito: não serve para seres **assexuados** (bactérias) nem para **fósseis**.",
+   "notas": "Nesses casos usam-se semelhanças anatômicas, bioquímicas e de DNA. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Novas espécies",
+   "titulo": "Como surge uma nova espécie",
+   "passos": [
+    [
+     "Isolamento geográfico",
+     "Uma barreira (rio, montanha, mar) separa duas populações"
+    ],
+    [
+     "Diversificação",
+     "Mutações e seleção diferentes em cada ambiente"
+    ],
+    [
+     "Isolamento reprodutivo",
+     "Já não se cruzam ou têm filhos estéreis: duas espécies"
+    ]
+   ],
+   "notas": "Cladogênese: divisão de uma espécie ancestral em ramos. Subespécie (raça geográfica): populações com diferenças, mas que ainda se cruzam com filhos férteis; nome com três palavras, ex.: Canis lupus familiaris. Especiação será aprofundada no 3º ano (Evolução). Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Nomenclatura",
+   "titulo": "Por que um nome científico?",
+   "larg": [
+    0.35,
+    0.65
+   ],
+   "cab": [
+    "Espécie",
+    "Nomes populares"
+   ],
+   "linhas": [
+    [
+     "*Paroaria coronata*",
+     "\"Cardeal\" no Sul; \"galo-da-campina\" no Pantanal"
+    ],
+    [
+     "*Paroaria capitata*",
+     "\"Cardeal\" no Pantanal"
+    ],
+    [
+     "*Paroaria dominicana*",
+     "\"Galo-da-campina\" no Nordeste"
+    ]
+   ],
+   "nota": "O mesmo nome popular serve para espécies diferentes. O nome científico é **único e universal**.",
+   "notas": "Hoje há códigos separados para animais; para plantas, algas e fungos; e para bactérias, mas as regras básicas são as mesmas. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Nomenclatura",
+   "titulo": "As regras do nome",
+   "svg": "etiqueta",
+   "cor": "verde",
+   "legenda": "*Homo sapiens*",
+   "itens": [
+    "Em **latim** (ou latinizado) e **destacado**: itálico ou sublinhado",
+    "**Binomial**: Gênero + epíteto específico",
+    "Gênero com **maiúscula**; epíteto com **minúscula** (*Trypanosoma cruzi*)",
+    "O epíteto **nunca aparece sozinho**",
+    "Subespécie: **trinomial** (*Canis lupus familiaris*)"
+   ],
+   "notas": "Subgênero entre parênteses: Aedes (Stegomyia) aegypti. Autor e ano sem itálico: Treponema pallidum Schaudinn & Hoffmann, 1905. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Nomenclatura",
+   "titulo": "Abreviações e famílias",
+   "minis": [
+    [
+     "*H. sapiens*",
+     "Gênero abreviado depois da 1ª vez"
+    ],
+    [
+     "*Canis* sp.",
+     "Uma espécie não identificada"
+    ],
+    [
+     "*Canis* spp.",
+     "Várias espécies do gênero"
+    ],
+    [
+     "-idae",
+     "Família de animais: Felidae, Canidae"
+    ],
+    [
+     "-aceae",
+     "Família de plantas: Rosaceae, Fabaceae"
+    ],
+    [
+     "Sem itálico",
+     "Categorias acima do gênero"
+    ]
+   ],
+   "notas": "Musca domestica (mosca) e Curcuma domestica (planta): mesmo epíteto, seres totalmente diferentes. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Nomenclatura",
+   "titulo": "Certo ou errado?",
+   "tag": "Fique de olho",
+   "paragrafos": [
+    "Errados: \"*Canis Familiaris*\" (epíteto com maiúscula), \"*solanum tuberosum*\" (gênero com minúscula), \"*Homo*\" sozinho como nome de espécie.",
+    "Mesmo epíteto não indica parentesco: *Brycon cephalus* e *Mugil cephalus* são de **gêneros diferentes**. Quem indica parentesco próximo é o **gênero**."
+   ],
+   "notas": "Treinar com os alunos escrevendo nomes no quadro. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Sistemática",
+   "titulo": "Da taxonomia à Sistemática",
+   "svg": "gato",
+   "legenda": "Classificar pelo parentesco",
+   "itens": [
+    "Depois de Darwin (1859), os grupos devem refletir o **parentesco evolutivo**",
+    "**Sistemática**: estuda a biodiversidade e as relações de parentesco",
+    "Usa anatomia, embriologia, fósseis e **DNA**",
+    "O **panda-gigante** é um **urso** (Ursidae), não parente próximo do panda-vermelho"
+   ],
+   "notas": "A classificação muda com novas descobertas: o cão já foi Canis familiaris e hoje costuma ser Canis lupus familiaris. Próxima aula: árvores filogenéticas e cladogramas. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Lineu: categorias e nome binomial, mas era **fixista**",
+    "**D R F C O F G E**: do maior para o menor",
+    "Rumo à espécie: **mais semelhanças**, menos seres",
+    "Espécie: cruzam **na natureza** e têm filhos **férteis**",
+    "Gênero **maiúsculo**, epíteto **minúsculo**, em itálico",
+    "Família: **-idae** (animais), **-aceae** (plantas)"
+   ],
+   "notas": "Revisar com perguntas rápidas. Indicar os flashcards, o mapa mental e a ficha interativa no site Biochamps."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

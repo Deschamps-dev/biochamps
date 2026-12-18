@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Taxonomia · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+
+  /* ===== Diagramas (cladogramas e esquemas) ===== */
+  .diagrama { margin: 4mm 0 5mm; break-inside: avoid; background: var(--fundo); border-radius: 4mm; padding: 4mm 5mm 3mm; }
+  .diagrama svg { width: 100%; height: auto; display: block; font-family: "Open Sans", Arial, sans-serif; }
+  .diagrama .leg { font-size: 9.4pt; color: var(--cinza); margin-top: 2mm; text-align: justify; }
+  .diagrama .leg strong { color: var(--preto); }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+</style>
+</head>
+<body>
+
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:categorias}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:37pt">Taxonomia</h1>
+    <div class="barra">Categorias e regras de nomenclatura</div>
+    <p class="sub">Como os cientistas organizam e dão nome a cerca de 2 milhões de espécies conhecidas.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Por que classificar os seres vivos?</li>
+    <li>Breve história da classificação</li>
+    <li>Categorias taxonômicas</li>
+    <li>O que é uma espécie?</li>
+    <li>Subespécies e formação de novas espécies</li>
+    <li>Nomenclatura científica</li>
+    <li>Da taxonomia à Sistemática</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta é a primeira de três apostilas sobre <strong>Sistemática e diversidade da vida</strong>. As outras duas tratam das <strong>árvores filogenéticas e cladogramas</strong> e dos <strong>domínios e reinos</strong>. No site Biochamps você encontra também os <strong>slides</strong>, os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Por que classificar?</h2></div>
+  <p>Já foram descritas cerca de <strong>2 milhões de espécies</strong> de seres vivos, e os cientistas acreditam que ainda existam muitas outras por descobrir. Estudar tanta variedade, uma espécie de cada vez, seria impossível. Por isso, desde a Antiguidade, os estudiosos procuram <strong>agrupar</strong> os seres vivos de acordo com suas semelhanças.</p>
+  <p>Felizmente, a enorme diversidade da vida se organiza em relativamente poucos <strong>padrões</strong>. Mais de 1 milhão de espécies de invertebrados, por exemplo, têm corpo segmentado, revestido por uma armadura (o exoesqueleto) e pernas com juntas articuladas. Esse é o padrão dos <strong>artrópodes</strong>, grupo que reúne insetos, crustáceos, aracnídeos e outros. Reconhecer o padrão ajuda a entender milhares de espécies de uma vez.</p>
+  <p>O sistema que organiza os seres vivos em grupos é a <strong>classificação biológica</strong>, ou <strong>taxonomia</strong>. Ela tem duas tarefas:</p>
+  <ul class="marcadores">
+    <li><strong>Classificar</strong>: distribuir os seres vivos em grupos hierárquicos, chamados <strong>táxons</strong>, em que grupos menores ficam dentro de grupos maiores.</li>
+    <li><strong>Nomear</strong>: dar a cada espécie um nome científico único, válido no mundo inteiro (a <strong>nomenclatura</strong>).</li>
+  </ul>
+  <div class="fig">
+    <div class="arte">{{svg:categorias}}</div>
+    <div class="leg"><strong>Táxon</strong> é qualquer grupo de organismos reunidos por suas semelhanças. Pode ser uma única espécie ou um conjunto enorme de espécies, como o reino dos animais. Os táxons se encaixam uns dentro dos outros, como caixas.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Você também classifica o tempo todo: o supermercado separa os produtos em seções, e a biblioteca separa os livros por assunto. A diferença é que a classificação biológica moderna não usa critérios de conveniência: ela procura mostrar o <strong>parentesco evolutivo</strong> entre os seres vivos.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Breve história da classificação</h2></div>
+  <h3>Aristóteles e os sistemas artificiais</h3>
+  <p>O filósofo grego <strong>Aristóteles</strong> (384–322 a.C.) foi um dos primeiros a classificar os seres vivos. Ele separou os animais "com sangue vermelho" dos "sem sangue vermelho", divisão que corresponde, de modo geral, a vertebrados e invertebrados. Aristóteles também percebeu que baleias e golfinhos, apesar de viverem na água, se parecem mais com os mamíferos do que com os peixes na organização do corpo.</p>
+  <p>Durante muitos séculos, porém, predominaram sistemas <strong>artificiais</strong>, baseados em um único critério ou em critérios de utilidade, como separar os animais em aquáticos, terrestres e aéreos. O problema é que esse tipo de critério junta seres muito diferentes: uma mosca, um morcego e uma gaivota seriam todos "aéreos".</p>
+  <h3>Lineu e o sistema natural</h3>
+  <p>A classificação moderna começou com o botânico sueco <strong>Carl von Linné</strong>, conhecido em português como <strong>Lineu</strong> (1707–1778). No livro <em>Systema Naturae</em>, cuja primeira edição saiu em 1735, ele propôs um sistema <strong>natural</strong>, que agrupava os seres vivos pela <strong>organização do corpo</strong> (anatomia). Nas plantas, ele usou principalmente a estrutura das flores e dos frutos.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:livro}}</div>
+    <div class="leg"><strong>Systema Naturae.</strong> Lineu foi aperfeiçoando o livro por várias edições. A 10ª edição, de 1758, aplicou o nome em duas palavras a todos os animais e é hoje o ponto de partida oficial da nomenclatura zoológica. Para as plantas, o marco é o livro <em>Species Plantarum</em>, de 1753.</div>
+  </div>
+  <p>As grandes contribuições de Lineu foram duas: a organização dos seres em <strong>categorias hierárquicas</strong> e a <strong>nomenclatura binomial</strong>, em que cada espécie recebe um nome em latim formado por duas palavras. As duas ideias são usadas até hoje.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Lineu viveu <strong>antes de Darwin</strong>. Para ele, as espécies eram <strong>fixas</strong> e imutáveis, criadas como são hoje (ideia chamada de <strong>fixismo</strong>). Por isso, sua classificação se baseava em semelhanças, e não em parentesco evolutivo. A ideia de que os grupos refletem a evolução só veio depois de 1859, com a teoria de Darwin.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Categorias taxonômicas</h2></div>
+  <p>Lineu elegeu a <strong>espécie</strong> como a unidade básica da classificação. Espécies semelhantes formam um <strong>gênero</strong>; gêneros semelhantes formam uma <strong>ordem</strong>; ordens formam uma <strong>classe</strong>; e classes formam um <strong>reino</strong>. Mais tarde foram acrescentadas a <strong>família</strong> (entre gênero e ordem) e o <strong>filo</strong> (entre classe e reino). Recentemente, muitos cientistas passaram a usar também o <strong>domínio</strong>, acima do reino.</p>
+  <table>
+    <thead><tr><th style="width:18%">Categoria</th><th style="width:27%">Gato</th><th style="width:27%">Cão</th><th>Ser humano</th></tr></thead>
+    <tbody>
+      <tr><td>Domínio</td><td>Eukarya</td><td>Eukarya</td><td>Eukarya</td></tr>
+      <tr><td>Reino</td><td>Animalia</td><td>Animalia</td><td>Animalia</td></tr>
+      <tr><td>Filo</td><td>Chordata</td><td>Chordata</td><td>Chordata</td></tr>
+      <tr><td>Classe</td><td>Mammalia</td><td>Mammalia</td><td>Mammalia</td></tr>
+      <tr><td>Ordem</td><td>Carnivora</td><td>Carnivora</td><td>Primates</td></tr>
+      <tr><td>Família</td><td>Felidae</td><td>Canidae</td><td>Hominidae</td></tr>
+      <tr><td>Gênero</td><td><em>Felis</em></td><td><em>Canis</em></td><td><em>Homo</em></td></tr>
+      <tr><td>Espécie</td><td><em>Felis catus</em></td><td><em>Canis lupus</em></td><td><em>Homo sapiens</em></td></tr>
+    </tbody>
+  </table>
+  <p>Note que gato e cão estão juntos até a ordem Carnivora e só se separam na família. Já o ser humano se separa dos dois na ordem: somos primatas. Quanto mais categorias dois seres compartilham, mais parecidos (e, na classificação atual, mais aparentados) eles são.</p>
+  <div class="figs3">
+    <div><div class="arte">{{svg:gato}}</div><strong>Gato</strong>Família Felidae, a mesma do leão e da onça.</div>
+    <div><div class="arte">{{svg:cao}}</div><strong>Cão</strong>Família Canidae, a mesma do lobo e da raposa.</div>
+    <div><div class="arte">{{svg:categorias}}</div><strong>Caixas dentro de caixas</strong>Cada categoria fica dentro da seguinte.</div>
+  </div>
+  <h3>Do geral para o específico</h3>
+  <ul class="marcadores">
+    <li>Do <strong>domínio</strong> para a <strong>espécie</strong>, o número de seres incluídos <strong>diminui</strong> e as <strong>semelhanças aumentam</strong>.</li>
+    <li>Da <strong>espécie</strong> para o <strong>domínio</strong>, o grupo fica <strong>mais abrangente</strong> e as semelhanças entre os membros ficam menores.</li>
+    <li>Quem é da mesma <strong>família</strong> é, obrigatoriamente, da mesma ordem, classe, filo, reino e domínio. O contrário não vale: dois animais da mesma classe podem ser de ordens diferentes.</li>
+    <li>Existem categorias intermediárias com os prefixos <strong>sub</strong> e <strong>super</strong>, como subfilo, superfamília e subespécie.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A ordem das categorias é a pergunta mais comum sobre o tema. Do maior para o menor: <strong>Domínio, Reino, Filo, Classe, Ordem, Família, Gênero, Espécie</strong>. Um macete: "<strong>D</strong>ona <strong>R</strong>ita <strong>F</strong>oi <strong>C</strong>om <strong>O</strong> <strong>F</strong>ilho <strong>G</strong>anhar <strong>E</strong>xperiência". Nas plantas, alguns livros usam <strong>divisão</strong> no lugar de filo.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>O que é uma espécie?</h2></div>
+  <p>Para Lineu, espécie era um grupo de indivíduos com características corporais típicas. Esse critério, baseado só na aparência, falha com frequência: machos e fêmeas de uma mesma espécie podem ser muito diferentes, e espécies diferentes podem ser quase idênticas.</p>
+  <p>Nas décadas de 1930 e 1940, <strong>Theodosius Dobzhansky</strong> e <strong>Ernst Mayr</strong> propuseram o <strong>conceito biológico de espécie</strong>, o mais usado no ensino médio:</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Espécie</strong> é um grupo de populações cujos indivíduos, <strong>em condições naturais</strong>, são capazes de se cruzar e de produzir <strong>descendentes férteis</strong>, estando <strong>reprodutivamente isolados</strong> de outras espécies.</p>
+  </div>
+  <div class="fig">
+    <div class="arte">{{svg:cruzamento}}</div>
+    <div class="leg"><strong>O critério é reprodutivo.</strong> Não basta haver cruzamento: os filhotes também precisam ser férteis. E o cruzamento precisa acontecer na natureza, não apenas em cativeiro.</div>
+  </div>
+  <h3>Híbridos estéreis</h3>
+  <p>A égua (<em>Equus caballus</em>) e o jumento (<em>Equus asinus</em>) se cruzam com facilidade e geram a <strong>mula</strong> (ou o burro, se for macho). Esses híbridos são quase sempre <strong>estéreis</strong>. Do cruzamento de um cavalo com uma jumenta nasce o <strong>bardoto</strong>, também estéril. Como os descendentes não são férteis, cavalo e jumento são <strong>espécies diferentes</strong>, embora do mesmo gênero.</p>
+  <h3>Por que "em condições naturais"?</h3>
+  <p>Em alguns zoológicos, leões (<em>Panthera leo</em>) e tigres (<em>Panthera tigris</em>) já foram cruzados, gerando híbridos chamados <strong>ligre</strong> (pai leão) e <strong>tigreão</strong> (pai tigre). Mesmo assim, são espécies distintas: na natureza, leões vivem nas savanas da África e tigres, nas florestas da Ásia, e eles não se cruzam.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O conceito biológico tem limites. Ele <strong>não se aplica</strong> a seres de reprodução <strong>assexuada</strong>, como as bactérias, nem a espécies conhecidas só por <strong>fósseis</strong>, porque não dá para testar o cruzamento. Nesses casos, os cientistas usam semelhanças anatômicas, bioquímicas e de DNA.</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Subespécies e novas espécies</h2></div>
+  <h3>Subespécie ou raça geográfica</h3>
+  <p>Quando uma população se espalha por ambientes diferentes, cada grupo pode se adaptar às condições do seu local e acumular diferenças. Esse processo, em que uma população original origina várias populações adaptadas a modos de vida distintos, chama-se <strong>radiação adaptativa</strong>.</p>
+  <p>Populações da mesma espécie que já têm diferenças reconhecíveis, mas ainda podem se cruzar e ter filhos férteis, são chamadas de <strong>subespécies</strong> ou <strong>raças geográficas</strong>. O nome científico de uma subespécie tem <strong>três palavras</strong>. Um exemplo é o cão doméstico, que muitos cientistas classificam como uma subespécie do lobo: <em>Canis lupus familiaris</em>.</p>
+  <h3>Como surge uma nova espécie</h3>
+  <p>A formação de novas espécies chama-se <strong>especiação</strong>. Seu modo mais comum é a <strong>cladogênese</strong> (do grego <em>klados</em>, ramo), a divisão de uma espécie ancestral em dois ou mais ramos:</p>
+  <ol class="etapas">
+    <li><strong>Isolamento geográfico</strong>: uma barreira, como um rio, uma montanha ou um braço de mar, separa duas populações da mesma espécie.</li>
+    <li><strong>Diversificação</strong>: cada população sofre mutações diferentes e é selecionada por um ambiente diferente. As diferenças se acumulam.</li>
+    <li><strong>Isolamento reprodutivo</strong>: depois de muito tempo, os indivíduos das duas populações já não conseguem se cruzar ou, se cruzam, têm filhos estéreis. Surgiram duas espécies.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte verde">{{svg:especiacao}}</div>
+    <div class="leg"><strong>Especiação.</strong> Se a barreira desaparecer <em>antes</em> do isolamento reprodutivo, as populações voltam a se cruzar e continuam sendo uma só espécie. Se desaparecer <em>depois</em>, elas já são espécies diferentes. Você vai estudar a especiação em detalhes no 3º ano, em Evolução.</div>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Nomenclatura científica</h2></div>
+  <p>Os nomes populares mudam de um idioma para outro e até de uma região para outra do mesmo país. Veja o caso de três pássaros do gênero <em>Paroaria</em>:</p>
+  <table>
+    <thead><tr><th style="width:34%">Espécie</th><th>Nomes populares</th></tr></thead>
+    <tbody>
+      <tr><td><em>Paroaria coronata</em></td><td>"Cardeal" no Sul do Brasil e "galo-da-campina" no Pantanal</td></tr>
+      <tr><td><em>Paroaria capitata</em></td><td>"Cardeal" no Pantanal</td></tr>
+      <tr><td><em>Paroaria dominicana</em></td><td>"Galo-da-campina" no Nordeste</td></tr>
+    </tbody>
+  </table>
+  <p>O mesmo nome popular serve para espécies diferentes, e a mesma espécie tem nomes diferentes. Para evitar confusão, cada espécie recebe um <strong>nome científico</strong> único, que segue regras internacionais. Hoje existem códigos de nomenclatura separados para animais, para plantas, algas e fungos, e para bactérias, mas as regras básicas são as mesmas.</p>
+  <div class="fig">
+    <div class="arte">{{svg:nomes}}</div>
+    <div class="leg"><strong>Uma língua para todos.</strong> O nome científico permite que um pesquisador brasileiro e um japonês saibam exatamente de qual espécie o outro está falando.</div>
+  </div>
+  <h3>As principais regras</h3>
+  <ol class="etapas">
+    <li>O nome científico é escrito em <strong>latim</strong> ou em palavras <strong>latinizadas</strong>. O latim não muda mais, porque não é língua falada no dia a dia de nenhum país.</li>
+    <li>O nome deve ser <strong>destacado</strong> do texto: em <em>itálico</em> quando impresso, ou <u>sublinhado</u> quando escrito à mão.</li>
+    <li>A nomenclatura é <strong>binomial</strong>: o nome da espécie tem duas palavras. A primeira é o <strong>gênero</strong> (epíteto genérico) e a segunda, o <strong>epíteto específico</strong>.</li>
+    <li>O gênero começa com letra <strong>maiúscula</strong> e o epíteto específico, com letra <strong>minúscula</strong>, mesmo quando homenageia uma pessoa ou um lugar. Ex.: <em>Trypanosoma cruzi</em>, em homenagem a Oswaldo Cruz.</li>
+    <li>O epíteto específico <strong>nunca aparece sozinho</strong>. Escrever só <em>domestica</em> não identifica nada: existem a mosca <em>Musca domestica</em> e a planta <em>Curcuma domestica</em>, por exemplo.</li>
+    <li>A <strong>subespécie</strong> tem nome <strong>trinomial</strong>, com o terceiro termo em minúscula: <em>Canis lupus familiaris</em>.</li>
+    <li>O <strong>subgênero</strong> vem entre parênteses, com inicial maiúscula, entre o gênero e o epíteto: <em>Aedes (Stegomyia) aegypti</em>.</li>
+    <li>Em trabalhos científicos, pode-se acrescentar o nome de quem descreveu a espécie e o ano, sem itálico: <em>Treponema pallidum</em> Schaudinn &amp; Hoffmann, 1905.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte verde">{{svg:etiqueta}}</div>
+    <div class="leg"><strong>Abreviações permitidas.</strong> Depois de escrever o nome completo uma vez, o gênero pode ser abreviado: <em>Homo sapiens</em> vira <em>H. sapiens</em>. Para indicar uma espécie não identificada de um gênero, usa-se <strong>sp.</strong> (<em>Canis</em> sp.); para várias espécies do gênero, <strong>spp.</strong> (<em>Canis</em> spp.).</div>
+  </div>
+  <h3>Nomes de família</h3>
+  <p>Os nomes das categorias acima do gênero não vão em itálico e começam com maiúscula. Nos animais, o nome da <strong>família</strong> termina em <strong>-idae</strong> (Felidae, Canidae, Hominidae, Culicidae). Nas plantas, termina em <strong>-aceae</strong> (Rosaceae, a família da rosa; Fabaceae, a do feijão).</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Na prova, confira três coisas no nome científico: <strong>duas palavras</strong>, <strong>gênero com maiúscula e epíteto com minúscula</strong>, e <strong>destaque</strong> (itálico ou sublinhado). Formas como "Canis Familiaris", "solanum tuberosum" e "Homo" sozinho estão erradas como nome de espécie.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Dois animais com o mesmo epíteto específico não são, por isso, parentes próximos. O peixe <em>Brycon cephalus</em> e a tainha <em>Mugil cephalus</em> pertencem a <strong>gêneros diferentes</strong> e, portanto, a espécies diferentes. Quem indica o parentesco mais próximo é o <strong>gênero</strong>.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Da taxonomia à Sistemática</h2></div>
+  <p>Depois da teoria da evolução de <strong>Charles Darwin</strong> (1859), a classificação ganhou uma base científica: se todos os seres vivos descendem de ancestrais comuns, os grupos da classificação devem refletir esse <strong>parentesco evolutivo</strong>. Duas espécies que se separaram há pouco tempo tendem a ser mais parecidas do que espécies que se separaram há muito tempo.</p>
+  <p>Hoje a taxonomia faz parte de um ramo maior da Biologia, a <strong>Sistemática</strong>, que estuda a <strong>biodiversidade</strong> e procura descobrir as relações de parentesco entre as espécies atuais e as que viveram no passado. Para isso, ela usa dados de anatomia, embriologia, fisiologia, comportamento, fósseis e, cada vez mais, comparações de <strong>DNA</strong> e de proteínas.</p>
+  <p>Um exemplo é o <strong>panda-gigante</strong>. Por se alimentar de bambu e se parecer com o panda-vermelho, ele já teve a classificação questionada. Estudos anatômicos e a análise do DNA mostraram que o panda-gigante é um <strong>urso</strong> (família Ursidae). As semelhanças com o panda-vermelho surgiram por adaptação à mesma dieta, e não por parentesco.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A classificação <strong>muda</strong> com novas descobertas, e isso é normal na ciência. O cão já foi chamado de <em>Canis familiaris</em> e hoje costuma ser tratado como <em>Canis lupus familiaris</em>. Na próxima apostila você vai ver como os cientistas representam o parentesco em <strong>árvores filogenéticas</strong> e <strong>cladogramas</strong>.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Taxonomia</strong>: classifica os seres vivos em grupos hierárquicos (<strong>táxons</strong>) e dá nomes a eles.</li>
+      <li><strong>Lineu</strong> (século XVIII) criou as categorias hierárquicas e a <strong>nomenclatura binomial</strong>. Era fixista.</li>
+      <li>Categorias, do maior para o menor: <strong>Domínio, Reino, Filo, Classe, Ordem, Família, Gênero, Espécie</strong>.</li>
+      <li>Rumo à espécie: menos seres e <strong>mais semelhanças</strong>. Rumo ao domínio: mais seres e menos semelhanças.</li>
+      <li><strong>Espécie</strong> (Dobzhansky e Mayr): cruzam em condições naturais e têm <strong>descendentes férteis</strong>. Mula e bardoto são híbridos estéreis.</li>
+      <li>O conceito biológico não serve para seres <strong>assexuados</strong> nem para <strong>fósseis</strong>.</li>
+      <li><strong>Especiação</strong>: isolamento geográfico → diversificação → <strong>isolamento reprodutivo</strong>.</li>
+      <li>Nome científico: <strong>latim</strong>, <strong>destacado</strong>, <strong>Gênero</strong> com maiúscula + <strong>epíteto</strong> com minúscula. Subespécie: três termos.</li>
+      <li>Família: <strong>-idae</strong> em animais e <strong>-aceae</strong> em plantas.</li>
+      <li>Hoje a classificação procura refletir o <strong>parentesco evolutivo</strong> (Sistemática).</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Assinale a sequência correta das categorias taxonômicas, da mais abrangente para a menos abrangente.</p>
+    <ol class="longas">
+      <li>a) Reino, classe, filo, ordem, gênero, família, espécie.</li>
+      <li>b) Reino, filo, classe, ordem, família, gênero, espécie.</li>
+      <li>c) Reino, filo, ordem, classe, família, gênero, espécie.</li>
+      <li>d) Espécie, gênero, família, ordem, classe, filo, reino.</li>
+      <li>e) Reino, filo, classe, família, ordem, gênero, espécie.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span>O cão doméstico, o lobo e o coiote pertencem ao gênero <em>Canis</em>. Portanto, esses animais obrigatoriamente pertencem à mesma</p>
+    <ol>
+      <li>a) espécie.</li>
+      <li>b) subespécie.</li>
+      <li>c) família.</li>
+      <li>d) raça.</li>
+      <li>e) população.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span>Espera-se encontrar o maior grau de semelhança entre dois organismos que pertencem a um(a) mesmo(a)</p>
+    <ol>
+      <li>a) classe.</li>
+      <li>b) filo.</li>
+      <li>c) ordem.</li>
+      <li>d) gênero.</li>
+      <li>e) família.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span>Qual alternativa apresenta o nome científico de uma espécie escrito corretamente?</p>
+    <ol>
+      <li>a) <em>Canis Familiaris</em></li>
+      <li>b) <em>Homo</em></li>
+      <li>c) <em>solanum tuberosum</em></li>
+      <li>d) <em>Zea mays</em></li>
+      <li>e) Felis catus (sem destaque)</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span>O cruzamento entre uma égua e um jumento produz a mula, um animal geralmente estéril. Com base no conceito biológico de espécie, é correto concluir que</p>
+    <ol class="longas">
+      <li>a) égua e jumento pertencem à mesma espécie, pois conseguem se cruzar.</li>
+      <li>b) égua e jumento pertencem a espécies diferentes, pois o descendente não é fértil.</li>
+      <li>c) a mula é uma nova espécie, formada pela união de duas outras.</li>
+      <li>d) égua e jumento pertencem a gêneros diferentes.</li>
+      <li>e) o conceito biológico de espécie não se aplica a mamíferos.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span>Dois mosquitos foram identificados como <em>Aedes (Stegomyia) aegypti</em> e <em>Anopheles (Nyssorhynchus) darlingi</em>. A palavra entre parênteses indica, em cada nome, o</p>
+    <ol>
+      <li>a) subgênero.</li>
+      <li>b) autor da espécie.</li>
+      <li>c) epíteto específico.</li>
+      <li>d) subespécie.</li>
+      <li>e) nome popular.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>Leões e tigres já foram cruzados em zoológicos, e alguns híbridos foram férteis. Mesmo assim, os biólogos os consideram espécies diferentes porque</p>
+    <ol class="longas">
+      <li>a) pertencem a gêneros diferentes.</li>
+      <li>b) na natureza vivem em ambientes diferentes e não se cruzam, estando reprodutivamente isolados.</li>
+      <li>c) todos os seus híbridos são estéreis.</li>
+      <li>d) o conceito de espécie só usa a aparência dos animais.</li>
+      <li>e) os híbridos só nascem por reprodução assexuada.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>Os peixes <em>Brycon cephalus</em> e <em>Mugil cephalus</em> têm o mesmo epíteto específico. Sobre eles, é correto afirmar que</p>
+    <ol class="longas">
+      <li>a) são da mesma espécie, pois têm o mesmo epíteto específico.</li>
+      <li>b) são do mesmo gênero e de espécies diferentes.</li>
+      <li>c) são de gêneros diferentes e, portanto, de espécies diferentes.</li>
+      <li>d) são subespécies da mesma espécie.</li>
+      <li>e) seus nomes estão errados, pois dois seres não podem ter o mesmo epíteto.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) O nome científico do gato doméstico é <em>Felis catus</em>; o do gato-selvagem, <em>Felis silvestris</em>; e o do leão, <em>Panthera leo</em>. a) Qual desses animais é mais aparentado com o gato doméstico, segundo a classificação? Justifique. b) Entre os nomes Felinaceae, Felidae e Felinus, qual indica corretamente a família desses animais?</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Explique por que os cientistas usam nomes científicos em latim, em vez dos nomes populares, citando um exemplo de confusão causada por nomes populares.</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Uma população de roedores foi dividida por um rio que mudou de curso. Descreva o que precisa acontecer para que as duas populações se tornem espécies diferentes.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. B.</strong> A ordem correta é reino, filo, classe, ordem, família, gênero e espécie. Acima do reino, muitos autores colocam o domínio.</div>
+  <div class="item"><strong>2. C.</strong> Quem é do mesmo gênero é também da mesma família, ordem, classe, filo e reino. Cão, lobo e coiote são da família Canidae. Eles não são, necessariamente, da mesma espécie.</div>
+  <div class="item"><strong>3. D.</strong> Das categorias citadas, o gênero é a menos abrangente. Quanto mais próximo da espécie, maior a semelhança entre os membros do grupo.</div>
+  <div class="item"><strong>4. D.</strong> <em>Zea mays</em> (milho) tem duas palavras, gênero com maiúscula, epíteto com minúscula e destaque. Em (a) o epíteto está com maiúscula; (b) é só o gênero; (c) o gênero está com minúscula; (e) falta o destaque.</div>
+  <div class="item"><strong>5. B.</strong> Pelo conceito biológico, a espécie exige descendentes férteis. Como a mula é estéril, égua e jumento são espécies diferentes do mesmo gênero, <em>Equus</em>.</div>
+  <div class="item"><strong>6. A.</strong> O subgênero é escrito entre parênteses, com inicial maiúscula, entre o gênero e o epíteto específico.</div>
+  <div class="item"><strong>7. B.</strong> O conceito biológico considera o cruzamento em condições naturais. Leões e tigres vivem em continentes e ambientes diferentes e não se cruzam na natureza. São do mesmo gênero, <em>Panthera</em>.</div>
+  <div class="item"><strong>8. C.</strong> O que indica o parentesco próximo é o gênero. <em>Brycon</em> e <em>Mugil</em> são gêneros diferentes; o epíteto igual é só coincidência, e as regras permitem isso.</div>
+  <div class="item"><strong>9.</strong> a) O gato-selvagem, pois é do mesmo gênero (<em>Felis</em>) que o gato doméstico; o leão é de outro gênero (<em>Panthera</em>). b) Felidae: nos animais, o nome da família termina em -idae.</div>
+  <div class="item"><strong>10.</strong> O nome científico é único e universal, em uma língua que não muda, e evita confusões. Exemplo: "galo-da-campina" designa <em>Paroaria coronata</em> no Pantanal e <em>Paroaria dominicana</em> no Nordeste; e "cardeal" designa espécies diferentes no Sul e no Pantanal.</div>
+  <div class="item"><strong>11.</strong> Isoladas pelo rio, as populações deixam de trocar genes. Cada uma acumula mutações diferentes e é selecionada por seu ambiente. Elas serão espécies diferentes quando surgir o isolamento reprodutivo: mesmo em contato, não se cruzam ou geram filhos estéreis.</div>
+  </div>
+</section>
+
+</body>
+</html>

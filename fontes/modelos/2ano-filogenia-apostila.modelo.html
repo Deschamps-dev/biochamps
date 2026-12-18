@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Filogenia · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+
+  /* ===== Diagramas (cladogramas e esquemas) ===== */
+  .diagrama { margin: 4mm 0 5mm; break-inside: avoid; background: var(--fundo); border-radius: 4mm; padding: 4mm 5mm 3mm; }
+  .diagrama svg { width: 100%; height: auto; display: block; font-family: "Open Sans", Arial, sans-serif; }
+  .diagrama .leg { font-size: 9.4pt; color: var(--cinza); margin-top: 2mm; text-align: justify; }
+  .diagrama .leg strong { color: var(--preto); }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+</style>
+</head>
+<body>
+
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:cladograma}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:36pt">Filogenia</h1>
+    <div class="barra">Árvores filogenéticas e cladogramas</div>
+    <p class="sub">Como os cientistas descobrem e desenham o parentesco evolutivo entre os seres vivos.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Classificação e evolução</li>
+    <li>Árvores filogenéticas</li>
+    <li>Homologias e analogias</li>
+    <li>Sistemática filogenética (cladística)</li>
+    <li>Como ler um cladograma</li>
+    <li>O cladograma dos vertebrados</li>
+    <li>Grupos monofiléticos, parafiléticos e polifiléticos</li>
+    <li>O DNA conta a história</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Cladogramas aparecem em quase toda prova de Biologia. Treine com lápis na mão: refaça os esquemas, marque os nós e pinte os grupos. No site Biochamps você encontra também os <strong>slides</strong>, os <strong>flashcards</strong>, o <strong>mapa mental</strong> e uma <strong>ficha interativa</strong> para montar o cladograma dos vertebrados.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Classificação e evolução</h2></div>
+  <p>Na apostila de Taxonomia vimos que Lineu agrupava os seres vivos pelas semelhanças, sem pensar em evolução. Em 1859, a teoria de <strong>Charles Darwin</strong> mudou esse cenário. Segundo a teoria evolucionista, todos os seres vivos atuais descendem dos primeiros seres que surgiram na Terra há bilhões de anos. A vida foi se diversificando: espécies originaram outras espécies, e todos nós somos "parentes" em algum grau.</p>
+  <p>Com isso, a classificação ganhou uma base científica. O objetivo passou a ser reunir nos mesmos grupos os seres que têm <strong>ancestrais comuns</strong>. O próprio Darwin escreveu que, aceitando a evolução, as classificações se tornariam "genealogias".</p>
+  <div class="fig">
+    <div class="arte">{{svg:ancestral}}</div>
+    <div class="leg"><strong>Parentesco é questão de tempo.</strong> Duas espécies que se separaram de um ancestral há pouco tempo tendem a ser mais parecidas. Nosso ancestral comum com os chimpanzés viveu há poucos milhões de anos; com as aves, há mais de 250 milhões de anos.</div>
+  </div>
+  <p>O ramo da Biologia que estuda a diversidade da vida e as relações de parentesco entre os seres vivos é a <strong>Sistemática</strong>. A história evolutiva de um grupo chama-se <strong>filogenia</strong> (do grego <em>phylon</em>, grupo, e <em>genesis</em>, origem).</p>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Árvores filogenéticas</h2></div>
+  <p>A filogenia é representada por um diagrama em forma de árvore, a <strong>árvore filogenética</strong>. O naturalista alemão <strong>Ernst Haeckel</strong> (1834–1919) desenhou algumas das primeiras árvores desse tipo, ainda bem "artísticas". Hoje elas são esquemáticas, mas a lógica é a mesma:</p>
+  <ul class="marcadores">
+    <li>Cada <strong>ponta</strong> de ramo (terminal) representa uma espécie ou um grupo.</li>
+    <li>Cada <strong>bifurcação</strong> (nó) indica que uma espécie ancestral se dividiu em duas, ou seja, que houve especiação.</li>
+    <li>Descendo por dois ramos até o ponto em que eles se encontram, chegamos ao <strong>ancestral comum mais recente</strong> dos dois.</li>
+    <li>O tempo corre <strong>da base (passado) para as pontas (presente)</strong>.</li>
+  </ul>
+  <div class="diagrama">
+    <svg viewBox="0 0 600 206.0" xmlns="http://www.w3.org/2000/svg">
+<line x1="160.0" y1="196.0" x2="160.0" y2="180.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="160.0" y1="180.0" x2="300.0" y2="40" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="160.0" y1="180.0" x2="60.0" y2="40" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="140.0" y1="40" x2="220.0" y2="120.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="220.0" y1="40" x2="260.0" y2="80.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<circle cx="220.0" cy="120.0" r="4.5" fill="#3815E8"/>
+<circle cx="260.0" cy="80.0" r="4.5" fill="#3815E8"/>
+<circle cx="160.0" cy="180.0" r="4.5" fill="#3815E8"/>
+<text x="60.0" y="32" text-anchor="middle" font-size="15" font-weight="700" fill="#141414">A</text>
+<text x="140.0" y="32" text-anchor="middle" font-size="15" font-weight="700" fill="#141414">B</text>
+<text x="220.0" y="32" text-anchor="middle" font-size="15" font-weight="700" fill="#141414">C</text>
+<text x="300.0" y="32" text-anchor="middle" font-size="15" font-weight="700" fill="#141414">D</text>
+<line x1="233.0" y1="93.0" x2="247.0" y2="107.0" stroke="#1C8D70" stroke-width="6" stroke-linecap="round"/>
+<text x="252.0" y="116.0" font-size="12" fill="#1C8D70" font-weight="700">apomorfia</text>
+<g font-size="13" fill="#3815E8" font-weight="700">
+<text x="345" y="44">← terminais: grupos atuais</text>
+<text x="345" y="84" fill="#1C8D70">← C e D: grupos-irmãos</text>
+<text x="345" y="124">← nó: ancestral comum dos ramos</text>
+<text x="363" y="140" font-weight="400" fill="#55555F">acima dele (aqui, de B, C e D)</text>
+<text x="345" y="184">← raiz: ancestral comum de todos</text>
+</g></svg>
+    <div class="leg"><strong>Partes de uma árvore filogenética.</strong> C e D compartilham um ancestral exclusivo (o nó mais alto), por isso são <strong>grupos-irmãos</strong>: são mais aparentados entre si do que com B ou A. A marca verde indica uma novidade evolutiva que surgiu no ancestral de C e D.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Ao classificar cavalos, antas e rinocerontes na mesma ordem (Perissodactyla), os cientistas indicam que eles tiveram um <strong>ancestral comum</strong> no passado. Quanto mais "para baixo" fica o nó que une dois grupos, mais antigo é o ancestral e mais distante o parentesco.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Homologias e analogias</h2></div>
+  <p>Para montar uma filogenia, o sistemata compara características dos seres vivos: anatomia, embriologia, fisiologia, comportamento e moléculas. Mas nem toda semelhança indica parentesco. É preciso distinguir dois tipos.</p>
+  <h3>Homologia: mesma origem</h3>
+  <p><strong>Órgãos homólogos</strong> têm a <strong>mesma origem embrionária</strong> e o mesmo plano estrutural, herdados de um ancestral comum, mesmo que hoje tenham funções diferentes. O braço humano, a nadadeira do golfinho, a asa do morcego e a asa da ave têm os mesmos ossos: úmero, rádio, ulna, carpos, metacarpos e falanges.</p>
+  <div class="fig">
+    <div class="arte">{{svg:homologia}}</div>
+    <div class="leg"><strong>Membro anterior dos vertebrados.</strong> O mesmo conjunto de ossos foi modificado para pegar, nadar, voar e correr. A diversificação de estruturas homólogas por adaptação a modos de vida diferentes chama-se <strong>divergência evolutiva</strong> (ou irradiação adaptativa).</div>
+  </div>
+  <h3>Analogia: mesma função</h3>
+  <p><strong>Órgãos análogos</strong> desempenham <strong>funções parecidas</strong>, mas têm <strong>origens diferentes</strong> e surgiram de forma independente. As asas de um inseto e as de uma ave servem para voar, mas a asa do inseto é uma expansão da parede do corpo, sem ossos, enquanto a da ave é um membro com esqueleto.</p>
+  <div class="figs3">
+    <div><div class="arte">{{svg:analogia}}</div><strong>Asas</strong>Inseto e ave: mesma função, origens diferentes.</div>
+    <div><div class="arte">{{svg:convergencia}}</div><strong>Corpo hidrodinâmico</strong>Tubarão e golfinho: forma parecida, grupos distantes.</div>
+    <div><div class="arte">{{svg:homologia}}</div><strong>Membro anterior</strong>Mesma origem, funções diferentes.</div>
+  </div>
+  <p>Quando o mesmo ambiente seleciona formas parecidas em grupos pouco aparentados, ocorre a <strong>convergência evolutiva</strong>. O corpo hidrodinâmico apareceu de forma independente nos peixes, nos golfinhos (mamíferos), nos pinguins (aves) e nos ictiossauros, répteis marinhos extintos.</p>
+  <table>
+    <thead><tr><th style="width:22%"></th><th>Homologia</th><th>Analogia</th></tr></thead>
+    <tbody>
+      <tr><td>Origem embrionária</td><td>Mesma</td><td>Diferente</td></tr>
+      <tr><td>Função</td><td>Pode ser igual ou diferente</td><td>Igual ou parecida</td></tr>
+      <tr><td>Indica parentesco?</td><td><strong>Sim</strong>: herança de ancestral comum</td><td><strong>Não</strong>: adaptação a modos de vida parecidos</td></tr>
+      <tr><td>Processo</td><td>Divergência evolutiva</td><td>Convergência evolutiva</td></tr>
+      <tr><td>Exemplo</td><td>Braço humano e asa do morcego</td><td>Asa da borboleta e asa do morcego</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O <strong>panda-gigante</strong> e o <strong>panda-vermelho</strong> comem bambu e têm semelhanças no crânio e nos dentes. Durante anos se discutiu se eram parentes próximos. A anatomia detalhada e o DNA mostraram que o panda-gigante é um <strong>urso</strong>, e o panda-vermelho é de outra família. As semelhanças são <strong>analogias</strong>, causadas pela mesma dieta.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Sistemática filogenética</h2></div>
+  <p>Por volta de 1950, o entomólogo alemão <strong>Willi Hennig</strong> (1913–1976) propôs um método para classificar os seres vivos com base estritamente na ancestralidade: a <strong>sistemática filogenética</strong>, que ficou conhecida como <strong>cladística</strong> (do grego <em>klados</em>, ramo).</p>
+  <p>A ideia central é simples: <strong>se uma novidade evolutiva surge em uma espécie, todas as espécies descendentes dela herdam essa novidade</strong>. Assim, um conjunto de espécies que compartilha uma novidade descende do ancestral em que ela surgiu e forma um grupo natural, o <strong>clado</strong>.</p>
+  <h3>Os termos da cladística</h3>
+  <table>
+    <thead><tr><th style="width:24%">Termo</th><th>Significado</th></tr></thead>
+    <tbody>
+      <tr><td>Plesiomorfia</td><td>Característica <strong>ancestral</strong> (primitiva), herdada de um ancestral mais antigo. Ex.: dois pares de asas nos insetos.</td></tr>
+      <tr><td>Apomorfia</td><td>Característica <strong>derivada</strong>: uma novidade evolutiva, modificação de uma característica ancestral.</td></tr>
+      <tr><td>Sinapomorfia</td><td>Apomorfia <strong>compartilhada</strong> por dois ou mais grupos. É ela que revela o parentesco e define um clado.</td></tr>
+      <tr><td>Clado</td><td>Grupo formado por um <strong>ancestral e todos os seus descendentes</strong>.</td></tr>
+      <tr><td>Grupo-irmão</td><td>Os dois ramos que saem de um mesmo nó. São os parentes mais próximos um do outro.</td></tr>
+      <tr><td>Homoplasia</td><td>Semelhança que <strong>não</strong> vem de ancestral comum, como as que surgem por convergência. Não serve para agrupar.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte verde">{{svg:cladograma}}</div>
+    <div class="leg"><strong>Exemplo dos dípteros.</strong> A maioria dos insetos tem dois pares de asas (plesiomorfia). Moscas e pernilongos têm um só par: o segundo foi transformado em <strong>halteres</strong>, pequenas estruturas de equilíbrio. Essa apomorfia, compartilhada por todos eles, mostra que descendem de um mesmo ancestral e forma o clado Diptera ("duas asas").</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Na cladística, só as características <strong>derivadas compartilhadas</strong> (sinapomorfias) servem para agrupar. Ter uma característica ancestral em comum, como "não ter penas", não prova parentesco próximo: lagartos e sapos não têm penas, mas isso não os torna um grupo natural.</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Como ler um cladograma</h2></div>
+  <p>A cladística expressa suas hipóteses em <strong>cladogramas</strong>, diagramas em forma de árvore que mostram a ordem em que os grupos se separaram e as novidades evolutivas de cada ramo. Eles são <strong>hipóteses testáveis</strong>: novos dados podem confirmá-los ou mudá-los.</p>
+  <h3>Regras de leitura</h3>
+  <ol class="etapas">
+    <li><strong>Procure os nós.</strong> O parentesco é dado pelo ancestral comum mais recente, e não pela distância entre os nomes no papel.</li>
+    <li><strong>Grupos-irmãos</strong> saem do mesmo nó. Quanto mais recente o nó comum, mais próximo o parentesco.</li>
+    <li><strong>Novidades</strong> marcadas num ramo valem para todos os grupos acima da marca.</li>
+    <li><strong>Os ramos podem girar</strong> em torno do nó sem mudar nada. A ordem dos nomes nas pontas não importa.</li>
+    <li>Quando três ou mais ramos saem do mesmo ponto (<strong>politomia</strong>), a relação entre eles ainda não foi resolvida.</li>
+  </ol>
+  <div class="duas">
+    <div class="diagrama"><svg viewBox="0 0 260 176.0" xmlns="http://www.w3.org/2000/svg">
+<line x1="110.0" y1="166.0" x2="110.0" y2="150.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="110.0" y1="150.0" x2="220.0" y2="40" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="110.0" y1="150.0" x2="40.0" y2="40" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="130.0" y1="40" x2="175.0" y2="85.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<circle cx="175.0" cy="85.0" r="4.5" fill="#3815E8"/>
+<circle cx="110.0" cy="150.0" r="4.5" fill="#3815E8"/>
+<text x="40.0" y="32" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141414">Lagarto</text>
+<text x="130.0" y="32" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141414">Crocodilo</text>
+<text x="220.0" y="32" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141414">Ave</text>
+</svg></div>
+    <div class="diagrama"><svg viewBox="0 0 260 176.0" xmlns="http://www.w3.org/2000/svg">
+<line x1="110.0" y1="166.0" x2="110.0" y2="150.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="110.0" y1="150.0" x2="220.0" y2="40" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="110.0" y1="150.0" x2="40.0" y2="40" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="130.0" y1="40" x2="175.0" y2="85.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<circle cx="175.0" cy="85.0" r="4.5" fill="#3815E8"/>
+<circle cx="110.0" cy="150.0" r="4.5" fill="#3815E8"/>
+<text x="40.0" y="32" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141414">Lagarto</text>
+<text x="130.0" y="32" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141414">Ave</text>
+<text x="220.0" y="32" text-anchor="middle" font-size="12.5" font-weight="700" fill="#141414">Crocodilo</text>
+</svg></div>
+  </div>
+  <p>Os dois cladogramas acima dizem <strong>a mesma coisa</strong>: crocodilo e ave são grupos-irmãos, e o lagarto é mais distante dos dois. Girar o nó só trocou a posição dos nomes.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Três erros comuns: (1) achar que a espécie da ponta direita é "mais evoluída" (todas as espécies atuais evoluíram pelo mesmo tempo); (2) achar que uma espécie atual é ancestral de outra atual (os ancestrais estão nos nós); (3) ler o parentesco pela vizinhança dos nomes, em vez de pelos nós.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>O cladograma dos vertebrados</h2></div>
+  <p>Este é um dos cladogramas mais cobrados em prova. Cada marca indica uma novidade evolutiva que surgiu num ancestral e foi herdada por todos os grupos acima dela.</p>
+  <div class="diagrama">
+    <svg viewBox="0 0 640 366.0" xmlns="http://www.w3.org/2000/svg">
+<line x1="300.0" y1="356.0" x2="300.0" y2="340.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="300.0" y1="340.0" x2="600.0" y2="40" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="300.0" y1="340.0" x2="40.0" y2="40" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="120.0" y1="40" x2="360.0" y2="280.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="200.0" y1="40" x2="400.0" y2="240.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="280.0" y1="40" x2="440.0" y2="200.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="360.0" y1="40" x2="480.0" y2="160.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="440.0" y1="40" x2="520.0" y2="120.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="520.0" y1="40" x2="560.0" y2="80.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<circle cx="360.0" cy="280.0" r="4.5" fill="#3815E8"/>
+<circle cx="400.0" cy="240.0" r="4.5" fill="#3815E8"/>
+<circle cx="440.0" cy="200.0" r="4.5" fill="#3815E8"/>
+<circle cx="480.0" cy="160.0" r="4.5" fill="#3815E8"/>
+<circle cx="520.0" cy="120.0" r="4.5" fill="#3815E8"/>
+<circle cx="560.0" cy="80.0" r="4.5" fill="#3815E8"/>
+<circle cx="300.0" cy="340.0" r="4.5" fill="#3815E8"/>
+<text x="40.0" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">Lampreia</text>
+<text x="120.0" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">Tubarão</text>
+<text x="200.0" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">Peixe</text>
+<text x="200.0" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">ósseo</text>
+<text x="280.0" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">Sapo</text>
+<text x="360.0" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">Mamífero</text>
+<text x="440.0" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">Lagarto</text>
+<text x="520.0" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">Crocodilo</text>
+<text x="600.0" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#141414">Ave</text>
+<line x1="323.0" y1="303.0" x2="337.0" y2="317.0" stroke="#1C8D70" stroke-width="6" stroke-linecap="round"/>
+<text x="342.0" y="326.0" font-size="12" fill="#1C8D70" font-weight="700">2 mandíbula</text>
+<line x1="373.0" y1="253.0" x2="387.0" y2="267.0" stroke="#1C8D70" stroke-width="6" stroke-linecap="round"/>
+<text x="392.0" y="276.0" font-size="12" fill="#1C8D70" font-weight="700">3 esqueleto ósseo</text>
+<line x1="413.0" y1="213.0" x2="427.0" y2="227.0" stroke="#1C8D70" stroke-width="6" stroke-linecap="round"/>
+<text x="432.0" y="236.0" font-size="12" fill="#1C8D70" font-weight="700">4 quatro membros</text>
+<line x1="453.0" y1="173.0" x2="467.0" y2="187.0" stroke="#1C8D70" stroke-width="6" stroke-linecap="round"/>
+<text x="472.0" y="196.0" font-size="12" fill="#1C8D70" font-weight="700">5 âmnio</text>
+<line x1="407.0" y1="101.0" x2="421.0" y2="87.0" stroke="#E07A00" stroke-width="6" stroke-linecap="round"/>
+<text x="402.0" y="98.0" text-anchor="end" font-size="12" fill="#E07A00" font-weight="700">6</text>
+<line x1="575.0" y1="65.0" x2="589.0" y2="51.0" stroke="#E07A00" stroke-width="6" stroke-linecap="round"/>
+<text x="594.0" y="62.0" text-anchor="start" font-size="12" fill="#E07A00" font-weight="700">7</text>
+<text x="10" y="330" font-size="12" fill="#1C8D70" font-weight="700">1 crânio: na base (todos têm)</text></svg>
+    <div class="leg"><strong>Novidades evolutivas dos vertebrados.</strong> 1. Crânio (todos os grupos do esquema). 2. Mandíbula. 3. Esqueleto ósseo. 4. Quatro membros (tetrápodes). 5. Âmnio, a bolsa que protege o embrião no ovo (amniotas). 6. Pelos e glândulas mamárias (só nos mamíferos). 7. Penas (só nas aves, entre os grupos atuais).</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:26%">Novidade</th><th style="width:30%">Grupo que ela define</th><th>Quem tem</th></tr></thead>
+    <tbody>
+      <tr><td>Mandíbula</td><td>Gnatostomados</td><td>Todos, menos a lampreia</td></tr>
+      <tr><td>Esqueleto ósseo</td><td>Osteíctes</td><td>Peixes ósseos e tetrápodes (o tubarão tem esqueleto cartilaginoso)</td></tr>
+      <tr><td>Quatro membros</td><td>Tetrápodes</td><td>Anfíbios, mamíferos, répteis e aves</td></tr>
+      <tr><td>Âmnio</td><td>Amniotas</td><td>Mamíferos, répteis e aves</td></tr>
+      <tr><td>Pelos e mamas</td><td>Mamíferos</td><td>Só os mamíferos</td></tr>
+      <tr><td>Penas</td><td>Aves</td><td>Aves atuais (e alguns dinossauros extintos)</td></tr>
+    </tbody>
+  </table>
+  <h3>Aves são répteis?</h3>
+  <p>Repare no cladograma: o parente vivo mais próximo das aves é o <strong>crocodilo</strong>, e não o lagarto. Aves e crocodilos são os únicos sobreviventes dos <strong>arcossauros</strong>, grupo que incluía os dinossauros. Fósseis de dinossauros com penas, como os descobertos na China a partir dos anos 1990, reforçaram essa relação.</p>
+  <p>Por isso, a cladística defende que as aves sejam incluídas no grupo dos répteis. Na classificação tradicional, porém, Reptilia e Aves continuam sendo duas classes separadas, e muitos livros ainda usam essa divisão.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Para ordenar o surgimento das características, leia o cladograma de baixo para cima: <strong>crânio → mandíbula → esqueleto ósseo → quatro membros → âmnio</strong>. As novidades mais próximas da raiz são as mais antigas e as mais compartilhadas.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Mono, para e polifiléticos</h2></div>
+  <p>A cladística aceita como grupos válidos apenas os que reúnem um ancestral e <strong>todos</strong> os seus descendentes. Por isso é importante reconhecer os três tipos de agrupamento:</p>
+  <div class="diagrama"><div class="duas" style="align-items:center"><svg viewBox="0 0 440 294.0" xmlns="http://www.w3.org/2000/svg">
+<rect x="96.5" y="48" width="334.1" height="24" rx="8" fill="#3815E8" opacity=".2"/>
+<text x="263.5" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#3815E8">Amniotas</text>
+<line x1="200.0" y1="284.0" x2="200.0" y2="268.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="200.0" y1="268.0" x2="394.0" y2="74" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="200.0" y1="268.0" x2="46.0" y2="74" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="133.0" y1="74" x2="263.5" y2="204.5" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="220.0" y1="74" x2="307.0" y2="161.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="307.0" y1="74" x2="350.5" y2="117.5" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<circle cx="263.5" cy="204.5" r="4.5" fill="#3815E8"/>
+<circle cx="307.0" cy="161.0" r="4.5" fill="#3815E8"/>
+<circle cx="350.5" cy="117.5" r="4.5" fill="#3815E8"/>
+<circle cx="200.0" cy="268.0" r="4.5" fill="#3815E8"/>
+<text x="46.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Sapo</text>
+<text x="133.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Mamífero</text>
+<text x="220.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Lagarto</text>
+<text x="307.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Crocodilo</text>
+<text x="394.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Ave</text>
+</svg><div class="leg"><strong style="color:#3815E8">Monofilético.</strong> O ancestral comum e <strong>todos</strong> os seus descendentes. É um clado. Ex.: amniotas, mamíferos, aves.</div></div></div>
+  <div class="diagrama"><div class="duas" style="align-items:center"><svg viewBox="0 0 440 294.0" xmlns="http://www.w3.org/2000/svg">
+<rect x="183.5" y="48" width="160.1" height="24" rx="8" fill="#E07A00" opacity=".2"/>
+<text x="263.5" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#E07A00">"Répteis"</text>
+<line x1="200.0" y1="284.0" x2="200.0" y2="268.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="200.0" y1="268.0" x2="394.0" y2="74" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="200.0" y1="268.0" x2="46.0" y2="74" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="133.0" y1="74" x2="263.5" y2="204.5" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="220.0" y1="74" x2="307.0" y2="161.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="307.0" y1="74" x2="350.5" y2="117.5" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<circle cx="263.5" cy="204.5" r="4.5" fill="#3815E8"/>
+<circle cx="307.0" cy="161.0" r="4.5" fill="#3815E8"/>
+<circle cx="350.5" cy="117.5" r="4.5" fill="#3815E8"/>
+<circle cx="200.0" cy="268.0" r="4.5" fill="#3815E8"/>
+<text x="46.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Sapo</text>
+<text x="133.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Mamífero</text>
+<text x="220.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Lagarto</text>
+<text x="307.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Crocodilo</text>
+<text x="394.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Ave</text>
+</svg><div class="leg"><strong style="color:#E07A00">Parafilético.</strong> O ancestral comum e só <strong>parte</strong> dos descendentes. Ex.: "répteis" sem as aves; "peixes" sem os tetrápodes.</div></div></div>
+  <div class="diagrama"><div class="duas" style="align-items:center"><svg viewBox="0 0 440 294.0" xmlns="http://www.w3.org/2000/svg">
+<rect x="96.5" y="48" width="73.1" height="24" rx="8" fill="#1C8D70" opacity=".2"/>
+<rect x="357.5" y="48" width="73.1" height="24" rx="8" fill="#1C8D70" opacity=".2"/>
+<line x1="200.0" y1="284.0" x2="200.0" y2="268.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="200.0" y1="268.0" x2="394.0" y2="74" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="200.0" y1="268.0" x2="46.0" y2="74" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="133.0" y1="74" x2="263.5" y2="204.5" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="220.0" y1="74" x2="307.0" y2="161.0" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<line x1="307.0" y1="74" x2="350.5" y2="117.5" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+<circle cx="263.5" cy="204.5" r="4.5" fill="#3815E8"/>
+<circle cx="307.0" cy="161.0" r="4.5" fill="#3815E8"/>
+<circle cx="350.5" cy="117.5" r="4.5" fill="#3815E8"/>
+<circle cx="200.0" cy="268.0" r="4.5" fill="#3815E8"/>
+<text x="46.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Sapo</text>
+<text x="133.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Mamífero</text>
+<text x="220.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Lagarto</text>
+<text x="307.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Crocodilo</text>
+<text x="394.0" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">Ave</text>
+</svg><div class="leg"><strong style="color:#1C8D70">Polifilético.</strong> Ramos de linhagens diferentes, reunidos por uma semelhança convergente, <strong>sem</strong> o ancestral comum. Ex.: "animais endotérmicos" (mamíferos e aves).</div></div></div>
+  <ul class="marcadores">
+    <li><strong>Monofilético</strong>: inclui o ancestral comum e <strong>todos</strong> os seus descendentes. É o único aceito pela cladística.</li>
+    <li><strong>Parafilético</strong>: inclui o ancestral comum, mas <strong>deixa de fora</strong> alguns descendentes. Os répteis tradicionais excluem as aves, que descendem do mesmo ancestral.</li>
+    <li><strong>Polifilético</strong>: junta grupos por uma semelhança que surgiu <strong>independentemente</strong> (convergência). A endotermia (temperatura do corpo constante) surgiu separadamente nas aves e nos mamíferos.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte">{{svg:monofiletico}}</div>
+    <div class="leg"><strong>Como testar.</strong> Escolha o nó mais recente que une todos os membros do grupo. Se o grupo inclui <strong>todos</strong> os ramos acima desse nó, é monofilético. Se faltar algum, é parafilético. Se o grupo só se forma juntando ramos de lugares diferentes por uma semelhança convergente, é polifilético.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Por essas razões, alguns grupos tradicionais, como os "protistas", são criticados: eles reúnem seres de origens evolutivas diferentes. Você vai ver isso na apostila de Domínios e reinos.</p>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>O DNA conta a história</h2></div>
+  <p>Até poucas décadas atrás, as filogenias se baseavam quase só na anatomia. Hoje, técnicas de Biologia Molecular permitem comparar a sequência de <strong>DNA</strong>, de <strong>RNA</strong> e de <strong>proteínas</strong> de diferentes espécies. Como o DNA é herdado e sofre mutações ao longo do tempo, <strong>quanto mais parecidas as sequências, mais recente o ancestral comum</strong>.</p>
+  <div class="fig">
+    <div class="arte">{{svg:dna}}</div>
+    <div class="leg"><strong>Comparação de sequências.</strong> Cada diferença entre duas sequências é uma mutação acumulada desde a separação das linhagens. Contando as diferenças, os cientistas estimam o grau de parentesco e até o tempo de separação, a ideia do <strong>relógio molecular</strong>.</div>
+  </div>
+  <p>A comparação molecular confirmou muitos agrupamentos antigos e trouxe surpresas. Os dados mostram, por exemplo, que o <strong>peixe-boi</strong> é mais aparentado com os <strong>elefantes</strong> do que com as baleias e os golfinhos, apesar de viver na água. As semelhanças com os cetáceos são convergências.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Questões de ENEM costumam trazer uma tabela com o número de diferenças entre sequências de DNA ou de aminoácidos de várias espécies e pedir o cladograma. Regra: as espécies com <strong>menos diferenças</strong> entre si são grupos-irmãos e ficam no nó mais recente.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Depois de <strong>Darwin</strong>, a classificação procura refletir o <strong>parentesco evolutivo</strong>.</li>
+      <li><strong>Árvore filogenética</strong>: terminais (grupos), nós (ancestrais comuns), raiz; o tempo vai da base às pontas.</li>
+      <li><strong>Homologia</strong>: mesma origem, indica parentesco (divergência). <strong>Analogia</strong>: mesma função, origem diferente (convergência).</li>
+      <li><strong>Hennig</strong> criou a cladística: só <strong>sinapomorfias</strong> (novidades compartilhadas) definem grupos.</li>
+      <li><strong>Plesiomorfia</strong> = característica ancestral; <strong>apomorfia</strong> = característica derivada.</li>
+      <li>Num cladograma, o parentesco é dado pelos <strong>nós</strong>; os ramos podem <strong>girar</strong> sem mudar o significado.</li>
+      <li>Nenhuma espécie atual é "mais evoluída" nem ancestral de outra atual.</li>
+      <li>Vertebrados: crânio → mandíbula → esqueleto ósseo → quatro membros → âmnio; aves são irmãs dos crocodilos.</li>
+      <li><strong>Monofilético</strong>: ancestral + todos os descendentes. <strong>Parafilético</strong>: falta algum descendente. <strong>Polifilético</strong>: sem o ancestral comum.</li>
+      <li>Sequências de <strong>DNA</strong> mais parecidas indicam parentesco mais próximo.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>A asa de um morcego e o braço humano têm os mesmos ossos e a mesma origem embrionária, embora tenham funções diferentes. Essas estruturas são</p>
+    <ol>
+      <li>a) análogas, resultado de convergência.</li>
+      <li>b) homólogas, resultado de divergência.</li>
+      <li>c) análogas, resultado de divergência.</li>
+      <li>d) homólogas, resultado de convergência.</li>
+      <li>e) vestigiais, sem relação evolutiva.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span>Tubarões, golfinhos e ictiossauros têm corpo fusiforme e nadadeiras, mas pertencem a grupos pouco aparentados. Essa semelhança é explicada pela</p>
+    <ol class="longas">
+      <li>a) herança de um ancestral comum exclusivo dos três grupos.</li>
+      <li>b) convergência evolutiva, por adaptação ao ambiente aquático.</li>
+      <li>c) divergência evolutiva de estruturas homólogas.</li>
+      <li>d) transmissão de características adquiridas pelo uso.</li>
+      <li>e) presença de uma sinapomorfia exclusiva desses animais.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span>Na sistemática filogenética, os grupos são definidos por</p>
+    <ol class="longas">
+      <li>a) características ancestrais compartilhadas (simplesiomorfias).</li>
+      <li>b) características derivadas compartilhadas (sinapomorfias).</li>
+      <li>c) semelhanças de hábitat.</li>
+      <li>d) estruturas análogas.</li>
+      <li>e) qualquer semelhança de forma.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span>Observe o cladograma dos vertebrados apresentado no capítulo 6. A característica que surgiu mais recentemente, entre as citadas, é</p>
+    <ol>
+      <li>a) a mandíbula.</li>
+      <li>b) o esqueleto ósseo.</li>
+      <li>c) o âmnio.</li>
+      <li>d) os quatro membros.</li>
+      <li>e) o crânio.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span>De acordo com o mesmo cladograma, o grupo mais aparentado com as aves é o dos</p>
+    <ol>
+      <li>a) mamíferos.</li>
+      <li>b) lagartos.</li>
+      <li>c) crocodilos.</li>
+      <li>d) anfíbios.</li>
+      <li>e) peixes ósseos.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span>Os répteis tradicionais (lagartos, serpentes, tartarugas e crocodilos), sem as aves, formam um grupo</p>
+    <ol>
+      <li>a) monofilético.</li>
+      <li>b) parafilético.</li>
+      <li>c) polifilético.</li>
+      <li>d) natural, aceito pela cladística.</li>
+      <li>e) formado só por espécies extintas.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>Dois alunos desenharam cladogramas para as espécies A, B e C. No primeiro, as pontas aparecem na ordem A, B, C; no segundo, na ordem C, B, A. Nos dois, B e C saem do mesmo nó. É correto afirmar que</p>
+    <ol class="longas">
+      <li>a) os cladogramas mostram relações de parentesco diferentes.</li>
+      <li>b) os cladogramas mostram a mesma relação: B e C são grupos-irmãos.</li>
+      <li>c) A é o ancestral de B e C.</li>
+      <li>d) C é mais evoluída do que A.</li>
+      <li>e) A, B e C não compartilham ancestral comum.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>Numa comparação de um mesmo trecho de DNA, a espécie X teve 2 diferenças em relação a Y e 15 em relação a Z; Y e Z tiveram 14 diferenças. O cladograma mais provável é aquele em que</p>
+    <ol class="longas">
+      <li>a) Y e Z são grupos-irmãos.</li>
+      <li>b) X e Z são grupos-irmãos.</li>
+      <li>c) X e Y são grupos-irmãos, e Z é o grupo mais distante.</li>
+      <li>d) X é ancestral de Y e Z.</li>
+      <li>e) as três espécies saem de uma politomia.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Diferencie grupo monofilético de grupo polifilético e dê um exemplo de cada.</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Por que asas de inseto e asas de ave não devem ser usadas para colocar esses animais num mesmo grupo na classificação filogenética?</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Ordene, da mais antiga para a mais recente, o surgimento destas características na evolução dos vertebrados: âmnio, mandíbula, quatro membros, crânio, pelos.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. B.</strong> Mesma origem embrionária e mesmo plano de ossos: homologia. As funções diferentes surgiram por divergência evolutiva.</div>
+  <div class="item"><strong>2. B.</strong> A forma hidrodinâmica surgiu de modo independente nos três grupos, selecionada pela vida na água: convergência. As nadadeiras são análogas.</div>
+  <div class="item"><strong>3. B.</strong> Só as novidades derivadas compartilhadas (sinapomorfias) indicam ancestralidade comum exclusiva e definem clados.</div>
+  <div class="item"><strong>4. C.</strong> Lendo da raiz para as pontas: crânio, mandíbula, esqueleto ósseo, quatro membros e âmnio. O âmnio é o mais recente dos citados.</div>
+  <div class="item"><strong>5. C.</strong> Aves e crocodilos saem do nó mais recente: são grupos-irmãos, os arcossauros atuais.</div>
+  <div class="item"><strong>6. B.</strong> O grupo inclui o ancestral comum, mas deixa de fora as aves, que também descendem dele.</div>
+  <div class="item"><strong>7. B.</strong> Girar os ramos em torno de um nó não muda o parentesco. Nos dois casos, B e C compartilham o ancestral mais recente.</div>
+  <div class="item"><strong>8. C.</strong> X e Y têm só 2 diferenças: ancestral comum mais recente. Z, com 14 e 15 diferenças, separou-se antes. Espécies atuais não são ancestrais umas das outras.</div>
+  <div class="item"><strong>9.</strong> Monofilético: o ancestral comum e todos os seus descendentes (ex.: mamíferos; amniotas). Polifilético: reúne grupos de linhagens diferentes por uma semelhança convergente, sem incluir o ancestral comum (ex.: animais endotérmicos, juntando aves e mamíferos).</div>
+  <div class="item"><strong>10.</strong> São estruturas análogas: têm a mesma função, mas origens diferentes, e surgiram de forma independente. Não indicam ancestral comum, e a cladística só agrupa por homologias derivadas.</div>
+  <div class="item"><strong>11.</strong> Crânio → mandíbula → quatro membros → âmnio → pelos.</div>
+  </div>
+</section>
+
+</body>
+</html>

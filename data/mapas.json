@@ -500,6 +500,598 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2ano-taxonomia",
+      "titulo": "Taxonomia",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "material": "2ano-taxonomia-slides",
+      "baralho": "2ano-taxonomia",
+      "capa": "taxonomia/categorias.svg",
+      "descricao": "Categorias, espécie e nomenclatura científica.",
+      "ramos": [
+        {
+          "t": "Classificação",
+          "img": "taxonomia/categorias.svg",
+          "filhos": [
+            {
+              "t": "Taxonomia",
+              "n": "Classifica em grupos e dá nomes."
+            },
+            {
+              "t": "Táxon",
+              "n": "Qualquer grupo de organismos."
+            },
+            {
+              "t": "Sistemas artificiais",
+              "n": "Um critério de utilidade: aquático, aéreo..."
+            },
+            {
+              "t": "Sistemática",
+              "n": "Hoje: classificar pelo parentesco evolutivo."
+            }
+          ]
+        },
+        {
+          "t": "Lineu",
+          "img": "taxonomia/livro.svg",
+          "filhos": [
+            {
+              "t": "Systema Naturae",
+              "n": "1ª edição em 1735."
+            },
+            {
+              "t": "Categorias hierárquicas",
+              "n": "Grupos dentro de grupos."
+            },
+            {
+              "t": "Nome binomial",
+              "n": "Duas palavras em latim."
+            },
+            {
+              "t": "Fixista",
+              "n": "Espécies imutáveis, antes de Darwin."
+            }
+          ]
+        },
+        {
+          "t": "Categorias",
+          "img": "taxonomia/gato.svg",
+          "filhos": [
+            {
+              "t": "Ordem",
+              "n": "Domínio, Reino, Filo, Classe, Ordem, Família, Gênero, Espécie."
+            },
+            {
+              "t": "Rumo à espécie",
+              "n": "Menos seres, mais semelhanças."
+            },
+            {
+              "t": "Gato e cão",
+              "n": "Mesma ordem (Carnivora), famílias diferentes."
+            },
+            {
+              "t": "Sub e super",
+              "n": "Categorias intermediárias."
+            }
+          ]
+        },
+        {
+          "t": "Espécie",
+          "img": "taxonomia/cruzamento.svg",
+          "filhos": [
+            {
+              "t": "Conceito biológico",
+              "n": "Cruzam na natureza e têm filhos férteis."
+            },
+            {
+              "t": "Híbridos estéreis",
+              "n": "Mula e bardoto."
+            },
+            {
+              "t": "Limites",
+              "n": "Não vale para assexuados e fósseis."
+            },
+            {
+              "t": "Subespécie",
+              "n": "Raça geográfica: ainda cruza."
+            }
+          ]
+        },
+        {
+          "t": "Especiação",
+          "img": "taxonomia/especiacao.svg",
+          "filhos": [
+            {
+              "t": "Isolamento geográfico",
+              "n": "Barreira separa populações."
+            },
+            {
+              "t": "Diversificação",
+              "n": "Mutação e seleção diferentes."
+            },
+            {
+              "t": "Isolamento reprodutivo",
+              "n": "Surgem duas espécies."
+            }
+          ]
+        },
+        {
+          "t": "Nomenclatura",
+          "img": "taxonomia/etiqueta.svg",
+          "filhos": [
+            {
+              "t": "Latim e destaque",
+              "n": "Itálico ou sublinhado."
+            },
+            {
+              "t": "Gênero + epíteto",
+              "n": "Gênero maiúsculo, epíteto minúsculo."
+            },
+            {
+              "t": "Trinomial",
+              "n": "Subespécie: Canis lupus familiaris."
+            },
+            {
+              "t": "sp. e spp.",
+              "n": "Uma ou várias espécies do gênero."
+            },
+            {
+              "t": "Famílias",
+              "n": "-idae (animais), -aceae (plantas)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-filogenia",
+      "titulo": "Filogenia",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "material": "2ano-filogenia-slides",
+      "baralho": "2ano-filogenia",
+      "capa": "filogenia/cladograma.svg",
+      "descricao": "Árvores filogenéticas, cladística e tipos de grupo.",
+      "ramos": [
+        {
+          "t": "Árvore filogenética",
+          "img": "filogenia/ancestral.svg",
+          "filhos": [
+            {
+              "t": "Filogenia",
+              "n": "História evolutiva de um grupo."
+            },
+            {
+              "t": "Nó",
+              "n": "Ancestral comum; especiação."
+            },
+            {
+              "t": "Terminais",
+              "n": "Grupos atuais nas pontas."
+            },
+            {
+              "t": "Tempo",
+              "n": "Da base (passado) às pontas (presente)."
+            }
+          ]
+        },
+        {
+          "t": "Semelhanças",
+          "img": "filogenia/homologia.svg",
+          "filhos": [
+            {
+              "t": "Homologia",
+              "n": "Mesma origem; indica parentesco."
+            },
+            {
+              "t": "Analogia",
+              "n": "Mesma função; não indica parentesco."
+            },
+            {
+              "t": "Divergência",
+              "n": "Homólogos com funções diferentes."
+            },
+            {
+              "t": "Convergência",
+              "n": "Formas parecidas em grupos distantes."
+            }
+          ]
+        },
+        {
+          "t": "Cladística",
+          "img": "filogenia/cladograma.svg",
+          "filhos": [
+            {
+              "t": "Hennig",
+              "n": "Criou o método (c. 1950)."
+            },
+            {
+              "t": "Plesiomorfia",
+              "n": "Característica ancestral."
+            },
+            {
+              "t": "Apomorfia",
+              "n": "Novidade evolutiva."
+            },
+            {
+              "t": "Sinapomorfia",
+              "n": "Novidade compartilhada: define o clado."
+            }
+          ]
+        },
+        {
+          "t": "Leitura",
+          "img": "filogenia/girar.svg",
+          "filhos": [
+            {
+              "t": "Pelos nós",
+              "n": "Nó mais recente, parentesco mais próximo."
+            },
+            {
+              "t": "Girar ramos",
+              "n": "Não muda o significado."
+            },
+            {
+              "t": "Ninguém é mais evoluído",
+              "n": "Todas as atuais evoluíram o mesmo tempo."
+            },
+            {
+              "t": "Politomia",
+              "n": "Relação não resolvida."
+            }
+          ]
+        },
+        {
+          "t": "Vertebrados",
+          "img": "filogenia/ancestral.svg",
+          "filhos": [
+            {
+              "t": "Sequência",
+              "n": "Crânio, mandíbula, osso, 4 membros, âmnio."
+            },
+            {
+              "t": "Mamíferos",
+              "n": "Pelos e glândulas mamárias."
+            },
+            {
+              "t": "Aves",
+              "n": "Irmãs dos crocodilos (arcossauros)."
+            }
+          ]
+        },
+        {
+          "t": "Tipos de grupo",
+          "img": "filogenia/monofiletico.svg",
+          "filhos": [
+            {
+              "t": "Monofilético",
+              "n": "Ancestral + todos os descendentes."
+            },
+            {
+              "t": "Parafilético",
+              "n": "Falta algum descendente: \"répteis\"."
+            },
+            {
+              "t": "Polifilético",
+              "n": "Sem ancestral comum: \"endotérmicos\"."
+            }
+          ]
+        },
+        {
+          "t": "DNA",
+          "img": "filogenia/dna.svg",
+          "filhos": [
+            {
+              "t": "Sequências",
+              "n": "Mais parecidas, parentesco mais próximo."
+            },
+            {
+              "t": "Relógio molecular",
+              "n": "Diferenças estimam o tempo."
+            },
+            {
+              "t": "Peixe-boi",
+              "n": "Mais próximo dos elefantes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-reinos",
+      "titulo": "Domínios e reinos",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "material": "2ano-reinos-slides",
+      "baralho": "2ano-reinos",
+      "capa": "reinos/dominios.svg",
+      "descricao": "Os grandes grupos de seres vivos e suas relações.",
+      "ramos": [
+        {
+          "t": "Critérios",
+          "img": "reinos/eucarionte.svg",
+          "filhos": [
+            {
+              "t": "Célula",
+              "n": "Procariótica ou eucariótica."
+            },
+            {
+              "t": "Nº de células",
+              "n": "Uni ou multicelular."
+            },
+            {
+              "t": "Nutrição",
+              "n": "Autotrófica ou heterotrófica."
+            },
+            {
+              "t": "Moléculas",
+              "n": "RNA ribossômico e DNA."
+            }
+          ]
+        },
+        {
+          "t": "Três domínios",
+          "img": "reinos/dominios.svg",
+          "filhos": [
+            {
+              "t": "Woese, 1990",
+              "n": "Com base no RNA ribossômico."
+            },
+            {
+              "t": "Bacteria",
+              "n": "Bactérias."
+            },
+            {
+              "t": "Archaea",
+              "n": "Arqueas: irmãs dos eucariontes."
+            },
+            {
+              "t": "Eukarya",
+              "n": "Todos os eucariontes."
+            }
+          ]
+        },
+        {
+          "t": "Monera",
+          "img": "reinos/bacteria.svg",
+          "filhos": [
+            {
+              "t": "Procariontes",
+              "n": "Sem núcleo; DNA no nucleoide."
+            },
+            {
+              "t": "Bactérias",
+              "n": "Parede de peptidoglicano."
+            },
+            {
+              "t": "Arqueas",
+              "n": "Muitas em ambientes extremos."
+            },
+            {
+              "t": "Cianobactérias",
+              "n": "Fazem fotossíntese."
+            }
+          ]
+        },
+        {
+          "t": "Protoctista",
+          "img": "reinos/protista.svg",
+          "filhos": [
+            {
+              "t": "Protozoários",
+              "n": "Unicelulares heterotróficos."
+            },
+            {
+              "t": "Algas",
+              "n": "Autotróficas, sem tecidos."
+            },
+            {
+              "t": "Grupo artificial",
+              "n": "Origens diferentes."
+            }
+          ]
+        },
+        {
+          "t": "Fungi",
+          "img": "reinos/fungo.svg",
+          "filhos": [
+            {
+              "t": "Absorção",
+              "n": "Digestão fora do corpo."
+            },
+            {
+              "t": "Hifas e micélio",
+              "n": "Corpo dos multicelulares."
+            },
+            {
+              "t": "Quitina e glicogênio",
+              "n": "Não é planta."
+            },
+            {
+              "t": "Decompositores",
+              "n": "Reciclam a matéria."
+            }
+          ]
+        },
+        {
+          "t": "Plantae e Animalia",
+          "img": "reinos/planta.svg",
+          "filhos": [
+            {
+              "t": "Plantas",
+              "n": "Fotossíntese, celulose, amido."
+            },
+            {
+              "t": "Embrião protegido",
+              "n": "Marca das plantas."
+            },
+            {
+              "t": "Animais",
+              "n": "Ingestão, sem parede, glicogênio."
+            },
+            {
+              "t": "Blástula",
+              "n": "Marca dos animais."
+            }
+          ]
+        },
+        {
+          "t": "Evolução",
+          "img": "reinos/virus.svg",
+          "filhos": [
+            {
+              "t": "Origem comum",
+              "n": "DNA e código genético universais."
+            },
+            {
+              "t": "Endossimbiose",
+              "n": "Mitocôndrias e cloroplastos."
+            },
+            {
+              "t": "Fungos e animais",
+              "n": "Grupos-irmãos."
+            },
+            {
+              "t": "Vírus",
+              "n": "Fora dos reinos e domínios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-viroses",
+      "titulo": "Viroses e vacinas",
+      "serie": "2ano",
+      "tema": "virus",
+      "material": "2ano-virus-slides",
+      "baralho": "2ano-viroses",
+      "capa": "viroses/escudo.svg",
+      "descricao": "Principais viroses, prevenção e imunização.",
+      "ramos": [
+        {
+          "t": "Respiratórias",
+          "img": "viroses/escudo.svg",
+          "filhos": [
+            {
+              "t": "Gripe",
+              "n": "Vacina anual: mutações em H e N."
+            },
+            {
+              "t": "Covid-19",
+              "n": "Vacina; ambientes ventilados."
+            },
+            {
+              "t": "Sarampo, rubéola, caxumba",
+              "n": "Tríplice viral."
+            },
+            {
+              "t": "Catapora",
+              "n": "Pode voltar como herpes-zóster."
+            }
+          ]
+        },
+        {
+          "t": "Sangue e sexo",
+          "img": "viroses/linfocito.svg",
+          "filhos": [
+            {
+              "t": "HIV",
+              "n": "Destrói linfócitos T CD4."
+            },
+            {
+              "t": "Prevenção do HIV",
+              "n": "Preservativo, PrEP, PEP, tratamento."
+            },
+            {
+              "t": "HPV",
+              "n": "Vacina; pode causar câncer."
+            },
+            {
+              "t": "Hepatite B",
+              "n": "Vacina; pode virar crônica."
+            }
+          ]
+        },
+        {
+          "t": "Fecal-oral",
+          "img": "viroses/figado.svg",
+          "filhos": [
+            {
+              "t": "Hepatite A",
+              "n": "Água e alimentos."
+            },
+            {
+              "t": "Poliomielite",
+              "n": "Vacina e saneamento."
+            },
+            {
+              "t": "Saneamento",
+              "n": "Protege contra as duas."
+            }
+          ]
+        },
+        {
+          "t": "Arboviroses",
+          "img": "virus/mosquito.svg",
+          "filhos": [
+            {
+              "t": "Aedes aegypti",
+              "n": "Dengue, zika, chikungunya."
+            },
+            {
+              "t": "Febre amarela",
+              "n": "Vacina; macacos são sentinelas."
+            },
+            {
+              "t": "Oropouche",
+              "n": "Maruim (Culicoides paraensis)."
+            },
+            {
+              "t": "Água parada",
+              "n": "Eliminar criadouros."
+            }
+          ]
+        },
+        {
+          "t": "Vacina x soro",
+          "img": "viroses/grafico.svg",
+          "filhos": [
+            {
+              "t": "Vacina",
+              "n": "Ativa, com memória, prevenção."
+            },
+            {
+              "t": "Soro",
+              "n": "Passiva, imediata, temporária."
+            },
+            {
+              "t": "Raiva",
+              "n": "Soro e vacina juntos."
+            }
+          ]
+        },
+        {
+          "t": "Tratamento",
+          "img": "viroses/escudo.svg",
+          "filhos": [
+            {
+              "t": "Antivirais",
+              "n": "Aciclovir, oseltamivir, antirretrovirais."
+            },
+            {
+              "t": "Antibiótico não",
+              "n": "Só age em bactérias."
+            },
+            {
+              "t": "Prevenção",
+              "n": "A melhor estratégia."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

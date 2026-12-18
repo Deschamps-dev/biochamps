@@ -54,3 +54,5 @@ Acrescente um item em `mapas` de `data/mapas.json`: `id`, `titulo`, `serie`, `te
 ## Fichas interativas
 
 Cada ficha é uma página própria (ex.: `ficha-bacteriofago.html`) listada em `data/fichas.json`. O 3D usa three.js (`assets/vendor/three/`, carregado por import map). As atividades de revisão vêm do bloco `<script type="application/json" id="atividades">` da página e são montadas por `assets/js/fichas/atividades.js`.
+
+As fichas novas usam o motor comum `assets/js/fichas/palco.js` (cena, câmera por passos, toque nas partes) e `assets/js/fichas/rotulos.js` (rótulos de texto, tubos e junções para árvores e cladogramas). Para criar uma ficha, copie uma página como `ficha-cladograma.html`, troque textos, atividades e o módulo, e escreva o módulo em `assets/js/fichas/<nome>.js` chamando `iniciarFicha`.

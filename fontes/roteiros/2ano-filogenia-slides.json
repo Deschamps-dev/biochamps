@@ -1,0 +1,296 @@
+{
+ "nome": "2ano-filogenia-slides",
+ "titulo": "Filogenia: árvores filogenéticas e cladogramas",
+ "serie": "2º ano",
+ "tema": "filogenia",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Filogenia",
+   "tam": 124,
+   "sub": "Árvores filogenéticas e cladogramas",
+   "svg": "cladograma",
+   "notas": "Abrir perguntando: \"Somos mais parentes de um chimpanzé ou de um cachorro? Como saber?\". Objetivo: ler e interpretar árvores filogenéticas e cladogramas. Planejamento 2027, 2º ano, 1º trimestre, semanas 3–4. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Classificação e evolução",
+   "titulo": "Classificar pelo parentesco",
+   "svg": "ancestral",
+   "legenda": "Ancestral comum",
+   "itens": [
+    "Darwin (1859): todos os seres descendem de **ancestrais comuns**",
+    "A classificação passa a reunir quem tem **ancestral comum** recente",
+    "**Sistemática**: estuda a diversidade e o parentesco",
+    "**Filogenia**: a história evolutiva de um grupo (*phylon*, grupo; *genesis*, origem)"
+   ],
+   "notas": "Darwin escreveu que, aceitando a evolução, as classificações se tornariam genealogias. Nosso ancestral comum com chimpanzés viveu há poucos milhões de anos; com as aves, há mais de 250 milhões. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Árvores filogenéticas",
+   "titulo": "Partes de uma árvore",
+   "cols": 3,
+   "cards": [
+    {
+     "t": "Terminais",
+     "itens": [
+      "Pontas dos ramos",
+      "Espécies ou grupos atuais"
+     ]
+    },
+    {
+     "t": "Nós",
+     "dest": true,
+     "itens": [
+      "Bifurcações",
+      "**Ancestral comum** que se dividiu (especiação)"
+     ]
+    },
+    {
+     "t": "Raiz",
+     "itens": [
+      "Base da árvore",
+      "Ancestral de todo o grupo"
+     ]
+    }
+   ],
+   "nota": "O tempo corre da **base (passado)** para as **pontas (presente)**. Grupos-irmãos saem do mesmo nó.",
+   "notas": "Ernst Haeckel desenhou algumas das primeiras árvores filogenéticas. Ex.: cavalos, antas e rinocerontes na mesma ordem (Perissodactyla) indicam ancestral comum. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Homologia e analogia",
+   "titulo": "Nem toda semelhança é parentesco",
+   "cols": 2,
+   "cards": [
+    {
+     "t": "Homologia",
+     "svg": "homologia",
+     "dest": true,
+     "itens": [
+      "**Mesma origem** embrionária",
+      "Função pode ser diferente",
+      "Braço humano, asa do morcego, nadadeira do golfinho",
+      "Indica parentesco: **divergência**"
+     ]
+    },
+    {
+     "t": "Analogia",
+     "svg": "analogia",
+     "itens": [
+      "**Mesma função**, origem diferente",
+      "Asa do inseto e asa da ave",
+      "Não indica parentesco: **convergência**"
+     ]
+    }
+   ],
+   "notas": "Os membros anteriores dos vertebrados têm os mesmos ossos: úmero, rádio, ulna, carpos, metacarpos e falanges. A diversificação de estruturas homólogas chama-se divergência evolutiva (irradiação adaptativa). Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Homologia e analogia",
+   "titulo": "Convergência evolutiva",
+   "svg": "convergencia",
+   "cor": "verde",
+   "legenda": "Tubarão e golfinho",
+   "itens": [
+    "Ambientes parecidos selecionam **formas parecidas** em grupos distantes",
+    "Corpo hidrodinâmico: peixes, golfinhos, pinguins, ictiossauros",
+    "Panda-gigante e panda-vermelho: semelhanças por **dieta de bambu**",
+    "O DNA mostrou que o panda-gigante é um **urso**"
+   ],
+   "notas": "Semelhanças por convergência (homoplasias) não servem para agrupar na cladística. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Cladística",
+   "titulo": "A ideia de Hennig",
+   "svg": "cladograma",
+   "legenda": "Novidade herdada pelos descendentes",
+   "itens": [
+    "**Willi Hennig** (c. 1950): sistemática filogenética ou **cladística** (*klados*, ramo)",
+    "Uma **novidade evolutiva** surge num ancestral e é herdada por **todos os descendentes**",
+    "Quem compartilha a novidade forma um grupo natural: o **clado**",
+    "Ex.: moscas e pernilongos têm um par de asas + **halteres**: clado Diptera"
+   ],
+   "notas": "A maioria dos insetos tem dois pares de asas (plesiomorfia); nos dípteros, o segundo par virou halteres (apomorfia compartilhada). Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Cladística",
+   "titulo": "Vocabulário da cladística",
+   "larg": [
+    0.28,
+    0.72
+   ],
+   "cab": [
+    "Termo",
+    "Significado"
+   ],
+   "linhas": [
+    [
+     "Plesiomorfia",
+     "Característica **ancestral** (primitiva)"
+    ],
+    [
+     "Apomorfia",
+     "Característica **derivada**: uma novidade evolutiva"
+    ],
+    [
+     "Sinapomorfia",
+     "Apomorfia **compartilhada**: revela parentesco e define um clado"
+    ],
+    [
+     "Clado",
+     "Um ancestral e **todos** os seus descendentes"
+    ],
+    [
+     "Grupo-irmão",
+     "Os dois ramos que saem do **mesmo nó**"
+    ],
+    [
+     "Homoplasia",
+     "Semelhança **sem** ancestral comum (convergência)"
+    ]
+   ],
+   "notas": "Só sinapomorfias servem para agrupar. Ter em comum uma característica ancestral, como \"não ter penas\", não prova parentesco. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Leitura de cladogramas",
+   "titulo": "Como ler um cladograma",
+   "svg": "girar",
+   "cor": "verde",
+   "legenda": "Girar o nó não muda nada",
+   "itens": [
+    "O parentesco é dado pelos **nós**, não pela vizinhança dos nomes",
+    "Quanto **mais recente** o nó comum, **mais próximo** o parentesco",
+    "Novidade marcada num ramo vale para **todos os grupos acima** dela",
+    "Os ramos podem **girar** em torno do nó",
+    "**Politomia**: três ou mais ramos no mesmo ponto (relação não resolvida)"
+   ],
+   "notas": "Cladogramas são hipóteses testáveis: novos dados podem mudá-los. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Leitura de cladogramas",
+   "titulo": "Três erros comuns",
+   "tag": "Atenção",
+   "paragrafos": [
+    "**1.** Achar que a espécie da ponta direita é \"mais evoluída\": todas as espécies atuais evoluíram pelo **mesmo tempo**.",
+    "**2.** Achar que uma espécie atual é ancestral de outra atual: os ancestrais estão **nos nós**. **3.** Ler o parentesco pela posição dos nomes, e não pelos nós."
+   ],
+   "notas": "Mostrar dois cladogramas iguais com ramos girados e perguntar se são diferentes. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Vertebrados",
+   "titulo": "Novidades dos vertebrados",
+   "passos": [
+    [
+     "Crânio",
+     "Todos os vertebrados"
+    ],
+    [
+     "Mandíbula",
+     "Gnatostomados (todos, menos a lampreia)"
+    ],
+    [
+     "Esqueleto ósseo",
+     "Peixes ósseos e tetrápodes"
+    ],
+    [
+     "Quatro membros",
+     "Tetrápodes"
+    ],
+    [
+     "Âmnio",
+     "Amniotas: répteis, aves e mamíferos"
+    ]
+   ],
+   "verde": true,
+   "notas": "Ler de baixo para cima no cladograma: as novidades mais próximas da raiz são as mais antigas e mais compartilhadas. Pelos e glândulas mamárias definem os mamíferos; penas, as aves. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Vertebrados",
+   "titulo": "Aves são répteis?",
+   "svg": "ancestral",
+   "legenda": "Aves e crocodilos: grupos-irmãos",
+   "itens": [
+    "O parente vivo mais próximo das aves é o **crocodilo**, não o lagarto",
+    "Aves e crocodilos: únicos **arcossauros** vivos (grupo dos dinossauros)",
+    "Fósseis de **dinossauros com penas** reforçaram a relação",
+    "Cladística: aves dentro dos répteis. Classificação tradicional: **classes separadas**"
+   ],
+   "notas": "Fósseis de dinossauros com penas descobertos na China a partir dos anos 1990. Muitos livros ainda usam Reptilia e Aves como classes separadas. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Tipos de grupo",
+   "titulo": "Mono, para e polifilético",
+   "cols": 3,
+   "cards": [
+    {
+     "t": "Monofilético",
+     "dest": true,
+     "itens": [
+      "Ancestral + **todos** os descendentes",
+      "É um clado",
+      "Ex.: mamíferos, amniotas"
+     ]
+    },
+    {
+     "t": "Parafilético",
+     "itens": [
+      "Ancestral + **parte** dos descendentes",
+      "Ex.: \"répteis\" sem as aves; \"peixes\""
+     ]
+    },
+    {
+     "t": "Polifilético",
+     "itens": [
+      "**Sem** o ancestral comum",
+      "Junta por convergência",
+      "Ex.: \"endotérmicos\" (aves + mamíferos)"
+     ]
+    }
+   ],
+   "nota": "Só o grupo **monofilético** é aceito pela cladística.",
+   "notas": "Teste: escolha o nó mais recente que une todos os membros. Se o grupo inclui todos os ramos acima dele, é monofilético; se falta algum, parafilético. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Filogenia molecular",
+   "titulo": "O DNA conta a história",
+   "svg": "dna",
+   "cor": "verde",
+   "legenda": "Comparação de sequências",
+   "itens": [
+    "Compara sequências de **DNA, RNA e proteínas**",
+    "Sequências **mais parecidas** = ancestral comum **mais recente**",
+    "Cada diferença é uma **mutação** acumulada desde a separação",
+    "Surpresa: o **peixe-boi** é mais aparentado com os **elefantes** do que com as baleias"
+   ],
+   "nota": "ENEM: tabela de diferenças entre espécies → menos diferenças = **grupos-irmãos**.",
+   "notas": "Relógio molecular: o número de diferenças permite estimar o tempo de separação. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "**Homologia** = mesma origem; **analogia** = mesma função",
+    "Só **sinapomorfias** definem grupos",
+    "Parentesco se lê pelos **nós**; ramos podem girar",
+    "Nenhuma espécie atual é \"mais evoluída\"",
+    "Crânio → mandíbula → osso → 4 membros → âmnio",
+    "Aves são irmãs dos **crocodilos**"
+   ],
+   "notas": "Indicar os flashcards, o mapa mental e a ficha interativa do cladograma no site Biochamps."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

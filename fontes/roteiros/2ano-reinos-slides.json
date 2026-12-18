@@ -1,0 +1,335 @@
+{
+ "nome": "2ano-reinos-slides",
+ "titulo": "Domínios e reinos: os grandes grupos de seres vivos",
+ "serie": "2º ano",
+ "tema": "reinos",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Domínios e reinos",
+   "tam": 112,
+   "sub": "Os grandes grupos de seres vivos",
+   "svg": "dominios",
+   "notas": "Abrir perguntando: \"Cogumelo é planta?\". Objetivo: reconhecer as características dos domínios e reinos e as relações evolutivas entre eles. Planejamento 2027, 2º ano, 1º trimestre, semanas 5–6. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Critérios",
+   "titulo": "Três perguntas para classificar",
+   "cols": 3,
+   "cards": [
+    {
+     "t": "Tipo de célula",
+     "svg": "bacteria",
+     "itens": [
+      "**Procariótica**: sem núcleo",
+      "**Eucariótica**: núcleo e organelas"
+     ]
+    },
+    {
+     "t": "Nº de células",
+     "svg": "eucarionte",
+     "itens": [
+      "**Unicelular**",
+      "**Multicelular**"
+     ]
+    },
+    {
+     "t": "Nutrição",
+     "svg": "planta",
+     "dest": true,
+     "itens": [
+      "**Autotrófica**: produz o alimento",
+      "**Heterotrófica**: ingestão ou absorção"
+     ]
+    }
+   ],
+   "nota": "Também ajudam: parede celular, substância de reserva, tecidos, embrião e **comparação de moléculas**.",
+   "notas": "Hoje a comparação do RNA ribossômico e do DNA tem papel decisivo. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "História",
+   "titulo": "De dois a cinco reinos",
+   "larg": [
+    0.36,
+    0.64
+   ],
+   "cab": [
+    "Sistema",
+    "Grupos"
+   ],
+   "linhas": [
+    [
+     "Lineu (séc. XVIII): 2 reinos",
+     "Animais e plantas (fungos e bactérias com as plantas)"
+    ],
+    [
+     "Haeckel (1866): 3 reinos",
+     "+ **Protista**, para os microscópicos"
+    ],
+    [
+     "Copeland (séc. XX): 4 reinos",
+     "+ **Monera**, para os procariontes"
+    ],
+    [
+     "Whittaker (1969): 5 reinos",
+     "Monera, Protista, **Fungi**, Plantae, Animalia"
+    ],
+    [
+     "Margulis e Schwartz (déc. 1980)",
+     "Protista vira **Protoctista** e inclui todas as algas"
+    ]
+   ],
+   "peq": true,
+   "notas": "A mudança acompanhou o microscópio eletrônico (diferença procarionte × eucarionte) e a Bioquímica. O sistema de Whittaker ainda é o mais usado no ensino médio. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Três domínios",
+   "titulo": "Os três domínios de Woese",
+   "svg": "dominios",
+   "legenda": "Bacteria, Archaea e Eukarya",
+   "itens": [
+    "**Carl Woese** comparou o **RNA ribossômico** de muitos seres (década de 1970)",
+    "Os procariontes formam dois grupos muito diferentes: **bactérias** e **arqueas**",
+    "**1990**: o **domínio**, categoria acima do reino",
+    "**Bacteria**, **Archaea** e **Eukarya** (todos os eucariontes)"
+   ],
+   "notas": "Woese, Kandler e Wheelis, 1990, PNAS. As arqueas eram chamadas de arqueobactérias. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Três domínios",
+   "titulo": "Arqueas e eucariontes",
+   "tag": "Atenção",
+   "paragrafos": [
+    "Apesar de serem procariontes, as **arqueas são mais aparentadas com os eucariontes** do que com as bactérias: Archaea e Eukarya são grupos-irmãos.",
+    "**Domínio é maior que reino**: Protoctista, Fungi, Plantae e Animalia estão todos dentro de **Eukarya**. Por isso, \"procariontes\" (Monera) não é um grupo monofilético."
+   ],
+   "notas": "Relacionar com a aula de Filogenia (grupos parafiléticos). Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Reino Monera",
+   "titulo": "Procariontes",
+   "cols": 2,
+   "cards": [
+    {
+     "t": "Bactérias",
+     "svg": "bacteria",
+     "dest": true,
+     "itens": [
+      "Parede com **peptidoglicano**",
+      "Em quase todos os ambientes",
+      "Decompositoras, fixadoras de nitrogênio, da microbiota",
+      "Algumas causam doenças (tuberculose, cólera)"
+     ]
+    },
+    {
+     "t": "Arqueas",
+     "svg": "arquea",
+     "itens": [
+      "Parede **sem** peptidoglicano; lipídios diferentes",
+      "Muitas em **ambientes extremos**: fontes termais, lagos salgados",
+      "Outras no solo, no mar e no intestino de bois (metano)"
+     ]
+    }
+   ],
+   "nota": "Unicelulares, sem núcleo (DNA no **nucleoide**), autotróficos ou heterotróficos. Cianobactérias fazem fotossíntese.",
+   "notas": "Enzimas resistentes ao calor de micróbios de fontes quentes são usadas na PCR. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Reino Protoctista",
+   "titulo": "Protoctistas",
+   "svg": "protista",
+   "cor": "verde",
+   "legenda": "Ameba e seus pseudópodes",
+   "itens": [
+    "Eucariontes que **não são** fungos, plantas nem animais",
+    "**Protozoários**: unicelulares e heterotróficos (ameba, paramécio, *Trypanosoma cruzi*, *Plasmodium*)",
+    "**Algas**: autotróficas, uni ou multicelulares, **sem tecidos verdadeiros**",
+    "Algas do plâncton fazem grande parte da **fotossíntese** do planeta"
+   ],
+   "nota": "Grupo **artificial** para a cladística: reúne seres de origens diferentes.",
+   "notas": "Trypanosoma cruzi causa a doença de Chagas; Plasmodium, a malária. Não há consenso sobre em quantos reinos dividir os protoctistas. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Reino Fungi",
+   "titulo": "Fungos",
+   "svg": "fungo",
+   "legenda": "Cogumelo: estrutura de reprodução",
+   "itens": [
+    "Eucariontes **uni** (leveduras) ou **multicelulares** (hifas → micélio)",
+    "**Heterotróficos por absorção**: digerem fora e absorvem",
+    "Grandes **decompositores**",
+    "Parede de **quitina**; reserva de **glicogênio**"
+   ],
+   "notas": "Leveduras são usadas no pão e na cerveja. Cogumelos e orelhas-de-pau são estruturas reprodutivas. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Reino Fungi",
+   "titulo": "Fungo não é planta",
+   "tag": "Fique de olho",
+   "paragrafos": [
+    "Fungos **não têm clorofila** e não fazem fotossíntese. A parede é de **quitina** (não celulose) e a reserva é **glicogênio** (não amido).",
+    "Dados moleculares mostram que os fungos são **mais aparentados com os animais** do que com as plantas."
+   ],
+   "notas": "Diferença muito cobrada em vestibulares. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Plantas e animais",
+   "titulo": "Plantae e Animalia",
+   "cols": 2,
+   "cards": [
+    {
+     "t": "Plantae",
+     "svg": "planta",
+     "itens": [
+      "Multicelulares, **fotossintetizantes**",
+      "Parede de **celulose**; reserva de **amido**",
+      "Marca: **embrião protegido** pela planta-mãe",
+      "Musgos, samambaias, pinheiros, plantas com flores"
+     ]
+    },
+    {
+     "t": "Animalia",
+     "svg": "animal",
+     "dest": true,
+     "itens": [
+      "Multicelulares, **heterotróficos por ingestão**",
+      "**Sem parede** celular; reserva de **glicogênio**",
+      "Marca: fase de **blástula** no embrião",
+      "De esponjas a vertebrados"
+     ]
+    }
+   ],
+   "notas": "Por não terem embrião protegido, as algas (mesmo as grandes) não são plantas. Esponjas não têm tecidos verdadeiros. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparação",
+   "titulo": "Os cinco reinos",
+   "larg": [
+    0.16,
+    0.16,
+    0.18,
+    0.25,
+    0.25
+   ],
+   "cab": [
+    "Reino",
+    "Célula",
+    "Nº de células",
+    "Nutrição",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Monera",
+     "Procariótica",
+     "Unicelular",
+     "Autótrofa ou heterótrofa",
+     "Bactérias, arqueas"
+    ],
+    [
+     "Protoctista",
+     "Eucariótica",
+     "Uni ou multi",
+     "Algas: autótrofas; protozoários: heterótrofos",
+     "Ameba, algas"
+    ],
+    [
+     "Fungi",
+     "Eucariótica",
+     "Uni ou multi",
+     "Heterótrofa por absorção",
+     "Leveduras, cogumelos"
+    ],
+    [
+     "Plantae",
+     "Eucariótica",
+     "Multicelular",
+     "Autótrofa",
+     "Musgos, ipês"
+    ],
+    [
+     "Animalia",
+     "Eucariótica",
+     "Multicelular",
+     "Heterótrofa por ingestão",
+     "Esponjas, mamíferos"
+    ]
+   ],
+   "peq": true,
+   "notas": "Quadro para os alunos copiarem. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Vírus",
+   "titulo": "Vírus: fora da árvore",
+   "svg": "virus",
+   "cor": "verde",
+   "legenda": "Acelular",
+   "itens": [
+    "**Não pertencem** a nenhum reino nem domínio",
+    "**Acelulares**: ácido nucleico (DNA ou RNA) + proteínas",
+    "Sem metabolismo próprio: **parasitas intracelulares obrigatórios**",
+    "Alguns biólogos nem os consideram seres vivos"
+   ],
+   "notas": "Ligação com as próximas aulas (semanas 7–10): estrutura, ciclos e viroses. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Aspectos evolutivos",
+   "titulo": "Uma origem comum",
+   "minis": [
+    [
+     "Ancestral comum universal",
+     "DNA, código genético, ribossomos e membrana em todos"
+    ],
+    [
+     "Procariontes primeiro",
+     "Fósseis com cerca de 3,5 bilhões de anos"
+    ],
+    [
+     "Endossimbiose",
+     "Mitocôndrias e cloroplastos vieram de bactérias"
+    ],
+    [
+     "Multicelularidade",
+     "Surgiu várias vezes, de forma independente"
+    ],
+    [
+     "Fungos + animais",
+     "Grupos-irmãos: glicogênio e quitina"
+    ],
+    [
+     "Lynn Margulis",
+     "Defendeu a endossimbiose"
+    ]
+   ],
+   "notas": "Mitocôndrias e cloroplastos têm DNA e ribossomos próprios, parecidos com os das bactérias. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Domínio é **maior** que reino",
+    "Arqueas: procariontes, mas irmãs dos **eucariontes**",
+    "Fungo: **quitina** e **glicogênio**, não é planta",
+    "Algas não são plantas: **sem embrião protegido**",
+    "Animais: **sem parede**, heterótrofos por ingestão",
+    "Vírus: **fora** dos reinos e domínios"
+   ],
+   "notas": "Indicar os flashcards, o mapa mental e a ficha interativa dos domínios no site Biochamps."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

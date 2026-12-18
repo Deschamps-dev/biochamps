@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Slides · Domínios e reinos: os grandes grupos de seres vivos · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: 1920px 1080px; margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --fundo:#F3F3F6; --fundo2:#FCFCFE; --borda:#DCDCE2; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; background: #888; font-family: "Open Sans", Arial, sans-serif; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; margin: 0; letter-spacing: -.01em; }
+  strong { font-weight: 700; }
+  em { font-style: italic; }
+  .notas { display: none; }
+
+  .slide { width: 1920px; height: 1080px; position: relative; overflow: hidden; background: var(--fundo2); page-break-after: always; break-after: page; display: flex; flex-direction: column; padding: 56px 96px 0; font-size: 36px; line-height: 1.38; }
+  @media screen { .slide { margin: 0 auto 30px; box-shadow: 0 10px 40px rgba(0,0,0,.25); } }
+
+  /* Cabeçalho dos slides de conteúdo */
+  .topo { display: flex; justify-content: space-between; align-items: flex-start; height: 190px; flex: 0 0 auto; }
+  .topo .rot { font-family: "Archivo"; font-weight: 800; font-size: 26px; letter-spacing: .14em; text-transform: uppercase; color: var(--verde); margin: 6px 0 14px; }
+  .topo h2 { display: inline-block; font-size: 64px; line-height: 1.1; text-transform: uppercase; background: var(--menta); padding: 10px 30px 12px; border-radius: 18px; max-width: 1400px; }
+  .topo img { width: 250px; margin-top: -14px; }
+  .corpo { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; padding: 10px 0 30px; min-height: 0; }
+  .rodape { flex: 0 0 auto; height: 86px; border-top: 4px solid var(--roxo); display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: var(--cinza); }
+  .rodape b { color: var(--roxo); }
+
+  /* Tópicos */
+  ul.top { list-style: none; margin: 0; padding: 0; }
+  ul.top > li { position: relative; padding-left: 50px; margin-bottom: 20px; }
+  ul.top > li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 20px; height: 20px; border-radius: 50%; background: var(--roxo); }
+  ul.top.verde > li::before { background: var(--verde); }
+  ul.top ul { list-style: none; padding: 0; margin: 8px 0 0; font-size: 32px; color: var(--cinza); }
+  ul.top ul li { padding-left: 34px; position: relative; margin-bottom: 4px; }
+  ul.top ul li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 13px; height: 13px; border-radius: 50%; border: 3px solid var(--verde); }
+
+  /* Layout 1: texto + ilustração */
+  .l1 { display: grid; grid-template-columns: 1fr 440px; gap: 80px; align-items: center; }
+  .quad { width: 440px; height: 440px; border-radius: 40px; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 60px; position: relative; overflow: hidden; }
+  .quad::after { content: ""; position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .quad.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .quad.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .quad svg { width: 100%; height: 100%; display: block; position: relative; z-index: 1; }
+  .legenda { font-size: 24px; color: var(--cinza); text-align: center; margin-top: 14px; }
+
+  /* Layout 2: cards */
+  .cards { display: grid; gap: 40px; }
+  .cards.c2 { grid-template-columns: 1fr 1fr; }
+  .cards.c3 { grid-template-columns: 1fr 1fr 1fr; }
+  .cards.c4 { grid-template-columns: repeat(4, 1fr); gap: 30px; }
+  .card { background: var(--fundo); border-top: 10px solid var(--roxo); border-radius: 26px; padding: 40px 40px; font-size: 33px; line-height: 1.35; }
+  .card h3 { font-size: 38px; color: var(--roxo); margin-bottom: 14px; }
+  .card.dest { background: var(--menta2); border-top-color: var(--verde); }
+  .card.dest h3 { color: var(--verde); }
+  .card .ic { width: 150px; height: 150px; color: var(--roxo); --acento: var(--verde); margin-bottom: 14px; }
+  .card .ic svg { width: 100%; height: 100%; }
+  .card ul.top > li { padding-left: 38px; margin-bottom: 10px; }
+  .card ul.top > li::before { width: 15px; height: 15px; top: 15px; }
+
+  /* Layout 3: fluxo de etapas */
+  .fluxo { display: flex; align-items: stretch; gap: 0; }
+  .passo { flex: 1; background: var(--fundo); border-radius: 26px; padding: 34px 22px; font-size: 29px; line-height: 1.32; text-align: center; }
+  .passo .n { width: 78px; height: 78px; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 40px; display: grid; place-items: center; margin: 0 auto 16px; }
+  .passo h4 { font-size: 33px; color: var(--roxo); margin-bottom: 10px; }
+  .passo.g .n { background: var(--verde); }
+  .passo.g h4 { color: var(--verde); }
+  .seta { flex: 0 0 54px; display: grid; place-items: center; color: var(--roxo); font-size: 48px; font-weight: 800; }
+
+  /* Layout 4: tabela */
+  table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 31px; line-height: 1.3; }
+  th { background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; text-align: left; padding: 16px 22px; }
+  th:first-child { border-top-left-radius: 18px; }
+  th:last-child { border-top-right-radius: 18px; }
+  td { padding: 14px 22px; border-bottom: 2px solid var(--borda); vertical-align: top; }
+  td:first-child { font-weight: 700; }
+  tbody tr:nth-child(even) td { background: #EEEEF3; }
+  table.peq { font-size: 28px; }
+  table.peq td { padding: 10px 18px; }
+
+  /* Layout 5: grade 4x2 */
+  .grade { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+  .mini { background: var(--fundo); border-left: 10px solid var(--roxo); border-radius: 20px; padding: 30px 30px; font-size: 30px; line-height: 1.3; min-height: 210px; }
+  .mini:nth-child(even) { border-left-color: var(--verde); }
+  .mini h4 { font-size: 34px; margin-bottom: 8px; color: var(--preto); }
+
+  /* Layout 6: alerta */
+  .alerta { background: #FFF2E2; border-left: 16px solid var(--laranja); border-radius: 26px; padding: 40px 50px; font-size: 34px; }
+  .alerta .tag { display: inline-block; background: var(--laranja); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 24px; letter-spacing: .12em; text-transform: uppercase; padding: 6px 18px; border-radius: 40px; margin-bottom: 18px; }
+  .destaque { background: #EEEBFF; border-left: 16px solid var(--roxo); border-radius: 26px; padding: 30px 44px; font-size: 32px; }
+
+  /* Layout 7: revisão (fundo roxo) */
+  .slide.revisao { background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; }
+  .slide.revisao::after { content: ""; position: absolute; right: -200px; top: -200px; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .slide.revisao .topo .rot { color: var(--menta); }
+  .slide.revisao .topo h2 { color: var(--preto); }
+  .slide.revisao .rodape { border-top-color: var(--menta); color: rgba(255,255,255,.8); }
+  .slide.revisao .rodape b { color: var(--menta); }
+  .slide.revisao ul.top > li::before { background: var(--menta); }
+  .slide.revisao strong { color: var(--menta); }
+  .logo-branca { width: 250px; height: 190px; margin-top: -14px; border-radius: 24px; background: #fff; display: grid; place-items: center; }
+  .logo-branca img { width: 220px; margin: 0; }
+
+  /* Capa */
+  .slide.capa { padding: 0; background: var(--fundo); }
+  .capa .faixa { position: absolute; left: 0; top: 0; bottom: 0; width: 640px; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa::after { content: ""; position: absolute; left: -160px; top: -160px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 70px; top: 250px; width: 580px; height: 580px; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .anel { position: absolute; right: -210px; bottom: -210px; width: 500px; height: 500px; border-radius: 50%; border: 76px solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 120px; top: 90px; width: 110px; height: 110px; border-radius: 50%; border: 24px solid var(--menta); }
+  .capa .logo { position: absolute; left: 640px; right: 0; top: 70px; text-align: center; }
+  .capa .logo img { width: 400px; }
+  .capa .texto { position: absolute; left: 790px; right: 120px; top: 450px; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; font-size: 30px; letter-spacing: .16em; text-transform: uppercase; color: var(--verde); margin-bottom: 12px; }
+  .capa h1 { font-size: 130px; line-height: 1; margin-bottom: 30px; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 38px; padding: 14px 30px; border-radius: 14px; }
+  .capa .insta { position: absolute; left: 60px; bottom: 50px; color: #fff; font-weight: 700; font-size: 30px; }
+
+  /* Encerramento */
+  .slide.final { padding: 0; display: grid; place-items: center; background: var(--fundo); }
+  .final .fio { position: absolute; left: 300px; top: 0; bottom: 0; width: 10px; background: var(--menta); border-radius: 10px; }
+  .final .conteudo { text-align: center; position: relative; }
+  .final img { width: 560px; }
+  .final p { font-size: 36px; color: var(--cinza); margin: 20px 0 0; }
+  .final p b { color: var(--roxo); }
+  .final .anel { position: absolute; right: -160px; bottom: -160px; width: 480px; height: 480px; border-radius: 50%; border: 76px solid var(--roxo); }
+
+  .pequeno { font-size: 29px; color: var(--cinza); }
+  .centro { text-align: center; }
+  .mt { margin-top: 34px; }
+
+  /* Animação suave de entrada (só na tela) */
+  @media screen {
+    .card, .mini, .passo { animation: entra .6s ease both; }
+    .card:nth-child(2), .mini:nth-child(2), .passo:nth-child(3) { animation-delay: .12s; }
+    .card:nth-child(3), .mini:nth-child(3), .passo:nth-child(5) { animation-delay: .24s; }
+    .card:nth-child(4), .mini:nth-child(4), .passo:nth-child(7) { animation-delay: .36s; }
+    @keyframes entra { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+</head>
+<body>
+
+<!-- 1 · CAPA -->
+<section class="slide capa">
+  <div class="faixa"></div>
+  <div class="arte">{{svg:dominios}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="logo"><img src="{{logo}}" alt="Deschamps Biologia"></div>
+  <div class="texto">
+    <div class="tipo">2º ano</div>
+    <h1 style="font-size:112px">Domínios e reinos</h1>
+    <div class="barra">Os grandes grupos de seres vivos</div>
+  </div>
+  <div class="insta">@deschamps.bio</div>
+  <aside class="notas">Abrir perguntando: "Cogumelo é planta?". Objetivo: reconhecer as características dos domínios e reinos e as relações evolutivas entre eles. Planejamento 2027, 2º ano, 1º trimestre, semanas 5–6. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos.</aside>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Critérios</div><h2>Três perguntas para classificar</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c3">
+      <div class="card"><div class="ic">{{svg:bacteria}}</div><h3>Tipo de célula</h3><ul class="top"><li><strong>Procariótica</strong>: sem núcleo</li><li><strong>Eucariótica</strong>: núcleo e organelas</li></ul></div>
+      <div class="card"><div class="ic">{{svg:eucarionte}}</div><h3>Nº de células</h3><ul class="top"><li><strong>Unicelular</strong></li><li><strong>Multicelular</strong></li></ul></div>
+      <div class="card dest"><div class="ic">{{svg:planta}}</div><h3>Nutrição</h3><ul class="top verde"><li><strong>Autotrófica</strong>: produz o alimento</li><li><strong>Heterotrófica</strong>: ingestão ou absorção</li></ul></div>
+    </div>
+    <p class="pequeno centro mt">Também ajudam: parede celular, substância de reserva, tecidos, embrião e <strong>comparação de moléculas</strong>.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Hoje a comparação do RNA ribossômico e do DNA tem papel decisivo. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos.</aside>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">História</div><h2>De dois a cinco reinos</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table class="peq">
+      <thead><tr><th style="width:36%">Sistema</th><th style="width:64%">Grupos</th></tr></thead>
+      <tbody>
+        <tr><td>Lineu (séc. XVIII): 2 reinos</td><td>Animais e plantas (fungos e bactérias com as plantas)</td></tr>
+        <tr><td>Haeckel (1866): 3 reinos</td><td>+ <strong>Protista</strong>, para os microscópicos</td></tr>
+        <tr><td>Copeland (séc. XX): 4 reinos</td><td>+ <strong>Monera</strong>, para os procariontes</td></tr>
+        <tr><td>Whittaker (1969): 5 reinos</td><td>Monera, Protista, <strong>Fungi</strong>, Plantae, Animalia</td></tr>
+        <tr><td>Margulis e Schwartz (déc. 1980)</td><td>Protista vira <strong>Protoctista</strong> e inclui todas as algas</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">A mudança acompanhou o microscópio eletrônico (diferença procarionte × eucarionte) e a Bioquímica. O sistema de Whittaker ainda é o mais usado no ensino médio. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos.</aside>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Três domínios</div><h2>Os três domínios de Woese</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li><strong>Carl Woese</strong> comparou o <strong>RNA ribossômico</strong> de muitos seres (década de 1970)</li><li>Os procariontes formam dois grupos muito diferentes: <strong>bactérias</strong> e <strong>arqueas</strong></li><li><strong>1990</strong>: o <strong>domínio</strong>, categoria acima do reino</li><li><strong>Bacteria</strong>, <strong>Archaea</strong> e <strong>Eukarya</strong> (todos os eucariontes)</li></ul>
+      <div><div class="quad ">{{svg:dominios}}</div><div class="legenda">Bacteria, Archaea e Eukarya</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Woese, Kandler e Wheelis, 1990, PNAS. As arqueas eram chamadas de arqueobactérias. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos.</aside>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Três domínios</div><h2>Arqueas e eucariontes</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="alerta">
+      <span class="tag">Atenção</span>
+      <p style="margin:0 0 20px">Apesar de serem procariontes, as <strong>arqueas são mais aparentadas com os eucariontes</strong> do que com as bactérias: Archaea e Eukarya são grupos-irmãos.</p>
+      <p style="margin:0"><strong>Domínio é maior que reino</strong>: Protoctista, Fungi, Plantae e Animalia estão todos dentro de <strong>Eukarya</strong>. Por isso, "procariontes" (Monera) não é um grupo monofilético.</p>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Relacionar com a aula de Filogenia (grupos parafiléticos). Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos.</aside>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Reino Monera</div><h2>Procariontes</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c2">
+      <div class="card dest"><div class="ic">{{svg:bacteria}}</div><h3>Bactérias</h3><ul class="top verde"><li>Parede com <strong>peptidoglicano</strong></li><li>Em quase todos os ambientes</li><li>Decompositoras, fixadoras de nitrogênio, da microbiota</li><li>Algumas causam doenças (tuberculose, cólera)</li></ul></div>
+      <div class="card"><div class="ic">{{svg:arquea}}</div><h3>Arqueas</h3><ul class="top"><li>Parede <strong>sem</strong> peptidoglicano; lipídios diferentes</li><li>Muitas em <strong>ambientes extremos</strong>: fontes termais, lagos salgados</li><li>Outras no solo, no mar e no intestino de bois (metano)</li></ul></div>
+    </div>
+    <p class="pequeno centro mt">Unicelulares, sem núcleo (DNA no <strong>nucleoide</strong>), autotróficos ou heterotróficos. Cianobactérias fazem fotossíntese.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Enzimas resistentes ao calor de micróbios de fontes quentes são usadas na PCR. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos.</aside>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Reino Protoctista</div><h2>Protoctistas</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Eucariontes que <strong>não são</strong> fungos, plantas nem animais</li><li><strong>Protozoários</strong>: unicelulares e heterotróficos (ameba, paramécio, <em>Trypanosoma cruzi</em>, <em>Plasmodium</em>)</li><li><strong>Algas</strong>: autotróficas, uni ou multicelulares, <strong>sem tecidos verdadeiros</strong></li><li>Algas do plâncton fazem grande parte da <strong>fotossíntese</strong> do planeta</li></ul>
+      <div><div class="quad verde">{{svg:protista}}</div><div class="legenda">Ameba e seus pseudópodes</div></div>
+    </div>
+    <p class="pequeno centro mt">Grupo <strong>artificial</strong> para a cladística: reúne seres de origens diferentes.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Trypanosoma cruzi causa a doença de Chagas; Plasmodium, a malária. Não há consenso sobre em quantos reinos dividir os protoctistas. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos.</aside>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Reino Fungi</div><h2>Fungos</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Eucariontes <strong>uni</strong> (leveduras) ou <strong>multicelulares</strong> (hifas → micélio)</li><li><strong>Heterotróficos por absorção</strong>: digerem fora e absorvem</li><li>Grandes <strong>decompositores</strong></li><li>Parede de <strong>quitina</strong>; reserva de <strong>glicogênio</strong></li></ul>
+      <div><div class="quad ">{{svg:fungo}}</div><div class="legenda">Cogumelo: estrutura de reprodução</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Leveduras são usadas no pão e na cerveja. Cogumelos e orelhas-de-pau são estruturas reprodutivas. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos.</aside>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Reino Fungi</div><h2>Fungo não é planta</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="alerta">
+      <span class="tag">Fique de olho</span>
+      <p style="margin:0 0 20px">Fungos <strong>não têm clorofila</strong> e não fazem fotossíntese. A parede é de <strong>quitina</strong> (não celulose) e a reserva é <strong>glicogênio</strong> (não amido).</p>
+      <p style="margin:0">Dados moleculares mostram que os fungos são <strong>mais aparentados com os animais</strong> do que com as plantas.</p>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Diferença muito cobrada em vestibulares. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos.</aside>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Plantas e animais</div><h2>Plantae e Animalia</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c2">
+      <div class="card"><div class="ic">{{svg:planta}}</div><h3>Plantae</h3><ul class="top"><li>Multicelulares, <strong>fotossintetizantes</strong></li><li>Parede de <strong>celulose</strong>; reserva de <strong>amido</strong></li><li>Marca: <strong>embrião protegido</strong> pela planta-mãe</li><li>Musgos, samambaias, pinheiros, plantas com flores</li></ul></div>
+      <div class="card dest"><div class="ic">{{svg:animal}}</div><h3>Animalia</h3><ul class="top verde"><li>Multicelulares, <strong>heterotróficos por ingestão</strong></li><li><strong>Sem parede</strong> celular; reserva de <strong>glicogênio</strong></li><li>Marca: fase de <strong>blástula</strong> no embrião</li><li>De esponjas a vertebrados</li></ul></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Por não terem embrião protegido, as algas (mesmo as grandes) não são plantas. Esponjas não têm tecidos verdadeiros. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos.</aside>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Comparação</div><h2>Os cinco reinos</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table class="peq">
+      <thead><tr><th style="width:16%">Reino</th><th style="width:16%">Célula</th><th style="width:18%">Nº de células</th><th style="width:25%">Nutrição</th><th style="width:25%">Exemplos</th></tr></thead>
+      <tbody>
+        <tr><td>Monera</td><td>Procariótica</td><td>Unicelular</td><td>Autótrofa ou heterótrofa</td><td>Bactérias, arqueas</td></tr>
+        <tr><td>Protoctista</td><td>Eucariótica</td><td>Uni ou multi</td><td>Algas: autótrofas; protozoários: heterótrofos</td><td>Ameba, algas</td></tr>
+        <tr><td>Fungi</td><td>Eucariótica</td><td>Uni ou multi</td><td>Heterótrofa por absorção</td><td>Leveduras, cogumelos</td></tr>
+        <tr><td>Plantae</td><td>Eucariótica</td><td>Multicelular</td><td>Autótrofa</td><td>Musgos, ipês</td></tr>
+        <tr><td>Animalia</td><td>Eucariótica</td><td>Multicelular</td><td>Heterótrofa por ingestão</td><td>Esponjas, mamíferos</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Quadro para os alunos copiarem. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos.</aside>
+</section>
+
+<!-- 12 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Vírus</div><h2>Vírus: fora da árvore</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li><strong>Não pertencem</strong> a nenhum reino nem domínio</li><li><strong>Acelulares</strong>: ácido nucleico (DNA ou RNA) + proteínas</li><li>Sem metabolismo próprio: <strong>parasitas intracelulares obrigatórios</strong></li><li>Alguns biólogos nem os consideram seres vivos</li></ul>
+      <div><div class="quad verde">{{svg:virus}}</div><div class="legenda">Acelular</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Ligação com as próximas aulas (semanas 7–10): estrutura, ciclos e viroses. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos.</aside>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Aspectos evolutivos</div><h2>Uma origem comum</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="grade">
+      <div class="mini"><h4>Ancestral comum universal</h4>DNA, código genético, ribossomos e membrana em todos</div>
+      <div class="mini"><h4>Procariontes primeiro</h4>Fósseis com cerca de 3,5 bilhões de anos</div>
+      <div class="mini"><h4>Endossimbiose</h4>Mitocôndrias e cloroplastos vieram de bactérias</div>
+      <div class="mini"><h4>Multicelularidade</h4>Surgiu várias vezes, de forma independente</div>
+      <div class="mini"><h4>Fungos + animais</h4>Grupos-irmãos: glicogênio e quitina</div>
+      <div class="mini"><h4>Lynn Margulis</h4>Defendeu a endossimbiose</div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Mitocôndrias e cloroplastos têm DNA e ribossomos próprios, parecidos com os das bactérias. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1; Biologia Total (Jubilut), Classificação dos seres vivos.</aside>
+</section>
+
+<!-- 14 -->
+<section class="slide revisao">
+  <div class="topo"><div><div class="rot">Revisão</div><h2>Pegadinhas de prova</h2></div><div class="logo-branca"><img src="{{logo}}" alt=""></div></div>
+  <div class="corpo">
+    <ul class="top"><li>Domínio é <strong>maior</strong> que reino</li><li>Arqueas: procariontes, mas irmãs dos <strong>eucariontes</strong></li><li>Fungo: <strong>quitina</strong> e <strong>glicogênio</strong>, não é planta</li><li>Algas não são plantas: <strong>sem embrião protegido</strong></li><li>Animais: <strong>sem parede</strong>, heterótrofos por ingestão</li><li>Vírus: <strong>fora</strong> dos reinos e domínios</li></ul>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Indicar os flashcards, o mapa mental e a ficha interativa dos domínios no site Biochamps.</aside>
+</section>
+
+<!-- 15 · ENCERRAMENTO -->
+<section class="slide final">
+  <div class="fio"></div>
+  <div class="anel"></div>
+  <div class="conteudo">
+    <img src="{{logo}}" alt="Deschamps Biologia">
+    <p>@deschamps.bio</p>
+  </div>
+</section>
+
+</body>
+</html>
