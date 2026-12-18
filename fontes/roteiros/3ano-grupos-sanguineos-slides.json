@@ -1,0 +1,221 @@
+{
+ "nome": "3ano-grupos-sanguineos-slides",
+ "titulo": "Alelos múltiplos e grupos sanguíneos",
+ "serie": "3º ano",
+ "tema": "grupos-sanguineos",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Grupos sanguíneos",
+   "sub": "Alelos múltiplos, ABO, Rh e MN",
+   "svg": "gota",
+   "notas": "Abrir perguntando quem sabe o próprio tipo sanguíneo e por que isso importa numa transfusão. Planejamento 2027, 3º ano, semana 4.",
+   "tam": 96
+  },
+  {
+   "tipo": "l1",
+   "rot": "Polialelia",
+   "titulo": "Mais de dois alelos",
+   "svg": "coelho",
+   "legenda": "Alelos múltiplos",
+   "itens": [
+    "Um gene pode ter **3 ou mais alelos** na população, no **mesmo lócus**",
+    "Cada pessoa tem **só dois**",
+    "Genótipos possíveis: **n(n + 1)/2**",
+    "Coelhos: **C > cch > ch > c** (selvagem, chinchila, himalaia, albino)"
+   ],
+   "notas": "Exemplo: himalaia (chc) × chinchila (cchc) → 2 chinchilas : 1 himalaia : 1 albino. O himalaia tem extremidades pretas por causa da temperatura."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Sistema ABO",
+   "titulo": "Antígenos e anticorpos",
+   "cab": [
+    "Grupo",
+    "Hemácias (aglutinogênio)",
+    "Plasma (aglutinina)",
+    "Genótipos"
+   ],
+   "linhas": [
+    [
+     "A",
+     "A",
+     "anti-B",
+     "IAIA, IAi"
+    ],
+    [
+     "B",
+     "B",
+     "anti-A",
+     "IBIB, IBi"
+    ],
+    [
+     "AB",
+     "A e B",
+     "nenhuma",
+     "IAIB"
+    ],
+    [
+     "O",
+     "nenhum",
+     "anti-A e anti-B",
+     "ii"
+    ]
+   ],
+   "notas": "Landsteiner, 1900. IA = IB > i: codominância entre IA e IB.",
+   "larg": [
+    0.14,
+    0.3,
+    0.28,
+    0.28
+   ]
+  },
+  {
+   "tipo": "cards",
+   "rot": "Transfusões",
+   "titulo": "Quem doa para quem",
+   "cards": [
+    {
+     "t": "Doador universal: O",
+     "svg": "hemacia",
+     "itens": [
+      "Sem antígenos A e B",
+      "Suas hemácias não são aglutinadas"
+     ]
+    },
+    {
+     "t": "Receptor universal: AB",
+     "svg": "hemacia",
+     "itens": [
+      "Sem anti-A e anti-B no plasma",
+      "Não aglutina hemácias do ABO"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Regra: antígeno do doador × anticorpo do receptor. Na prática, prefere-se sangue do mesmo grupo e considera-se o Rh.",
+   "cols": 2
+  },
+  {
+   "tipo": "l1",
+   "rot": "Tipagem",
+   "titulo": "A aglutinação",
+   "svg": "aglutinacao",
+   "legenda": "Soros anti-A e anti-B",
+   "itens": [
+    "Gotas de sangue recebem soro **anti-A** e **anti-B**",
+    "Aglutinou só com anti-A: **grupo A**",
+    "Só com anti-B: **grupo B**",
+    "Com os dois: **AB**; com nenhum: **O**"
+   ],
+   "notas": "Se possível, mostrar uma foto de lâmina de tipagem."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Falso O",
+   "titulo": "Fenótipo Bombaim",
+   "paragrafos": [
+    "O antígeno **H** é a matéria-prima dos antígenos A e B.",
+    "Pessoas **hh** não formam H e, mesmo com IA ou IB, se comportam como **grupo O**. Por isso um casal O pode ter um filho A ou B."
+   ],
+   "notas": "É um caso de epistasia, que será visto na apostila de interação gênica.",
+   "tag": "Atenção"
+  },
+  {
+   "tipo": "l1",
+   "rot": "Fator Rh",
+   "titulo": "Rh positivo e negativo",
+   "svg": "gota",
+   "legenda": "Landsteiner e Wiener, 1940",
+   "itens": [
+    "Descoberto com hemácias de macacos ***Rhesus***",
+    "**DD** ou **Dd**: Rh+; **dd**: Rh−",
+    "**Não há anti-Rh natural**",
+    "Rh− produz anti-Rh só após contato com sangue Rh+ (**sensibilização**)"
+   ],
+   "notas": "Na época, cerca de 85% das pessoas testadas eram Rh+. Rh− deve receber sangue Rh−."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Eritroblastose fetal",
+   "titulo": "Doença hemolítica do recém-nascido",
+   "passos": [
+    [
+     "1º filho Rh+",
+     "No parto, hemácias do bebê passam para a mãe Rh−"
+    ],
+    [
+     "Sensibilização",
+     "A mãe produz anti-Rh e memória"
+    ],
+    [
+     "2º filho Rh+",
+     "Anti-Rh atravessa a placenta e destrói hemácias do feto"
+    ]
+   ],
+   "notas": "Consequências: anemia, icterícia (bilirrubina) e eritroblastos no sangue. Prevenção: soro anti-Rh na mãe logo após o parto. Tratamento: transfusão de sangue Rh− no bebê.",
+   "verde": true
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Sistema MN",
+   "titulo": "Codominância sem anticorpos",
+   "cab": [
+    "Genótipo",
+    "Antígenos",
+    "Grupo"
+   ],
+   "linhas": [
+    [
+     "LMLM",
+     "M",
+     "M"
+    ],
+    [
+     "LMLN",
+     "M e N",
+     "MN"
+    ],
+    [
+     "LNLN",
+     "N",
+     "N"
+    ]
+   ],
+   "notas": "Sem anticorpos naturais, o MN não importa em transfusões. Foi usado em exames de paternidade (só para excluir).",
+   "larg": [
+    0.34,
+    0.33,
+    0.33
+   ]
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Vários sistemas",
+   "titulo": "Calcule separado e multiplique",
+   "paragrafos": [
+    "IAi Dd LMLN × ii dd LMLN: chance de filho **A, Rh− e MN**?",
+    "Grupo A = ½ · Rh− = ½ · MN = ½ → **½ × ½ × ½ = 1/8**"
+   ],
+   "notas": "ABO, Rh e MN estão em cromossomos diferentes e seguem a segregação independente.",
+   "tag": "Atenção",
+   "roxo": true
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Cada pessoa tem **só dois** alelos, mesmo com polialelia",
+    "Antígeno na **hemácia**, anticorpo no **plasma**",
+    "Doador **O**, receptor **AB**",
+    "Não existe **anti-Rh natural**",
+    "Eritroblastose: mãe **Rh−** sensibilizada e filho **Rh+**",
+    "MN: **codominância**, sem importância em transfusão"
+   ],
+   "notas": "Revisão rápida: peça aos alunos que expliquem cada item com as próprias palavras."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

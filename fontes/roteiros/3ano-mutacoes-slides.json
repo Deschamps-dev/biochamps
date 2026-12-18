@@ -1,0 +1,255 @@
+{
+ "nome": "3ano-mutacoes-slides",
+ "titulo": "Mutações e genética de populações",
+ "serie": "3º ano",
+ "tema": "mutacoes",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Mutações",
+   "sub": "Radiação, genética de populações e genoma",
+   "svg": "dna",
+   "notas": "Abrir perguntando: por que o protetor solar previne câncer? Planejamento 2027, 3º ano, semanas 9 a 11.",
+   "tam": 110
+  },
+  {
+   "tipo": "l1",
+   "rot": "Mutação",
+   "titulo": "O que é mutação",
+   "svg": "dna",
+   "legenda": "Fonte primária da variabilidade",
+   "itens": [
+    "Alteração **permanente** no material genético",
+    "**Espontânea** (erros na duplicação, tautomeria) ou **induzida**",
+    "**Aleatória**: não surge para adaptar",
+    "Só as **germinativas** passam aos filhos"
+   ],
+   "notas": "Enzimas de reparo corrigem grande parte dos danos. Mutação em célula somática afeta só o indivíduo."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Mutações gênicas",
+   "titulo": "Tipos",
+   "cab": [
+    "Tipo",
+    "O que acontece"
+   ],
+   "linhas": [
+    [
+     "Substituição",
+     "Troca de um nucleotídeo"
+    ],
+    [
+     "Adição",
+     "Nucleotídeos a mais: desloca a leitura"
+    ],
+    [
+     "Deleção",
+     "Nucleotídeos a menos: desloca a leitura"
+    ]
+   ],
+   "notas": "Mutação silenciosa: o código é degenerado, o aminoácido não muda.",
+   "larg": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "tipo": "l1",
+   "rot": "Mutações gênicas",
+   "titulo": "Anemia falciforme",
+   "svg": "dna",
+   "legenda": "Uma letra muda tudo",
+   "itens": [
+    "**Substituição** de um nucleotídeo no gene da hemoglobina",
+    "**Ácido glutâmico → valina**",
+    "Hemácias em **foice** com pouco oxigênio",
+    "Detectada no **teste do pezinho**"
+   ],
+   "notas": "Heterozigotos têm maior resistência à malária: o alelo é mais comum em regiões com malária.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "grade",
+   "rot": "Cromossômicas estruturais",
+   "titulo": "Mudanças na forma",
+   "minis": [
+    [
+     "Deleção",
+     "Perde um pedaço (miado do gato, cromossomo 5)"
+    ],
+    [
+     "Duplicação",
+     "Um pedaço repetido"
+    ],
+    [
+     "Inversão",
+     "Pedaço gira 180°"
+    ],
+    [
+     "Translocação",
+     "Pedaço vai para um não homólogo"
+    ]
+   ],
+   "notas": "Translocação ≠ crossing-over (este é entre homólogos e é normal)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Cromossômicas numéricas",
+   "titulo": "Euploidias e aneuploidias",
+   "cab": [
+    "Tipo",
+    "Fórmula",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Poliploidia",
+     "3n, 4n",
+     "Plantas: trigo, banana triploide"
+    ],
+    [
+     "Trissomia",
+     "2n + 1",
+     "Down (+21), Patau (+13), Edwards (+18), Klinefelter (XXY)"
+    ],
+    [
+     "Monossomia",
+     "2n − 1",
+     "Turner (45, X)"
+    ]
+   ],
+   "notas": "Aneuploidias surgem principalmente por não disjunção na meiose. Risco de Down aumenta com a idade materna.",
+   "larg": [
+    0.22,
+    0.16,
+    0.62
+   ]
+  },
+  {
+   "tipo": "cards",
+   "rot": "Agentes mutagênicos",
+   "titulo": "Físicos, químicos e biológicos",
+   "cards": [
+    {
+     "t": "Físicos",
+     "svg": "radiacao",
+     "itens": [
+      "Radiação **UV**",
+      "**Raios X** e gama"
+     ]
+    },
+    {
+     "t": "Químicos",
+     "svg": "radiacao",
+     "itens": [
+      "Fumaça do **cigarro**",
+      "Benzeno, alguns agrotóxicos"
+     ]
+    },
+    {
+     "t": "Biológicos",
+     "svg": "radiacao",
+     "itens": [
+      "Alguns **vírus**",
+      "HPV, hepatites B e C"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Agentes que levam ao câncer: carcinogênicos.",
+   "cols": 3
+  },
+  {
+   "tipo": "cards",
+   "rot": "Radiação",
+   "titulo": "UV × raios X",
+   "cards": [
+    {
+     "t": "Ultravioleta",
+     "svg": "sol",
+     "itens": [
+      "**Não ionizante**",
+      "Forma **dímeros de timina**",
+      "Principal risco do **câncer de pele**"
+     ]
+    },
+    {
+     "t": "Raios X",
+     "svg": "raiox",
+     "itens": [
+      "**Ionizante**: quebra o DNA",
+      "Afeta tecidos com **muitas divisões**",
+      "Avental de **chumbo** nos exames"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Proteção solar: evitar das 10 h às 16 h, chapéu, roupa, protetor. Radioterapia usa radiação contra tumores. Radiação e ambiente: Chernobyl (1986) e césio-137 em Goiânia (1987).",
+   "cols": 2
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Genética de populações",
+   "titulo": "Hardy-Weinberg",
+   "paragrafos": [
+    "**p + q = 1** e **p² + 2pq + q² = 1** (AA, Aa, aa).",
+    "Equilíbrio exige: população **grande**, cruzamentos **ao acaso**, **sem** mutação, seleção ou migração."
+   ],
+   "notas": "Se as frequências mudam, a população está evoluindo.",
+   "tag": "Atenção",
+   "roxo": true
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Hardy-Weinberg",
+   "titulo": "Resolvendo: 4% são aa",
+   "passos": [
+    [
+     "q² = 0,04",
+     "Comece pelo recessivo"
+    ],
+    [
+     "q = 0,2",
+     "p = 0,8"
+    ],
+    [
+     "2pq = 0,32",
+     "32% heterozigotos"
+    ]
+   ],
+   "notas": "Fibrose cística: 1/2 500 afetados, cerca de 1/25 portadores.",
+   "verde": true
+  },
+  {
+   "tipo": "l1",
+   "rot": "Variabilidade e genoma",
+   "titulo": "De onde vem a variação",
+   "svg": "populacao",
+   "legenda": "Mutação e recombinação",
+   "itens": [
+    "**Mutação**: cria alelos novos",
+    "**Recombinação**: segregação independente, crossing-over, fecundação",
+    "Genoma humano (2003): ~**3 bilhões** de pares de bases",
+    "~**20 mil** genes codificadores de proteínas"
+   ],
+   "notas": "Discutir ética: quem pode acessar os dados genéticos de uma pessoa?"
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Só mutação **germinativa** passa aos filhos",
+    "Falciforme: **substituição**, Glu → Val",
+    "Turner **45, X**; Down **47, +21**",
+    "UV: **dímeros de timina**; raios X: **quebra**",
+    "Hardy-Weinberg: comece por **q²**",
+    "Fonte primária: **mutação**"
+   ],
+   "notas": "Revisão rápida: peça aos alunos que expliquem cada item com as próprias palavras."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

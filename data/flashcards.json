@@ -627,6 +627,436 @@
           "img": "viroses/linfocito.svg"
         }
       ]
+    },
+    {
+      "id": "3ano-primeira-lei",
+      "titulo": "Mendel e a 1ª lei",
+      "serie": "3ano",
+      "tema": "genetica",
+      "material": "3ano-primeira-lei-apostila",
+      "capa": "primeira-lei/ervilha.svg",
+      "descricao": "Concepções pré-mendelianas, experimentos de Mendel, 1ª lei, conceitos básicos, probabilidade, heredogramas, dominância incompleta, codominância e genes letais.",
+      "cartoes": [
+        {
+          "f": "Por que a ideia de \"herança pelo sangue\" (mistura) não explica a hereditariedade?",
+          "v": "Porque uma característica pode sumir em uma geração e reaparecer inalterada na seguinte, o que seria impossível se as características se misturassem.",
+          "img": "primeira-lei/flor.svg"
+        },
+        {
+          "f": "Por que a ervilha foi uma boa escolha para Mendel?",
+          "v": "Fácil cultivo, ciclo curto, muitos descendentes, características bem definidas e autofecundação natural, que permite obter linhagens puras.",
+          "img": "primeira-lei/ervilha.svg"
+        },
+        {
+          "f": "O que Mendel obteve na F1 e na F2 ao cruzar ervilhas puras amarelas e verdes?",
+          "v": "F1: 100% amarelas. F2: 3 amarelas : 1 verde.",
+          "img": "primeira-lei/cruzamento.svg"
+        },
+        {
+          "f": "Enuncie a 1ª lei de Mendel.",
+          "v": "Cada característica é determinada por um par de fatores que se separam na formação dos gametas; cada gameta recebe só um fator do par.",
+          "img": "primeira-lei/cruzamento.svg"
+        },
+        {
+          "f": "Diferencie genótipo de fenótipo.",
+          "v": "Genótipo é o conjunto de genes (VV, Vv, vv). Fenótipo é a característica observável, resultado do genótipo e do ambiente.",
+          "img": "primeira-lei/quadro.svg"
+        },
+        {
+          "f": "O que são alelos?",
+          "v": "Formas diferentes de um mesmo gene, que ocupam o mesmo lócus em cromossomos homólogos.",
+          "img": "primeira-lei/quadro.svg"
+        },
+        {
+          "f": "Proporções genotípica e fenotípica de Aa × Aa (dominância completa)?",
+          "v": "Genotípica 1 AA : 2 Aa : 1 aa. Fenotípica 3 : 1.",
+          "img": "primeira-lei/quadro.svg"
+        },
+        {
+          "f": "O que é e para que serve o cruzamento-teste?",
+          "v": "Cruzar um indivíduo de fenótipo dominante com um homozigoto recessivo para descobrir se ele é AA (todos dominantes) ou Aa (metade recessivos).",
+          "img": "primeira-lei/cruzamento.svg"
+        },
+        {
+          "f": "Regra do \"e\" e regra do \"ou\"?",
+          "v": "\"E\" (eventos independentes juntos): multiplica. \"Ou\" (eventos que se excluem): soma.",
+          "img": "primeira-lei/moeda.svg"
+        },
+        {
+          "f": "Casal Aa × Aa tem um filho normal. Qual a chance de ele ser Aa?",
+          "v": "2/3, pois sobram AA, Aa e Aa.",
+          "img": "primeira-lei/moeda.svg"
+        },
+        {
+          "f": "No heredograma, pais normais têm um filho afetado. A característica é…",
+          "v": "Recessiva, e os pais são heterozigotos.",
+          "img": "primeira-lei/heredograma.svg"
+        },
+        {
+          "f": "No heredograma, pais afetados têm um filho normal. A característica é…",
+          "v": "Dominante, e os pais são heterozigotos.",
+          "img": "primeira-lei/heredograma.svg"
+        },
+        {
+          "f": "O que é dominância incompleta? Dê um exemplo.",
+          "v": "O heterozigoto tem fenótipo intermediário. Maravilha: vermelha × branca → rosa; F2 1 : 2 : 1.",
+          "img": "primeira-lei/flor.svg"
+        },
+        {
+          "f": "Qual a diferença entre dominância incompleta e codominância?",
+          "v": "Na incompleta, o heterozigoto é intermediário. Na codominância, os dois alelos se expressam por completo (grupo MN).",
+          "img": "primeira-lei/flor.svg"
+        },
+        {
+          "f": "Por que o cruzamento de camundongos amarelos dá 2 amarelos : 1 não amarelo?",
+          "v": "O alelo amarelo é letal em homozigose: os embriões AYAY morrem.",
+          "img": "primeira-lei/letal.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-grupos-sanguineos",
+      "titulo": "Alelos múltiplos e grupos sanguíneos",
+      "serie": "3ano",
+      "tema": "genetica",
+      "material": "3ano-grupos-sanguineos-apostila",
+      "capa": "grupos-sanguineos/gota.svg",
+      "descricao": "Polialelia, pelagem de coelhos, sistema ABO, transfusões, falso O, fator Rh, eritroblastose fetal e sistema MN.",
+      "cartoes": [
+        {
+          "f": "O que é polialelia?",
+          "v": "Existência de três ou mais alelos de um gene na população, no mesmo lócus. Cada indivíduo tem só dois.",
+          "img": "grupos-sanguineos/coelho.svg"
+        },
+        {
+          "f": "Quantos genótipos existem com n alelos?",
+          "v": "n(n + 1)/2. Com 3 alelos, 6; com 4, 10.",
+          "img": "grupos-sanguineos/coelho.svg"
+        },
+        {
+          "f": "Ordem de dominância da pelagem dos coelhos?",
+          "v": "C (selvagem) > cch (chinchila) > ch (himalaia) > c (albino).",
+          "img": "grupos-sanguineos/coelho.svg"
+        },
+        {
+          "f": "Onde ficam os aglutinogênios e as aglutininas?",
+          "v": "Aglutinogênios (antígenos A e B) na membrana das hemácias; aglutininas (anti-A e anti-B) no plasma.",
+          "img": "grupos-sanguineos/hemacia.svg"
+        },
+        {
+          "f": "Antígenos e anticorpos do grupo O?",
+          "v": "Nenhum antígeno nas hemácias; anti-A e anti-B no plasma.",
+          "img": "grupos-sanguineos/gota.svg"
+        },
+        {
+          "f": "Antígenos e anticorpos do grupo AB?",
+          "v": "Antígenos A e B; nenhum anticorpo no plasma.",
+          "img": "grupos-sanguineos/gota.svg"
+        },
+        {
+          "f": "Relação entre os alelos IA, IB e i?",
+          "v": "IA e IB são codominantes; ambos dominam i (IA = IB > i).",
+          "img": "grupos-sanguineos/aglutinacao.svg"
+        },
+        {
+          "f": "Quem é doador universal e quem é receptor universal?",
+          "v": "Doador: grupo O (sem antígenos). Receptor: grupo AB (sem anticorpos).",
+          "img": "grupos-sanguineos/hemacia.svg"
+        },
+        {
+          "f": "Na transfusão, o que deve ser comparado?",
+          "v": "O antígeno das hemácias do doador com o anticorpo do plasma do receptor.",
+          "img": "grupos-sanguineos/aglutinacao.svg"
+        },
+        {
+          "f": "O que é o falso O (fenótipo Bombaim)?",
+          "v": "Pessoa hh, que não forma o antígeno H e por isso não forma A nem B, mesmo tendo IA ou IB.",
+          "img": "grupos-sanguineos/gota.svg"
+        },
+        {
+          "f": "Genótipos do fator Rh?",
+          "v": "DD ou Dd: Rh+. dd: Rh−.",
+          "img": "grupos-sanguineos/gota.svg"
+        },
+        {
+          "f": "Existe anti-Rh natural no plasma?",
+          "v": "Não. Uma pessoa Rh− só produz anti-Rh depois de contato com sangue Rh+ (sensibilização).",
+          "img": "grupos-sanguineos/seringa.svg"
+        },
+        {
+          "f": "Em que situação ocorre a eritroblastose fetal?",
+          "v": "Mãe Rh− sensibilizada gerando filho Rh+: os anti-Rh atravessam a placenta e destroem as hemácias do feto.",
+          "img": "grupos-sanguineos/gestante.svg"
+        },
+        {
+          "f": "Como se previne a eritroblastose fetal?",
+          "v": "Injetando soro anti-Rh na mãe Rh− logo após o parto de um filho Rh+.",
+          "img": "grupos-sanguineos/seringa.svg"
+        },
+        {
+          "f": "Por que o sistema MN não importa nas transfusões?",
+          "v": "Porque não há anticorpos naturais anti-M ou anti-N. Os alelos LM e LN são codominantes.",
+          "img": "grupos-sanguineos/aglutinacao.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-segunda-lei",
+      "titulo": "2ª lei de Mendel e interação gênica",
+      "serie": "3ano",
+      "tema": "genetica",
+      "material": "3ano-segunda-lei-apostila",
+      "capa": "segunda-lei/quadro16.svg",
+      "descricao": "Di-hibridismo, 2ª lei, fórmulas, meiose, interação gênica, epistasia, herança quantitativa e pleiotropia.",
+      "cartoes": [
+        {
+          "f": "Proporção fenotípica da F2 de um di-híbrido (VvRr × VvRr)?",
+          "v": "9 : 3 : 3 : 1.",
+          "img": "segunda-lei/quadro16.svg"
+        },
+        {
+          "f": "Enuncie a 2ª lei de Mendel.",
+          "v": "Os fatores para duas ou mais características se separam de forma independente na formação dos gametas.",
+          "img": "segunda-lei/quadro16.svg"
+        },
+        {
+          "f": "Quais gametas forma VvRr?",
+          "v": "VR, Vr, vR e vr, 25% cada.",
+          "img": "segunda-lei/meiose.svg"
+        },
+        {
+          "f": "Quantos gametas forma AaBbCC?",
+          "v": "2² = 4 (só contam os pares heterozigotos).",
+          "img": "segunda-lei/quadro16.svg"
+        },
+        {
+          "f": "Qual fase da meiose explica a 2ª lei?",
+          "v": "A metáfase I, em que cada par de homólogos se alinha de forma independente dos outros.",
+          "img": "segunda-lei/meiose.svg"
+        },
+        {
+          "f": "A 2ª lei vale para genes no mesmo cromossomo?",
+          "v": "Não. Genes próximos no mesmo cromossomo estão ligados (linkage).",
+          "img": "segunda-lei/meiose.svg"
+        },
+        {
+          "f": "O que é interação gênica?",
+          "v": "Dois ou mais pares de genes, em cromossomos diferentes, atuando juntos em uma mesma característica.",
+          "img": "segunda-lei/crista.svg"
+        },
+        {
+          "f": "Genótipos dos tipos de crista das galinhas?",
+          "v": "E_R_ noz; E_rr ervilha; eeR_ rosa; eerr simples.",
+          "img": "segunda-lei/crista.svg"
+        },
+        {
+          "f": "O que é epistasia?",
+          "v": "Um gene (epistático) inibe a ação de outro, não alelo (hipostático).",
+          "img": "segunda-lei/cao.svg"
+        },
+        {
+          "f": "Proporção típica da epistasia recessiva?",
+          "v": "9 : 3 : 4 (camundongos e labradores).",
+          "img": "segunda-lei/cao.svg"
+        },
+        {
+          "f": "Proporções típicas da epistasia dominante?",
+          "v": "13 : 3 (galinhas) e 12 : 3 : 1.",
+          "img": "segunda-lei/crista.svg"
+        },
+        {
+          "f": "Que proporção indica genes complementares?",
+          "v": "9 : 7 (ervilha-de-cheiro, audição).",
+          "img": "segunda-lei/abobora.svg"
+        },
+        {
+          "f": "O que é herança quantitativa?",
+          "v": "Vários genes com efeito aditivo; variação contínua e curva normal (altura, cor da pele).",
+          "img": "segunda-lei/curva.svg"
+        },
+        {
+          "f": "Quantas classes de fenótipo há com n pares de genes aditivos?",
+          "v": "2n + 1.",
+          "img": "segunda-lei/curva.svg"
+        },
+        {
+          "f": "O que é pleiotropia?",
+          "v": "Um par de genes afetando várias características (cebola: cor e resistência a fungo; fenilcetonúria).",
+          "img": "segunda-lei/abobora.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-heranca-sexo",
+      "titulo": "Herança e sexo; linkage",
+      "serie": "3ano",
+      "tema": "genetica",
+      "material": "3ano-heranca-sexo-apostila",
+      "capa": "heranca-sexo/xy.svg",
+      "descricao": "Sistemas de determinação do sexo, corpúsculo de Barr, herança ligada, restrita e influenciada pelo sexo, linkage e mapas genéticos.",
+      "cartoes": [
+        {
+          "f": "Quem determina o sexo da prole nos sistemas XY e ZW?",
+          "v": "XY: o macho (heterogamético). ZW: a fêmea (heterogamética).",
+          "img": "heranca-sexo/xy.svg"
+        },
+        {
+          "f": "Como é determinado o sexo nas abelhas?",
+          "v": "Haplodiploidia: fêmeas são diploides (óvulos fecundados) e machos são haploides (partenogênese).",
+          "img": "heranca-sexo/abelha.svg"
+        },
+        {
+          "f": "Qual a função do gene SRY?",
+          "v": "Fica no Y e ativa a formação dos testículos no embrião.",
+          "img": "heranca-sexo/xy.svg"
+        },
+        {
+          "f": "O que é o corpúsculo de Barr?",
+          "v": "Um cromossomo X condensado e inativo nas células femininas. Número = X − 1.",
+          "img": "heranca-sexo/cromatina.svg"
+        },
+        {
+          "f": "O que é herança ligada ao sexo?",
+          "v": "Herança de genes da região não homóloga do X, como daltonismo e hemofilia.",
+          "img": "heranca-sexo/daltonismo.svg"
+        },
+        {
+          "f": "Por que o daltonismo é mais comum em homens?",
+          "v": "O homem tem um só X (hemizigoto): basta um alelo recessivo para manifestar.",
+          "img": "heranca-sexo/daltonismo.svg"
+        },
+        {
+          "f": "Genótipo de uma mulher portadora de hemofilia?",
+          "v": "XH Xh.",
+          "img": "heranca-sexo/xy.svg"
+        },
+        {
+          "f": "Hemofilia A e B: qual fator falta?",
+          "v": "A: fator VIII. B: fator IX.",
+          "img": "heranca-sexo/xy.svg"
+        },
+        {
+          "f": "De quem um homem daltônico recebeu o alelo?",
+          "v": "Da mãe, que lhe passou o X. O pai passa o Y.",
+          "img": "heranca-sexo/daltonismo.svg"
+        },
+        {
+          "f": "O que é herança restrita ao sexo?",
+          "v": "Genes na região não homóloga do Y (holândricos), passados de pai para todos os filhos homens.",
+          "img": "heranca-sexo/xy.svg"
+        },
+        {
+          "f": "Por que a calvície é influenciada pelo sexo?",
+          "v": "O gene é autossômico, mas Cc é calvo no homem (testosterona) e não calvo na mulher.",
+          "img": "heranca-sexo/xy.svg"
+        },
+        {
+          "f": "O que é linkage?",
+          "v": "Ligação entre genes do mesmo cromossomo, que tendem a ir juntos para o mesmo gameta.",
+          "img": "heranca-sexo/mapa.svg"
+        },
+        {
+          "f": "O que são gametas recombinantes?",
+          "v": "Gametas com nova combinação de alelos, formados por crossing-over; são sempre os menos frequentes.",
+          "img": "heranca-sexo/mosca.svg"
+        },
+        {
+          "f": "Posição cis e trans?",
+          "v": "Cis: AB/ab (dominantes juntos). Trans: Ab/aB.",
+          "img": "heranca-sexo/mapa.svg"
+        },
+        {
+          "f": "O que é 1 unidade de recombinação (UR)?",
+          "v": "1% de recombinação entre dois genes; também chamada de morganídeo ou centimorgan.",
+          "img": "heranca-sexo/mapa.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-mutacoes",
+      "titulo": "Mutações e genética de populações",
+      "serie": "3ano",
+      "tema": "genetica",
+      "material": "3ano-mutacoes-apostila",
+      "capa": "mutacoes/dna.svg",
+      "descricao": "Mutações gênicas e cromossômicas, fatores mutagênicos, radiação UV e raios X, Hardy-Weinberg, variabilidade e genoma.",
+      "cartoes": [
+        {
+          "f": "O que é mutação?",
+          "v": "Alteração permanente no material genético; aleatória; fonte primária da variabilidade.",
+          "img": "mutacoes/dna.svg"
+        },
+        {
+          "f": "Quais mutações passam para os filhos?",
+          "v": "As que ocorrem nas células germinativas (que formam gametas).",
+          "img": "mutacoes/dna.svg"
+        },
+        {
+          "f": "Tipos de mutação gênica?",
+          "v": "Substituição, adição (inserção) e deleção de nucleotídeos.",
+          "img": "mutacoes/dna.svg"
+        },
+        {
+          "f": "Qual a mutação da anemia falciforme?",
+          "v": "Substituição de um nucleotídeo: ácido glutâmico é trocado por valina na hemoglobina.",
+          "img": "mutacoes/dna.svg"
+        },
+        {
+          "f": "O que é mutação silenciosa?",
+          "v": "Troca de códon que não troca o aminoácido, porque o código genético é degenerado.",
+          "img": "mutacoes/dna.svg"
+        },
+        {
+          "f": "Mutações cromossômicas estruturais?",
+          "v": "Deleção, duplicação, inversão e translocação.",
+          "img": "mutacoes/cariotipo.svg"
+        },
+        {
+          "f": "Diferença entre euploidia e aneuploidia?",
+          "v": "Euploidia: muda conjuntos inteiros (3n, 4n). Aneuploidia: muda um par (2n + 1, 2n − 1).",
+          "img": "mutacoes/cariotipo.svg"
+        },
+        {
+          "f": "Principal causa das aneuploidias?",
+          "v": "Não disjunção de cromossomos na meiose.",
+          "img": "mutacoes/cariotipo.svg"
+        },
+        {
+          "f": "Cariótipos de Down, Turner e Klinefelter?",
+          "v": "Down: 47, +21. Turner: 45, X. Klinefelter: 47, XXY.",
+          "img": "mutacoes/cariotipo.svg"
+        },
+        {
+          "f": "Como a radiação UV danifica o DNA?",
+          "v": "Forma dímeros de timina; é o principal fator de risco do câncer de pele.",
+          "img": "mutacoes/sol.svg"
+        },
+        {
+          "f": "Por que os raios X afetam mais alguns tecidos?",
+          "v": "São ionizantes e quebram o DNA; tecidos com muitas divisões (medula, pele, intestino, gônadas) são mais sensíveis.",
+          "img": "mutacoes/raiox.svg"
+        },
+        {
+          "f": "Equação de Hardy-Weinberg?",
+          "v": "p + q = 1 e p² + 2pq + q² = 1.",
+          "img": "mutacoes/populacao.svg"
+        },
+        {
+          "f": "Condições do equilíbrio de Hardy-Weinberg?",
+          "v": "População grande, cruzamentos ao acaso, sem mutação, seleção ou migração.",
+          "img": "mutacoes/populacao.svg"
+        },
+        {
+          "f": "4% da população é aa. Quantos são heterozigotos?",
+          "v": "q = 0,2, p = 0,8; 2pq = 0,32 (32%).",
+          "img": "mutacoes/populacao.svg"
+        },
+        {
+          "f": "Números do genoma humano?",
+          "v": "Cerca de 3 bilhões de pares de bases e 20 mil genes codificadores (projeto concluído em 2003).",
+          "img": "mutacoes/dna.svg"
+        }
+      ]
     }
   ]
 }

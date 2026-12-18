@@ -1092,6 +1092,688 @@
           ]
         }
       ]
+    },
+    {
+      "id": "3ano-primeira-lei",
+      "titulo": "Mendel e a 1ª lei",
+      "serie": "3ano",
+      "tema": "genetica",
+      "material": "3ano-primeira-lei-apostila",
+      "baralho": "3ano-primeira-lei",
+      "capa": "primeira-lei/cruzamento.svg",
+      "descricao": "Das ideias antigas sobre herança à 1ª lei, probabilidade e heredogramas.",
+      "ramos": [
+        {
+          "t": "Antes de Mendel",
+          "img": "primeira-lei/flor.svg",
+          "filhos": [
+            {
+              "t": "Hipócrates",
+              "n": "Partículas de cada parte do corpo."
+            },
+            {
+              "t": "Pré-formação",
+              "n": "Homúnculo dentro do gameta."
+            },
+            {
+              "t": "Herança pelo sangue",
+              "n": "Mistura: não explica o reaparecimento."
+            }
+          ]
+        },
+        {
+          "t": "Experimentos",
+          "img": "primeira-lei/ervilha.svg",
+          "filhos": [
+            {
+              "t": "Ervilha",
+              "n": "Ciclo curto, muitos filhos, autofecundação."
+            },
+            {
+              "t": "Linhagens puras",
+              "n": "Geração P."
+            },
+            {
+              "t": "F1",
+              "n": "100% dominante."
+            },
+            {
+              "t": "F2",
+              "n": "3 : 1."
+            }
+          ]
+        },
+        {
+          "t": "1ª lei",
+          "img": "primeira-lei/cruzamento.svg",
+          "filhos": [
+            {
+              "t": "Segregação",
+              "n": "Os fatores do par se separam nos gametas."
+            },
+            {
+              "t": "Pureza dos gametas",
+              "n": "Cada gameta leva um só alelo."
+            },
+            {
+              "t": "Meiose",
+              "n": "Homólogos se separam na anáfase I."
+            }
+          ]
+        },
+        {
+          "t": "Conceitos",
+          "img": "primeira-lei/quadro.svg",
+          "filhos": [
+            {
+              "t": "Alelos",
+              "n": "Formas de um gene no mesmo lócus."
+            },
+            {
+              "t": "Homo × heterozigoto",
+              "n": "AA/aa × Aa."
+            },
+            {
+              "t": "Genótipo × fenótipo",
+              "n": "Fenótipo = genótipo + ambiente."
+            },
+            {
+              "t": "Cruzamento-teste",
+              "n": "Com o aa; revela AA ou Aa."
+            }
+          ]
+        },
+        {
+          "t": "Probabilidade",
+          "img": "primeira-lei/moeda.svg",
+          "filhos": [
+            {
+              "t": "Regra do \"e\"",
+              "n": "Multiplica."
+            },
+            {
+              "t": "Regra do \"ou\"",
+              "n": "Soma."
+            },
+            {
+              "t": "Normal de Aa × Aa",
+              "n": "2/3 de ser Aa."
+            }
+          ]
+        },
+        {
+          "t": "Heredogramas",
+          "img": "primeira-lei/heredograma.svg",
+          "filhos": [
+            {
+              "t": "Símbolos",
+              "n": "Quadrado homem, círculo mulher, cheio afetado."
+            },
+            {
+              "t": "Recessiva",
+              "n": "Pais normais, filho afetado."
+            },
+            {
+              "t": "Dominante",
+              "n": "Pais afetados, filho normal."
+            }
+          ]
+        },
+        {
+          "t": "Variações",
+          "img": "primeira-lei/letal.svg",
+          "filhos": [
+            {
+              "t": "Dominância incompleta",
+              "n": "Maravilha; 1 : 2 : 1."
+            },
+            {
+              "t": "Codominância",
+              "n": "Grupo MN; 1 : 2 : 1."
+            },
+            {
+              "t": "Gene letal",
+              "n": "Camundongo amarelo; 2 : 1."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-grupos-sanguineos",
+      "titulo": "Alelos múltiplos e grupos sanguíneos",
+      "serie": "3ano",
+      "tema": "genetica",
+      "material": "3ano-grupos-sanguineos-apostila",
+      "baralho": "3ano-grupos-sanguineos",
+      "capa": "grupos-sanguineos/gota.svg",
+      "descricao": "Polialelia, ABO, Rh, eritroblastose fetal e MN.",
+      "ramos": [
+        {
+          "t": "Polialelia",
+          "img": "grupos-sanguineos/coelho.svg",
+          "filhos": [
+            {
+              "t": "Definição",
+              "n": "3 ou mais alelos no mesmo lócus."
+            },
+            {
+              "t": "Genótipos",
+              "n": "n(n + 1)/2."
+            },
+            {
+              "t": "Coelhos",
+              "n": "C > cch > ch > c."
+            }
+          ]
+        },
+        {
+          "t": "Sistema ABO",
+          "img": "grupos-sanguineos/aglutinacao.svg",
+          "filhos": [
+            {
+              "t": "Alelos",
+              "n": "IA = IB > i."
+            },
+            {
+              "t": "Antígenos",
+              "n": "Nas hemácias."
+            },
+            {
+              "t": "Anticorpos",
+              "n": "No plasma."
+            },
+            {
+              "t": "Grupo O",
+              "n": "Sem antígenos; anti-A e anti-B."
+            }
+          ]
+        },
+        {
+          "t": "Transfusões",
+          "img": "grupos-sanguineos/hemacia.svg",
+          "filhos": [
+            {
+              "t": "Regra",
+              "n": "Antígeno do doador × anticorpo do receptor."
+            },
+            {
+              "t": "Doador universal",
+              "n": "O."
+            },
+            {
+              "t": "Receptor universal",
+              "n": "AB."
+            }
+          ]
+        },
+        {
+          "t": "Falso O",
+          "img": "grupos-sanguineos/gota.svg",
+          "filhos": [
+            {
+              "t": "Bombaim",
+              "n": "hh não forma antígeno H."
+            },
+            {
+              "t": "Epistasia",
+              "n": "H atua antes do ABO."
+            }
+          ]
+        },
+        {
+          "t": "Fator Rh",
+          "img": "grupos-sanguineos/seringa.svg",
+          "filhos": [
+            {
+              "t": "Genótipos",
+              "n": "DD, Dd Rh+; dd Rh−."
+            },
+            {
+              "t": "Sem anti-Rh natural",
+              "n": "Só após sensibilização."
+            }
+          ]
+        },
+        {
+          "t": "Eritroblastose",
+          "img": "grupos-sanguineos/gestante.svg",
+          "filhos": [
+            {
+              "t": "Quando",
+              "n": "Mãe Rh− sensibilizada, filho Rh+."
+            },
+            {
+              "t": "Efeitos",
+              "n": "Anemia, icterícia, eritroblastos."
+            },
+            {
+              "t": "Prevenção",
+              "n": "Soro anti-Rh após o parto."
+            }
+          ]
+        },
+        {
+          "t": "Sistema MN",
+          "img": "grupos-sanguineos/aglutinacao.svg",
+          "filhos": [
+            {
+              "t": "Codominância",
+              "n": "LM LN = grupo MN."
+            },
+            {
+              "t": "Transfusão",
+              "n": "Não importa: sem anticorpos naturais."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-segunda-lei",
+      "titulo": "2ª lei de Mendel e interação gênica",
+      "serie": "3ano",
+      "tema": "genetica",
+      "material": "3ano-segunda-lei-apostila",
+      "baralho": "3ano-segunda-lei",
+      "capa": "segunda-lei/quadro16.svg",
+      "descricao": "Di-hibridismo, interação gênica, epistasia, herança quantitativa e pleiotropia.",
+      "ramos": [
+        {
+          "t": "Di-hibridismo",
+          "img": "segunda-lei/quadro16.svg",
+          "filhos": [
+            {
+              "t": "P",
+              "n": "VVRR × vvrr."
+            },
+            {
+              "t": "F1",
+              "n": "VvRr."
+            },
+            {
+              "t": "F2",
+              "n": "9 : 3 : 3 : 1."
+            }
+          ]
+        },
+        {
+          "t": "2ª lei",
+          "img": "segunda-lei/meiose.svg",
+          "filhos": [
+            {
+              "t": "Segregação independente",
+              "n": "Pares se separam de forma independente."
+            },
+            {
+              "t": "Meiose",
+              "n": "Arranjo na metáfase I."
+            },
+            {
+              "t": "Limite",
+              "n": "Só genes em cromossomos diferentes."
+            }
+          ]
+        },
+        {
+          "t": "Fórmulas",
+          "img": "segunda-lei/quadro16.svg",
+          "filhos": [
+            {
+              "t": "Gametas",
+              "n": "2ⁿ."
+            },
+            {
+              "t": "Genótipos",
+              "n": "3ⁿ."
+            },
+            {
+              "t": "Fenótipos",
+              "n": "2ⁿ."
+            },
+            {
+              "t": "Separe e multiplique",
+              "n": "Um gene de cada vez."
+            }
+          ]
+        },
+        {
+          "t": "Interação gênica",
+          "img": "segunda-lei/crista.svg",
+          "filhos": [
+            {
+              "t": "Crista",
+              "n": "Noz, ervilha, rosa, simples."
+            },
+            {
+              "t": "Complementares",
+              "n": "9 : 7."
+            },
+            {
+              "t": "Abóbora",
+              "n": "9 : 6 : 1."
+            }
+          ]
+        },
+        {
+          "t": "Epistasia",
+          "img": "segunda-lei/cao.svg",
+          "filhos": [
+            {
+              "t": "Dominante",
+              "n": "13 : 3 e 12 : 3 : 1."
+            },
+            {
+              "t": "Recessiva",
+              "n": "9 : 3 : 4."
+            },
+            {
+              "t": "Labradores",
+              "n": "ee dourado."
+            }
+          ]
+        },
+        {
+          "t": "Quantitativa",
+          "img": "segunda-lei/curva.svg",
+          "filhos": [
+            {
+              "t": "Efeito aditivo",
+              "n": "Conta o número de alelos."
+            },
+            {
+              "t": "Curva normal",
+              "n": "Variação contínua."
+            },
+            {
+              "t": "Classes",
+              "n": "2n + 1."
+            }
+          ]
+        },
+        {
+          "t": "Pleiotropia",
+          "img": "segunda-lei/abobora.svg",
+          "filhos": [
+            {
+              "t": "Um gene, várias características",
+              "n": "Cebola, fenilcetonúria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-heranca-sexo",
+      "titulo": "Herança e sexo; linkage",
+      "serie": "3ano",
+      "tema": "genetica",
+      "material": "3ano-heranca-sexo-apostila",
+      "baralho": "3ano-heranca-sexo",
+      "capa": "heranca-sexo/xy.svg",
+      "descricao": "Determinação do sexo, herança ligada ao X, linkage e mapas.",
+      "ramos": [
+        {
+          "t": "Determinação do sexo",
+          "img": "heranca-sexo/abelha.svg",
+          "filhos": [
+            {
+              "t": "XY",
+              "n": "Macho determina."
+            },
+            {
+              "t": "X0",
+              "n": "Gafanhotos."
+            },
+            {
+              "t": "ZW",
+              "n": "Aves; fêmea determina."
+            },
+            {
+              "t": "Haplodiploidia",
+              "n": "Abelhas: machos n."
+            }
+          ]
+        },
+        {
+          "t": "Cromossomos X e Y",
+          "img": "heranca-sexo/xy.svg",
+          "filhos": [
+            {
+              "t": "Espécie humana",
+              "n": "44A + XX ou XY."
+            },
+            {
+              "t": "SRY",
+              "n": "No Y; forma testículos."
+            },
+            {
+              "t": "Regiões",
+              "n": "Homóloga e não homóloga."
+            }
+          ]
+        },
+        {
+          "t": "Corpúsculo de Barr",
+          "img": "heranca-sexo/cromatina.svg",
+          "filhos": [
+            {
+              "t": "X inativo",
+              "n": "Hipótese de Lyon."
+            },
+            {
+              "t": "Contagem",
+              "n": "Número de X − 1."
+            }
+          ]
+        },
+        {
+          "t": "Ligada ao X",
+          "img": "heranca-sexo/daltonismo.svg",
+          "filhos": [
+            {
+              "t": "Daltonismo",
+              "n": "XdY, XdXd."
+            },
+            {
+              "t": "Hemofilia",
+              "n": "A: fator VIII; B: fator IX."
+            },
+            {
+              "t": "Hemizigoto",
+              "n": "Mais comum em homens."
+            },
+            {
+              "t": "Pai → filhas",
+              "n": "Passa o X às filhas."
+            }
+          ]
+        },
+        {
+          "t": "Y e autossomos",
+          "img": "heranca-sexo/xy.svg",
+          "filhos": [
+            {
+              "t": "Restrita (holândrica)",
+              "n": "Pai → todos os filhos homens."
+            },
+            {
+              "t": "Influenciada",
+              "n": "Calvície: Cc calvo só no homem."
+            }
+          ]
+        },
+        {
+          "t": "Linkage",
+          "img": "heranca-sexo/mosca.svg",
+          "filhos": [
+            {
+              "t": "Mesmo cromossomo",
+              "n": "Genes vão juntos."
+            },
+            {
+              "t": "Crossing-over",
+              "n": "Gera recombinantes."
+            },
+            {
+              "t": "Cis e trans",
+              "n": "AB/ab e Ab/aB."
+            }
+          ]
+        },
+        {
+          "t": "Mapas",
+          "img": "heranca-sexo/mapa.svg",
+          "filhos": [
+            {
+              "t": "1% = 1 UR",
+              "n": "Morganídeo, centimorgan."
+            },
+            {
+              "t": "Distância",
+              "n": "Mais longe, mais recombinação."
+            },
+            {
+              "t": "Sturtevant",
+              "n": "Primeiros mapas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-mutacoes",
+      "titulo": "Mutações e genética de populações",
+      "serie": "3ano",
+      "tema": "genetica",
+      "material": "3ano-mutacoes-apostila",
+      "baralho": "3ano-mutacoes",
+      "capa": "mutacoes/dna.svg",
+      "descricao": "Mutações, radiação, Hardy-Weinberg e genoma.",
+      "ramos": [
+        {
+          "t": "Mutação",
+          "img": "mutacoes/dna.svg",
+          "filhos": [
+            {
+              "t": "Definição",
+              "n": "Alteração permanente do DNA."
+            },
+            {
+              "t": "Aleatória",
+              "n": "Não visa adaptação."
+            },
+            {
+              "t": "Germinativa",
+              "n": "Só ela passa aos filhos."
+            }
+          ]
+        },
+        {
+          "t": "Gênicas",
+          "img": "mutacoes/dna.svg",
+          "filhos": [
+            {
+              "t": "Tipos",
+              "n": "Substituição, adição, deleção."
+            },
+            {
+              "t": "Anemia falciforme",
+              "n": "Glu → Val."
+            },
+            {
+              "t": "Silenciosa",
+              "n": "Código degenerado."
+            }
+          ]
+        },
+        {
+          "t": "Estruturais",
+          "img": "mutacoes/cariotipo.svg",
+          "filhos": [
+            {
+              "t": "Deleção e duplicação",
+              "n": "Perde ou repete pedaço."
+            },
+            {
+              "t": "Inversão",
+              "n": "Pedaço gira 180°."
+            },
+            {
+              "t": "Translocação",
+              "n": "Vai para não homólogo."
+            }
+          ]
+        },
+        {
+          "t": "Numéricas",
+          "img": "mutacoes/cariotipo.svg",
+          "filhos": [
+            {
+              "t": "Euploidia",
+              "n": "3n, 4n; plantas."
+            },
+            {
+              "t": "Aneuploidia",
+              "n": "Não disjunção."
+            },
+            {
+              "t": "Síndromes",
+              "n": "Down +21, Turner 45,X, Klinefelter XXY."
+            }
+          ]
+        },
+        {
+          "t": "Radiação",
+          "img": "mutacoes/sol.svg",
+          "filhos": [
+            {
+              "t": "UV",
+              "n": "Dímeros de timina; câncer de pele."
+            },
+            {
+              "t": "Raios X",
+              "n": "Ionizante; tecidos com muitas divisões."
+            },
+            {
+              "t": "Ambiente",
+              "n": "Chernobyl, césio-137 em Goiânia."
+            }
+          ]
+        },
+        {
+          "t": "Hardy-Weinberg",
+          "img": "mutacoes/populacao.svg",
+          "filhos": [
+            {
+              "t": "Equação",
+              "n": "p² + 2pq + q² = 1."
+            },
+            {
+              "t": "Condições",
+              "n": "Grande, ao acaso, sem mutação, seleção, migração."
+            },
+            {
+              "t": "Comece por q²",
+              "n": "Raiz do recessivo."
+            }
+          ]
+        },
+        {
+          "t": "Variabilidade e genoma",
+          "img": "mutacoes/dna.svg",
+          "filhos": [
+            {
+              "t": "Fontes",
+              "n": "Mutação + recombinação."
+            },
+            {
+              "t": "Genoma humano",
+              "n": "3 bilhões de pb; ~20 mil genes."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

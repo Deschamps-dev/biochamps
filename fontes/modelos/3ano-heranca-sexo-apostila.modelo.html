@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Herança e sexo · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+
+  /* ===== Diagramas (cladogramas e esquemas) ===== */
+  .diagrama { margin: 4mm 0 5mm; break-inside: avoid; background: var(--fundo); border-radius: 4mm; padding: 4mm 5mm 3mm; }
+  .diagrama svg { width: 100%; height: auto; display: block; font-family: "Open Sans", Arial, sans-serif; }
+  .diagrama .leg { font-size: 9.4pt; color: var(--cinza); margin-top: 2mm; text-align: justify; }
+  .diagrama .leg strong { color: var(--preto); }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+
+  /* ===== Genética ===== */
+  table.punnett { width: auto; margin: 3mm auto 4mm; font-size: 10.5pt; }
+  table.punnett th, table.punnett td { text-align: center; padding: 2mm 5mm; border: 1px solid var(--borda); font-weight: 600; }
+  table.punnett th { border-radius: 0 !important; }
+  table.punnett td:first-child { background: var(--roxo); color: #fff; font-family: "Archivo"; }
+  table.punnett td.d { background: #EEEBFF; }
+  table.punnett td.r { background: var(--menta2); }
+  .conta { background: var(--fundo); border-radius: 3mm; padding: 3mm 5mm; margin: 3mm 0; break-inside: avoid; font-size: 10pt; }
+  .conta p { margin: 0 0 1.2mm; text-align: left; }
+  .conta p:last-child { margin-bottom: 0; }
+  .razao { font-family: "Archivo"; font-weight: 800; color: var(--roxo); }
+</style>
+</head>
+<body>
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:mosca}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:32pt">Herança e sexo</h1>
+    <div class="barra">Determinação do sexo, herança ligada ao sexo e linkage</div>
+    <p class="sub">Cromossomos sexuais, daltonismo, hemofilia, calvície e os genes que viajam juntos no mesmo cromossomo.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Sistemas de determinação do sexo</li>
+    <li>Os cromossomos X e Y</li>
+    <li>Corpúsculo de Barr e compensação de dose</li>
+    <li>Herança ligada ao X: daltonismo e hemofilia</li>
+    <li>Herança restrita ao Y e influenciada pelo sexo</li>
+    <li>Ligação gênica (linkage)</li>
+    <li>Mapas genéticos</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta é a quarta de cinco apostilas sobre <strong>Genética</strong>. Antes dela vêm a <strong>1ª lei de Mendel</strong>, os <strong>grupos sanguíneos</strong> e a <strong>2ª lei de Mendel e interação gênica</strong>. Depois vêm as <strong>mutações e genética de populações</strong>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Determinação do sexo</h2></div>
+  <p>Na maioria dos animais, o sexo é determinado por um par de <strong>cromossomos sexuais</strong> (heterossomos). Os demais cromossomos são os <strong>autossomos</strong>. O sexo que forma dois tipos de gameta é o <strong>heterogamético</strong>, e é ele que determina o sexo dos filhos.</p>
+  <table>
+    <thead><tr><th style="width:18%">Sistema</th><th style="width:16%">Fêmea</th><th style="width:16%">Macho</th><th>Quem determina o sexo da prole / exemplos</th></tr></thead>
+    <tbody>
+      <tr><td>XY</td><td>XX</td><td>XY</td><td>O macho. Mamíferos (incluindo a espécie humana) e muitos insetos, como a drosófila.</td></tr>
+      <tr><td>X0</td><td>XX</td><td>X0</td><td>O macho, que tem um cromossomo a menos. Alguns insetos, como gafanhotos.</td></tr>
+      <tr><td>ZW</td><td>ZW</td><td>ZZ</td><td>A fêmea. Aves, alguns peixes, borboletas e mariposas.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte">{{svg:abelha}}</div>
+    <div class="leg"><strong>Haplodiploidia.</strong> Nas abelhas, formigas e vespas, o sexo depende do número de conjuntos de cromossomos. As fêmeas (rainha e operárias) vêm de óvulos fecundados e são <strong>diploides (2n)</strong>. Os machos (zangões) vêm de óvulos não fecundados, por <strong>partenogênese</strong>, e são <strong>haploides (n)</strong>.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Em alguns répteis, como tartarugas e jacarés, o sexo não depende de cromossomos sexuais, e sim da <strong>temperatura</strong> em que os ovos são incubados. Por isso as mudanças climáticas preocupam os pesquisadores que trabalham com a conservação das tartarugas marinhas.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Os cromossomos X e Y</h2></div>
+  <p>A espécie humana tem 46 cromossomos: <strong>44 autossomos</strong> (22 pares) e <strong>2 cromossomos sexuais</strong>. A mulher é <strong>44A + XX</strong> e o homem, <strong>44A + XY</strong>. A mulher forma só óvulos com X; o homem forma metade dos espermatozoides com X e metade com Y. Por isso a chance de nascer menino ou menina é ½.</p>
+  <p>O cromossomo X é bem maior que o Y. Os dois têm uma pequena <strong>região homóloga</strong>, que permite o pareamento na meiose, e regiões <strong>não homólogas</strong>, com genes exclusivos de cada um.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:xy}}</div>
+    <div class="leg"><strong>Três tipos de herança.</strong> Genes na região não homóloga do <strong>X</strong>: herança <strong>ligada ao sexo</strong>. Genes na região não homóloga do <strong>Y</strong>: herança <strong>restrita ao sexo</strong> (holândrica). Genes na região homóloga: herança <strong>parcialmente ligada ao sexo</strong>.</div>
+  </div>
+  <p>No cromossomo Y está o gene <strong>SRY</strong>, que ativa a formação dos <strong>testículos</strong> no embrião. Os hormônios produzidos pelos testículos, como a testosterona, levam ao desenvolvimento das características masculinas. Sem o SRY, o embrião desenvolve ovários.</p>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Corpúsculo de Barr</h2></div>
+  <p>Nas células de mulheres, observa-se na interfase uma mancha bem corada junto ao envelope nuclear: é a <strong>cromatina sexual</strong>, ou <strong>corpúsculo de Barr</strong>. Ela é um dos cromossomos X, que fica <strong>condensado e inativo</strong>.</p>
+  <p>A geneticista <strong>Mary Lyon</strong> propôs que, no início do desenvolvimento, um dos dois X de cada célula feminina é inativado ao acaso. Isso explica por que uma mulher não produz o dobro das substâncias codificadas pelo X: é a <strong>compensação de dose</strong>.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:cromatina}}</div>
+    <div class="leg"><strong>Contando corpúsculos.</strong> O número de corpúsculos de Barr é igual ao <strong>número de X menos 1</strong>. Mulher XX: 1. Homem XY: 0. Mulher com síndrome de Turner (X0): 0. Homem com síndrome de Klinefelter (XXY): 1.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>As gatas cálico (tricolores) mostram a inativação do X. O gene que define pelo preto ou laranja fica no X. Em uma fêmea heterozigota, cada grupo de células inativou um X diferente, e o pelo forma manchas pretas e laranjas. Por isso, quase todos os gatos tricolores são fêmeas.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Herança ligada ao X</h2></div>
+  <p>Os genes da região não homóloga do X não têm alelo correspondente no Y. A mulher tem dois alelos desses genes; o homem tem apenas um e é chamado de <strong>hemizigoto</strong>. Por isso, uma doença <strong>recessiva ligada ao X</strong> aparece no homem com um só alelo, enquanto a mulher precisa de dois. Essas doenças são muito <strong>mais frequentes em homens</strong>.</p>
+  <h3>Daltonismo</h3>
+  <p>O daltonismo mais comum é a dificuldade de distinguir o <strong>vermelho</strong> do <strong>verde</strong>, por alteração nos cones da retina. Os genes desses pigmentos ficam no X (o do azul fica em um autossomo).</p>
+  <table>
+    <thead><tr><th style="width:24%">Genótipo</th><th>Fenótipo</th></tr></thead>
+    <tbody>
+      <tr><td>X<sup>D</sup>X<sup>D</sup></td><td>Mulher de visão normal</td></tr>
+      <tr><td>X<sup>D</sup>X<sup>d</sup></td><td>Mulher de visão normal, <strong>portadora</strong></td></tr>
+      <tr><td>X<sup>d</sup>X<sup>d</sup></td><td>Mulher daltônica</td></tr>
+      <tr><td>X<sup>D</sup>Y</td><td>Homem de visão normal</td></tr>
+      <tr><td>X<sup>d</sup>Y</td><td>Homem daltônico</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte">{{svg:daltonismo}}</div>
+    <div class="leg"><strong>Teste de Ishihara.</strong> Pranchas com pontos coloridos escondem números que pessoas com daltonismo vermelho-verde não conseguem ler. É o teste mais usado para triagem.</div>
+  </div>
+  <h3>Hemofilia</h3>
+  <p>Na <strong>hemofilia</strong>, o sangue demora a coagular, por falta de um fator de coagulação. A <strong>hemofilia A</strong>, mais comum, é a falta do <strong>fator VIII</strong>; a <strong>hemofilia B</strong> é a falta do <strong>fator IX</strong>. A herança é igual à do daltonismo: X<sup>H</sup> normal e X<sup>h</sup> hemofilia. O tratamento repõe o fator que falta.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Na herança recessiva ligada ao X: o <strong>pai passa seu X para todas as filhas</strong> e o Y para todos os filhos. Então, um homem afetado nunca transmite a doença aos filhos homens, e todas as suas filhas são, no mínimo, portadoras. O filho homem afetado recebe o alelo <strong>da mãe</strong>. Uma mulher afetada tem todos os filhos homens afetados.</p>
+  </div>
+  <div class="conta">
+    <p>Mãe portadora × pai normal: X<sup>D</sup>X<sup>d</sup> × X<sup>D</sup>Y</p>
+    <p>Filhas: ½ X<sup>D</sup>X<sup>D</sup> e ½ X<sup>D</sup>X<sup>d</sup> (todas normais) &nbsp;·&nbsp; Filhos: ½ X<sup>D</sup>Y e <span class="razao">½ X<sup>d</sup>Y (daltônicos)</span></p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Leia a pergunta com cuidado. "Probabilidade de um <strong>filho homem</strong> ser daltônico" (já sabemos que é homem) = ½. "Probabilidade de o casal ter uma <strong>criança</strong> daltônica do sexo masculino" = ¼, pois entra a chance de ser menino. A <strong>distrofia muscular de Duchenne</strong> também é recessiva ligada ao X.</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Restrita e influenciada</h2></div>
+  <h3>Herança restrita ao sexo (holândrica)</h3>
+  <p>Genes da região não homóloga do <strong>Y</strong> só existem em homens e passam <strong>de pai para todos os filhos homens</strong>. São os genes <strong>holândricos</strong>. Exemplos citados nos livros: genes ligados à formação dos testículos e à produção de espermatozoides, e a <strong>hipertricose auricular</strong> (pelos longos nas orelhas).</p>
+  <h3>Herança influenciada pelo sexo</h3>
+  <p>Aqui os genes são <strong>autossômicos</strong>, mas o efeito depende dos hormônios sexuais. O exemplo clássico é a <strong>calvície</strong> hereditária: o alelo C se comporta como <strong>dominante nos homens</strong> (por causa da testosterona) e como <strong>recessivo nas mulheres</strong>.</p>
+  <table>
+    <thead><tr><th style="width:22%">Genótipo</th><th style="width:39%">Homem</th><th>Mulher</th></tr></thead>
+    <tbody>
+      <tr><td>CC</td><td>Calvo</td><td>Calva</td></tr>
+      <tr><td>Cc</td><td>Calvo</td><td>Não calva</td></tr>
+      <tr><td>cc</td><td>Não calvo</td><td>Não calva</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Não confunda: <strong>ligada ao sexo</strong> = gene no X; <strong>restrita ao sexo</strong> = gene no Y; <strong>influenciada pelo sexo</strong> = gene em autossomo, com expressão diferente em homens e mulheres. Há também a herança <strong>limitada ao sexo</strong>: genes autossômicos que só se expressam em um sexo, como os da produção de leite em vacas.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Ligação gênica (linkage)</h2></div>
+  <p>A 2ª lei de Mendel vale para genes em cromossomos <strong>diferentes</strong>. Mas cada cromossomo tem centenas de genes. Genes no <strong>mesmo cromossomo</strong> tendem a ir juntos para o mesmo gameta: estão <strong>ligados</strong> (em <em>linkage</em>).</p>
+  <ul class="marcadores">
+    <li><strong>Ligação completa</strong>: sem permutação entre os genes, o di-híbrido AB/ab forma só dois tipos de gameta, AB e ab (50% cada).</li>
+    <li><strong>Ligação incompleta</strong>: o <strong>crossing-over</strong> (permutação), na prófase I da meiose, troca pedaços entre cromátides homólogas e forma também gametas <strong>recombinantes</strong> (Ab e aB).</li>
+  </ul>
+  <p>Os gametas com a combinação original são os <strong>parentais</strong>; os novos, os <strong>recombinantes</strong>. Como o crossing-over não ocorre em todas as células nem em qualquer ponto, os recombinantes são sempre <strong>menos frequentes</strong> que os parentais.</p>
+  <h3>Posição cis e trans</h3>
+  <div class="ciclos">
+    <div class="ciclo">
+      <h4>Cis: AB/ab</h4>
+      <ol>
+        <li>Os dois dominantes no mesmo cromossomo</li>
+        <li>Parentais: AB e ab</li>
+        <li>Recombinantes: Ab e aB</li>
+      </ol>
+    </div>
+    <div class="ciclo g">
+      <h4>Trans: Ab/aB</h4>
+      <ol>
+        <li>Cada dominante em um homólogo</li>
+        <li>Parentais: Ab e aB</li>
+        <li>Recombinantes: AB e ab</li>
+      </ol>
+    </div>
+  </div>
+  <h3>Taxa de recombinação</h3>
+  <p>Cada célula que faz crossing-over entre os dois genes produz 4 gametas, mas só <strong>2 são recombinantes</strong>. Por isso:</p>
+  <div class="conta">
+    <p><strong>Taxa de recombinação</strong> = % de gametas recombinantes = <strong>metade</strong> da % de células que fizeram crossing-over</p>
+    <p>Se 20% das células fazem permutação entre A e B → <span class="razao">10% de recombinantes</span> (5% Ab e 5% aB) e 90% de parentais (45% AB e 45% ab).</p>
+  </div>
+  <div class="fig">
+    <div class="arte verde">{{svg:mosca}}</div>
+    <div class="leg"><strong>Morgan e as moscas.</strong> Thomas Hunt Morgan estudou a mosca <em>Drosophila melanogaster</em> e mostrou que os genes ficam nos cromossomos (Nobel de 1933). No cruzamento-teste de fêmeas di-híbridas para cor do corpo e tamanho das asas, em vez de 25% de cada classe, ele obteve cerca de 41,5% + 41,5% de parentais e 8,5% + 8,5% de recombinantes: <strong>17% de recombinação</strong>.</div>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Mapas genéticos</h2></div>
+  <p>Quanto <strong>mais distantes</strong> dois genes estão no cromossomo, <strong>maior a chance</strong> de um crossing-over acontecer entre eles e maior a taxa de recombinação. <strong>Alfred Sturtevant</strong>, aluno de Morgan, usou essa ideia para fazer os primeiros <strong>mapas genéticos</strong>.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>1% de recombinação = 1 unidade de recombinação (UR)</strong>, também chamada de <strong>morganídeo</strong> ou <strong>centimorgan (cM)</strong>. Se a taxa de recombinação entre A e B é 17%, a distância entre eles é 17 UR.</p>
+  </div>
+  <div class="fig">
+    <div class="arte">{{svg:mapa}}</div>
+    <div class="leg"><strong>Montando um mapa.</strong> Se A–B = 10 UR, B–C = 6 UR e A–C = 16 UR, a ordem é <strong>A – B – C</strong>, pois a maior distância (16) é a soma das outras duas. B fica no meio.</div>
+  </div>
+  <h3>Resolvendo uma questão de linkage</h3>
+  <div class="conta">
+    <p>Os genes A e B distam 16 UR. Quais gametas forma um indivíduo <strong>AB/ab</strong> (cis)?</p>
+    <p>Recombinantes: 16% → 8% Ab e 8% aB &nbsp;·&nbsp; Parentais: 84% → <span class="razao">42% AB e 42% ab</span></p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Em um cruzamento-teste com linkage, as duas classes <strong>mais numerosas</strong> são sempre os <strong>parentais</strong> e revelam a posição (cis ou trans). As duas menos numerosas são os recombinantes. A taxa de recombinação nunca passa de 50%: acima disso, o resultado é igual ao da segregação independente.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Sistemas: <strong>XY</strong> e <strong>X0</strong> (o macho determina o sexo), <strong>ZW</strong> (a fêmea determina). Abelhas: <strong>haplodiploidia</strong>.</li>
+      <li>Espécie humana: 44A + XX e 44A + XY. O gene <strong>SRY</strong>, no Y, leva à formação dos testículos.</li>
+      <li><strong>Corpúsculo de Barr</strong>: X inativo (hipótese de Lyon). Número = X − 1.</li>
+      <li><strong>Ligada ao X</strong> (recessiva): daltonismo, hemofilia A e B, Duchenne. Mais comum em homens (<strong>hemizigotos</strong>).</li>
+      <li>Pai passa o X às filhas e o Y aos filhos. Filho afetado recebe o alelo da <strong>mãe</strong>.</li>
+      <li><strong>Restrita ao Y</strong> (holândrica): de pai para todos os filhos homens. <strong>Influenciada pelo sexo</strong>: calvície (Cc é calvo no homem e não calva na mulher).</li>
+      <li><strong>Linkage</strong>: genes no mesmo cromossomo. Crossing-over gera <strong>recombinantes</strong>, sempre em menor número.</li>
+      <li>Cis AB/ab; trans Ab/aB. Taxa de recombinação = metade da % de células com permutação.</li>
+      <li><strong>1% de recombinação = 1 UR</strong> (morganídeo, cM). Maior distância, mais recombinação.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Em aves, o sexo é determinado pelo sistema ZW. Nesse caso, quem determina o sexo dos filhotes é</p>
+    <ol class="longas">
+      <li>a) o macho, que é ZW.</li>
+      <li>b) a fêmea, que é ZW e forma dois tipos de gameta.</li>
+      <li>c) o macho, que é ZZ.</li>
+      <li>d) a temperatura de incubação.</li>
+      <li>e) a fêmea, que é ZZ.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Uma pessoa com cariótipo 47, XXY tem, em suas células somáticas, quantos corpúsculos de Barr?</p>
+    <ol>
+      <li>a) 0.</li>
+      <li>b) 1.</li>
+      <li>c) 2.</li>
+      <li>d) 3.</li>
+      <li>e) 4.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Um homem daltônico casa-se com uma mulher de visão normal, não portadora. Os filhos desse casal serão</p>
+    <ol class="longas">
+      <li>a) todos daltônicos.</li>
+      <li>b) filhos homens daltônicos e filhas normais.</li>
+      <li>c) filhos homens normais e filhas portadoras.</li>
+      <li>d) metade dos filhos homens daltônicos.</li>
+      <li>e) filhas daltônicas e filhos normais.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Uma mulher de coagulação normal, cujo pai era hemofílico, casa-se com um homem normal. A probabilidade de o casal ter uma criança hemofílica é</p>
+    <ol>
+      <li>a) 0.</li>
+      <li>b) 1/8.</li>
+      <li>c) 1/4.</li>
+      <li>d) 1/2.</li>
+      <li>e) 1.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Uma característica que passa sempre de pai para todos os filhos homens, e nunca aparece em mulheres, provavelmente é determinada por gene</p>
+    <ol class="longas">
+      <li>a) recessivo ligado ao X.</li>
+      <li>b) dominante ligado ao X.</li>
+      <li>c) da região não homóloga do Y.</li>
+      <li>d) autossômico influenciado pelo sexo.</li>
+      <li>e) mitocondrial.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Um casal heterozigoto para a calvície (Cc × Cc) terá</p>
+    <ol class="longas">
+      <li>a) ¾ dos filhos homens calvos e ¼ das filhas calvas.</li>
+      <li>b) ¼ dos filhos homens calvos e ¾ das filhas calvas.</li>
+      <li>c) todos os filhos homens calvos.</li>
+      <li>d) metade dos filhos de cada sexo calvos.</li>
+      <li>e) nenhuma filha calva.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Os genes A e B estão no mesmo cromossomo, a 20 UR de distância. Um indivíduo Ab/aB (trans) forma gametas AB com frequência de</p>
+    <ol>
+      <li>a) 5%.</li>
+      <li>b) 10%.</li>
+      <li>c) 20%.</li>
+      <li>d) 40%.</li>
+      <li>e) 50%.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>As taxas de recombinação entre os genes M, N e P são: M–N = 8%, N–P = 12% e M–P = 20%. A ordem dos genes no cromossomo é</p>
+    <ol>
+      <li>a) M – P – N.</li>
+      <li>b) N – M – P.</li>
+      <li>c) M – N – P.</li>
+      <li>d) P – M – N.</li>
+      <li>e) indeterminada.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Explique por que o daltonismo é muito mais comum em homens do que em mulheres.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Em um cruzamento-teste de um di-híbrido, nasceram 42% AaBb, 42% aabb, 8% Aabb e 8% aaBb. Os genes estão ligados? Qual a posição (cis ou trans) e a distância entre eles?</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Por que a taxa de recombinação é metade da porcentagem de células que fizeram crossing-over?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. B.</strong> No sistema ZW, a fêmea é ZW e forma óvulos com Z ou com W. O macho ZZ forma só espermatozoides Z. Por isso é a fêmea que determina o sexo.</div>
+  <div class="item"><strong>2. B.</strong> Corpúsculos de Barr = número de X − 1. Com dois X, há 1 corpúsculo. É o cariótipo da síndrome de Klinefelter.</div>
+  <div class="item"><strong>3. C.</strong> X<sup>d</sup>Y × X<sup>D</sup>X<sup>D</sup>. Os filhos homens recebem o Y do pai e X<sup>D</sup> da mãe: normais. As filhas recebem X<sup>d</sup> do pai e X<sup>D</sup> da mãe: portadoras.</div>
+  <div class="item"><strong>4. C.</strong> A mulher recebeu X<sup>h</sup> do pai: é X<sup>H</sup>X<sup>h</sup>. Com X<sup>H</sup>Y, a única criança hemofílica possível é X<sup>h</sup>Y: ½ (X<sup>h</sup> da mãe) × ½ (Y do pai) = ¼.</div>
+  <div class="item"><strong>5. C.</strong> Só os homens têm o Y, e o pai passa o Y a todos os filhos homens: herança holândrica.</div>
+  <div class="item"><strong>6. A.</strong> Cc × Cc → 1 CC : 2 Cc : 1 cc. Nos homens, CC e Cc são calvos: ¾. Nas mulheres, só CC: ¼.</div>
+  <div class="item"><strong>7. B.</strong> Em trans (Ab/aB), AB é recombinante. Recombinantes = 20%, divididos igualmente entre AB e ab: 10% de cada.</div>
+  <div class="item"><strong>8. C.</strong> A maior distância (M–P = 20) é a soma das outras (8 + 12). Então N fica entre M e P: M – N – P.</div>
+  <div class="item"><strong>9.</strong> O gene fica na região não homóloga do X. O homem tem um só X (é hemizigoto): basta um alelo recessivo para ser daltônico. A mulher precisa de dois alelos recessivos, o que é bem menos provável.</div>
+  <div class="item"><strong>10.</strong> Sim: sem ligação, as quatro classes teriam 25% cada. As classes parentais (mais numerosas) são AaBb e aabb, então o di-híbrido era AB/ab (cis). Recombinantes = 8% + 8% = 16%: distância de 16 UR.</div>
+  <div class="item"><strong>11.</strong> Quando ocorre crossing-over em uma célula, a troca envolve só duas das quatro cromátides do par de homólogos. Dos quatro gametas formados, dois são recombinantes e dois são parentais. Assim, só metade dos gametas dessas células é recombinante.</div>
+  </div>
+</section>
+
+</body>
+</html>

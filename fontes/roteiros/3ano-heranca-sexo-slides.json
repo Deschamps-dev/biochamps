@@ -1,0 +1,226 @@
+{
+ "nome": "3ano-heranca-sexo-slides",
+ "titulo": "Herança e sexo; linkage",
+ "serie": "3º ano",
+ "tema": "heranca-sexo",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Herança e sexo",
+   "sub": "Determinação do sexo, herança ligada ao sexo e linkage",
+   "svg": "xy",
+   "notas": "Abrir perguntando: por que o daltonismo é tão mais comum em homens? Planejamento 2027, 3º ano, semanas 7 e 8.",
+   "tam": 104
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Determinação do sexo",
+   "titulo": "Sistemas cromossômicos",
+   "cab": [
+    "Sistema",
+    "Fêmea",
+    "Macho",
+    "Quem determina / exemplos"
+   ],
+   "linhas": [
+    [
+     "XY",
+     "XX",
+     "XY",
+     "Macho; mamíferos, drosófila"
+    ],
+    [
+     "X0",
+     "XX",
+     "X0",
+     "Macho; gafanhotos"
+    ],
+    [
+     "ZW",
+     "ZW",
+     "ZZ",
+     "Fêmea; aves, borboletas"
+    ]
+   ],
+   "notas": "Abelhas: haplodiploidia (machos haploides por partenogênese). Tartarugas e jacarés: temperatura de incubação.",
+   "larg": [
+    0.16,
+    0.14,
+    0.14,
+    0.56
+   ]
+  },
+  {
+   "tipo": "l1",
+   "rot": "Cromossomos sexuais",
+   "titulo": "X e Y",
+   "svg": "xy",
+   "legenda": "Regiões homóloga e não homóloga",
+   "itens": [
+    "Espécie humana: **44A + XX** ou **44A + XY**",
+    "X é bem **maior** que o Y",
+    "Região **homóloga**: permite o pareamento",
+    "**SRY**, no Y: forma os testículos"
+   ],
+   "notas": "Não homóloga do X: herança ligada ao sexo. Não homóloga do Y: restrita (holândrica). Homóloga: parcialmente ligada."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Compensação de dose",
+   "titulo": "Corpúsculo de Barr",
+   "svg": "cromatina",
+   "legenda": "Hipótese de Lyon",
+   "itens": [
+    "Um X fica **condensado e inativo** nas células femininas",
+    "Número de corpúsculos = **número de X − 1**",
+    "XX: 1 · XY: 0 · Turner (X0): 0 · Klinefelter (XXY): 1"
+   ],
+   "notas": "Gatas cálico: manchas pretas e laranjas pela inativação aleatória do X.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Herança ligada ao X",
+   "titulo": "Daltonismo",
+   "cab": [
+    "Genótipo",
+    "Fenótipo"
+   ],
+   "linhas": [
+    [
+     "XDXD",
+     "Mulher normal"
+    ],
+    [
+     "XDXd",
+     "Mulher normal **portadora**"
+    ],
+    [
+     "XdXd",
+     "Mulher daltônica"
+    ],
+    [
+     "XDY",
+     "Homem normal"
+    ],
+    [
+     "XdY",
+     "Homem daltônico"
+    ]
+   ],
+   "notas": "Hemofilia segue o mesmo padrão: A (fator VIII) e B (fator IX). Duchenne também é recessiva ligada ao X.",
+   "larg": [
+    0.35,
+    0.65
+   ]
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Herança ligada ao X",
+   "titulo": "Regras de ouro",
+   "paragrafos": [
+    "O homem é **hemizigoto**: um só X. Basta um alelo recessivo.",
+    "O pai passa o **X para todas as filhas** e o **Y para todos os filhos**. O filho afetado recebeu o alelo **da mãe**."
+   ],
+   "notas": "Mãe portadora × pai normal: ½ dos filhos homens afetados; filhas normais (metade portadoras).",
+   "tag": "Atenção",
+   "roxo": true
+  },
+  {
+   "tipo": "cards",
+   "rot": "Outros padrões",
+   "titulo": "Restrita e influenciada",
+   "cards": [
+    {
+     "t": "Restrita ao Y",
+     "svg": "xy",
+     "itens": [
+      "Genes **holândricos**",
+      "De pai para **todos os filhos homens**",
+      "Ex.: hipertricose auricular"
+     ]
+    },
+    {
+     "t": "Influenciada pelo sexo",
+     "svg": "xy",
+     "itens": [
+      "Gene **autossômico**",
+      "Calvície: Cc **calvo** no homem",
+      "Cc **não calva** na mulher"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Não confundir ligada (X), restrita (Y) e influenciada (autossomo + hormônios).",
+   "cols": 2
+  },
+  {
+   "tipo": "l1",
+   "rot": "Linkage",
+   "titulo": "Genes ligados",
+   "svg": "mosca",
+   "legenda": "Morgan e a drosófila",
+   "itens": [
+    "Genes no **mesmo cromossomo** vão juntos",
+    "**Crossing-over** (prófase I) gera **recombinantes**",
+    "Recombinantes são sempre **minoria**",
+    "Morgan: **17%** de recombinação (corpo × asa)"
+   ],
+   "notas": "Morgan, Nobel de 1933. Ligação completa: só gametas parentais."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Linkage",
+   "titulo": "Cis e trans",
+   "cards": [
+    {
+     "t": "Cis: AB/ab",
+     "svg": "mapa",
+     "itens": [
+      "Parentais: **AB** e **ab**",
+      "Recombinantes: Ab e aB"
+     ]
+    },
+    {
+     "t": "Trans: Ab/aB",
+     "svg": "mapa",
+     "itens": [
+      "Parentais: **Ab** e **aB**",
+      "Recombinantes: AB e ab"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "No cruzamento-teste, as classes mais numerosas revelam a posição.",
+   "cols": 2
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Mapas genéticos",
+   "titulo": "Distância e recombinação",
+   "paragrafos": [
+    "Taxa de recombinação = **metade** da % de células com crossing-over.",
+    "**1% = 1 UR** (morganídeo, centimorgan). A–B 16 UR, AB/ab: 42% AB, 42% ab, 8% Ab, 8% aB."
+   ],
+   "notas": "Sturtevant fez os primeiros mapas. Maior distância, maior recombinação; nunca passa de 50%.",
+   "tag": "Atenção",
+   "roxo": true
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "ZW: quem determina o sexo é a **fêmea**",
+    "Barr = **X − 1**",
+    "Filho daltônico: alelo veio da **mãe**",
+    "Holândrica: pai → **todos os filhos homens**",
+    "Recombinantes: as classes **menores**",
+    "**1% = 1 UR**"
+   ],
+   "notas": "Revisão rápida: peça aos alunos que expliquem cada item com as próprias palavras."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

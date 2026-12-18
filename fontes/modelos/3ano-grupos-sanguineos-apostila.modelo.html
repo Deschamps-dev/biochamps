@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Grupos sanguíneos · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+
+  /* ===== Diagramas (cladogramas e esquemas) ===== */
+  .diagrama { margin: 4mm 0 5mm; break-inside: avoid; background: var(--fundo); border-radius: 4mm; padding: 4mm 5mm 3mm; }
+  .diagrama svg { width: 100%; height: auto; display: block; font-family: "Open Sans", Arial, sans-serif; }
+  .diagrama .leg { font-size: 9.4pt; color: var(--cinza); margin-top: 2mm; text-align: justify; }
+  .diagrama .leg strong { color: var(--preto); }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+
+  /* ===== Genética ===== */
+  table.punnett { width: auto; margin: 3mm auto 4mm; font-size: 10.5pt; }
+  table.punnett th, table.punnett td { text-align: center; padding: 2mm 5mm; border: 1px solid var(--borda); font-weight: 600; }
+  table.punnett th { border-radius: 0 !important; }
+  table.punnett td:first-child { background: var(--roxo); color: #fff; font-family: "Archivo"; }
+  table.punnett td.d { background: #EEEBFF; }
+  table.punnett td.r { background: var(--menta2); }
+  .conta { background: var(--fundo); border-radius: 3mm; padding: 3mm 5mm; margin: 3mm 0; break-inside: avoid; font-size: 10pt; }
+  .conta p { margin: 0 0 1.2mm; text-align: left; }
+  .conta p:last-child { margin-bottom: 0; }
+  .razao { font-family: "Archivo"; font-weight: 800; color: var(--roxo); }
+</style>
+</head>
+<body>
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:gota}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:30pt">Grupos sanguíneos</h1>
+    <div class="barra">Alelos múltiplos, ABO, Rh e MN</div>
+    <p class="sub">Quando um gene tem mais de dois alelos: a pelagem dos coelhos, as transfusões e a eritroblastose fetal.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Alelos múltiplos (polialelia)</li>
+    <li>A pelagem dos coelhos</li>
+    <li>O sistema ABO</li>
+    <li>Transfusões de sangue</li>
+    <li>O falso O: fenótipo Bombaim</li>
+    <li>O fator Rh</li>
+    <li>Eritroblastose fetal</li>
+    <li>O sistema MN</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta é a segunda de cinco apostilas sobre <strong>Genética</strong>. Antes dela vem a <strong>1ª lei de Mendel</strong>, que você precisa dominar para entender os grupos sanguíneos. Depois vêm a <strong>2ª lei de Mendel e interação gênica</strong>, a <strong>herança e sexo com linkage</strong> e as <strong>mutações e genética de populações</strong>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Alelos múltiplos</h2></div>
+  <p>Nos cruzamentos de Mendel, cada gene tinha <strong>dois</strong> alelos (V e v). Mas muitos genes têm <strong>três ou mais alelos</strong> na população, todos ocupando o <strong>mesmo lócus</strong> em cromossomos homólogos. Esse fenômeno é a <strong>polialelia</strong>, ou <strong>alelos múltiplos</strong>.</p>
+  <p>Os alelos múltiplos surgem por <strong>mutações</strong> sucessivas de um mesmo gene. Uma regra não muda: como os cromossomos são aos pares, <strong>cada indivíduo tem só dois alelos</strong> desse gene, mesmo que a população tenha vários.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Com <strong>n</strong> alelos, o número de genótipos possíveis é <strong>n(n + 1)/2</strong>. Com 3 alelos (sistema ABO) há 6 genótipos; com 4 alelos (coelhos) há 10. Desses, <strong>n</strong> são homozigotos e o restante, heterozigotos.</p>
+  </div>
+  <p>A herança continua seguindo a <strong>1ª lei de Mendel</strong>: os dois alelos de cada pessoa se separam na formação dos gametas, e cada gameta leva só um deles.</p>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>A pelagem dos coelhos</h2></div>
+  <p>A cor do pelo dos coelhos depende de uma série de <strong>quatro alelos</strong>:</p>
+  <table>
+    <thead><tr><th style="width:20%">Alelo</th><th style="width:22%">Fenótipo</th><th>Pelagem</th><th style="width:24%">Genótipos</th></tr></thead>
+    <tbody>
+      <tr><td>C</td><td>Selvagem (aguti)</td><td>Castanho-acinzentada</td><td>CC, Cc<sup>ch</sup>, Cc<sup>h</sup>, Cc</td></tr>
+      <tr><td>c<sup>ch</sup></td><td>Chinchila</td><td>Cinzento-prateada</td><td>c<sup>ch</sup>c<sup>ch</sup>, c<sup>ch</sup>c<sup>h</sup>, c<sup>ch</sup>c</td></tr>
+      <tr><td>c<sup>h</sup></td><td>Himalaia</td><td>Branca com extremidades (orelhas, focinho, patas e cauda) pretas</td><td>c<sup>h</sup>c<sup>h</sup>, c<sup>h</sup>c</td></tr>
+      <tr><td>c</td><td>Albino</td><td>Branca</td><td>cc</td></tr>
+    </tbody>
+  </table>
+  <p>A relação de dominância é <strong>C &gt; c<sup>ch</sup> &gt; c<sup>h</sup> &gt; c</strong>: cada alelo domina os que estão à sua direita. Assim, um coelho chinchila pode ter três genótipos diferentes, e um albino, só um.</p>
+  <div class="fig">
+    <div class="arte">{{svg:coelho}}</div>
+    <div class="leg"><strong>Exemplo.</strong> Um coelho himalaia (c<sup>h</sup>c) cruzado com um chinchila (c<sup>ch</sup>c) gera: c<sup>ch</sup>c<sup>h</sup> e c<sup>ch</sup>c (chinchilas), c<sup>h</sup>c (himalaia) e cc (albino). Proporção: <strong>2 chinchilas : 1 himalaia : 1 albino</strong>.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>No coelho himalaia, a enzima que produz o pigmento só funciona em temperaturas mais baixas. Por isso as extremidades do corpo, mais frias, ficam pretas. É um bom exemplo de que o <strong>fenótipo depende do genótipo e do ambiente</strong>.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>O sistema ABO</h2></div>
+  <p>Em 1900, o médico austríaco <strong>Karl Landsteiner</strong> notou que, ao misturar o sangue de certas pessoas, as hemácias formavam grumos: era a <strong>aglutinação</strong>. Em outras misturas, nada acontecia. Ele descobriu que isso dependia de dois tipos de substâncias:</p>
+  <ul class="marcadores">
+    <li><strong>Aglutinogênios</strong> (antígenos A e B): ficam na <strong>membrana das hemácias</strong>.</li>
+    <li><strong>Aglutininas</strong> (anticorpos anti-A e anti-B): ficam no <strong>plasma</strong>.</li>
+  </ul>
+  <p>Uma pessoa nunca tem no plasma o anticorpo contra o antígeno de suas próprias hemácias. Quando o anti-A encontra hemácias com antígeno A, elas aglutinam.</p>
+  <table>
+    <thead><tr><th style="width:16%">Grupo</th><th style="width:24%">Aglutinogênio (hemácias)</th><th style="width:28%">Aglutinina (plasma)</th><th>Genótipos</th></tr></thead>
+    <tbody>
+      <tr><td>A</td><td>A</td><td>anti-B</td><td>I<sup>A</sup>I<sup>A</sup> ou I<sup>A</sup>i</td></tr>
+      <tr><td>B</td><td>B</td><td>anti-A</td><td>I<sup>B</sup>I<sup>B</sup> ou I<sup>B</sup>i</td></tr>
+      <tr><td>AB</td><td>A e B</td><td>nenhuma</td><td>I<sup>A</sup>I<sup>B</sup></td></tr>
+      <tr><td>O</td><td>nenhum</td><td>anti-A e anti-B</td><td>ii</td></tr>
+    </tbody>
+  </table>
+  <h3>A genética do ABO</h3>
+  <p>O sistema ABO é determinado por <strong>três alelos</strong>: I<sup>A</sup>, I<sup>B</sup> e i. Entre I<sup>A</sup> e I<sup>B</sup> há <strong>codominância</strong> (os dois se expressam no grupo AB); ambos são <strong>dominantes</strong> sobre i.</p>
+  <div class="conta"><p><strong>I<sup>A</sup> = I<sup>B</sup> &gt; i</strong> &nbsp;→&nbsp; 3 alelos, 6 genótipos, 4 fenótipos</p></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:aglutinacao}}</div>
+    <div class="leg"><strong>Tipagem sanguínea.</strong> Gotas de sangue recebem soro anti-A e soro anti-B. Aglutinou só com anti-A: grupo A. Só com anti-B: grupo B. Com os dois: AB. Com nenhum: O.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Pai A e mãe B podem ter filhos de <strong>todos os grupos</strong>: se forem I<sup>A</sup>i × I<sup>B</sup>i, os filhos podem ser I<sup>A</sup>I<sup>B</sup> (AB), I<sup>A</sup>i (A), I<sup>B</sup>i (B) ou ii (O), cada um com chance de ¼. Já um pai AB não pode ter filho O, pois sempre passa I<sup>A</sup> ou I<sup>B</sup>.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Transfusões de sangue</h2></div>
+  <p>Na transfusão, o que importa é <strong>o antígeno do doador</strong> e <strong>o anticorpo do receptor</strong>. Se o plasma do receptor tiver anticorpo contra as hemácias recebidas, elas aglutinam e o receptor corre risco de vida. Os anticorpos do doador são pouco importantes, porque o volume doado se dilui no sangue do receptor.</p>
+  <table>
+    <thead><tr><th style="width:22%">Grupo</th><th>Pode doar para</th><th>Pode receber de</th></tr></thead>
+    <tbody>
+      <tr><td>O</td><td>O, A, B, AB</td><td>O</td></tr>
+      <tr><td>A</td><td>A, AB</td><td>A, O</td></tr>
+      <tr><td>B</td><td>B, AB</td><td>B, O</td></tr>
+      <tr><td>AB</td><td>AB</td><td>A, B, AB, O</td></tr>
+    </tbody>
+  </table>
+  <ul class="marcadores">
+    <li><strong>Doador universal: grupo O</strong>. Suas hemácias não têm antígenos A nem B.</li>
+    <li><strong>Receptor universal: grupo AB</strong>. Seu plasma não tem anti-A nem anti-B.</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>"Doador universal" e "receptor universal" são ideias simplificadas. Em grandes volumes, os anticorpos do doador também podem causar problemas, e os hospitais também precisam considerar o fator Rh. Na prática, sempre que possível, faz-se transfusão com sangue do <strong>mesmo grupo</strong>.</p>
+  </div>
+  <div class="fig">
+    <div class="arte">{{svg:hemacia}}</div>
+    <div class="leg"><strong>Doar é seguro.</strong> Doar sangue é um ato voluntário, que salva vidas. Os hemocentros precisam de doações de todos os grupos, e as pessoas do grupo O negativo são muito procuradas, pois seu sangue pode ser usado em emergências.</div>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>O falso O: fenótipo Bombaim</h2></div>
+  <p>Para formar os antígenos A e B, a célula primeiro produz uma substância precursora, o <strong>antígeno H</strong>, sob a ação do alelo dominante <strong>H</strong>. Os alelos I<sup>A</sup> e I<sup>B</sup> transformam o antígeno H em A ou B.</p>
+  <p>Pessoas <strong>hh</strong> não produzem o antígeno H. Assim, mesmo tendo os alelos I<sup>A</sup> ou I<sup>B</sup>, não formam antígeno A nem B, e nos testes se comportam como grupo O. Por isso são chamadas de <strong>falso O</strong>, ou portadoras do <strong>fenótipo Bombaim</strong>, cidade da Índia onde o caso foi descrito.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Se um casal de grupo O tem um filho A ou B, uma explicação possível é que um dos pais seja <strong>falso O</strong> (hh com I<sup>A</sup> ou I<sup>B</sup>). O gene H atua "antes" do gene ABO e mascara seu efeito: é um caso de <strong>epistasia</strong>, que você vai estudar na apostila de interação gênica.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>O fator Rh</h2></div>
+  <p>Em 1940, <strong>Landsteiner e Wiener</strong> injetaram hemácias de macacos <em>Rhesus</em> em coelhos, que passaram a produzir anticorpos contra elas. Esses anticorpos aglutinavam também as hemácias de grande parte das pessoas testadas. A substância reconhecida foi chamada de <strong>fator Rh</strong> (de <em>Rhesus</em>).</p>
+  <ul class="marcadores">
+    <li><strong>Rh positivo (Rh<sup>+</sup>)</strong>: tem o fator Rh nas hemácias (cerca de 85% das pessoas testadas na época).</li>
+    <li><strong>Rh negativo (Rh<sup>−</sup>)</strong>: não tem o fator Rh.</li>
+  </ul>
+  <p>De forma simplificada, o fator Rh depende de um par de alelos com dominância completa. O alelo <strong>D</strong> (ou R) determina a presença do fator:</p>
+  <table>
+    <thead><tr><th style="width:30%">Genótipo</th><th>Fenótipo</th></tr></thead>
+    <tbody>
+      <tr><td>DD ou Dd (RR ou Rr)</td><td>Rh<sup>+</sup></td></tr>
+      <tr><td>dd (rr)</td><td>Rh<sup>−</sup></td></tr>
+    </tbody>
+  </table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Diferente do sistema ABO, <strong>não existe anti-Rh natural</strong> no plasma. Uma pessoa Rh<sup>−</sup> só produz anti-Rh depois de entrar em contato com sangue Rh<sup>+</sup>, por transfusão ou na gravidez. Dizemos então que ela está <strong>sensibilizada</strong>.</p>
+  </div>
+  <p>Por isso, uma pessoa Rh<sup>−</sup> deve receber sangue Rh<sup>−</sup>. Já a pessoa Rh<sup>+</sup> pode receber sangue Rh<sup>+</sup> ou Rh<sup>−</sup>.</p>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Eritroblastose fetal</h2></div>
+  <p>A <strong>eritroblastose fetal</strong>, ou <strong>doença hemolítica do recém-nascido (DHRN)</strong>, acontece quando uma <strong>mãe Rh<sup>−</sup></strong> gera um <strong>filho Rh<sup>+</sup></strong> (o pai é Rh<sup>+</sup>).</p>
+  <ol class="etapas">
+    <li><strong>1ª gestação</strong>: durante a gravidez, o contato entre o sangue da mãe e o do feto é pequeno. No <strong>parto</strong>, com o descolamento da placenta, hemácias Rh<sup>+</sup> do bebê passam em maior quantidade para a circulação da mãe.</li>
+    <li><strong>Sensibilização</strong>: a mãe produz anticorpos <strong>anti-Rh</strong> e memória imunológica. O primeiro filho em geral não é afetado.</li>
+    <li><strong>2ª gestação de filho Rh<sup>+</sup></strong>: os anti-Rh da mãe atravessam a placenta e destroem as hemácias do feto.</li>
+    <li><strong>Consequências</strong>: anemia; o fígado transforma a hemoglobina liberada em <strong>bilirrubina</strong>, causando <strong>icterícia</strong> (pele amarelada); a medula lança no sangue hemácias imaturas, os <strong>eritroblastos</strong>, que dão nome à doença. Os casos graves podem levar à morte.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte verde">{{svg:gestante}}</div>
+    <div class="leg"><strong>Prevenção.</strong> A mãe Rh<sup>−</sup> recebe uma injeção de <strong>soro com anticorpos anti-Rh</strong> logo após o parto de um filho Rh<sup>+</sup>. Esses anticorpos destroem as hemácias fetais que passaram para o sangue dela antes que o sistema imune materno as reconheça e produza memória.</div>
+  </div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:seringa}}</div>
+    <div class="leg"><strong>Tratamento.</strong> No bebê afetado, pode-se fazer a <strong>transfusão de sangue Rh<sup>−</sup></strong>, que não é atacado pelos anti-Rh que vieram da mãe. Com o tempo, esses anticorpos desaparecem e o bebê volta a produzir as próprias hemácias.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Para haver risco de eritroblastose, a combinação tem de ser <strong>mãe Rh<sup>−</sup> + filho Rh<sup>+</sup></strong>, com a mãe já <strong>sensibilizada</strong>. Mãe Rh<sup>+</sup> nunca produz anti-Rh, e um filho Rh<sup>−</sup> não é atacado.</p>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>O sistema MN</h2></div>
+  <p>Landsteiner também descobriu nas hemácias os antígenos <strong>M</strong> e <strong>N</strong>, determinados por um par de alelos com <strong>codominância</strong>:</p>
+  <table>
+    <thead><tr><th style="width:30%">Genótipo</th><th style="width:30%">Antígenos</th><th>Grupo</th></tr></thead>
+    <tbody>
+      <tr><td>L<sup>M</sup>L<sup>M</sup></td><td>M</td><td>M</td></tr>
+      <tr><td>L<sup>M</sup>L<sup>N</sup></td><td>M e N</td><td>MN</td></tr>
+      <tr><td>L<sup>N</sup>L<sup>N</sup></td><td>N</td><td>N</td></tr>
+    </tbody>
+  </table>
+  <p>Não há anticorpos naturais anti-M ou anti-N no plasma, por isso o sistema MN <strong>não tem importância nas transfusões</strong>. Ele é útil em estudos de populações e foi usado em exames de paternidade antes dos testes de DNA.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Em exames de paternidade, os grupos sanguíneos só podiam <strong>excluir</strong> um suposto pai, nunca confirmar. Um homem AB, por exemplo, não pode ser pai de uma criança O. Hoje, os testes de DNA confirmam a paternidade com precisão muito maior.</p>
+  </div>
+  <h3>Questões com vários sistemas</h3>
+  <p>Os sistemas ABO, Rh e MN são determinados por genes em cromossomos diferentes e se separam de forma independente. Para calcular a chance de um filho ser, por exemplo, "A, Rh<sup>−</sup> e MN", calcule cada sistema separadamente e <strong>multiplique</strong> as probabilidades (regra do "e").</p>
+  <div class="conta">
+    <p>Pais: I<sup>A</sup>i Dd L<sup>M</sup>L<sup>N</sup> × ii dd L<sup>M</sup>L<sup>N</sup></p>
+    <p>Grupo A: ½ &nbsp;·&nbsp; Rh<sup>−</sup>: ½ &nbsp;·&nbsp; MN: ½ &nbsp;→&nbsp; <span class="razao">½ × ½ × ½ = 1/8</span></p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Polialelia</strong>: três ou mais alelos no mesmo lócus, na população. Cada pessoa tem só <strong>dois</strong>. Genótipos possíveis: <strong>n(n + 1)/2</strong>.</li>
+      <li>Coelhos: <strong>C &gt; c<sup>ch</sup> &gt; c<sup>h</sup> &gt; c</strong> (selvagem, chinchila, himalaia, albino).</li>
+      <li>ABO: <strong>I<sup>A</sup> = I<sup>B</sup> &gt; i</strong>. Antígenos nas hemácias, anticorpos no plasma.</li>
+      <li>A: antígeno A, anti-B. B: antígeno B, anti-A. AB: A e B, sem anticorpos. O: sem antígenos, anti-A e anti-B.</li>
+      <li>Transfusão: antígeno do <strong>doador</strong> × anticorpo do <strong>receptor</strong>. O = doador universal; AB = receptor universal.</li>
+      <li><strong>Falso O (Bombaim)</strong>: hh não forma o antígeno H nem, portanto, A ou B.</li>
+      <li>Rh: <strong>DD, Dd = Rh<sup>+</sup></strong>; <strong>dd = Rh<sup>−</sup></strong>. Não há anti-Rh natural: só após <strong>sensibilização</strong>.</li>
+      <li><strong>Eritroblastose</strong>: mãe Rh<sup>−</sup> sensibilizada + filho Rh<sup>+</sup>. Prevenção: soro anti-Rh após o parto.</li>
+      <li>MN: <strong>codominância</strong>, sem importância em transfusões.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Em uma espécie, um gene tem 5 alelos diferentes na população. O número de genótipos possíveis para esse gene é</p>
+    <ol>
+      <li>a) 5.</li>
+      <li>b) 10.</li>
+      <li>c) 15.</li>
+      <li>d) 20.</li>
+      <li>e) 25.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>O cruzamento de um coelho selvagem com uma fêmea himalaia gerou filhotes selvagens, himalaias e albinos. Os genótipos dos pais são</p>
+    <ol>
+      <li>a) CC × c<sup>h</sup>c<sup>h</sup>.</li>
+      <li>b) Cc × c<sup>h</sup>c.</li>
+      <li>c) Cc<sup>h</sup> × c<sup>h</sup>c.</li>
+      <li>d) Cc<sup>ch</sup> × c<sup>h</sup>c<sup>h</sup>.</li>
+      <li>e) Cc × cc.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Uma pessoa cujo plasma tem aglutininas anti-A e anti-B pertence ao grupo</p>
+    <ol>
+      <li>a) A.</li>
+      <li>b) B.</li>
+      <li>c) AB.</li>
+      <li>d) O.</li>
+      <li>e) Bombaim, sempre.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Um homem do grupo AB é casado com uma mulher do grupo O. Os filhos desse casal podem ser</p>
+    <ol>
+      <li>a) apenas AB.</li>
+      <li>b) A ou B.</li>
+      <li>c) AB ou O.</li>
+      <li>d) A, B, AB ou O.</li>
+      <li>e) apenas O.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Um paciente do grupo B, Rh<sup>−</sup>, precisa de transfusão. Ele pode receber, com segurança, sangue de doadores</p>
+    <ol>
+      <li>a) B<sup>+</sup> ou O<sup>+</sup>.</li>
+      <li>b) B<sup>−</sup> ou O<sup>−</sup>.</li>
+      <li>c) AB<sup>−</sup> ou B<sup>−</sup>.</li>
+      <li>d) apenas O<sup>+</sup>.</li>
+      <li>e) qualquer grupo Rh<sup>−</sup>.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>A eritroblastose fetal pode ocorrer quando</p>
+    <ol class="longas">
+      <li>a) a mãe é Rh<sup>+</sup> e o filho é Rh<sup>−</sup>.</li>
+      <li>b) a mãe é Rh<sup>−</sup>, foi sensibilizada e gera um filho Rh<sup>+</sup>.</li>
+      <li>c) o pai é Rh<sup>−</sup> e a mãe é Rh<sup>+</sup>.</li>
+      <li>d) a mãe e o filho são Rh<sup>−</sup>.</li>
+      <li>e) a mãe é do grupo O e o filho, do grupo AB.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Um casal de grupo O teve um filho do grupo A. Sem troca de bebês ou erro de exame, uma explicação possível é que</p>
+    <ol class="longas">
+      <li>a) o filho sofreu mutação no gene H.</li>
+      <li>b) um dos pais é hh e tem o alelo I<sup>A</sup> (falso O).</li>
+      <li>c) o alelo i é dominante sobre I<sup>A</sup>.</li>
+      <li>d) os pais são I<sup>A</sup>I<sup>B</sup>.</li>
+      <li>e) o grupo sanguíneo muda com a idade.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>O casal I<sup>A</sup>i Rr × I<sup>B</sup>i rr quer saber a probabilidade de ter um filho do grupo O e Rh<sup>−</sup>. Ela é</p>
+    <ol>
+      <li>a) 1/2.</li>
+      <li>b) 1/4.</li>
+      <li>c) 1/8.</li>
+      <li>d) 1/16.</li>
+      <li>e) 3/8.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Explique por que o grupo O é chamado de doador universal e o grupo AB de receptor universal.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Uma mulher Rh<sup>−</sup>, casada com um homem Rh<sup>+</sup> homozigoto, acaba de ter o primeiro filho. Que cuidado deve ser tomado e por quê?</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Por que o sistema MN não é levado em conta nas transfusões de sangue?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. C.</strong> n(n + 1)/2 = 5 × 6 / 2 = 15 genótipos (5 homozigotos e 10 heterozigotos).</div>
+  <div class="item"><strong>2. B.</strong> O nascimento de albinos (cc) exige que os dois pais tenham o alelo c. O pai selvagem é Cc e a mãe himalaia é c<sup>h</sup>c. Filhos: Cc<sup>h</sup> e Cc (selvagens), c<sup>h</sup>c (himalaia) e cc (albino).</div>
+  <div class="item"><strong>3. D.</strong> Quem tem anti-A e anti-B no plasma não tem antígenos A nem B nas hemácias: é do grupo O.</div>
+  <div class="item"><strong>4. B.</strong> I<sup>A</sup>I<sup>B</sup> × ii: o pai passa I<sup>A</sup> ou I<sup>B</sup> e a mãe passa i. Filhos I<sup>A</sup>i (A) ou I<sup>B</sup>i (B).</div>
+  <div class="item"><strong>5. B.</strong> O grupo B tem anti-A, então pode receber B e O. Por ser Rh<sup>−</sup>, deve receber só sangue Rh<sup>−</sup>, para não ser sensibilizado.</div>
+  <div class="item"><strong>6. B.</strong> Os anti-Rh de uma mãe Rh<sup>−</sup> sensibilizada atravessam a placenta e destroem as hemácias de um feto Rh<sup>+</sup>.</div>
+  <div class="item"><strong>7. B.</strong> Um dos pais pode ser hh com o alelo I<sup>A</sup>: sem o antígeno H, não forma o antígeno A e parece O. O filho, que recebeu H do outro genitor e I<sup>A</sup> do falso O, expressa o grupo A.</div>
+  <div class="item"><strong>8. C.</strong> Grupo O (ii): ½ × ½ = ¼. Rh<sup>−</sup> (rr): ½. Juntos: ¼ × ½ = 1/8.</div>
+  <div class="item"><strong>9.</strong> O grupo O não tem antígenos A nem B nas hemácias; por isso elas não são aglutinadas pelos anticorpos de nenhum receptor. O grupo AB não tem anti-A nem anti-B no plasma; por isso não aglutina as hemácias de nenhum doador do sistema ABO.</div>
+  <div class="item"><strong>10.</strong> O filho é obrigatoriamente Rh<sup>+</sup> (o pai é DD). No parto, hemácias do bebê passam para a mãe, que pode produzir anti-Rh e memória. Ela deve receber o soro anti-Rh logo após o parto, para destruir essas hemácias antes da sensibilização e proteger futuros filhos Rh<sup>+</sup> da eritroblastose.</div>
+  <div class="item"><strong>11.</strong> Porque não existem anticorpos naturais anti-M ou anti-N no plasma. Sem anticorpos, a mistura de sangues de grupos MN diferentes não provoca aglutinação.</div>
+  </div>
+</section>
+
+</body>
+</html>

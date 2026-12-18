@@ -1,0 +1,274 @@
+{
+ "nome": "3ano-primeira-lei-slides",
+ "titulo": "Mendel e a 1ª lei",
+ "serie": "3º ano",
+ "tema": "primeira-lei",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "1ª lei de Mendel",
+   "sub": "Fundamentos da Genética",
+   "svg": "cruzamento",
+   "notas": "Abrir perguntando: por que filhos se parecem com os pais, mas às vezes um neto tem uma característica que nenhum dos pais tinha? Planejamento 2027, 3º ano, 1º trimestre, semanas 1 a 3.",
+   "tam": 110
+  },
+  {
+   "tipo": "cards",
+   "rot": "Antes de Mendel",
+   "titulo": "Como se explicava a herança",
+   "cards": [
+    {
+     "t": "Hipócrates",
+     "svg": "flor",
+     "itens": [
+      "Cada parte do corpo liberaria **partículas**",
+      "Reunidas, formariam o novo ser"
+     ]
+    },
+    {
+     "t": "Pré-formação",
+     "svg": "ervilha",
+     "itens": [
+      "Um ser em miniatura (**homúnculo**) dentro do gameta",
+      "Depois da fecundação, só cresceria"
+     ]
+    },
+    {
+     "t": "Herança pelo sangue",
+     "svg": "letal",
+     "itens": [
+      "Características se **misturariam** como tintas",
+      "Não explica o reaparecimento nos netos"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "A ideia de mistura é o ponto-chave: Mendel mostrou que os fatores passam inteiros. O termo Genética foi criado por William Bateson.",
+   "cols": 3
+  },
+  {
+   "tipo": "l1",
+   "rot": "Os experimentos",
+   "titulo": "Por que a ervilha?",
+   "svg": "ervilha",
+   "legenda": "*Pisum sativum*",
+   "itens": [
+    "Fácil de **cultivar** e **ciclo curto**",
+    "**Muitos descendentes** por cruzamento",
+    "Características **bem definidas** (amarela ou verde)",
+    "Flor fechada: **autofecundação**; Mendel fazia a **fecundação cruzada** à mão",
+    "Estudou **7 características**, uma de cada vez, e **contou** os descendentes"
+   ],
+   "notas": "Mendel apresentou os resultados em 1865 e publicou em 1866. O trabalho foi resgatado em 1900 por de Vries, Correns e Tschermak."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Os experimentos",
+   "titulo": "O cruzamento da cor da semente",
+   "passos": [
+    [
+     "P",
+     "Puras amarelas × puras verdes"
+    ],
+    [
+     "F1",
+     "100% amarelas"
+    ],
+    [
+     "F2",
+     "3 amarelas : 1 verde"
+    ]
+   ],
+   "notas": "Dado real de Mendel: 6 022 amarelas e 2 001 verdes, cerca de 3,01 : 1. A característica que some na F1 é a recessiva."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "1ª lei",
+   "titulo": "Lei da segregação dos fatores",
+   "paragrafos": [
+    "Cada característica é determinada por um **par de fatores** (genes), um vindo de cada genitor.",
+    "Os fatores do par **se separam** na formação dos gametas: cada gameta leva **só um**. Hoje sabemos que isso acontece na **meiose** (anáfase I)."
+   ],
+   "notas": "Enunciado completo e ligação com a meiose. Também chamada de lei da pureza dos gametas.",
+   "tag": "Atenção",
+   "roxo": true
+  },
+  {
+   "tipo": "tabela",
+   "rot": "1ª lei",
+   "titulo": "O quadro de Punnett",
+   "cab": [
+    "♀ \\ ♂",
+    "V",
+    "v"
+   ],
+   "linhas": [
+    [
+     "V",
+     "VV",
+     "Vv"
+    ],
+    [
+     "v",
+     "Vv",
+     "vv"
+    ]
+   ],
+   "notas": "F2: genótipos 1 VV : 2 Vv : 1 vv; fenótipos 3 amarelas : 1 verde. Montar o quadro no quadro branco junto com a turma.",
+   "larg": [
+    0.34,
+    0.33,
+    0.33
+   ]
+  },
+  {
+   "tipo": "grade",
+   "rot": "Conceitos",
+   "titulo": "Vocabulário da Genética",
+   "minis": [
+    [
+     "Gene",
+     "Trecho de DNA com a informação de uma característica"
+    ],
+    [
+     "Alelos",
+     "Formas de um gene no mesmo lócus"
+    ],
+    [
+     "Homozigoto",
+     "Alelos iguais: VV ou vv"
+    ],
+    [
+     "Heterozigoto",
+     "Alelos diferentes: Vv"
+    ],
+    [
+     "Genótipo",
+     "Os genes do indivíduo"
+    ],
+    [
+     "Fenótipo",
+     "O que se observa: genótipo + ambiente"
+    ]
+   ],
+   "notas": "Fenocópia: fenótipo causado pelo ambiente que imita um genético. Congênito ≠ hereditário."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Cruzamento-teste",
+   "titulo": "É VV ou Vv?",
+   "cards": [
+    {
+     "t": "Se for VV",
+     "svg": "quadro",
+     "itens": [
+      "VV × vv",
+      "**100% amarelas**"
+     ]
+    },
+    {
+     "t": "Se for Vv",
+     "svg": "quadro",
+     "itens": [
+      "Vv × vv",
+      "**50% amarelas : 50% verdes**"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Cruzar com o homozigoto recessivo. Um único descendente recessivo já mostra que o testado é heterozigoto.",
+   "cols": 2
+  },
+  {
+   "tipo": "cards",
+   "rot": "Probabilidade",
+   "titulo": "Regras do \"e\" e do \"ou\"",
+   "cards": [
+    {
+     "t": "Regra do \"e\"",
+     "svg": "moeda",
+     "itens": [
+      "Eventos **juntos**: multiplique",
+      "Menino **e** albino (Aa × Aa): ½ × ¼ = **⅛**"
+     ]
+    },
+    {
+     "t": "Regra do \"ou\"",
+     "svg": "moeda",
+     "itens": [
+      "Eventos que se **excluem**: some",
+      "AA **ou** Aa: ¼ + ½ = **¾**"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Pegadinha clássica: filho normal de Aa × Aa ser heterozigoto = 2/3. Só multiplique por ½ quando a pergunta especificar o sexo.",
+   "cols": 2
+  },
+  {
+   "tipo": "l1",
+   "rot": "Heredogramas",
+   "titulo": "Lendo uma família",
+   "svg": "heredograma",
+   "legenda": "Símbolos e regras",
+   "itens": [
+    "**Quadrado**: homem; **círculo**: mulher; **preenchido**: afetado",
+    "Gerações em **algarismos romanos**",
+    "Pais **normais** com filho **afetado** → **recessiva**",
+    "Pais **afetados** com filho **normal** → **dominante**",
+    "Comece pelos **homozigotos recessivos**"
+   ],
+   "notas": "Mostrar um heredograma no quadro e resolver com a turma. Casamento consanguíneo aumenta a chance de doenças recessivas.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Variações da 1ª lei",
+   "titulo": "Variações da dominância",
+   "cab": [
+    "Tipo",
+    "Exemplo",
+    "Proporção no cruzamento de heterozigotos"
+   ],
+   "linhas": [
+    [
+     "Dominância incompleta",
+     "Maravilha: vermelha × branca → rosa",
+     "1 : 2 : 1"
+    ],
+    [
+     "Codominância",
+     "Grupo MN",
+     "1 : 2 : 1"
+    ],
+    [
+     "Gene letal",
+     "Camundongo amarelo; acondroplasia",
+     "2 : 1"
+    ]
+   ],
+   "notas": "Na dominância incompleta o heterozigoto é intermediário; na codominância, os dois alelos se expressam por completo.",
+   "larg": [
+    0.28,
+    0.42,
+    0.3
+   ]
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "F1 **100% dominante**; F2 **3 : 1** (genótipos 1 : 2 : 1)",
+    "1ª lei: um alelo de cada par em **cada gameta**",
+    "Dominante **não** quer dizer mais comum",
+    "Normal filho de Aa × Aa ser Aa: **2/3**",
+    "Pais normais, filho afetado: **recessiva**",
+    "**2 : 1** indica gene letal"
+   ],
+   "notas": "Revisão rápida: peça aos alunos que expliquem cada item com as próprias palavras."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}
