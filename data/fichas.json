@@ -1,6 +1,48 @@
 {
   "fichas": [
     {
+      "id": "experimento-controlado",
+      "titulo": "Experimento controlado",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "pagina": "ficha-experimento-controlado.html",
+      "capa": "metodo-cientifico/frascos.svg",
+      "descricao": "Teste se a luz influencia o feijoeiro com grupo controle e grupo experimental, seguindo o método científico.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "pasteur",
+      "titulo": "O frasco de Pasteur",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "pagina": "ficha-pasteur.html",
+      "capa": "origem-da-vida/pasteur.svg",
+      "descricao": "Ferva o caldo, veja a poeira presa na curva do pescoço de cisne e quebre o gargalo para ver os micróbios aparecerem.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "celula",
+      "titulo": "A célula e a vida",
+      "serie": "1ano",
+      "tema": "origem-da-vida",
+      "pagina": "ficha-celula.html",
+      "capa": "seres-vivos/celula.svg",
+      "descricao": "Explore a célula em 3D e veja metabolismo, hereditariedade, reprodução e os níveis de organização acontecendo.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
       "id": "bacteriofago",
       "titulo": "Bacteriófago em 3D",
       "serie": "2ano",
@@ -8,7 +50,11 @@
       "pagina": "ficha-bacteriofago.html",
       "capa": "virus/fago.svg",
       "descricao": "Gire o vírus, toque nas partes e assista à infecção de uma bactéria, passo a passo.",
-      "recursos": ["Modelo 3D", "Animação", "Atividades"]
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }
