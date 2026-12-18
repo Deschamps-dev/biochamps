@@ -13,14 +13,18 @@ const ICONES = {
   mapas: '<circle cx="12" cy="12" r="2.5"/><circle cx="4.5" cy="5.5" r="2"/><circle cx="19.5" cy="5.5" r="2"/><circle cx="4.5" cy="18.5" r="2"/><circle cx="19.5" cy="18.5" r="2"/><path d="m6 7 4 3.5M18 7l-4 3.5M6 17l4-3.5M18 17l-4-3.5"/>',
 };
 
-// Ordem de prioridade do site: flashcards, mapas mentais, fichas interativas, apostilas e slides
+// As apostilas são o destaque do site; slides ficam separados, junto das outras categorias
 const PAGINAS = [
   { href: "index.html", nome: "Início", longo: "Início", icone: "inicio" },
+  { href: "apostilas.html", nome: "Apostilas", longo: "Apostilas", icone: "apostilas", destaque: true },
   { href: "flashcards.html", nome: "Flashcards", longo: "Flashcards", icone: "flashcards" },
   { href: "mapas.html", nome: "Mapas", longo: "Mapas mentais", icone: "mapas" },
   { href: "fichas.html", nome: "Fichas", longo: "Fichas interativas", icone: "fichas" },
-  { href: "materiais.html", nome: "Materiais", longo: "Apostilas e slides", icone: "materiais" },
+  { href: "slides.html", nome: "Slides", longo: "Slides", icone: "slides" },
 ];
+
+const ehApostila = (m) => String(m.tipo).toLowerCase() === "apostila";
+const paginaDoTipo = (m) => (ehApostila(m) ? "apostilas.html" : "slides.html");
 
 function esc(texto) {
   return String(texto ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -31,7 +35,7 @@ function montarCabecalho() {
   const pai = document.body.dataset.secao; // página filha marca qual menu fica ativo
   const links = PAGINAS.map((p) => {
     const ativo = p.href === atual || p.href === pai;
-    return `<a href="${p.href}"${ativo ? ' aria-current="page"' : ""}>${p.longo}</a>`;
+    return `<a href="${p.href}"${ativo ? ' aria-current="page"' : ""}${p.destaque ? ' class="menu-destaque"' : ""}>${p.longo}</a>`;
   }).join("");
   const topo = document.createElement("header");
   topo.className = "topo";
@@ -57,7 +61,7 @@ function montarCabecalho() {
   abas.setAttribute("aria-label", "Navegação");
   abas.innerHTML = PAGINAS.map((p) => {
     const ativo = p.href === atual || p.href === pai;
-    return `<a href="${p.href}"${ativo ? ' aria-current="page"' : ""}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONES[p.icone]}</svg>${p.nome}</a>`;
+    return `<a href="${p.href}"${ativo ? ' aria-current="page"' : ""}${p.destaque ? ' class="aba-destaque"' : ""}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONES[p.icone]}</svg>${p.nome}</a>`;
   }).join("");
   document.body.append(abas);
 
@@ -87,10 +91,10 @@ function nomeTema(dados, serieId, temaId) {
 
 function cartaoMaterial(dados, m) {
   return `
-    <a class="cartao material" href="material.html?id=${encodeURIComponent(m.id)}">
+    <a class="cartao material ${ehApostila(m) ? "material-apostila" : "material-slides"}" href="material.html?id=${encodeURIComponent(m.id)}">
       <img class="capa" src="${esc(m.capa)}" alt="" loading="lazy">
       <div class="corpo">
-        <span class="rotulo">${esc(m.tipo)} · ${esc(nomeSerie(dados, m.serie))} · ${esc(nomeTema(dados, m.serie, m.tema))}</span>
+        <span class="rotulo">${esc(nomeSerie(dados, m.serie))} · ${esc(nomeTema(dados, m.serie, m.tema))}</span>
         <h3>${esc(m.titulo)}</h3>
         <p>${esc(m.descricao)}</p>
       </div>
@@ -115,7 +119,10 @@ async function paginaInicio() {
       </a>`;
   }).join("");
   desenharIconesAtalhos();
-  document.getElementById("recentes").innerHTML = recentes(dados).slice(0, 6).map((m) => cartaoMaterial(dados, m)).join("");
+  const apostilas = recentes(dados).filter(ehApostila);
+  document.getElementById("apostilas-recentes").innerHTML = apostilas.length
+    ? apostilas.slice(0, 4).map((m) => cartaoMaterial(dados, m)).join("")
+    : `<p class="vazio">As primeiras apostilas chegam em breve.</p>`;
 }
 
 // Página de uma série
@@ -131,9 +138,12 @@ async function paginaSerie() {
     const conteudos = (t.conteudos ?? []).length
       ? `<ul class="conteudos">${t.conteudos.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`
       : "";
-    const materiais = lista.length
-      ? `<div class="grade">${lista.map((m) => cartaoMaterial(dados, m)).join("")}</div>`
-      : `<p class="vazio">Materiais de ${esc(t.nome)} chegam em breve.</p>`;
+    const apostilas = lista.filter(ehApostila);
+    const slides = lista.filter((m) => !ehApostila(m));
+    const materiais = !lista.length
+      ? `<p class="vazio">Materiais de ${esc(t.nome)} chegam em breve.</p>`
+      : (apostilas.length ? `<h3 class="grupo-titulo grupo-apostilas">Apostilas</h3><div class="grade grade-apostilas">${apostilas.map((m) => cartaoMaterial(dados, m)).join("")}</div>` : "")
+      + (slides.length ? `<h3 class="grupo-titulo">Slides</h3><div class="grade grade-slides">${slides.map((m) => cartaoMaterial(dados, m)).join("")}</div>` : "");
     return `<section class="tema-bloco" id="${t.id}"><h2>${esc(t.nome)}</h2>${conteudos}${materiais}</section>`;
   };
   const trimestres = [...new Set(serie.temas.map((t) => t.trimestre ?? 0))].sort();
@@ -155,19 +165,8 @@ async function paginaMateriais() {
   const alvo = document.getElementById("lista");
   const params = new URLSearchParams(location.search);
   let serieAtual = params.get("s") || "todas";
-  let tipoAtual = params.get("tipo") || "todos";
-  const tipos = document.getElementById("tipos");
-  tipos.innerHTML = [["todos", "Tudo"], ["apostila", "Apostilas"], ["slides", "Slides"]]
-    .map(([id, nome]) => `<button class="segmento" data-t="${id}" aria-pressed="${id === tipoAtual}">${nome}</button>`).join("");
-  tipos.addEventListener("click", (e) => {
-    const b = e.target.closest(".segmento");
-    if (!b) return;
-    tipoAtual = b.dataset.t;
-    tipos.querySelectorAll(".segmento").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-    history.replaceState(null, "", tipoAtual === "todos" ? "materiais.html" : `materiais.html?tipo=${tipoAtual}`);
-    desenhar();
-  });
-
+  const tipoAtual = document.body.dataset.tipo; // "apostila" ou "slides"
+  alvo.classList.add(tipoAtual === "apostila" ? "grade-apostilas" : "grade-slides");
   filtros.innerHTML = [{ id: "todas", nome: "Todas as séries" }, ...dados.series]
     .map((s) => `<button class="filtro" data-s="${s.id}" aria-pressed="${s.id === serieAtual}">${esc(s.nome)}</button>`).join("");
   filtros.addEventListener("click", (e) => {
@@ -182,17 +181,16 @@ async function paginaMateriais() {
   const normalizar = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   function desenhar() {
     const termo = normalizar(busca.value.trim());
-    const ordemTipo = (m) => (normalizar(m.tipo) === "apostila" ? 0 : 1); // apostilas antes dos slides
-    const lista = recentes(dados).sort((a, b) => ordemTipo(a) - ordemTipo(b)).filter((m) => {
+    const lista = recentes(dados).filter((m) => {
       if (serieAtual !== "todas" && m.serie !== serieAtual) return false;
-      if (tipoAtual !== "todos" && normalizar(m.tipo) !== tipoAtual) return false;
+      if (normalizar(m.tipo) !== tipoAtual) return false;
       if (!termo) return true;
       const texto = normalizar([m.titulo, m.descricao, m.tipo, nomeTema(dados, m.serie, m.tema)].join(" "));
       return texto.includes(termo);
     });
     alvo.innerHTML = lista.length
       ? lista.map((m) => cartaoMaterial(dados, m)).join("")
-      : `<p class="vazio">${tipoAtual === "apostila" ? "As primeiras apostilas chegam em breve." : "Nenhum material encontrado."}</p>`;
+      : `<p class="vazio">${busca.value.trim() ? "Nada encontrado com essa busca." : tipoAtual === "apostila" ? "As primeiras apostilas chegam em breve." : "Os primeiros slides chegam em breve."}</p>`;
   }
   desenhar();
 }
@@ -204,10 +202,11 @@ async function paginaMaterial() {
   const m = dados.materiais.find((x) => x.id === id);
   const alvo = document.getElementById("material");
   if (!m) {
-    alvo.innerHTML = `<div class="container secao"><p class="vazio">Material não encontrado. <a href="materiais.html">Ver todos os materiais</a>.</p></div>`;
+    alvo.innerHTML = `<div class="container secao"><p class="vazio">Material não encontrado. <a href="apostilas.html">Ver as apostilas</a>.</p></div>`;
     return;
   }
   document.title = `${m.titulo} · Biochamps | Deschamps Biologia`;
+  marcarMenu(paginaDoTipo(m));
   const serie = nomeSerie(dados, m.serie);
   const tema = nomeTema(dados, m.serie, m.tema);
   alvo.innerHTML = `
@@ -227,7 +226,7 @@ async function paginaMaterial() {
     <section class="secao leitor">
       <div class="container">
         <div class="visualizador">
-          <div class="slides" id="slides"><p class="slides-status">Carregando os slides...</p></div>
+          <div class="slides" id="slides"><p class="slides-status">Carregando ${ehApostila(m) ? "a apostila" : "os slides"}...</p></div>
         </div>
       </div>
     </section>`;
@@ -294,6 +293,14 @@ function carregarScript(src) {
     s.onload = ok;
     s.onerror = falha;
     document.head.append(s);
+  });
+}
+
+// Marca no menu a seção certa depois que a página sabe o tipo do material
+function marcarMenu(href) {
+  document.querySelectorAll(".menu a, .abas a").forEach((a) => {
+    if (a.getAttribute("href") === href) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
   });
 }
 
