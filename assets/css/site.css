@@ -204,7 +204,6 @@ a.cartao:hover { transform: translateY(-2px); border-color: var(--roxo); color: 
   }
   .abas svg { width: 24px; height: 24px; }
   .abas a { font-size: .64rem; letter-spacing: -.01em; }
-  .abas a.aba-destaque { color: var(--roxo); font-weight: 700; }
   .abas a[aria-current="page"] { color: var(--roxo); }
   .abas a[aria-current="page"] svg { background: var(--menta-suave); border-radius: 999px; padding: 2px 12px; box-sizing: content-box; }
 
@@ -629,8 +628,6 @@ details[open] > .nos { animation: abrir .25s ease; }
 .trimestre-nome { display: block; font-weight: 700; color: var(--cinza); font-size: .95rem; }
 
 /* ===== Apostilas: o destaque do site ===== */
-.menu a.menu-destaque { color: var(--roxo); font-weight: 700; }
-.menu a.menu-destaque[aria-current="page"] { color: var(--branco); }
 
 .vitrine-apostilas {
   position: relative; overflow: hidden; color: var(--branco); padding-block: 2.75rem 3rem;
