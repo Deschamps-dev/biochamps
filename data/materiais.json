@@ -470,6 +470,78 @@
       "capa": "materiais/capas/3ano-mutacoes-apostila.jpg",
       "paginas": 12,
       "data": "2026-12-18"
+    },
+    {
+      "id": "1ano-agua-sais-apostila",
+      "titulo": "Apostila: Água e sais minerais",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "descricao": "Substâncias inorgânicas, polaridade e ligações de hidrogênio da água, propriedades e funções da água, teor de água nos seres vivos, sais minerais e os principais íons, anemia ferropriva e bócio, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-agua-sais-apostila.pdf",
+      "capa": "materiais/capas/1ano-agua-sais-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "1ano-carboidratos-apostila",
+      "titulo": "Apostila: Carboidratos",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "descricao": "Funções dos carboidratos, monossacarídeos, dissacarídeos (ligação glicosídica, desidratação e hidrólise), polissacarídeos de reserva e estruturais e carboidratos na alimentação, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-carboidratos-apostila.pdf",
+      "capa": "materiais/capas/1ano-carboidratos-apostila.jpg",
+      "paginas": 10,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "1ano-lipidios-apostila",
+      "titulo": "Apostila: Lipídios",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "descricao": "Ácidos graxos saturados e insaturados, gordura trans, glicerídeos, ceras, fosfolipídios e membranas, colesterol (LDL, HDL e aterosclerose) e carotenoides, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-lipidios-apostila.pdf",
+      "capa": "materiais/capas/1ano-lipidios-apostila.jpg",
+      "paginas": 10,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "1ano-proteinas-enzimas-apostila",
+      "titulo": "Apostila: Proteínas e enzimas",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "descricao": "Aminoácidos essenciais e naturais, ligação peptídica, estruturas e desnaturação das proteínas, funções, enzimas, energia de ativação, sítio ativo, cofatores e fatores que afetam a atividade enzimática, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-proteinas-enzimas-apostila.pdf",
+      "capa": "materiais/capas/1ano-proteinas-enzimas-apostila.jpg",
+      "paginas": 13,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "1ano-vitaminas-apostila",
+      "titulo": "Apostila: Vitaminas e alimentação saudável",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "descricao": "Vitaminas lipossolúveis e hidrossolúveis, funções, carências (avitaminoses) e fontes, vitamina D e o sol, antioxidantes e o Guia Alimentar para a População Brasileira, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-vitaminas-apostila.pdf",
+      "capa": "materiais/capas/1ano-vitaminas-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "1ano-acidos-nucleicos-apostila",
+      "titulo": "Apostila: Ácidos nucleicos",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "descricao": "Nucleotídeos, purinas e pirimidinas, a dupla-hélice do DNA e a regra de Chargaff, replicação semiconservativa, tipos de RNA, comparação DNA × RNA e ATP, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-acidos-nucleicos-apostila.pdf",
+      "capa": "materiais/capas/1ano-acidos-nucleicos-apostila.jpg",
+      "paginas": 10,
+      "data": "2026-12-18"
     }
   ]
 }

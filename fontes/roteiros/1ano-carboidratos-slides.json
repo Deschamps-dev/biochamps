@@ -1,0 +1,245 @@
+{
+ "nome": "1ano-carboidratos-slides",
+ "titulo": "Carboidratos",
+ "serie": "1º ano",
+ "tema": "carboidratos",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Carboidratos",
+   "tam": 112,
+   "sub": "Energia, reserva e estrutura",
+   "svg": "glicose",
+   "notas": "Abrir perguntando: por que atletas comem macarrão na véspera de uma prova longa? Planejamento 2027, 1º trimestre (Bioquímica). Fontes: Biologia Total (Jubilut), Bioquímica (03 Carboidratos e lipídios); IESDE Pré-vestibular, Biologia (Glicídios)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "O que são",
+   "titulo": "Carboidratos",
+   "svg": "glicose",
+   "legenda": "Glicose (C₆H₁₂O₆) em anel",
+   "itens": [
+    "Moléculas de **C, H e O**, fórmula geral **(CH₂O)ₙ**",
+    "Também chamados de **glicídios**, açúcares ou hidratos de carbono",
+    "Classificados em **mono**, **oligo** (dissacarídeos) e **polissacarídeos**",
+    "Não servem só para energia!"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Funções",
+   "titulo": "Quatro funções",
+   "minis": [
+    [
+     "Energética",
+     "**Glicose**: principal combustível; amido e glicogênio: reserva"
+    ],
+    [
+     "Estrutural",
+     "**Celulose** (parede vegetal) e **quitina** (artrópodes e fungos)"
+    ],
+    [
+     "Ácidos nucleicos",
+     "**Ribose** (RNA) e **desoxirribose** (DNA)"
+    ],
+    [
+     "Reconhecimento",
+     "**Glicocálix**, na face externa da membrana"
+    ]
+   ],
+   "notas": "Pegadinha comum: carboidrato 'só dá energia'. Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Monossacarídeos",
+   "titulo": "Os açúcares simples",
+   "cab": [
+    "Grupo",
+    "Exemplos",
+    "Importância"
+   ],
+   "linhas": [
+    [
+     "**Pentoses** (C₅)",
+     "Ribose e desoxirribose",
+     "RNA (e ATP); DNA"
+    ],
+    [
+     "**Hexoses** (C₆H₁₂O₆)",
+     "Glicose",
+     "Principal combustível das células"
+    ],
+    [
+     "",
+     "Frutose",
+     "Frutas e mel"
+    ],
+    [
+     "",
+     "Galactose",
+     "Forma a lactose com a glicose"
+    ]
+   ],
+   "notas": "Não podem ser quebrados em carboidratos menores e são absorvidos direto no intestino. Glicose, frutose e galactose têm a mesma fórmula, com arranjos diferentes. Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "larg": [
+    0.28,
+    0.32,
+    0.4
+   ],
+   "nota": "Des**oxi**rribose: um oxigênio a menos que a ribose, daí o nome **DNA**."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Dissacarídeos",
+   "titulo": "Dois monossacarídeos",
+   "svg": "dissacarideo",
+   "legenda": "Glicose + glicose → maltose + H₂O",
+   "itens": [
+    "A **ligação glicosídica** une dois monossacarídeos e **libera água**",
+    "É uma **síntese por desidratação**",
+    "A **hidrólise** devolve a água e separa as unidades (digestão)",
+    "Enzimas terminam em **-ase**: lactase, amilase, celulase"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Dissacarídeos",
+   "titulo": "Os três que caem na prova",
+   "cab": [
+    "Dissacarídeo",
+    "Monossacarídeos",
+    "Onde"
+   ],
+   "linhas": [
+    [
+     "**Sacarose**",
+     "Glicose + frutose",
+     "Cana e beterraba (açúcar de mesa)"
+    ],
+    [
+     "**Lactose**",
+     "Glicose + galactose",
+     "Leite"
+    ],
+    [
+     "**Maltose**",
+     "Glicose + glicose",
+     "Malte; digestão do amido"
+    ]
+   ],
+   "notas": "Intolerância à lactose: pouca lactase; a lactose chega ao intestino grosso e é fermentada por bactérias (gases, cólicas, diarreia). Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "larg": [
+    0.25,
+    0.35,
+    0.4
+   ]
+  },
+  {
+   "tipo": "cards",
+   "rot": "Polissacarídeos de reserva",
+   "titulo": "Amido e glicogênio",
+   "cards": [
+    {
+     "t": "Amido",
+     "svg": "pao",
+     "itens": [
+      "Reserva dos **vegetais**",
+      "Muitas glicoses",
+      "Grãos, raízes e tubérculos: arroz, milho, mandioca, batata"
+     ]
+    },
+    {
+     "t": "Glicogênio",
+     "dest": true,
+     "svg": "amido",
+     "itens": [
+      "Reserva dos **animais e fungos**",
+      "Glicoses em cadeia **muito ramificada**",
+      "Guardado no **fígado** e nos **músculos**"
+     ]
+    }
+   ],
+   "notas": "A maior reserva dos mamíferos é a gordura, mas o glicogênio libera glicose mais rápido. A amilase da saliva e do pâncreas inicia a digestão do amido. Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "cols": 2
+  },
+  {
+   "tipo": "cards",
+   "rot": "Polissacarídeos estruturais",
+   "titulo": "Celulose e quitina",
+   "cards": [
+    {
+     "t": "Celulose",
+     "svg": "celulose",
+     "itens": [
+      "Cadeias **retas** de glicose em fibras",
+      "Forma a **parede celular** vegetal",
+      "Carboidrato mais abundante da natureza"
+     ]
+    },
+    {
+     "t": "Quitina",
+     "dest": true,
+     "svg": "besouro",
+     "itens": [
+      "Derivado da glicose **com nitrogênio**",
+      "**Exoesqueleto** dos artrópodes",
+      "**Parede celular** dos fungos"
+     ]
+    }
+   ],
+   "notas": "Outros: ácido hialurônico (une células nos tecidos animais) e heparina (anticoagulante). Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia. Obs.: o IESDE descreve a quitina como formada por glicose; o correto é derivado nitrogenado da glicose (N-acetilglicosamina).",
+   "cols": 2
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Celulose",
+   "titulo": "Quem digere a celulose?",
+   "passos": [
+    [
+     "Celulase",
+     "Enzima que quebra a celulose"
+    ],
+    [
+     "Vertebrados",
+     "Não produzem celulase"
+    ],
+    [
+     "Ruminantes e cupins",
+     "Têm micro-organismos que a produzem: **mutualismo**"
+    ]
+   ],
+   "notas": "No ser humano, a celulose são as fibras: retêm água no bolo fecal e ajudam o intestino. Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "verde": true
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Pegadinhas",
+   "titulo": "Não confunda",
+   "tag": "Atenção",
+   "paragrafos": [
+    "**Amido** = reserva vegetal; **glicogênio** = reserva animal e de fungos. A **celulose** também é feita de glicose, mas não é reserva: é **estrutural**.",
+    "Açúcares terminam em **-ose**; enzimas, em **-ase**. O excesso de carboidratos na dieta é convertido em **gordura**."
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "(CH₂O)ₙ: **C, H e O**",
+    "Ribose → RNA; desoxirribose → DNA",
+    "Sacarose, lactose e maltose: **dissacarídeos**",
+    "Ligação glicosídica: **desidratação**; quebra: **hidrólise**",
+    "Amido (vegetais) × glicogênio (animais)",
+    "Celulose e quitina: **estruturais**"
+   ],
+   "notas": "Revisar com perguntas rápidas. Indicar os flashcards, o mapa mental e a ficha 3D de carboidratos no site Biochamps."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

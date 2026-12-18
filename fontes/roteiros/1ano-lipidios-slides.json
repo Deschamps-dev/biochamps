@@ -1,0 +1,227 @@
+{
+ "nome": "1ano-lipidios-slides",
+ "titulo": "Lipídios",
+ "serie": "1º ano",
+ "tema": "lipidios",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Lipídios",
+   "tam": 124,
+   "sub": "Óleos, gorduras, ceras e membranas",
+   "svg": "triglicerideo",
+   "notas": "Abrir perguntando: por que o óleo e a água não se misturam? Planejamento 2027, 1º trimestre (Bioquímica). Fontes: Biologia Total (Jubilut), Bioquímica (03 Carboidratos e lipídios); IESDE Pré-vestibular, Biologia (Lipídios)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "O que são",
+   "titulo": "Lipídios",
+   "svg": "oleo",
+   "legenda": "Óleos guardados nas sementes",
+   "itens": [
+    "**Insolúveis em água** e solúveis em solventes orgânicos (álcool, éter)",
+    "Moléculas **apolares**",
+    "C, H e O, com **pouco oxigênio**",
+    "Muitos são **ácidos graxos + álcool** (geralmente o glicerol)"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Funções",
+   "titulo": "Para que servem",
+   "minis": [
+    [
+     "Reserva de energia",
+     "Tecido adiposo; óleos das sementes"
+    ],
+    [
+     "Isolamento e proteção",
+     "Gordura sob a pele e em volta de órgãos"
+    ],
+    [
+     "Membranas",
+     "Fosfolipídios e colesterol"
+    ],
+    [
+     "Impermeabilização",
+     "Ceras de folhas, frutos e penas"
+    ],
+    [
+     "Hormônios",
+     "Hormônios sexuais (esteroides)"
+    ],
+    [
+     "Vitaminas",
+     "A, D, E e K dependem de lipídios"
+    ]
+   ],
+   "notas": "Grupos cobrados em prova: glicerídeos, cerídeos, fosfolipídios, esteroides e carotenoides. Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Ácidos graxos",
+   "titulo": "Saturados e insaturados",
+   "cards": [
+    {
+     "t": "Saturados",
+     "itens": [
+      "Só **ligações simples**",
+      "Cadeias retas, bem encaixadas",
+      "**Gorduras**: sólidas à temperatura ambiente"
+     ]
+    },
+    {
+     "t": "Insaturados",
+     "dest": true,
+     "itens": [
+      "Uma ou mais **ligações duplas**",
+      "Cadeia dobrada, encaixe ruim",
+      "**Óleos**: líquidos à temperatura ambiente"
+     ]
+    }
+   ],
+   "notas": "Ácidos graxos essenciais (ômega-3 de peixes e linhaça; ômega-6 de óleos vegetais) vêm da dieta. Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia.",
+   "cols": 2
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Gordura trans",
+   "titulo": "Gordura trans",
+   "tag": "Atenção",
+   "paragrafos": [
+    "A **hidrogenação parcial** de óleos vegetais forma **gordura trans** (margarinas, biscoitos, salgadinhos).",
+    "Ela **aumenta o LDL** e **diminui o HDL**: é pior que a saturada. Desde 2006 aparece nos rótulos, e regras de 2019 da Anvisa levaram à proibição dos óleos parcialmente hidrogenados."
+   ],
+   "notas": "Anvisa, RDC 332/2019: restrição a partir de 2021 e proibição de óleos e gorduras parcialmente hidrogenados a partir de 2023. Conferido no site da Anvisa."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Glicerídeos",
+   "titulo": "Triglicerídeos",
+   "svg": "triglicerideo",
+   "legenda": "Glicerol + 3 ácidos graxos",
+   "itens": [
+    "**Glicerol + 3 ácidos graxos**, unidos por **ligações éster**",
+    "Cada ligação libera **água** (desidratação); a **lipase** faz a hidrólise",
+    "Principal **reserva de energia** dos animais: cerca de **9 kcal/g**",
+    "Carboidratos e proteínas: cerca de 4 kcal/g"
+   ],
+   "notas": "Triglicerídeos não são carboidratos nem polímeros (só 4 moléculas). Mostrar a ficha 3D de lipídios. Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Glicerídeos",
+   "titulo": "Gorduras × óleos",
+   "cab": [
+    "",
+    "Gorduras",
+    "Óleos"
+   ],
+   "linhas": [
+    [
+     "Estado",
+     "Sólidas",
+     "Líquidos"
+    ],
+    [
+     "Ácidos graxos",
+     "Predominam **saturados**",
+     "Predominam **insaturados**"
+    ],
+    [
+     "Origem comum",
+     "**Animal**: toucinho, banha",
+     "**Vegetal**: soja, girassol, milho"
+    ]
+   ],
+   "notas": "Isolamento térmico: camada espessa em baleias e focas. Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "larg": [
+    0.24,
+    0.38,
+    0.38
+   ]
+  },
+  {
+   "tipo": "cards",
+   "rot": "Ceras e fosfolipídios",
+   "titulo": "Ceras e fosfolipídios",
+   "cards": [
+    {
+     "t": "Ceras (cerídeos)",
+     "svg": "cera",
+     "itens": [
+      "Ácido graxo + **álcool de cadeia longa**",
+      "**Impermeabilizam** folhas, frutos e penas",
+      "Abelhas fazem os **favos**"
+     ]
+    },
+    {
+     "t": "Fosfolipídios",
+     "dest": true,
+     "svg": "membrana",
+     "itens": [
+      "Glicerol + 2 ácidos graxos + **fosfato**",
+      "Cabeça **hidrofílica**, caudas **hidrofóbicas**",
+      "Formam a **bicamada** das membranas"
+     ]
+    }
+   ],
+   "notas": "Glândula uropigiana das aves impermeabiliza as penas; glândulas sebáceas protegem pele e pelos. Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "cols": 2
+  },
+  {
+   "tipo": "l1",
+   "rot": "Esteroides",
+   "titulo": "Colesterol",
+   "svg": "colesterol",
+   "legenda": "Quatro anéis de carbono",
+   "itens": [
+    "Faz parte das **membranas animais**",
+    "Origina **hormônios sexuais**, cortisol, **sais biliares** e **vitamina D**",
+    "Produzido no **fígado** e obtido de alimentos **de origem animal**",
+    "Vegetais **não têm** colesterol"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Colesterol e saúde",
+   "titulo": "LDL, HDL e aterosclerose",
+   "cards": [
+    {
+     "t": "LDL",
+     "txt": "Leva colesterol aos tecidos; em excesso, deposita-se nas artérias"
+    },
+    {
+     "t": "HDL",
+     "dest": true,
+     "txt": "Retira o excesso e o leva de volta ao fígado"
+    },
+    {
+     "t": "Aterosclerose",
+     "svg": "arteria",
+     "txt": "Placas estreitam as artérias e dificultam o fluxo de sangue"
+    }
+   ],
+   "notas": "Carotenoides: pigmentos (cenoura, tomate); o betacaroteno é provitamina A. Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Lipídios: **apolares**, insolúveis em água",
+    "Saturados: gorduras sólidas; insaturados: **óleos**",
+    "Trans: **sobe LDL, desce HDL**",
+    "Triglicerídeo = glicerol + 3 ácidos graxos (**não** é polímero)",
+    "Fosfolipídios: **bicamada** das membranas",
+    "Colesterol só em alimentos **animais**"
+   ],
+   "notas": "Revisar com perguntas rápidas. Indicar os flashcards, o mapa mental e a ficha 3D de lipídios no site Biochamps."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

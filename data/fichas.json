@@ -181,6 +181,90 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "agua",
+      "titulo": "A molécula de água",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "pagina": "ficha-agua.html",
+      "capa": "agua-sais/agua.svg",
+      "descricao": "Veja a água polar em 3D, as ligações de hidrogênio entre as moléculas e o sal se dissolvendo, com cada íon cercado de água.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "carboidratos",
+      "titulo": "Dos açúcares ao amido",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "pagina": "ficha-carboidratos.html",
+      "capa": "carboidratos/amido.svg",
+      "descricao": "Una duas glicoses por desidratação, veja a maltose se formar e compare as cadeias de amido, glicogênio e celulose.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "lipidios",
+      "titulo": "Triglicerídeos e membranas",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "pagina": "ficha-lipidios.html",
+      "capa": "lipidios/membrana.svg",
+      "descricao": "Monte um triglicerídeo com glicerol e três ácidos graxos, troque um por fosfato e veja os fosfolipídios formarem a bicamada.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "enzima",
+      "titulo": "Enzima em ação",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "pagina": "ficha-enzima.html",
+      "capa": "proteinas-enzimas/enzima.svg",
+      "descricao": "Veja o substrato encaixar no sítio ativo, os produtos se soltarem e a enzima perder a forma com calor excessivo.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "vitaminas",
+      "titulo": "O prato das vitaminas",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "pagina": "ficha-vitaminas.html",
+      "capa": "vitaminas/prato.svg",
+      "descricao": "Toque nos alimentos de um prato em 3D para descobrir suas vitaminas, separe lipossolúveis e hidrossolúveis e veja a pele produzir vitamina D.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "dna-rna",
+      "titulo": "DNA e RNA",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "pagina": "ficha-dna-rna.html",
+      "capa": "acidos-nucleicos/dna.svg",
+      "descricao": "Monte um nucleotídeo, veja a dupla-hélice com A–T e C–G, abra o DNA na replicação e compare com a fita simples do RNA.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

@@ -1,0 +1,234 @@
+{
+ "nome": "1ano-proteinas-enzimas-slides",
+ "titulo": "Proteínas e enzimas",
+ "serie": "1º ano",
+ "tema": "proteinas-enzimas",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Proteínas e enzimas",
+   "tam": 92,
+   "sub": "Aminoácidos, estrutura e catálise",
+   "svg": "enzima",
+   "notas": "Abrir perguntando: por que a clara do ovo fica branca e dura quando cozinha? Planejamento 2027, 1º trimestre (Bioquímica). Fontes: Biologia Total (Jubilut), Bioquímica (04 Proteínas); IESDE Pré-vestibular, Biologia (Proteínas); Lehninger, Princípios de Bioquímica, cap. 8 (enzimas)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Aminoácidos",
+   "titulo": "O aminoácido",
+   "svg": "aminoacido",
+   "legenda": "Carbono central e o radical R",
+   "itens": [
+    "Proteínas são **macromoléculas de aminoácidos** (C, H, O, N e geralmente S)",
+    "Aminoácido: **carbono central** + grupo **amina** + **carboxila** + H + **radical R**",
+    "O **radical R** é o que muda de um aminoácido para outro",
+    "São **20** aminoácidos nas proteínas"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Aminoácidos",
+   "titulo": "Naturais e essenciais",
+   "cards": [
+    {
+     "t": "Naturais (não essenciais)",
+     "itens": [
+      "O corpo **produz**",
+      "Podem ser feitos a partir de outros"
+     ]
+    },
+    {
+     "t": "Essenciais",
+     "dest": true,
+     "itens": [
+      "O corpo **não produz**",
+      "Precisam vir da **alimentação**",
+      "Para adultos são **9**"
+     ]
+    }
+   ],
+   "notas": "Nove essenciais: fenilalanina, histidina, isoleucina, leucina, lisina, metionina, treonina, triptofano e valina. Arroz com feijão se complementam. Atenção: o IESDE lista a tirosina como essencial, o que está desatualizado. Conferido em fontes de nutrição (USP).",
+   "cols": 2
+  },
+  {
+   "tipo": "l1",
+   "rot": "Ligação peptídica",
+   "titulo": "Ligação peptídica",
+   "svg": "peptideo",
+   "legenda": "Aminoácidos unidos em cadeia",
+   "itens": [
+    "Une a **carboxila** de um aminoácido à **amina** do outro",
+    "Libera **água**: síntese por **desidratação**",
+    "**n aminoácidos → n − 1 ligações** peptídicas",
+    "Dipeptídeo, tripeptídeo... **polipeptídeo**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "grade",
+   "rot": "Estrutura",
+   "titulo": "Quatro níveis de estrutura",
+   "minis": [
+    [
+     "Primária",
+     "**Sequência** de aminoácidos"
+    ],
+    [
+     "Secundária",
+     "**Hélice** ou folha, por ligações de hidrogênio"
+    ],
+    [
+     "Terciária",
+     "**Dobras** da cadeia no espaço"
+    ],
+    [
+     "Quaternária",
+     "**Várias cadeias** juntas (ex.: hemoglobina)"
+    ]
+   ],
+   "notas": "A forma determina a função. Anemia falciforme: troca de um aminoácido na hemoglobina muda a forma e a função. Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Desnaturação",
+   "titulo": "Desnaturação",
+   "svg": "ovo",
+   "legenda": "A clara cozida não volta a ser crua",
+   "itens": [
+    "**Calor, pH ou químicos** desfazem a forma da proteína",
+    "A proteína **perde a função**",
+    "A **sequência de aminoácidos não muda**",
+    "Ex.: clara de ovo cozida, febre muito alta"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Funções",
+   "titulo": "Funções das proteínas",
+   "minis": [
+    [
+     "Estrutural",
+     "Colágeno, queratina"
+    ],
+    [
+     "Enzimática",
+     "Enzimas digestivas"
+    ],
+    [
+     "Transporte",
+     "Hemoglobina (O₂)"
+    ],
+    [
+     "Hormonal",
+     "Insulina"
+    ],
+    [
+     "Defesa",
+     "Anticorpos"
+    ],
+    [
+     "Contrátil",
+     "Actina e miosina"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Enzimas",
+   "titulo": "Enzimas: catalisadores",
+   "svg": "grafico",
+   "legenda": "Atividade enzimática e temperatura",
+   "itens": [
+    "Aceleram reações **diminuindo a energia de ativação**",
+    "**Não são consumidas**: agem de novo",
+    "São **específicas**: o substrato encaixa no **sítio ativo**",
+    "Modelo **chave-fechadura**"
+   ],
+   "notas": "Mostrar a ficha 3D da enzima no site. Fonte: Lehninger cap. 8; Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Enzimas",
+   "titulo": "Como a enzima age",
+   "passos": [
+    [
+     "Encaixe",
+     "Substrato entra no sítio ativo"
+    ],
+    [
+     "Complexo",
+     "Enzima–substrato: a reação ocorre"
+    ],
+    [
+     "Liberação",
+     "Produtos saem; enzima livre"
+    ]
+   ],
+   "notas": "Fonte: Lehninger cap. 8; Biologia Total (Jubilut), Bioquímica.",
+   "verde": true
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Fatores",
+   "titulo": "O que afeta a atividade",
+   "cab": [
+    "Fator",
+    "Efeito"
+   ],
+   "linhas": [
+    [
+     "**Temperatura**",
+     "Aumenta até a temperatura ótima; acima dela, a enzima **desnatura**"
+    ],
+    [
+     "**pH**",
+     "Cada enzima tem um **pH ótimo** (pepsina: ácido; enzimas do intestino: básico)"
+    ],
+    [
+     "**Substrato**",
+     "Mais substrato, mais velocidade, até a **saturação**"
+    ],
+    [
+     "**Inibidores**",
+     "Moléculas que ocupam ou alteram o sítio ativo"
+    ]
+   ],
+   "notas": "Cofatores: apoenzima + cofator (íon ou coenzima, muitas vezes vitamina) = holoenzima. Fonte: Biologia Total (Jubilut), Bioquímica; Lehninger.",
+   "larg": [
+    0.25,
+    0.75
+   ]
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Pegadinhas",
+   "titulo": "Não confunda",
+   "tag": "Atenção",
+   "paragrafos": [
+    "Na desnaturação a proteína perde a **forma**, mas **não** a sequência de aminoácidos.",
+    "Enzimas **não fornecem energia** à reação: elas **diminuem a energia de ativação**. E **não são gastas** na reação."
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica; Lehninger."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "20 aminoácidos; **9 essenciais**",
+    "n aminoácidos → **n − 1** ligações",
+    "Estrutura primária = **sequência**",
+    "Desnaturação: muda a forma, **não** a sequência",
+    "Enzimas: **sítio ativo**, específicas, não consumidas",
+    "Temperatura e **pH ótimos**"
+   ],
+   "notas": "Revisar com perguntas rápidas. Indicar os flashcards, o mapa mental e a ficha 3D da enzima no site Biochamps."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}
