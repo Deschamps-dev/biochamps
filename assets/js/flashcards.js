@@ -224,7 +224,7 @@ async function telaEstudo(id) {
         <p>${inicial ? `Você revisou ${feitos} ${feitos === 1 ? "cartão" : "cartões"}. ` : ""}O site vai te lembrar dos próximos cartões no dia certo. ${k.novos ? `Ainda há ${k.novos} cartões novos para os próximos dias.` : ""}</p>
         <div class="botoes">
           <a class="botao" href="flashcards.html">Ver outros baralhos</a>
-          ${baralho.material ? `<a class="botao secundario" href="material.html?id=${encodeURIComponent(baralho.material)}">Rever os slides</a>` : ""}
+          ${baralho.material ? `<a class="botao secundario" href="material.html?id=${encodeURIComponent(linkMaterial(baralho.material).id)}">${MOSTRAR_SLIDES ? "Rever os slides" : "Ler a apostila"}</a>` : ""}
         </div>
       </div>`;
   }

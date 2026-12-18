@@ -1,6 +1,6 @@
 # Biochamps
 
-Site de estudos de Biologia de **Deschamps Biologia** para o ensino médio: flashcards, mapas mentais, fichas interativas, apostilas e slides. Site estático, hospedado de graça no GitHub Pages.
+Site de estudos de Biologia de **Deschamps Biologia** para o ensino médio: apostilas, flashcards, mapas mentais e fichas interativas. Site estático, hospedado de graça no GitHub Pages.
 
 ## Como adicionar um material
 
@@ -25,6 +25,10 @@ Desde o 1º ano, os slides são escritos como roteiro JSON em `fontes/roteiros/<
 - `node fontes/svg-png.js <tema> <pasta>` converte os SVG do tema em PNG e `python3 fontes/slides.py pptx fontes/roteiros/<nome>.json <pasta> <saida>.pptx` gera o PowerPoint editável (abre no Google Slides)
 
 Um tema do planejamento pode ter vários assuntos, cada um com seus próprios arquivos e ilustrações (ex.: o tema `origem-da-vida` do 1º ano tem `metodo-cientifico`, `origem-da-vida` e `seres-vivos`).
+
+## Slides ocultos
+
+Desde 18/12/2026 os slides não aparecem no site: `MOSTRAR_SLIDES = false` no início de `assets/js/site.js` tira a aba Slides, os slides das listas e do leitor, e os atalhos de flashcards e mapas passam a abrir a apostila do mesmo assunto (`slides.html` redireciona para as apostilas). Os slides continuam sendo feitos e vão, editáveis, para o Google Drive na pasta da série. Para mostrar de novo, troque para `true` e devolva o atalho de Slides em `index.html`.
 
 ## Estrutura
 

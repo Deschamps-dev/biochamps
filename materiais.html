@@ -6,7 +6,7 @@
   <script>
     // Endereço antigo: apostilas e slides agora têm páginas separadas
     const q = new URLSearchParams(location.search);
-    const destino = q.get("tipo") === "slides" ? "slides.html" : "apostilas.html";
+    const destino = "apostilas.html";
     q.delete("tipo");
     location.replace(destino + (q.toString() ? "?" + q : ""));
   </script>

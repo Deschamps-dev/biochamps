@@ -3,6 +3,10 @@
 // Quando o iChamps for liberado, coloque o endereço aqui e o botão da página inicial passa a funcionar.
 const ICHAMPS_URL = "";
 
+// Slides ficam fora do site (aba, listas e leitor). Os PPTX/PDF continuam no Drive do professor.
+// Para mostrar de novo, troque para true.
+const MOSTRAR_SLIDES = false;
+
 const ICONES = {
   inicio: '<path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
   materiais: '<path d="M6 3h9l4 4v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5M8.5 13h7M8.5 17h5"/>',
@@ -21,10 +25,17 @@ const PAGINAS = [
   { href: "mapas.html", nome: "Mapas", longo: "Mapas mentais", icone: "mapas" },
   { href: "fichas.html", nome: "Fichas", longo: "Fichas interativas", icone: "fichas" },
   { href: "slides.html", nome: "Slides", longo: "Slides", icone: "slides" },
-];
+].filter((p) => MOSTRAR_SLIDES || p.href !== "slides.html");
 
 const ehApostila = (m) => String(m.tipo).toLowerCase() === "apostila";
 const paginaDoTipo = (m) => (ehApostila(m) ? "apostilas.html" : "slides.html");
+
+// Baralhos e mapas apontam para o id dos slides; com os slides ocultos, levam à apostila do mesmo assunto
+function linkMaterial(id) {
+  if (!id) return null;
+  if (MOSTRAR_SLIDES) return { id, rotulo: "Ver os slides" };
+  return { id: id.replace(/-slides$/, "-apostila"), rotulo: "Ler a apostila" };
+}
 
 function esc(texto) {
   return String(texto ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -80,6 +91,7 @@ async function carregarDados() {
   if (!_dados) {
     const resp = await fetch("data/materiais.json", { cache: "no-cache" });
     _dados = await resp.json();
+    if (!MOSTRAR_SLIDES) _dados.materiais = _dados.materiais.filter(ehApostila);
   }
   return _dados;
 }
@@ -233,7 +245,7 @@ async function paginaMaterial() {
   mostrarSlides(m.arquivo, document.getElementById("slides"));
   // Se houver baralho de flashcards ligado a este material, mostra o atalho
   fetch("data/flashcards.json", { cache: "no-cache" }).then((r) => r.json()).then((fc) => {
-    const bar = fc.baralhos.find((b) => b.material === m.id);
+    const bar = fc.baralhos.find((b) => b.material === m.id || linkMaterial(b.material)?.id === m.id);
     if (bar) alvo.querySelector(".botoes").insertAdjacentHTML("afterbegin",
       `<a class="botao" href="flashcards.html?b=${encodeURIComponent(bar.id)}">Estudar com flashcards</a>`);
   }).catch(() => {});

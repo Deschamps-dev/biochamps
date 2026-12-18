@@ -99,7 +99,7 @@ async function telaMapa(id) {
       <div id="vista"></div>
       <div class="botoes mapa-links">
         ${mapa.baralho ? `<a class="botao" href="flashcards.html?b=${encodeURIComponent(mapa.baralho)}">Estudar com flashcards</a>` : ""}
-        ${mapa.material ? `<a class="botao secundario" href="material.html?id=${encodeURIComponent(mapa.material)}">Ver os slides</a>` : ""}
+        ${mapa.material ? `<a class="botao secundario" href="material.html?id=${encodeURIComponent(linkMaterial(mapa.material).id)}">${linkMaterial(mapa.material).rotulo}</a>` : ""}
       </div>
     </div>`;
 
