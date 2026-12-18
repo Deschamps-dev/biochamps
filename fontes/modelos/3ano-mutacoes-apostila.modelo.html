@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Mutações e genética de populações · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+
+  /* ===== Diagramas (cladogramas e esquemas) ===== */
+  .diagrama { margin: 4mm 0 5mm; break-inside: avoid; background: var(--fundo); border-radius: 4mm; padding: 4mm 5mm 3mm; }
+  .diagrama svg { width: 100%; height: auto; display: block; font-family: "Open Sans", Arial, sans-serif; }
+  .diagrama .leg { font-size: 9.4pt; color: var(--cinza); margin-top: 2mm; text-align: justify; }
+  .diagrama .leg strong { color: var(--preto); }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+
+  /* ===== Genética ===== */
+  table.punnett { width: auto; margin: 3mm auto 4mm; font-size: 10.5pt; }
+  table.punnett th, table.punnett td { text-align: center; padding: 2mm 5mm; border: 1px solid var(--borda); font-weight: 600; }
+  table.punnett th { border-radius: 0 !important; }
+  table.punnett td:first-child { background: var(--roxo); color: #fff; font-family: "Archivo"; }
+  table.punnett td.d { background: #EEEBFF; }
+  table.punnett td.r { background: var(--menta2); }
+  .conta { background: var(--fundo); border-radius: 3mm; padding: 3mm 5mm; margin: 3mm 0; break-inside: avoid; font-size: 10pt; }
+  .conta p { margin: 0 0 1.2mm; text-align: left; }
+  .conta p:last-child { margin-bottom: 0; }
+  .razao { font-family: "Archivo"; font-weight: 800; color: var(--roxo); }
+</style>
+</head>
+<body>
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:dna}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:34pt">Mutações</h1>
+    <div class="barra">Radiação, genética de populações e genoma</div>
+    <p class="sub">Como o DNA muda, o que a radiação faz com as células e como os genes se distribuem em uma população.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que é mutação</li>
+    <li>Mutações gênicas</li>
+    <li>Mutações cromossômicas estruturais</li>
+    <li>Mutações cromossômicas numéricas</li>
+    <li>Fatores mutagênicos</li>
+    <li>Radiação UV, raios X e ambiente</li>
+    <li>Genética de populações: Hardy-Weinberg</li>
+    <li>Variabilidade genética e genoma</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta é a última de cinco apostilas sobre <strong>Genética</strong>. Antes dela vêm a <strong>1ª lei de Mendel</strong>, os <strong>grupos sanguíneos</strong>, a <strong>2ª lei de Mendel e interação gênica</strong> e a <strong>herança e sexo com linkage</strong>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que é mutação</h2></div>
+  <p><strong>Mutação</strong> é qualquer alteração <strong>permanente</strong> no material genético: na sequência de bases de um gene, na estrutura de um cromossomo ou no número de cromossomos. As mutações são a <strong>fonte primária da variabilidade genética</strong>: é delas que surgem os novos alelos, como os vários alelos dos grupos sanguíneos e da pelagem dos coelhos.</p>
+  <ul class="marcadores">
+    <li><strong>Espontâneas</strong>: acontecem naturalmente, por erros na duplicação do DNA. Uma das causas é a <strong>tautomeria</strong>, uma mudança momentânea na forma de uma base nitrogenada que faz ela parear com a base errada.</li>
+    <li><strong>Induzidas</strong>: causadas por <strong>agentes mutagênicos</strong> físicos, químicos ou biológicos (capítulo 5).</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Só são transmitidas aos filhos as mutações que ocorrem nas células da <strong>linhagem germinativa</strong> (que formam os gametas). Uma mutação em uma célula da pele (<strong>somática</strong>) afeta só a pessoa, por exemplo causando um câncer de pele, mas não passa para os descendentes.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A mutação <strong>não acontece para</strong> adaptar o organismo ao ambiente. Ela é <strong>aleatória</strong>: pode ser prejudicial, neutra ou, raramente, vantajosa. O ambiente depois <strong>seleciona</strong> as mutações que aumentam a sobrevivência. Além disso, as células têm <strong>enzimas de reparo</strong> que corrigem grande parte dos danos ao DNA.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Mutações gênicas</h2></div>
+  <p>As <strong>mutações gênicas</strong> (ou pontuais) alteram a sequência de nucleotídeos de um gene:</p>
+  <table>
+    <thead><tr><th style="width:22%">Tipo</th><th>O que acontece</th><th style="width:32%">Efeito comum</th></tr></thead>
+    <tbody>
+      <tr><td>Substituição</td><td>Um nucleotídeo é trocado por outro.</td><td>Pode mudar um aminoácido, criar um códon de parada ou não mudar nada.</td></tr>
+      <tr><td>Adição (inserção)</td><td>Um ou mais nucleotídeos são acrescentados.</td><td>Desloca a leitura dos códons seguintes; em geral, proteína muito alterada.</td></tr>
+      <tr><td>Deleção</td><td>Um ou mais nucleotídeos são perdidos.</td><td>Também desloca a leitura; em geral, proteína muito alterada.</td></tr>
+    </tbody>
+  </table>
+  <h3>Anemia falciforme: uma letra que muda tudo</h3>
+  <p>Na anemia falciforme, a <strong>substituição de um único nucleotídeo</strong> no gene da cadeia beta da hemoglobina troca o aminoácido <strong>ácido glutâmico</strong> por <strong>valina</strong>. A hemoglobina alterada faz as hemácias assumirem forma de <strong>foice</strong> quando há pouco oxigênio. Elas se rompem com facilidade e entopem vasos finos, causando anemia, dor e lesões em órgãos.</p>
+  <div class="fig">
+    <div class="arte">{{svg:dna}}</div>
+    <div class="leg"><strong>Mutação silenciosa.</strong> O código genético é <strong>degenerado</strong>: vários códons diferentes codificam o mesmo aminoácido. Por isso, algumas substituições trocam o códon sem trocar o aminoácido, e a proteína fica igual.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O alelo da anemia falciforme é mais comum em regiões da África onde a <strong>malária</strong> é frequente. Os heterozigotos têm uma resistência maior à malária, e por isso o alelo foi mantido pela seleção natural nessas populações. No Brasil, a doença é detectada no <strong>teste do pezinho</strong>.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Mutações estruturais</h2></div>
+  <p>As <strong>mutações cromossômicas estruturais</strong> alteram a forma de um cromossomo, mudando a quantidade ou a posição de seus genes. Em geral surgem de quebras nos cromossomos seguidas de uma "colagem" errada.</p>
+  <table>
+    <thead><tr><th style="width:22%">Tipo</th><th>O que acontece</th></tr></thead>
+    <tbody>
+      <tr><td>Deleção</td><td>Perda de um pedaço do cromossomo (e dos genes desse pedaço). Exemplo: a síndrome do miado do gato (<em>cri-du-chat</em>), por perda de parte do cromossomo 5.</td></tr>
+      <tr><td>Duplicação</td><td>Um pedaço do cromossomo aparece repetido.</td></tr>
+      <tr><td>Inversão</td><td>Um pedaço se solta, gira 180° e se reencaixa no mesmo cromossomo. Os genes ficam em ordem invertida.</td></tr>
+      <tr><td>Translocação</td><td>Um pedaço passa para outro cromossomo, <strong>não homólogo</strong>.</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Não confunda <strong>translocação</strong> com <strong>crossing-over</strong>. No crossing-over, a troca é entre cromátides de cromossomos <strong>homólogos</strong>, é normal e gera variabilidade. Na translocação, o pedaço vai para um cromossomo <strong>não homólogo</strong>, e é uma mutação.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Mutações numéricas</h2></div>
+  <p>As <strong>mutações cromossômicas numéricas</strong> alteram o número de cromossomos. São de dois tipos:</p>
+  <h3>Euploidias</h3>
+  <p>Alteram o número de <strong>conjuntos inteiros</strong> de cromossomos (n). Um indivíduo 3n é <strong>triploide</strong>; 4n, <strong>tetraploide</strong>. A <strong>poliploidia</strong> é rara em animais, mas comum em <strong>plantas</strong>, nas quais muitas vezes gera frutos e flores maiores. Muitas plantas cultivadas são poliploides, como o trigo e a banana comercial (triploide, por isso quase sem sementes).</p>
+  <h3>Aneuploidias</h3>
+  <p>Alteram o número de cromossomos de <strong>um par</strong>, para mais ou para menos. A causa mais comum é a <strong>não disjunção</strong>: na meiose, um par de homólogos (ou de cromátides) não se separa, e um gameta fica com um cromossomo a mais e outro, com um a menos.</p>
+  <table>
+    <thead><tr><th style="width:24%">Tipo</th><th style="width:18%">Fórmula</th><th>Exemplos na espécie humana</th></tr></thead>
+    <tbody>
+      <tr><td>Trissomia</td><td>2n + 1</td><td><strong>Down</strong> (47, +21), <strong>Patau</strong> (47, +13), <strong>Edwards</strong> (47, +18), <strong>Klinefelter</strong> (47, XXY), triplo X (47, XXX)</td></tr>
+      <tr><td>Monossomia</td><td>2n − 1</td><td><strong>Turner</strong> (45, X), a única monossomia viável na espécie humana</td></tr>
+      <tr><td>Nulissomia</td><td>2n − 2</td><td>Falta um par inteiro; inviável em humanos</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte verde">{{svg:cariotipo}}</div>
+    <div class="leg"><strong>Cariótipo.</strong> É o conjunto de cromossomos de uma célula, organizados aos pares por tamanho e forma. O exame do cariótipo permite diagnosticar as aneuploidias: na síndrome de Down aparecem <strong>três cromossomos 21</strong>.</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Síndrome de Down</strong>: deficiência intelectual em graus variados, olhos com prega na pálpebra, maior risco de problemas cardíacos. O risco aumenta com a <strong>idade materna</strong>.</li>
+    <li><strong>Síndrome de Turner</strong>: mulheres de baixa estatura, ovários pouco desenvolvidos e, em geral, estéreis. Sem corpúsculo de Barr.</li>
+    <li><strong>Síndrome de Klinefelter</strong>: homens com testículos pequenos, em geral estéreis, estatura acima da média. Têm 1 corpúsculo de Barr.</li>
+  </ul>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Fatores mutagênicos</h2></div>
+  <p>Agentes que aumentam a taxa de mutação são chamados de <strong>mutagênicos</strong>. Quando as mutações levam ao câncer, falamos em agentes <strong>carcinogênicos</strong>.</p>
+  <table>
+    <thead><tr><th style="width:22%">Tipo</th><th>Exemplos</th></tr></thead>
+    <tbody>
+      <tr><td>Físicos</td><td>Radiação <strong>ultravioleta (UV)</strong>, <strong>raios X</strong>, raios gama e outras radiações de materiais radioativos.</td></tr>
+      <tr><td>Químicos</td><td>Substâncias da <strong>fumaça do cigarro</strong>, alguns agrotóxicos, benzeno, gás mostarda e outros.</td></tr>
+      <tr><td>Biológicos</td><td>Alguns <strong>vírus</strong>, como o HPV e os vírus das hepatites B e C, associados a tipos de câncer.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte laranja">{{svg:radiacao}}</div>
+    <div class="leg"><strong>Radiação ionizante.</strong> Raios X, raios gama e a radiação de materiais radioativos têm energia suficiente para arrancar elétrons dos átomos (ionizar). Elas podem <strong>quebrar</strong> as moléculas de DNA. O símbolo de trifólio avisa a presença de material radioativo.</div>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Radiação UV, raios X e ambiente</h2></div>
+  <h3>Radiação ultravioleta e a pele</h3>
+  <p>A radiação <strong>UV</strong> do Sol não é ionizante, mas é absorvida pelo DNA das células da pele. Ela faz bases <strong>timina</strong> vizinhas se ligarem entre si, formando <strong>dímeros de timina</strong>, que deformam a molécula e atrapalham a duplicação e a transcrição. Se as enzimas de reparo não corrigirem o dano, surgem mutações.</p>
+  <div class="fig">
+    <div class="arte">{{svg:sol}}</div>
+    <div class="leg"><strong>Câncer de pele.</strong> A exposição excessiva ao Sol é o principal fator de risco para o câncer de pele, o tipo de câncer mais frequente no Brasil. Proteção: evitar o Sol nas horas mais intensas (das 10 h às 16 h), usar chapéu, roupas, óculos e protetor solar. A melanina da pele também absorve parte da radiação UV.</div>
+  </div>
+  <h3>Raios X e os tecidos</h3>
+  <p>Os <strong>raios X</strong> são radiação <strong>ionizante</strong>: atravessam o corpo e podem romper as fitas do DNA. Os tecidos mais sensíveis são os de células que se <strong>dividem muito</strong>, como a medula óssea (que produz o sangue), a pele, o revestimento do intestino e as gônadas. Por isso, nos exames de raios X, usam-se aventais de <strong>chumbo</strong> para proteger as regiões que não estão sendo examinadas, e os profissionais ficam atrás de barreiras.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:raiox}}</div>
+    <div class="leg"><strong>O outro lado da radiação.</strong> Em doses controladas, a radiação ajuda na saúde: os raios X permitem diagnósticos, e a <strong>radioterapia</strong> usa radiação ionizante para destruir células de tumores, justamente porque elas se dividem muito.</div>
+  </div>
+  <h3>Radiação e ambiente</h3>
+  <p>Materiais radioativos liberados no ambiente contaminam o solo, a água e os seres vivos e podem passar pelas cadeias alimentares. Dois acidentes marcaram a história: <strong>Chernobyl</strong> (Ucrânia, 1986), com a explosão de um reator nuclear, e o acidente com <strong>césio-137 em Goiânia</strong> (1987), quando uma cápsula de um aparelho de radioterapia abandonado foi aberta. Nos dois casos, a exposição causou mortes, doenças e exigiu o isolamento de áreas e materiais contaminados.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O ENEM gosta de cobrar a diferença: <strong>UV</strong> não é ionizante e afeta principalmente a <strong>pele</strong> (dímeros de timina); <strong>raios X e gama</strong> são ionizantes, atravessam o corpo e <strong>quebram o DNA</strong>, afetando mais os tecidos com <strong>muitas divisões celulares</strong>.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Hardy-Weinberg</h2></div>
+  <p>A <strong>genética de populações</strong> estuda como os alelos se distribuem em uma população e como suas frequências mudam com o tempo. Para um gene com dois alelos:</p>
+  <ul class="marcadores">
+    <li><strong>p</strong> = frequência do alelo dominante (A) e <strong>q</strong> = frequência do alelo recessivo (a), com <strong>p + q = 1</strong>.</li>
+  </ul>
+  <p>Em 1908, o matemático <strong>G. H. Hardy</strong> e o médico <strong>W. Weinberg</strong> mostraram que, em certas condições, as frequências dos alelos e dos genótipos <strong>não mudam</strong> de geração em geração. A população está em <strong>equilíbrio</strong>, e as frequências dos genótipos são:</p>
+  <div class="conta">
+    <p><span class="razao">p² + 2pq + q² = 1</span></p>
+    <p>AA = p² &nbsp;·&nbsp; Aa = 2pq &nbsp;·&nbsp; aa = q²</p>
+  </div>
+  <h3>Condições do equilíbrio</h3>
+  <ul class="marcadores">
+    <li>População <strong>muito grande</strong> (sem efeitos do acaso, a <strong>deriva genética</strong>).</li>
+    <li><strong>Cruzamentos ao acaso</strong> (panmixia).</li>
+    <li><strong>Sem mutação</strong>, <strong>sem seleção natural</strong> e <strong>sem migração</strong>.</li>
+  </ul>
+  <p>Na natureza, essas condições quase nunca se cumprem. Por isso, quando as frequências <strong>mudam</strong>, sabemos que algum fator está agindo: a população está <strong>evoluindo</strong>. Hardy-Weinberg é o "ponto zero" para medir a evolução.</p>
+  <h3>Como resolver</h3>
+  <div class="conta">
+    <p>Em uma população em equilíbrio, 4% das pessoas são aa. Qual a frequência de heterozigotos?</p>
+    <p>q² = 0,04 → <strong>q = 0,2</strong> → p = 1 − 0,2 = <strong>0,8</strong></p>
+    <p>Aa = 2pq = 2 × 0,8 × 0,2 = <span class="razao">0,32 (32%)</span></p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Comece sempre pelo <strong>homozigoto recessivo</strong>, o único genótipo que se reconhece pelo fenótipo: tire a raiz de q² para achar q. Não tire a raiz da porcentagem de pessoas com fenótipo dominante, porque ela inclui AA e Aa juntos.</p>
+  </div>
+  <div class="fig">
+    <div class="arte">{{svg:populacao}}</div>
+    <div class="leg"><strong>Portadores escondidos.</strong> Na fibrose cística, cerca de 1 em cada 2 500 bebês de certas populações é afetado (q² = 1/2 500, q = 1/50). Os portadores (2pq) são cerca de 1 em 25: muito mais comuns que os afetados.</div>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>Variabilidade e genoma</h2></div>
+  <h3>De onde vem a variabilidade genética</h3>
+  <ul class="marcadores">
+    <li><strong>Mutação</strong>: cria alelos <strong>novos</strong>. É a fonte primária.</li>
+    <li><strong>Recombinação gênica</strong>: embaralha os alelos que já existem. Inclui a <strong>segregação independente</strong> dos cromossomos na meiose, o <strong>crossing-over</strong> e o encontro ao acaso dos gametas na <strong>fecundação</strong>.</li>
+  </ul>
+  <p>A variabilidade é a matéria-prima da <strong>seleção natural</strong>. Populações com pouca variabilidade, como espécies ameaçadas com poucos indivíduos, têm menos chance de se adaptar a mudanças no ambiente ou a novas doenças.</p>
+  <h3>O genoma humano</h3>
+  <p><strong>Genoma</strong> é o conjunto de todo o DNA de um organismo. O <strong>Projeto Genoma Humano</strong>, um esforço internacional, foi concluído em <strong>2003</strong> e determinou a sequência de cerca de <strong>3 bilhões de pares de bases</strong>. Ele mostrou que temos cerca de <strong>20 mil genes</strong> que codificam proteínas, número bem menor do que se imaginava, e que esses genes ocupam uma pequena parte do genoma.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Conhecer o genoma ajuda a diagnosticar doenças genéticas, desenvolver medicamentos e entender a evolução humana. Também levanta questões éticas: quem pode ter acesso às informações genéticas de uma pessoa? Elas poderiam ser usadas para discriminar alguém em um emprego ou em um plano de saúde?</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Mutação</strong>: alteração permanente do DNA; aleatória; fonte primária da variabilidade. Só as <strong>germinativas</strong> passam aos filhos.</li>
+      <li><strong>Gênicas</strong>: substituição, adição, deleção. Anemia falciforme: ácido glutâmico → <strong>valina</strong>. Mutação silenciosa: código degenerado.</li>
+      <li><strong>Estruturais</strong>: deleção, duplicação, inversão, translocação (para não homólogo).</li>
+      <li><strong>Numéricas</strong>: euploidias (poliploidia, comum em plantas) e aneuploidias por <strong>não disjunção</strong>.</li>
+      <li>Down 47,+21; Patau +13; Edwards +18; Klinefelter 47,XXY; <strong>Turner 45,X</strong>.</li>
+      <li>Mutagênicos físicos, químicos e biológicos. <strong>UV</strong>: dímeros de timina, câncer de pele. <strong>Raios X</strong>: ionizantes, quebram o DNA, afetam tecidos com muitas divisões.</li>
+      <li><strong>Hardy-Weinberg</strong>: p + q = 1; <strong>p² + 2pq + q² = 1</strong>. Vale sem mutação, seleção, migração e deriva, com cruzamentos ao acaso.</li>
+      <li>Variabilidade: mutação + recombinação (segregação independente, crossing-over, fecundação).</li>
+      <li>Genoma humano: ~3 bilhões de pares de bases, ~20 mil genes codificadores (projeto concluído em 2003).</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Na anemia falciforme, a troca de um único nucleotídeo leva à substituição de um aminoácido na hemoglobina. Esse é um exemplo de mutação</p>
+    <ol>
+      <li>a) cromossômica numérica.</li>
+      <li>b) gênica por substituição.</li>
+      <li>c) cromossômica por deleção.</li>
+      <li>d) por translocação.</li>
+      <li>e) silenciosa.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Uma mutação que troca um códon por outro que codifica o mesmo aminoácido não altera a proteína. Isso é possível porque o código genético é</p>
+    <ol>
+      <li>a) universal.</li>
+      <li>b) degenerado.</li>
+      <li>c) ambíguo.</li>
+      <li>d) sobreposto.</li>
+      <li>e) instável.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Uma pessoa com cariótipo 45, X apresenta</p>
+    <ol class="longas">
+      <li>a) síndrome de Down, uma trissomia.</li>
+      <li>b) síndrome de Klinefelter, uma trissomia.</li>
+      <li>c) síndrome de Turner, uma monossomia.</li>
+      <li>d) uma poliploidia.</li>
+      <li>e) uma translocação.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>A principal causa das aneuploidias é</p>
+    <ol class="longas">
+      <li>a) a não disjunção de cromossomos na meiose.</li>
+      <li>b) o crossing-over entre homólogos.</li>
+      <li>c) a substituição de bases no DNA.</li>
+      <li>d) a duplicação do DNA na interfase.</li>
+      <li>e) a ação de enzimas de reparo.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Os tecidos mais sensíveis à radiação ionizante, como os raios X, são aqueles cujas células</p>
+    <ol class="longas">
+      <li>a) não têm núcleo.</li>
+      <li>b) se dividem com muita frequência.</li>
+      <li>c) têm muita melanina.</li>
+      <li>d) não se dividem mais.</li>
+      <li>e) são ricas em gordura.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Um adolescente com uma mutação em células da pele causada por excesso de sol</p>
+    <ol class="longas">
+      <li>a) transmitirá a mutação a todos os filhos.</li>
+      <li>b) transmitirá a mutação a metade dos filhos.</li>
+      <li>c) não transmitirá a mutação aos filhos, por ser somática.</li>
+      <li>d) transmitirá a mutação só aos filhos homens.</li>
+      <li>e) ficará imune a novas mutações.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Em uma população em equilíbrio de Hardy-Weinberg, 16% das pessoas são homozigotas recessivas. A frequência de heterozigotos é</p>
+    <ol>
+      <li>a) 0,16.</li>
+      <li>b) 0,24.</li>
+      <li>c) 0,36.</li>
+      <li>d) 0,48.</li>
+      <li>e) 0,60.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Uma das condições para o equilíbrio de Hardy-Weinberg é</p>
+    <ol class="longas">
+      <li>a) ocorrência de seleção natural.</li>
+      <li>b) população pequena.</li>
+      <li>c) migração constante.</li>
+      <li>d) cruzamentos ao acaso.</li>
+      <li>e) alta taxa de mutação.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Explique por que a radiação UV aumenta o risco de câncer de pele e cite duas formas de proteção.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Diferencie euploidia de aneuploidia, com um exemplo de cada.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Por que se diz que as mutações são a fonte primária da variabilidade genética, e a recombinação, uma fonte secundária?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. B.</strong> A troca de um nucleotídeo por outro é uma mutação gênica por substituição. Não é silenciosa, pois o aminoácido muda (ácido glutâmico por valina).</div>
+  <div class="item"><strong>2. B.</strong> Código degenerado: vários códons codificam o mesmo aminoácido. "Universal" significa que é o mesmo em quase todos os seres vivos.</div>
+  <div class="item"><strong>3. C.</strong> 45, X tem um cromossomo a menos (2n − 1): monossomia do X, a síndrome de Turner.</div>
+  <div class="item"><strong>4. A.</strong> Na não disjunção, homólogos ou cromátides não se separam e formam gametas com um cromossomo a mais ou a menos.</div>
+  <div class="item"><strong>5. B.</strong> A radiação ionizante quebra o DNA; células que se dividem muito (medula óssea, pele, intestino, gônadas) acumulam e propagam esses danos com mais facilidade.</div>
+  <div class="item"><strong>6. C.</strong> Mutações em células somáticas afetam o indivíduo, mas não passam pelos gametas.</div>
+  <div class="item"><strong>7. D.</strong> q² = 0,16 → q = 0,4 → p = 0,6. 2pq = 2 × 0,6 × 0,4 = 0,48.</div>
+  <div class="item"><strong>8. D.</strong> O equilíbrio exige cruzamentos ao acaso, população grande e ausência de seleção, mutação e migração.</div>
+  <div class="item"><strong>9.</strong> A radiação UV é absorvida pelo DNA das células da pele e forma dímeros de timina. Se não forem reparados, geram mutações que podem descontrolar a divisão celular e originar um câncer. Proteção: protetor solar, roupas e chapéu, e evitar o Sol das 10 h às 16 h.</div>
+  <div class="item"><strong>10.</strong> Euploidia altera o número de conjuntos inteiros de cromossomos (ex.: banana triploide, 3n). Aneuploidia altera o número de cromossomos de um par (ex.: síndrome de Down, 2n + 1, com três cromossomos 21).</div>
+  <div class="item"><strong>11.</strong> Só a mutação cria alelos novos. A recombinação (segregação independente, crossing-over, fecundação) apenas forma novas combinações dos alelos que já existem.</div>
+  </div>
+</section>
+
+</body>
+</html>

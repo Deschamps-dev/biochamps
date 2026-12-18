@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>O cruzamento de Mendel · Fichas interativas · Biochamps | Deschamps Biologia</title>
+  <meta name="description" content="Materiais de Biologia para o ensino médio: apostilas, flashcards, mapas mentais e fichas interativas, de graça. Deschamps Biologia.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#3815E8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=202612181345">
+</head>
+<body data-pagina="ficha" data-secao="fichas.html">
+  <main>
+    <section class="secao ficha">
+      <div class="container">
+        <a href="fichas.html" class="voltar">‹ Fichas</a>
+        <div class="ficha-topo">
+          <span class="deck-chip ficha-chip">3º ano · Genética</span>
+          <h1>O cruzamento de Mendel</h1>
+          <p>Cruze ervilhas puras amarelas e verdes e acompanhe os gametas, a F1 e o quadro de Punnett da F2, até a proporção 3 : 1.</p>
+        </div>
+
+        <div class="f3d">
+          <div class="f3d-palco" id="f3d-palco">
+            <p class="f3d-carregando" id="f3d-carregando">Carregando o modelo 3D...</p>
+            <div class="f3d-info" id="f3d-info" hidden><strong></strong><span></span><button aria-label="Fechar">×</button></div>
+            <span class="f3d-dica">☝ arraste para girar · dois dedos para zoom</span>
+          </div>
+          <div class="f3d-partes" id="f3d-partes" aria-label="Partes do modelo"></div>
+          <div class="f3d-passos">
+            <div class="f3d-pontos" id="f3d-pontos"></div>
+            <h2 id="f3d-passo-titulo"></h2>
+            <p id="f3d-passo-texto"></p>
+            <div class="f3d-nav">
+              <button class="botao secundario" id="f3d-ant">‹ Voltar</button>
+              <button class="botao" id="f3d-prox">Próximo ›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ficha-bloco">
+          <h2><span class="faixa">Pratique</span></h2>
+          <div id="atividades-area"></div>
+        </div>
+
+        <div class="botoes ficha-links">
+          <a class="botao" href="flashcards.html?b=3ano-primeira-lei">Flashcards: Mendel e a 1ª lei</a>
+          <a class="botao secundario" href="mapas.html?m=3ano-primeira-lei">Mapa mental: Mendel e a 1ª lei</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="application/json" id="atividades">
+  {
+    "ordenar": {
+      "titulo": "Ordene o experimento",
+      "instrucao": "Toque nas etapas na ordem em que aconteceram.",
+      "etapas": [
+        "Obter linhagens puras por autofecundação",
+        "Cruzar amarelas puras com verdes puras (P)",
+        "Obter a F1: 100% amarelas",
+        "Autofecundar a F1",
+        "Contar a F2: 3 amarelas : 1 verde"
+      ]
+    },
+    "perguntas": [
+      {
+        "p": "Na F2 do cruzamento VV × vv, qual a proporção de genótipos?",
+        "opcoes": [
+          "1 VV : 2 Vv : 1 vv",
+          "3 VV : 1 vv",
+          "1 Vv : 1 vv",
+          "100% Vv"
+        ],
+        "certa": 0,
+        "explica": "Vv × Vv dá 1 VV : 2 Vv : 1 vv, que corresponde a 3 amarelas : 1 verde."
+      },
+      {
+        "p": "Uma semente amarela da F2 pode ter genótipo",
+        "opcoes": [
+          "VV ou Vv",
+          "Só VV",
+          "Só Vv",
+          "vv"
+        ],
+        "certa": 0,
+        "explica": "V é dominante: tanto VV quanto Vv são amarelas. Entre as amarelas da F2, 2/3 são Vv."
+      },
+      {
+        "p": "Para descobrir se uma ervilha amarela é VV ou Vv, cruza-se com uma planta",
+        "opcoes": [
+          "vv (semente verde)",
+          "VV",
+          "Vv",
+          "de outra espécie"
+        ],
+        "certa": 0,
+        "explica": "É o cruzamento-teste. Se aparecer algum descendente verde, a planta testada é Vv."
+      },
+      {
+        "p": "O reaparecimento da cor verde na F2 mostra que",
+        "opcoes": [
+          "os fatores não se misturam e passam inteiros",
+          "a F1 era vv",
+          "a cor depende só do ambiente",
+          "houve mutação na F1"
+        ],
+        "certa": 0,
+        "explica": "O fator v estava na F1, escondido pelo V, e voltou inalterado na F2."
+      }
+    ]
+  }
+  </script>
+  <script type="importmap">
+  { "imports": { "three": "./assets/vendor/three/three.module.min.js", "three/addons/": "./assets/vendor/three/" } }
+  </script>
+  <script src="assets/js/site.js?v=202612181345"></script>
+  <script src="assets/js/fichas/atividades.js?v=202612181345"></script>
+  <script type="module" src="assets/js/fichas/mendel.js?v=202612181345"></script>
+</body>
+</html>

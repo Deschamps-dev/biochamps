@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · 2ª lei de Mendel e interação gênica · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+
+  /* ===== Diagramas (cladogramas e esquemas) ===== */
+  .diagrama { margin: 4mm 0 5mm; break-inside: avoid; background: var(--fundo); border-radius: 4mm; padding: 4mm 5mm 3mm; }
+  .diagrama svg { width: 100%; height: auto; display: block; font-family: "Open Sans", Arial, sans-serif; }
+  .diagrama .leg { font-size: 9.4pt; color: var(--cinza); margin-top: 2mm; text-align: justify; }
+  .diagrama .leg strong { color: var(--preto); }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+
+  /* ===== Genética ===== */
+  table.punnett { width: auto; margin: 3mm auto 4mm; font-size: 10.5pt; }
+  table.punnett th, table.punnett td { text-align: center; padding: 2mm 5mm; border: 1px solid var(--borda); font-weight: 600; }
+  table.punnett th { border-radius: 0 !important; }
+  table.punnett td:first-child { background: var(--roxo); color: #fff; font-family: "Archivo"; }
+  table.punnett td.d { background: #EEEBFF; }
+  table.punnett td.r { background: var(--menta2); }
+  .conta { background: var(--fundo); border-radius: 3mm; padding: 3mm 5mm; margin: 3mm 0; break-inside: avoid; font-size: 10pt; }
+  .conta p { margin: 0 0 1.2mm; text-align: left; }
+  .conta p:last-child { margin-bottom: 0; }
+  .razao { font-family: "Archivo"; font-weight: 800; color: var(--roxo); }
+</style>
+</head>
+<body>
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:quadro16}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:34pt">2ª lei de Mendel</h1>
+    <div class="barra">Interação gênica e herança quantitativa</div>
+    <p class="sub">Duas características ao mesmo tempo, genes que interagem, epistasia e características que variam de forma contínua.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O experimento do di-hibridismo</li>
+    <li>A 2ª lei de Mendel</li>
+    <li>Atalhos para resolver questões</li>
+    <li>A 2ª lei e a meiose</li>
+    <li>Interação gênica</li>
+    <li>Epistasia</li>
+    <li>Herança quantitativa</li>
+    <li>Pleiotropia</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta é a terceira de cinco apostilas sobre <strong>Genética</strong>. Antes dela vêm a <strong>1ª lei de Mendel</strong> e os <strong>grupos sanguíneos</strong>. Depois vêm a <strong>herança e sexo com linkage</strong> e as <strong>mutações e genética de populações</strong>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O di-hibridismo</h2></div>
+  <p>Depois de estudar uma característica de cada vez, Mendel passou a acompanhar <strong>duas características ao mesmo tempo</strong>: a <strong>cor</strong> da semente (amarela, V, dominante sobre verde, v) e a <strong>forma</strong> da semente (lisa, R, dominante sobre rugosa, r). Esse tipo de cruzamento se chama <strong>di-hibridismo</strong>.</p>
+  <ol class="etapas">
+    <li><strong>P</strong>: plantas puras de sementes amarelas e lisas (VVRR) × plantas puras de sementes verdes e rugosas (vvrr).</li>
+    <li><strong>F<sub>1</sub></strong>: 100% amarelas e lisas (VvRr), os <strong>di-híbridos</strong>.</li>
+    <li><strong>F<sub>2</sub></strong>: autofecundando a F<sub>1</sub>, surgiram quatro fenótipos, dois deles <strong>novos</strong> (amarela e rugosa; verde e lisa).</li>
+  </ol>
+  <p>Cada planta VvRr forma <strong>quatro tipos de gameta</strong>, em proporções iguais: VR, Vr, vR e vr. Combinando os gametas no quadro de Punnett:</p>
+  <table class="punnett">
+    <thead><tr><th>♀ \ ♂</th><th>VR</th><th>Vr</th><th>vR</th><th>vr</th></tr></thead>
+    <tbody>
+      <tr><td>VR</td><td class="d">VVRR</td><td class="d">VVRr</td><td class="d">VvRR</td><td class="d">VvRr</td></tr>
+      <tr><td>Vr</td><td class="d">VVRr</td><td>VVrr</td><td class="d">VvRr</td><td>Vvrr</td></tr>
+      <tr><td>vR</td><td class="d">VvRR</td><td class="d">VvRr</td><td class="r">vvRR</td><td class="r">vvRr</td></tr>
+      <tr><td>vr</td><td class="d">VvRr</td><td>Vvrr</td><td class="r">vvRr</td><td class="r" style="font-weight:800">vvrr</td></tr>
+    </tbody>
+  </table>
+  <div class="conta">
+    <p><strong>9</strong> amarelas e lisas (V_R_) : <strong>3</strong> amarelas e rugosas (V_rr) : <strong>3</strong> verdes e lisas (vvR_) : <strong>1</strong> verde e rugosa (vvrr)</p>
+    <p>Proporção fenotípica da F<sub>2</sub>: <span class="razao">9 : 3 : 3 : 1</span></p>
+  </div>
+  <p>Em seu experimento, Mendel contou 315 sementes amarelas e lisas, 101 amarelas e rugosas, 108 verdes e lisas e 32 verdes e rugosas, valores muito próximos de 9 : 3 : 3 : 1.</p>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>A 2ª lei de Mendel</h2></div>
+  <p>Mendel percebeu que, olhando cada característica separadamente na F<sub>2</sub>, a proporção 3 : 1 continuava valendo: 12 amarelas para 4 verdes e 12 lisas para 4 rugosas. As duas características eram herdadas <strong>de forma independente</strong>, uma não interferia na outra.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>2ª lei de Mendel (lei da segregação independente)</strong>: os fatores para duas ou mais características se separam de forma independente na formação dos gametas e se combinam ao acaso. Por isso a proporção 9 : 3 : 3 : 1 é o produto de (3 : 1) × (3 : 1).</p>
+  </div>
+  <div class="fig">
+    <div class="arte">{{svg:quadro16}}</div>
+    <div class="leg"><strong>16 combinações.</strong> O quadro do di-híbrido tem 4 × 4 = 16 casas. Os 9 genótipos diferentes geram 4 fenótipos. Só 1 das 16 casas é duplo recessiva (vvrr).</div>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Atalhos para resolver questões</h2></div>
+  <h3>Separe e multiplique</h3>
+  <p>Não é preciso montar um quadro de 16 casas. Resolva <strong>cada gene separadamente</strong> e multiplique os resultados (regra do "e").</p>
+  <div class="conta">
+    <p>Qual a probabilidade de AaBb × Aabb gerar um filho <strong>aabb</strong>?</p>
+    <p>Aa × Aa → aa = ¼ &nbsp;·&nbsp; Bb × bb → bb = ½ &nbsp;→&nbsp; <span class="razao">¼ × ½ = 1/8</span></p>
+  </div>
+  <h3>Fórmulas para n pares de heterozigotos</h3>
+  <table>
+    <thead><tr><th style="width:50%">O que calcular</th><th>Fórmula</th></tr></thead>
+    <tbody>
+      <tr><td>Tipos de gametas de um indivíduo</td><td>2<sup>n</sup> (n = número de pares em heterozigose)</td></tr>
+      <tr><td>Genótipos diferentes na descendência de dois heterozigotos</td><td>3<sup>n</sup></td></tr>
+      <tr><td>Fenótipos diferentes (dominância completa)</td><td>2<sup>n</sup></td></tr>
+      <tr><td>Combinações de gametas (casas do quadro)</td><td>4<sup>n</sup></td></tr>
+    </tbody>
+  </table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Na fórmula dos gametas, conte só os pares <strong>heterozigotos</strong>. O indivíduo AaBBCc tem n = 2 (Aa e Cc) e forma 2<sup>2</sup> = 4 tipos de gameta: ABC, ABc, aBC e aBc. Pares homozigotos não aumentam a variedade.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>A 2ª lei e a meiose</h2></div>
+  <p>Hoje sabemos por que a 2ª lei funciona. Quando os genes estão em <strong>pares de cromossomos homólogos diferentes</strong>, cada par se alinha na placa equatorial da <strong>metáfase I</strong> da meiose de forma independente dos outros pares. Assim, V pode ir para o mesmo polo que R ou que r, com a mesma chance.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:meiose}}</div>
+    <div class="leg"><strong>Dois arranjos possíveis.</strong> Em metade das células, V e R vão para o mesmo polo (gametas VR e vr); na outra metade, V vai com r (gametas Vr e vR). Resultado: os quatro tipos de gameta, cada um com 25%.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A 2ª lei só vale para genes em <strong>cromossomos diferentes</strong> (ou muito distantes no mesmo cromossomo). Genes próximos no mesmo cromossomo tendem a ir juntos para o gameta: é a <strong>ligação gênica</strong> (<em>linkage</em>), tema da apostila de herança e sexo.</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Interação gênica</h2></div>
+  <p>Na <strong>interação gênica</strong>, dois ou mais pares de genes, situados em cromossomos diferentes, atuam <strong>juntos</strong> na formação de uma mesma característica. Os genes seguem a 2ª lei, mas as proporções de fenótipos podem mudar.</p>
+  <h3>A crista das galinhas</h3>
+  <p>A forma da crista depende de dois pares de genes, E/e e R/r, que interagem e produzem <strong>quatro tipos de crista</strong>:</p>
+  <table>
+    <thead><tr><th style="width:30%">Genótipo</th><th style="width:25%">Crista</th><th>Proporção na F<sub>2</sub></th></tr></thead>
+    <tbody>
+      <tr><td>E_R_</td><td>Noz</td><td>9/16</td></tr>
+      <tr><td>E_rr</td><td>Ervilha</td><td>3/16</td></tr>
+      <tr><td>eeR_</td><td>Rosa</td><td>3/16</td></tr>
+      <tr><td>eerr</td><td>Simples</td><td>1/16</td></tr>
+    </tbody>
+  </table>
+  <p>Cruzando aves puras de crista rosa (eeRR) com aves puras de crista ervilha (EErr), a F<sub>1</sub> é toda <strong>noz</strong> (EeRr), um fenótipo que nenhum dos pais tinha. A F<sub>2</sub> segue <span class="razao">9 : 3 : 3 : 1</span>, mas aqui os quatro fenótipos são formas de <strong>uma única característica</strong>.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:crista}}</div>
+    <div class="leg"><strong>Como reconhecer.</strong> Na 2ª lei, 9 : 3 : 3 : 1 envolve <strong>duas características</strong> (cor e forma). Na interação gênica, a mesma proporção aparece para <strong>uma só característica</strong> (o tipo de crista).</div>
+  </div>
+  <h3>Outras proporções de interação</h3>
+  <ul class="marcadores">
+    <li><strong>9 : 7 (genes complementares)</strong>: a característica só aparece quando há pelo menos um alelo dominante de <strong>cada</strong> gene (A_B_). Na ervilha-de-cheiro, o cruzamento de duas linhagens puras de flores brancas pode gerar F<sub>1</sub> com flores coloridas; a F<sub>2</sub> tem 9 coloridas : 7 brancas. A audição humana normal também é usada como exemplo desse padrão (D_E_ normal; ddE_, D_ee e ddee com surdez).</li>
+    <li><strong>9 : 6 : 1</strong>: na forma do fruto da abóbora, A_B_ dá fruto discoide; A_bb e aaB_, esférico; aabb, alongado.</li>
+  </ul>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Epistasia</h2></div>
+  <p>Na <strong>epistasia</strong>, um gene <strong>inibe a ação</strong> de outro que não é seu alelo. O gene que inibe é o <strong>epistático</strong>; o inibido é o <strong>hipostático</strong>.</p>
+  <h3>Epistasia dominante</h3>
+  <p>O alelo <strong>dominante</strong> do gene epistático já basta para inibir o outro gene. Nas galinhas, o alelo C permite a formação de cor e c determina plumagem branca. Um outro gene, I, <strong>inibe a cor</strong> quando presente; seu alelo i não interfere.</p>
+  <div class="conta">
+    <p>Coloridas: <strong>C_ii</strong> &nbsp;·&nbsp; Brancas: C_I_, ccI_ e ccii</p>
+    <p>CcIi × CcIi → <span class="razao">13 brancas : 3 coloridas</span></p>
+  </div>
+  <p>Outra proporção de epistasia dominante é <strong>12 : 3 : 1</strong>, que aparece, por exemplo, na cor dos frutos de abóboras: um alelo dominante epistático determina fruto branco, e o gene hipostático determina amarelo ou verde.</p>
+  <h3>Epistasia recessiva</h3>
+  <p>O gene epistático só inibe o outro em <strong>homozigose recessiva</strong>. Nos camundongos, o alelo A determina pelagem aguti (castanho-acinzentada) e a, preta. Outro gene, P, permite a produção de pigmento; o genótipo <strong>pp</strong> bloqueia toda a pigmentação e o animal é albino, seja qual for o gene A.</p>
+  <div class="conta">
+    <p>Aguti: A_P_ &nbsp;·&nbsp; Preto: aaP_ &nbsp;·&nbsp; Albino: __pp</p>
+    <p>AaPp × AaPp → <span class="razao">9 aguti : 3 pretos : 4 albinos</span></p>
+  </div>
+  <div class="fig">
+    <div class="arte">{{svg:cao}}</div>
+    <div class="leg"><strong>Labradores.</strong> O gene E permite depositar pigmento no pelo; cães <strong>ee</strong> são dourados. Nos cães com E, o gene B define a cor: B_ preto e bb marrom (chocolate). O cruzamento de dois EeBb dá <strong>9 pretos : 3 marrons : 4 dourados</strong>, outro exemplo de epistasia recessiva.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Todas essas proporções são variações de 9 : 3 : 3 : 1 e sempre somam <strong>16</strong>. Se uma questão traz uma proporção com total 16, pense em <strong>dois pares de genes</strong> com segregação independente. Memorize: <strong>9 : 3 : 4</strong> e <strong>9 : 7</strong> (recessiva e complementar), <strong>12 : 3 : 1</strong> e <strong>13 : 3</strong> (dominante), <strong>9 : 6 : 1</strong>.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Herança quantitativa</h2></div>
+  <p>Altura, peso e cor da pele não se dividem em poucas classes, como "amarela ou verde". Elas variam de forma <strong>contínua</strong>, com muitos valores intermediários. São características de <strong>herança quantitativa</strong> (ou <strong>poligênica</strong>): vários pares de genes têm <strong>efeito aditivo</strong>, e o fenótipo depende da <strong>quantidade</strong> de alelos que contribuem para a característica, e não de qual gene eles são.</p>
+  <h3>Um modelo simplificado: a cor da pele</h3>
+  <p>Um modelo clássico de livro didático explica a quantidade de melanina na pele com <strong>dois pares de genes</strong> (P/p e S/s). Cada alelo maiúsculo acrescenta pigmento. Com 4 alelos, há <strong>5 classes</strong> de fenótipo, da pele mais clara (ppss, nenhum alelo aditivo) à mais escura (PPSS, quatro alelos aditivos).</p>
+  <div class="conta">
+    <p>PpSs × PpSs → classes com 4, 3, 2, 1 e 0 alelos aditivos</p>
+    <p>Proporção: <span class="razao">1 : 4 : 6 : 4 : 1</span> (total 16)</p>
+  </div>
+  <div class="fig">
+    <div class="arte verde">{{svg:curva}}</div>
+    <div class="leg"><strong>Curva normal.</strong> Em uma população, as características quantitativas se distribuem em uma curva em forma de <strong>sino</strong>: muitos indivíduos têm valores intermediários e poucos estão nos extremos. Quanto mais genes envolvidos, mais classes e mais suave a curva.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Com <strong>n pares</strong> de genes aditivos, o número de classes fenotípicas é <strong>2n + 1</strong> (ou seja, o número de alelos + 1). Se uma questão diz que há 7 classes, então 2n + 1 = 7 e são <strong>3 pares</strong> de genes. Para achar o quanto cada alelo acrescenta, divida a diferença entre os extremos pelo número de alelos.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O modelo de dois pares é só uma simplificação para o cálculo. A cor da pele real depende de <strong>muitos genes</strong> e também do <strong>ambiente</strong> (exposição ao sol). E lembre: a discriminação por cor da pele é <strong>crime</strong> no Brasil, punido pela Lei nº 7.716/1989.</p>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>Pleiotropia</h2></div>
+  <p>A interação gênica é "vários genes → uma característica". A <strong>pleiotropia</strong> é o contrário: <strong>um único par de genes</strong> afeta <strong>várias características</strong>.</p>
+  <ul class="marcadores">
+    <li><strong>Cebolas</strong>: um alelo recessivo, em homozigose, determina ao mesmo tempo a cor <strong>avermelhada</strong> do bulbo e a produção de uma substância que torna a cebola <strong>resistente</strong> a um fungo parasita.</li>
+    <li><strong>Fenilcetonúria</strong>: na pessoa homozigota recessiva, a falta de uma enzima que transforma o aminoácido fenilalanina leva ao acúmulo dessa substância, com efeitos em vários órgãos, como deficiência intelectual e pele e cabelos mais claros. O <strong>teste do pezinho</strong> permite o diagnóstico precoce e o controle com dieta.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte laranja">{{svg:abobora}}</div>
+    <div class="leg"><strong>Para não confundir.</strong> Interação gênica: <strong>muitos genes, uma característica</strong>. Pleiotropia: <strong>um gene, muitas características</strong>.</div>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Di-hibridismo: VVRR × vvrr → F<sub>1</sub> VvRr → F<sub>2</sub> <strong>9 : 3 : 3 : 1</strong>.</li>
+      <li><strong>2ª lei</strong>: os pares de genes se separam de forma <strong>independente</strong> na formação dos gametas.</li>
+      <li>Base na meiose: pares de homólogos se arranjam de forma independente na <strong>metáfase I</strong>. Só vale para genes em cromossomos diferentes.</li>
+      <li>Atalhos: separe os genes e multiplique. Gametas: <strong>2<sup>n</sup></strong>; genótipos: <strong>3<sup>n</sup></strong>; fenótipos: <strong>2<sup>n</sup></strong>.</li>
+      <li><strong>Interação gênica</strong>: genes diferentes, uma característica (crista: noz, ervilha, rosa, simples).</li>
+      <li><strong>Epistasia</strong>: gene epistático inibe o hipostático. Dominante: 13 : 3 e 12 : 3 : 1. Recessiva: <strong>9 : 3 : 4</strong> (camundongos, labradores).</li>
+      <li>Outras: <strong>9 : 7</strong> (complementares) e <strong>9 : 6 : 1</strong>. Todas somam 16.</li>
+      <li><strong>Herança quantitativa</strong>: efeito aditivo, variação contínua, curva normal. Classes = <strong>2n + 1</strong>.</li>
+      <li><strong>Pleiotropia</strong>: um gene, várias características (cebola, fenilcetonúria).</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Quantos tipos de gameta forma um indivíduo de genótipo AaBbCCDd?</p>
+    <ol>
+      <li>a) 4.</li>
+      <li>b) 6.</li>
+      <li>c) 8.</li>
+      <li>d) 16.</li>
+      <li>e) 32.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>No cruzamento AaBb × AaBb, com segregação independente e dominância completa, a fração de descendentes com os dois fenótipos dominantes é</p>
+    <ol>
+      <li>a) 1/16.</li>
+      <li>b) 3/16.</li>
+      <li>c) 9/16.</li>
+      <li>d) 6/16.</li>
+      <li>e) 4/16.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>A probabilidade de o cruzamento AaBb × aabb gerar um descendente Aabb é</p>
+    <ol>
+      <li>a) 1/2.</li>
+      <li>b) 1/4.</li>
+      <li>c) 1/8.</li>
+      <li>d) 1/16.</li>
+      <li>e) 3/4.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>A 2ª lei de Mendel pode ser explicada, na meiose, pelo(a)</p>
+    <ol class="longas">
+      <li>a) duplicação do DNA na interfase.</li>
+      <li>b) separação das cromátides-irmãs na anáfase II.</li>
+      <li>c) arranjo independente dos pares de homólogos na metáfase I.</li>
+      <li>d) permutação entre genes do mesmo cromossomo.</li>
+      <li>e) citocinese ao final da telófase II.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Em galinhas, o cruzamento de aves puras de crista rosa com aves puras de crista ervilha gera F<sub>1</sub> com crista noz. Esse resultado é um exemplo de</p>
+    <ol>
+      <li>a) pleiotropia.</li>
+      <li>b) interação gênica.</li>
+      <li>c) herança quantitativa.</li>
+      <li>d) codominância.</li>
+      <li>e) polialelia.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Em labradores, ee é dourado; com E, B_ é preto e bb é marrom. O cruzamento EeBb × EeBb deve produzir a proporção</p>
+    <ol>
+      <li>a) 9 pretos : 3 marrons : 4 dourados.</li>
+      <li>b) 9 pretos : 7 dourados.</li>
+      <li>c) 12 pretos : 3 marrons : 1 dourado.</li>
+      <li>d) 9 : 3 : 3 : 1.</li>
+      <li>e) 13 pretos : 3 dourados.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Em uma planta, a altura é determinada por herança quantitativa, e há 7 classes de altura. O número de pares de genes envolvidos é</p>
+    <ol>
+      <li>a) 2.</li>
+      <li>b) 3.</li>
+      <li>c) 4.</li>
+      <li>d) 6.</li>
+      <li>e) 7.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Um único par de alelos que determina, ao mesmo tempo, a cor do bulbo da cebola e sua resistência a um fungo é exemplo de</p>
+    <ol>
+      <li>a) epistasia.</li>
+      <li>b) interação gênica.</li>
+      <li>c) pleiotropia.</li>
+      <li>d) ligação gênica.</li>
+      <li>e) herança quantitativa.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Na F<sub>2</sub> de um cruzamento entre duas linhagens puras de ervilha-de-cheiro de flores brancas, surgiram 9/16 de flores coloridas e 7/16 de flores brancas. Explique esse resultado e indique os genótipos das linhagens parentais.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Diferencie interação gênica de pleiotropia, com um exemplo de cada.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Por que características como altura e peso formam uma curva em forma de sino em uma população?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. C.</strong> Os pares heterozigotos são Aa, Bb e Dd (n = 3). CC é homozigoto. Gametas: 2<sup>3</sup> = 8.</div>
+  <div class="item"><strong>2. C.</strong> A_ = ¾ e B_ = ¾. Juntos: ¾ × ¾ = 9/16.</div>
+  <div class="item"><strong>3. B.</strong> Aa × aa → Aa = ½. Bb × bb → bb = ½. Juntos: ½ × ½ = ¼.</div>
+  <div class="item"><strong>4. C.</strong> Cada par de homólogos se alinha na metáfase I sem depender dos outros pares, o que gera todas as combinações de alelos nos gametas.</div>
+  <div class="item"><strong>5. B.</strong> Dois pares de genes (E/e e R/r) atuam juntos em uma só característica. A F<sub>1</sub> EeRr tem crista noz.</div>
+  <div class="item"><strong>6. A.</strong> E_B_ = 9/16 pretos; E_bb = 3/16 marrons; ee__ = 4/16 dourados. É epistasia recessiva: ee impede o efeito do gene B.</div>
+  <div class="item"><strong>7. B.</strong> Classes = 2n + 1. Se 2n + 1 = 7, então n = 3 pares de genes.</div>
+  <div class="item"><strong>8. C.</strong> Um par de genes com efeito sobre várias características é pleiotropia.</div>
+  <div class="item"><strong>9.</strong> É interação de genes complementares: a flor só é colorida quando há pelo menos um alelo dominante de cada gene (C_P_). As linhagens brancas puras eram CCpp e ccPP; a F<sub>1</sub>, CcPp, é colorida; na F<sub>2</sub>, C_P_ = 9/16 coloridas e os demais (C_pp, ccP_ e ccpp) = 7/16 brancas.</div>
+  <div class="item"><strong>10.</strong> Na interação gênica, vários pares de genes determinam uma só característica, como a crista das galinhas. Na pleiotropia, um só par de genes afeta várias características, como na cebola (cor e resistência a fungo).</div>
+  <div class="item"><strong>11.</strong> São características quantitativas, determinadas por vários genes com efeito aditivo e influenciadas pelo ambiente. Combinações com quantidades intermediárias de alelos aditivos são muito mais prováveis que as extremas, por isso a maioria fica no meio da curva e poucos ficam nos extremos.</div>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · 1ª lei de Mendel · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+
+  /* ===== Diagramas (cladogramas e esquemas) ===== */
+  .diagrama { margin: 4mm 0 5mm; break-inside: avoid; background: var(--fundo); border-radius: 4mm; padding: 4mm 5mm 3mm; }
+  .diagrama svg { width: 100%; height: auto; display: block; font-family: "Open Sans", Arial, sans-serif; }
+  .diagrama .leg { font-size: 9.4pt; color: var(--cinza); margin-top: 2mm; text-align: justify; }
+  .diagrama .leg strong { color: var(--preto); }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+
+  /* ===== Genética ===== */
+  table.punnett { width: auto; margin: 3mm auto 4mm; font-size: 10.5pt; }
+  table.punnett th, table.punnett td { text-align: center; padding: 2mm 5mm; border: 1px solid var(--borda); font-weight: 600; }
+  table.punnett th { border-radius: 0 !important; }
+  table.punnett td:first-child { background: var(--roxo); color: #fff; font-family: "Archivo"; }
+  table.punnett td.d { background: #EEEBFF; }
+  table.punnett td.r { background: var(--menta2); }
+  .conta { background: var(--fundo); border-radius: 3mm; padding: 3mm 5mm; margin: 3mm 0; break-inside: avoid; font-size: 10pt; }
+  .conta p { margin: 0 0 1.2mm; text-align: left; }
+  .conta p:last-child { margin-bottom: 0; }
+  .razao { font-family: "Archivo"; font-weight: 800; color: var(--roxo); }
+</style>
+</head>
+<body>
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:cruzamento}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:34pt">1ª lei de Mendel</h1>
+    <div class="barra">Fundamentos da Genética</div>
+    <p class="sub">Das antigas ideias sobre herança aos experimentos com ervilhas, à probabilidade e aos heredogramas.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Antes de Mendel: como se explicava a herança</li>
+    <li>Os experimentos de Mendel</li>
+    <li>A 1ª lei de Mendel</li>
+    <li>Conceitos básicos da Genética</li>
+    <li>Cruzamento-teste</li>
+    <li>Probabilidade aplicada à Genética</li>
+    <li>Heredogramas</li>
+    <li>Variações da 1ª lei: dominância incompleta, codominância e genes letais</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta é a primeira de cinco apostilas sobre <strong>Genética</strong>. As outras tratam dos <strong>alelos múltiplos e grupos sanguíneos</strong>, da <strong>2ª lei de Mendel e interação gênica</strong>, da <strong>herança e sexo com linkage</strong> e das <strong>mutações e genética de populações</strong>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+    <p>Faça as contas com lápis na mão: em Genética, quem resolve o cruzamento no papel entende muito mais rápido.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Antes de Mendel</h2></div>
+  <p>Filhos se parecem com os pais. Isso sempre foi óbvio, mas explicar <strong>como</strong> as características passam de uma geração para outra levou séculos. O estudo da hereditariedade recebeu o nome de <strong>Genética</strong>, termo criado pelo biólogo inglês <strong>William Bateson</strong>.</p>
+  <h3>Ideias antigas sobre a herança</h3>
+  <ul class="marcadores">
+    <li><strong>Hipótese de Hipócrates</strong>: cada parte do corpo liberaria pequenas partículas que, reunidas, formariam um novo organismo com os mesmos tecidos.</li>
+    <li><strong>Pré-formação</strong> (progênese): dentro dos gametas haveria um ser já formado, em miniatura, chamado <strong>homúnculo</strong>. Depois da fecundação, ele apenas cresceria.</li>
+    <li><strong>Herança pelo sangue</strong>: as características seriam transmitidas pelo sangue e se <strong>misturariam</strong> nos filhos, como tintas. Daí expressões populares como "puro-sangue" e "laços de sangue".</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A ideia de <strong>mistura</strong> não explica um fato simples: uma característica pode "pular" uma geração e reaparecer nos netos. Se as características se misturassem como tintas, a original não poderia voltar. Foi justamente esse reaparecimento que Mendel explicou.</p>
+  </div>
+  <div class="fig">
+    <div class="arte">{{svg:ervilha}}</div>
+    <div class="leg"><strong>Gregor Mendel</strong>, monge austríaco, cruzou ervilhas no jardim do mosteiro de Brno. Ele apresentou seus resultados em 1865 e os publicou em 1866, mas o trabalho foi ignorado por décadas. Só em <strong>1900</strong> três pesquisadores, Hugo de Vries, Carl Correns e Erich von Tschermak, chegaram de forma independente a resultados semelhantes e resgataram as conclusões de Mendel.</div>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Os experimentos de Mendel</h2></div>
+  <h3>Por que a ervilha?</h3>
+  <p>Mendel trabalhou com a ervilha-de-jardim, <em>Pisum sativum</em>. A escolha foi muito feliz:</p>
+  <ul class="marcadores">
+    <li>é fácil de <strong>cultivar</strong> e tem <strong>ciclo de vida curto</strong>, o que permite obter várias gerações em pouco tempo;</li>
+    <li>produz <strong>muitos descendentes</strong> em cada cruzamento;</li>
+    <li>tem variedades com características <strong>bem definidas</strong> e fáceis de distinguir (semente amarela ou verde, lisa ou rugosa);</li>
+    <li>a flor é <strong>hermafrodita</strong> e fechada, por isso a planta faz <strong>autofecundação</strong> naturalmente. Para cruzar duas plantas diferentes, Mendel cortava as anteras antes de amadurecerem e levava, com um pincel, o pólen de outra planta (<strong>fecundação cruzada</strong>).</li>
+  </ul>
+  <p>Mendel estudou <strong>sete características</strong>: cor da semente, forma da semente, cor da casca da semente, forma da vagem, cor da vagem, posição das flores no caule e altura da planta. Seu grande acerto foi analisar <strong>uma característica de cada vez</strong> e <strong>contar</strong> os descendentes, tratando os resultados com matemática.</p>
+  <h3>Linhagens puras e gerações</h3>
+  <p>Antes dos cruzamentos, Mendel deixou as plantas se autofecundarem por várias gerações, descartando as que davam descendentes diferentes. Assim obteve <strong>linhagens puras</strong>: plantas que, autofecundadas, só geram descendentes iguais a elas. As plantas puras escolhidas para um cruzamento formam a <strong>geração parental (P)</strong>; seus filhos, a <strong>primeira geração (F<sub>1</sub>)</strong>; e os filhos da F<sub>1</sub>, a <strong>segunda geração (F<sub>2</sub>)</strong>.</p>
+  <h3>O experimento da cor da semente</h3>
+  <ol class="etapas">
+    <li><strong>P</strong>: Mendel cruzou plantas puras de semente <strong>amarela</strong> com plantas puras de semente <strong>verde</strong>.</li>
+    <li><strong>F<sub>1</sub></strong>: <strong>100% das sementes eram amarelas</strong>. A cor verde parecia ter desaparecido.</li>
+    <li><strong>F<sub>2</sub></strong>: deixando a F<sub>1</sub> se autofecundar, a cor verde <strong>reapareceu</strong>, na proporção de <span class="razao">3 amarelas : 1 verde</span>.</li>
+  </ol>
+  <p>A mesma proporção de cerca de 3 : 1 apareceu nas sete características estudadas. Em um dos experimentos com a cor da semente, por exemplo, Mendel contou 6 022 sementes amarelas e 2 001 verdes, uma razão de cerca de 3,01 : 1.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:cruzamento}}</div>
+    <div class="leg"><strong>P, F<sub>1</sub> e F<sub>2</sub>.</strong> A característica que aparece na F<sub>1</sub> foi chamada de <strong>dominante</strong> (amarela). A que fica escondida na F<sub>1</sub> e volta na F<sub>2</sub> foi chamada de <strong>recessiva</strong> (verde).</div>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>A 1ª lei de Mendel</h2></div>
+  <p>Para explicar seus resultados, Mendel propôs que:</p>
+  <ul class="marcadores">
+    <li>cada característica é determinada por um par de <strong>fatores</strong> (hoje, <strong>genes</strong>), um herdado da mãe e outro do pai;</li>
+    <li>os dois fatores do par se <strong>separam</strong> (segregam) na formação dos gametas, e cada gameta recebe <strong>apenas um</strong> fator de cada par;</li>
+    <li>na fecundação, os fatores se juntam de novo, ao acaso, refazendo os pares.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>1ª lei de Mendel (lei da segregação dos fatores ou da pureza dos gametas)</strong>: cada característica é determinada por um par de fatores que se separam na formação dos gametas, de modo que cada gameta recebe apenas um fator do par. Por isso o gameta é sempre "puro".</p>
+  </div>
+  <h3>O cruzamento em símbolos</h3>
+  <p>Usamos uma letra para o gene: <strong>maiúscula</strong> para o alelo dominante (<strong>V</strong>, amarela) e <strong>minúscula</strong> para o recessivo (<strong>v</strong>, verde).</p>
+  <div class="conta">
+    <p><strong>P</strong>: VV (amarela pura) × vv (verde pura) → gametas V e v</p>
+    <p><strong>F<sub>1</sub></strong>: 100% Vv (amarelas)</p>
+    <p><strong>F<sub>1</sub> × F<sub>1</sub></strong>: Vv × Vv → cada planta forma gametas V e v, metade de cada</p>
+  </div>
+  <table class="punnett">
+    <thead><tr><th>♀ \ ♂</th><th>V</th><th>v</th></tr></thead>
+    <tbody>
+      <tr><td>V</td><td class="d">VV</td><td class="d">Vv</td></tr>
+      <tr><td>v</td><td class="d">Vv</td><td class="r">vv</td></tr>
+    </tbody>
+  </table>
+  <p>Esse quadro de cruzamentos é chamado de <strong>quadro de Punnett</strong>. Na F<sub>2</sub> temos:</p>
+  <ul class="marcadores">
+    <li><strong>Proporção genotípica</strong>: <span class="razao">1 VV : 2 Vv : 1 vv</span></li>
+    <li><strong>Proporção fenotípica</strong>: <span class="razao">3 amarelas : 1 verde</span></li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Mendel não sabia o que eram os "fatores" nem onde ficavam. Hoje sabemos que são <strong>genes</strong>, trechos de DNA nos cromossomos, e que a separação dos fatores acontece na <strong>meiose</strong>, quando os cromossomos homólogos se separam (anáfase I).</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Conceitos básicos</h2></div>
+  <table>
+    <thead><tr><th style="width:26%">Conceito</th><th>Significado</th></tr></thead>
+    <tbody>
+      <tr><td>Gene</td><td>Trecho de DNA que contém a informação para uma característica (em geral, para produzir uma proteína ou RNA).</td></tr>
+      <tr><td>Lócus</td><td>Local ocupado por um gene no cromossomo (plural: <em>loci</em>).</td></tr>
+      <tr><td>Alelos</td><td>Formas diferentes de um mesmo gene, que ocupam o mesmo lócus em cromossomos homólogos (V e v).</td></tr>
+      <tr><td>Homozigoto</td><td>Indivíduo com dois alelos iguais (VV ou vv). Forma um só tipo de gameta. É o "puro".</td></tr>
+      <tr><td>Heterozigoto</td><td>Indivíduo com dois alelos diferentes (Vv). Forma dois tipos de gameta. É o "híbrido".</td></tr>
+      <tr><td>Dominante</td><td>Alelo que se manifesta mesmo em dose simples (no heterozigoto).</td></tr>
+      <tr><td>Recessivo</td><td>Alelo que só se manifesta em dose dupla (homozigoto recessivo).</td></tr>
+      <tr><td>Genótipo</td><td>Conjunto de genes do indivíduo (VV, Vv, vv).</td></tr>
+      <tr><td>Fenótipo</td><td>Característica observável: morfológica, fisiológica ou comportamental (semente amarela). Resulta do genótipo em interação com o ambiente.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte laranja">{{svg:quadro}}</div>
+    <div class="leg"><strong>Fenótipo = genótipo + ambiente.</strong> A cor das flores da hortênsia depende do solo, e a cor da pele escurece com o sol. Quando o ambiente produz um fenótipo que imita um fenótipo genético, falamos em <strong>fenocópia</strong>. Fenocópias não são herdadas.</div>
+  </div>
+  <h3>Congênito não é o mesmo que hereditário</h3>
+  <ul class="marcadores">
+    <li><strong>Hereditária</strong>: característica transmitida pelos genes dos pais.</li>
+    <li><strong>Congênita</strong>: presente desde o nascimento. Pode ser hereditária ou não: uma malformação causada por infecção na gestação é congênita, mas não hereditária.</li>
+    <li><strong>Adquirida</strong>: surge ao longo da vida, por ação do ambiente, e não é transmitida aos filhos.</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Dominante não quer dizer "mais comum" nem "melhor". A polidactilia (dedos a mais) é causada por alelo dominante e é rara. Dominância só descreve o que aparece no <strong>heterozigoto</strong>.</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Cruzamento-teste</h2></div>
+  <p>Uma planta de semente amarela pode ser VV ou Vv: as duas têm o mesmo fenótipo. Para descobrir o genótipo, cruzamos essa planta com uma <strong>homozigota recessiva</strong> (vv). É o <strong>cruzamento-teste</strong>.</p>
+  <div class="ciclos">
+    <div class="ciclo">
+      <h4>Se for VV</h4>
+      <ol>
+        <li>VV × vv</li>
+        <li>Todos os filhos Vv</li>
+        <li><strong>100% amarelas</strong></li>
+      </ol>
+    </div>
+    <div class="ciclo g">
+      <h4>Se for Vv</h4>
+      <ol>
+        <li>Vv × vv</li>
+        <li>1 Vv : 1 vv</li>
+        <li><strong>50% amarelas e 50% verdes</strong></li>
+      </ol>
+    </div>
+  </div>
+  <p>Basta aparecer <strong>um</strong> descendente recessivo para sabermos que o indivíduo testado é heterozigoto. Quando o cruzamento é feito com um dos pais (por exemplo, F<sub>1</sub> × parental recessivo), ele também é chamado de <strong>retrocruzamento</strong>.</p>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Probabilidade na Genética</h2></div>
+  <p>A formação dos gametas e o encontro deles na fecundação são eventos ao acaso, como jogar uma moeda. Por isso a Genética usa <strong>probabilidade</strong>:</p>
+  <div class="conta"><p><strong>P</strong> = número de casos favoráveis ÷ número de casos possíveis</p></div>
+  <div class="duas">
+    <div class="quadro olho" style="margin-top:0">
+      <span class="rotulo">Regra do "e"</span>
+      <p>Eventos <strong>independentes</strong> que devem acontecer juntos: <strong>multiplique</strong>.</p>
+      <p>Ter um menino <em>e</em> albino (casal Aa × Aa): ½ × ¼ = <strong>⅛</strong>.</p>
+    </div>
+    <div class="quadro curio" style="margin-top:0">
+      <span class="rotulo">Regra do "ou"</span>
+      <p>Eventos <strong>que se excluem</strong> (um ou outro): <strong>some</strong>.</p>
+      <p>Filho AA <em>ou</em> Aa (casal Aa × Aa): ¼ + ½ = <strong>¾</strong>.</p>
+    </div>
+  </div>
+  <h3>Três situações clássicas (casal Aa × Aa)</h3>
+  <ul class="marcadores">
+    <li><strong>Filho afetado (aa)</strong>: ¼.</li>
+    <li><strong>Dois filhos afetados</strong>: ¼ × ¼ = 1/16. Cada gestação é independente: ter um filho afetado não muda a chance do próximo.</li>
+    <li><strong>Um filho normal ser heterozigoto</strong>: se já sabemos que ele é normal, os casos possíveis são só AA, Aa e Aa (aa foi descartado). A resposta é <strong>2/3</strong>, e não ½.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte">{{svg:moeda}}</div>
+    <div class="leg"><strong>Menino ou menina?</strong> A chance de um filho ser do sexo masculino é ½. Só multiplique por ½ quando a pergunta especificar o sexo ("menino afetado"). Em "filho afetado", sem dizer o sexo, não multiplique.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>"Probabilidade de um casal ter <strong>um menino e uma menina</strong>" em duas gestações é ½ × ½ × 2 = ½, pois a ordem pode ser menino-menina ou menina-menino. Sempre que a ordem não importar, conte as ordens possíveis.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Heredogramas</h2></div>
+  <p>O <strong>heredograma</strong> (genealogia ou árvore genealógica) representa uma família e mostra como uma característica aparece nas gerações. Os símbolos mais usados são:</p>
+  <table>
+    <thead><tr><th style="width:36%">Símbolo</th><th>Significado</th></tr></thead>
+    <tbody>
+      <tr><td>Quadrado</td><td>Indivíduo do sexo masculino.</td></tr>
+      <tr><td>Círculo</td><td>Indivíduo do sexo feminino.</td></tr>
+      <tr><td>Símbolo preenchido</td><td>Indivíduo que apresenta a característica estudada (afetado).</td></tr>
+      <tr><td>Traço horizontal entre dois</td><td>Casamento (união). Traço duplo: casamento consanguíneo (entre parentes).</td></tr>
+      <tr><td>Traço vertical</td><td>Liga o casal aos filhos, que ficam em uma linha abaixo, do mais velho (à esquerda) para o mais novo.</td></tr>
+      <tr><td>Algarismos romanos</td><td>Numeram as gerações (I, II, III). Os indivíduos de cada geração recebem algarismos arábicos.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte verde">{{svg:heredograma}}</div>
+    <div class="leg"><strong>Lendo a família.</strong> Em geral, o homem é desenhado à esquerda do casal. Gêmeos saem de um mesmo ponto: com traço ligando os dois, são idênticos (monozigóticos).</div>
+  </div>
+  <h3>Dominante ou recessivo? As duas regras de ouro</h3>
+  <ol class="etapas">
+    <li><strong>Pais normais com filho afetado</strong>: a característica é <strong>recessiva</strong>. Os pais são heterozigotos (Aa) e o filho é aa.</li>
+    <li><strong>Pais afetados com filho normal</strong>: a característica é <strong>dominante</strong>. Os pais são Aa e o filho normal é aa.</li>
+  </ol>
+  <p>Depois de descobrir o padrão, comece a montar os genótipos pelos <strong>homozigotos recessivos</strong>, que são os únicos com genótipo certo só pelo fenótipo. Cada pessoa recebe um alelo de cada genitor, e cada filho aa obriga os dois pais a terem pelo menos um a.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O casamento consanguíneo aumenta a chance de nascerem filhos com doenças <strong>recessivas</strong>, porque parentes têm mais probabilidade de carregar o mesmo alelo recessivo herdado de um ancestral comum. Essa ideia aparece com frequência em questões de heredograma.</p>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>Variações da 1ª lei</h2></div>
+  <p>Nem sempre um alelo domina completamente o outro. Nestes casos a 1ª lei continua valendo (os alelos se separam nos gametas), mas as proporções de fenótipos mudam.</p>
+  <h3>Dominância incompleta (ausência de dominância)</h3>
+  <p>O heterozigoto tem um fenótipo <strong>intermediário</strong>. Na planta maravilha (<em>Mirabilis jalapa</em>), o cruzamento de flores <strong>vermelhas</strong> (VV) com <strong>brancas</strong> (BB) gera F<sub>1</sub> com flores <strong>rosas</strong> (VB). Na F<sub>2</sub>, como cada genótipo tem seu fenótipo, as proporções genotípica e fenotípica são iguais: <span class="razao">1 vermelha : 2 rosas : 1 branca</span>.</p>
+  <div class="fig">
+    <div class="arte">{{svg:flor}}</div>
+    <div class="leg"><strong>Como escrever.</strong> Quando não há dominância, os alelos costumam ser representados por letras diferentes ou pela mesma letra com índices (C<sup>V</sup> e C<sup>B</sup>), e não por maiúscula e minúscula.</div>
+  </div>
+  <h3>Codominância</h3>
+  <p>Os dois alelos se expressam <strong>ao mesmo tempo</strong> e por completo no heterozigoto, sem formar um fenótipo intermediário. O exemplo clássico é o <strong>sistema MN</strong> de grupos sanguíneos: a pessoa L<sup>M</sup>L<sup>N</sup> tem nas hemácias os dois antígenos, M e N, e pertence ao grupo MN. A F<sub>2</sub> também segue a proporção <span class="razao">1 : 2 : 1</span>.</p>
+  <h3>Genes letais</h3>
+  <p>Alguns alelos causam a morte do portador, em geral ainda no embrião. O caso clássico é o do <strong>camundongo amarelo</strong>: o alelo A<sup>Y</sup> (amarelo) é dominante para a cor, mas <strong>letal em homozigose</strong>.</p>
+  <div class="conta">
+    <p>Amarelo × amarelo: A<sup>Y</sup>a × A<sup>Y</sup>a</p>
+    <p>Esperado: 1 A<sup>Y</sup>A<sup>Y</sup> (morre) : 2 A<sup>Y</sup>a (amarelos) : 1 aa (não amarelos)</p>
+    <p>Nascem: <span class="razao">2 amarelos : 1 não amarelo</span>. Todo camundongo amarelo vivo é heterozigoto.</p>
+  </div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:letal}}</div>
+    <div class="leg"><strong>Acondroplasia.</strong> Na espécie humana, a acondroplasia (um tipo de nanismo) é causada por alelo dominante que é letal em homozigose. Um casal de heterozigotos afetados tem, entre os filhos que nascem, 2/3 de chance de ter um filho afetado.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Reconheça o tipo de herança pela proporção da F<sub>2</sub> ou do cruzamento entre heterozigotos: <strong>3 : 1</strong> dominância completa; <strong>1 : 2 : 1</strong> dominância incompleta ou codominância; <strong>2 : 1</strong> gene letal em homozigose.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Antes de Mendel: Hipócrates, <strong>pré-formação</strong> (homúnculo) e <strong>herança pelo sangue</strong> (mistura).</li>
+      <li>Mendel usou <strong>ervilhas</strong> (<em>Pisum sativum</em>), linhagens puras, uma característica por vez e contagem dos descendentes. Trabalho resgatado em <strong>1900</strong>.</li>
+      <li>P (puros) × → F<sub>1</sub> 100% dominante → F<sub>2</sub> <strong>3 : 1</strong> (genótipos 1 : 2 : 1).</li>
+      <li><strong>1ª lei</strong>: os fatores do par se <strong>separam</strong> na formação dos gametas; cada gameta leva um só.</li>
+      <li><strong>Genótipo</strong> = genes; <strong>fenótipo</strong> = genótipo + ambiente. Homozigoto (VV, vv) e heterozigoto (Vv).</li>
+      <li><strong>Cruzamento-teste</strong>: com o homozigoto recessivo. Algum filho recessivo → o testado é heterozigoto.</li>
+      <li>Probabilidade: regra do "<strong>e</strong>" multiplica; regra do "<strong>ou</strong>" soma. Normal filho de Aa × Aa ser Aa: <strong>2/3</strong>.</li>
+      <li>Heredograma: pais normais com filho afetado → <strong>recessiva</strong>; pais afetados com filho normal → <strong>dominante</strong>.</li>
+      <li><strong>1 : 2 : 1</strong> dominância incompleta (maravilha) ou codominância (MN); <strong>2 : 1</strong> gene letal (camundongo amarelo).</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Na F<sub>1</sub> do cruzamento entre ervilhas puras de semente amarela e de semente verde, todas as sementes foram amarelas. Na F<sub>2</sub>, a cor verde reapareceu. Isso mostra que</p>
+    <ol class="longas">
+      <li>a) as características dos pais se misturam nos filhos.</li>
+      <li>b) o fator para a cor verde ficou presente, mas não se manifestou na F<sub>1</sub>.</li>
+      <li>c) o fator para a cor verde sofreu mutação na F<sub>1</sub>.</li>
+      <li>d) a cor da semente depende só do ambiente.</li>
+      <li>e) a F<sub>1</sub> era formada por homozigotos dominantes.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>O cruzamento entre dois heterozigotos (Aa × Aa), com dominância completa, produz descendentes nas proporções genotípica e fenotípica, respectivamente, de</p>
+    <ol>
+      <li>a) 1 : 2 : 1 e 3 : 1.</li>
+      <li>b) 3 : 1 e 1 : 2 : 1.</li>
+      <li>c) 1 : 1 e 1 : 1.</li>
+      <li>d) 1 : 2 : 1 e 1 : 2 : 1.</li>
+      <li>e) 9 : 3 : 3 : 1 e 3 : 1.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Um porquinho-da-índia macho de pelo preto (caráter dominante) foi cruzado com uma fêmea de pelo branco. Nasceram 5 filhotes pretos e 4 brancos. O genótipo do macho é</p>
+    <ol>
+      <li>a) homozigoto dominante.</li>
+      <li>b) homozigoto recessivo.</li>
+      <li>c) heterozigoto.</li>
+      <li>d) impossível de saber.</li>
+      <li>e) letal.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>O albinismo é condicionado por alelo recessivo. Um casal normal, heterozigoto, quer saber a probabilidade de ter uma <strong>menina albina</strong>. A resposta é</p>
+    <ol>
+      <li>a) 1/2.</li>
+      <li>b) 1/4.</li>
+      <li>c) 1/8.</li>
+      <li>d) 3/4.</li>
+      <li>e) 3/8.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>No mesmo casal da questão 4, nasceu um filho com pigmentação normal. A probabilidade de ele ser heterozigoto é</p>
+    <ol>
+      <li>a) 1/4.</li>
+      <li>b) 1/3.</li>
+      <li>c) 1/2.</li>
+      <li>d) 2/3.</li>
+      <li>e) 3/4.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Em um heredograma, um casal em que ambos têm uma característica teve uma filha sem a característica. Conclui-se que a característica é</p>
+    <ol class="longas">
+      <li>a) recessiva, e os pais são homozigotos.</li>
+      <li>b) recessiva, e os pais são heterozigotos.</li>
+      <li>c) dominante, e os pais são heterozigotos.</li>
+      <li>d) dominante, e os pais são homozigotos.</li>
+      <li>e) adquirida, sem base genética.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Na planta maravilha, o cruzamento de flores vermelhas com flores brancas gera apenas flores rosas. Cruzando-se duas plantas de flores rosas, espera-se</p>
+    <ol class="longas">
+      <li>a) 3 vermelhas : 1 branca.</li>
+      <li>b) 100% rosas.</li>
+      <li>c) 1 vermelha : 2 rosas : 1 branca.</li>
+      <li>d) 2 rosas : 1 branca.</li>
+      <li>e) 1 rosa : 1 branca.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>O cruzamento entre camundongos amarelos sempre produz camundongos amarelos e não amarelos na proporção 2 : 1. A melhor explicação é que o alelo para a cor amarela</p>
+    <ol class="longas">
+      <li>a) é recessivo.</li>
+      <li>b) é codominante.</li>
+      <li>c) é dominante e letal em homozigose.</li>
+      <li>d) é influenciado pelo ambiente.</li>
+      <li>e) segrega de forma independente.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Explique por que os resultados de Mendel na F<sub>2</sub> contrariam a ideia de que as características dos pais se misturam nos filhos, como tintas.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Uma ervilha de semente amarela tem genótipo desconhecido. Descreva um cruzamento que permita descobri-lo e os resultados possíveis.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Diferencie uma característica congênita de uma hereditária e dê um exemplo de característica congênita que não é hereditária.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. B.</strong> A F<sub>1</sub> é Vv: o fator v estava presente, mas é recessivo. Na F<sub>2</sub>, parte dos descendentes é vv e a cor verde volta. Isso derruba a ideia de mistura.</div>
+  <div class="item"><strong>2. A.</strong> Aa × Aa dá 1 AA : 2 Aa : 1 aa (genótipos). Como AA e Aa têm o mesmo fenótipo, a proporção fenotípica é 3 : 1.</div>
+  <div class="item"><strong>3. C.</strong> A fêmea branca é bb. Como nasceram filhotes brancos (bb), o macho tem de ter passado um alelo b: ele é Bb. É um cruzamento-teste, com resultado próximo de 1 : 1.</div>
+  <div class="item"><strong>4. C.</strong> Menina (½) e albina (¼): ½ × ¼ = 1/8. Aqui o sexo foi especificado, por isso multiplicamos por ½.</div>
+  <div class="item"><strong>5. D.</strong> Sabendo que o filho é normal, sobram AA, Aa e Aa. Dois desses três casos são heterozigotos: 2/3.</div>
+  <div class="item"><strong>6. C.</strong> Pais afetados com filha normal: a característica é dominante. A filha é aa, e cada pai lhe passou um a, logo os pais são Aa.</div>
+  <div class="item"><strong>7. C.</strong> É dominância incompleta: VB × VB dá 1 VV (vermelha) : 2 VB (rosas) : 1 BB (branca).</div>
+  <div class="item"><strong>8. C.</strong> O esperado seria 1 A<sup>Y</sup>A<sup>Y</sup> : 2 A<sup>Y</sup>a : 1 aa. Os A<sup>Y</sup>A<sup>Y</sup> morrem como embriões e sobram 2 amarelos : 1 não amarelo.</div>
+  <div class="item"><strong>9.</strong> Na F<sub>1</sub>, todas as sementes eram amarelas, mas a cor verde reapareceu, inalterada, na F<sub>2</sub> (1/4 dos descendentes). Se as características se misturassem, a cor verde não poderia voltar pura. Logo, os fatores se mantêm separados e inteiros de geração em geração.</div>
+  <div class="item"><strong>10.</strong> Cruzamento-teste: cruzar a planta amarela com uma planta de semente verde (vv). Se todos os descendentes forem amarelos, ela é VV. Se surgirem sementes verdes (cerca de metade), ela é Vv.</div>
+  <div class="item"><strong>11.</strong> Congênita é a característica presente desde o nascimento; hereditária é a transmitida pelos genes dos pais. Uma malformação do bebê causada por infecção da mãe durante a gestação (como a rubéola) é congênita, mas não hereditária.</div>
+  </div>
+</section>
+
+</body>
+</html>

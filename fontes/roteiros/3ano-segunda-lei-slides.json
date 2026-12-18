@@ -1,0 +1,250 @@
+{
+ "nome": "3ano-segunda-lei-slides",
+ "titulo": "2ª lei de Mendel e interação gênica",
+ "serie": "3º ano",
+ "tema": "segunda-lei",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "2ª lei de Mendel",
+   "sub": "Interação gênica e herança quantitativa",
+   "svg": "quadro16",
+   "notas": "Abrir lembrando a 1ª lei e perguntando: e se acompanharmos duas características ao mesmo tempo? Planejamento 2027, 3º ano, semanas 5 e 6.",
+   "tam": 104
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Di-hibridismo",
+   "titulo": "Cor e forma da semente",
+   "passos": [
+    [
+     "P",
+     "VVRR × vvrr"
+    ],
+    [
+     "F1",
+     "100% VvRr (amarelas e lisas)"
+    ],
+    [
+     "F2",
+     "9 : 3 : 3 : 1"
+    ]
+   ],
+   "notas": "Dados de Mendel: 315 amarelas lisas, 101 amarelas rugosas, 108 verdes lisas e 32 verdes rugosas."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "2ª lei",
+   "titulo": "Segregação independente",
+   "paragrafos": [
+    "Os fatores para duas ou mais características se separam **de forma independente** na formação dos gametas.",
+    "VvRr forma **4 gametas**: VR, Vr, vR, vr, 25% cada. 9 : 3 : 3 : 1 = (3 : 1) × (3 : 1)."
+   ],
+   "notas": "Mostrar que cada característica isolada continua 3 : 1 na F2.",
+   "tag": "Atenção",
+   "roxo": true
+  },
+  {
+   "tipo": "l1",
+   "rot": "Meiose",
+   "titulo": "Por que a 2ª lei funciona",
+   "svg": "meiose",
+   "legenda": "Metáfase I",
+   "itens": [
+    "Genes em **pares de cromossomos diferentes**",
+    "Cada par se alinha na **metáfase I** ao acaso",
+    "V pode ir com R ou com r, com a mesma chance",
+    "Só vale para genes **não ligados**"
+   ],
+   "notas": "Genes próximos no mesmo cromossomo seguem o linkage, tema da apostila de herança e sexo. Usar a ficha interativa da segregação."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Atalhos",
+   "titulo": "Fórmulas (n pares heterozigotos)",
+   "cab": [
+    "O que calcular",
+    "Fórmula"
+   ],
+   "linhas": [
+    [
+     "Tipos de gametas",
+     "2ⁿ"
+    ],
+    [
+     "Genótipos na descendência",
+     "3ⁿ"
+    ],
+    [
+     "Fenótipos (dominância completa)",
+     "2ⁿ"
+    ],
+    [
+     "Casas do quadro",
+     "4ⁿ"
+    ]
+   ],
+   "notas": "Separe e multiplique: AaBb × Aabb → aabb = ¼ × ½ = ⅛. Na fórmula de gametas, conte só os pares heterozigotos.",
+   "larg": [
+    0.6,
+    0.4
+   ]
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Interação gênica",
+   "titulo": "A crista das galinhas",
+   "cab": [
+    "Genótipo",
+    "Crista",
+    "F2"
+   ],
+   "linhas": [
+    [
+     "E_R_",
+     "Noz",
+     "9/16"
+    ],
+    [
+     "E_rr",
+     "Ervilha",
+     "3/16"
+    ],
+    [
+     "eeR_",
+     "Rosa",
+     "3/16"
+    ],
+    [
+     "eerr",
+     "Simples",
+     "1/16"
+    ]
+   ],
+   "notas": "Rosa (eeRR) × ervilha (EErr) → F1 noz. Aqui 9 : 3 : 3 : 1 é de UMA característica.",
+   "larg": [
+    0.34,
+    0.33,
+    0.33
+   ]
+  },
+  {
+   "tipo": "cards",
+   "rot": "Epistasia",
+   "titulo": "Um gene inibe outro",
+   "cards": [
+    {
+     "t": "Dominante",
+     "svg": "crista",
+     "itens": [
+      "Galinhas: **I** inibe a cor",
+      "C_ii colorida; resto branco",
+      "**13 : 3**; também **12 : 3 : 1**"
+     ]
+    },
+    {
+     "t": "Recessiva",
+     "svg": "cao",
+     "itens": [
+      "Labradores: **ee** dourado",
+      "E_B_ preto, E_bb marrom",
+      "**9 : 3 : 4**"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Gene epistático inibe o hipostático (que não é seu alelo). Camundongos: pp albino, 9 aguti : 3 pretos : 4 albinos.",
+   "cols": 2
+  },
+  {
+   "tipo": "grade",
+   "rot": "Proporções",
+   "titulo": "Todas somam 16",
+   "minis": [
+    [
+     "9 : 3 : 3 : 1",
+     "2ª lei ou interação simples"
+    ],
+    [
+     "9 : 3 : 4",
+     "Epistasia recessiva"
+    ],
+    [
+     "13 : 3",
+     "Epistasia dominante"
+    ],
+    [
+     "12 : 3 : 1",
+     "Epistasia dominante"
+    ],
+    [
+     "9 : 7",
+     "Genes complementares"
+    ],
+    [
+     "9 : 6 : 1",
+     "Forma da abóbora"
+    ]
+   ],
+   "notas": "Total 16 indica dois pares de genes com segregação independente."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Herança quantitativa",
+   "titulo": "Variação contínua",
+   "svg": "curva",
+   "legenda": "Curva normal",
+   "itens": [
+    "Vários genes com **efeito aditivo**",
+    "Importa a **quantidade** de alelos aditivos",
+    "Modelo da pele com 2 pares: **1 : 4 : 6 : 4 : 1**",
+    "Classes = **2n + 1**",
+    "Altura, peso, cor da pele; o **ambiente** também influencia"
+   ],
+   "notas": "A cor da pele real depende de muitos genes. Lembrar: discriminação racial é crime (Lei 7.716/1989).",
+   "cor": "verde"
+  },
+  {
+   "tipo": "cards",
+   "rot": "Pleiotropia",
+   "titulo": "Um gene, várias características",
+   "cards": [
+    {
+     "t": "Cebola",
+     "svg": "abobora",
+     "itens": [
+      "Um alelo recessivo: bulbo **avermelhado**",
+      "E **resistência** a um fungo"
+     ]
+    },
+    {
+     "t": "Fenilcetonúria",
+     "svg": "abobora",
+     "itens": [
+      "Falta de enzima: acúmulo de fenilalanina",
+      "Vários efeitos; **teste do pezinho**"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Contraste com a interação gênica: muitos genes, uma característica.",
+   "cols": 2
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Gametas: conte só pares **heterozigotos**",
+    "**Separe e multiplique**",
+    "2ª lei: genes em cromossomos **diferentes**",
+    "Interação: **muitos genes, uma característica**",
+    "Pleiotropia: **um gene, muitas características**",
+    "Quantitativa: classes = **2n + 1**"
+   ],
+   "notas": "Revisão rápida: peça aos alunos que expliquem cada item com as próprias palavras."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

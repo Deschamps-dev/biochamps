@@ -410,6 +410,66 @@
       "capa": "materiais/capas/2ano-reinos-slides.jpg",
       "paginas": 15,
       "data": "2026-12-18"
+    },
+    {
+      "id": "3ano-primeira-lei-apostila",
+      "titulo": "Apostila: Mendel e a 1ª lei",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "genetica",
+      "descricao": "Concepções pré-mendelianas, os experimentos de Mendel, a 1ª lei, conceitos básicos, cruzamento-teste, probabilidade, heredogramas, dominância incompleta, codominância e genes letais, com resumo e exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-primeira-lei-apostila.pdf",
+      "capa": "materiais/capas/3ano-primeira-lei-apostila.jpg",
+      "paginas": 13,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "3ano-grupos-sanguineos-apostila",
+      "titulo": "Apostila: Alelos múltiplos e grupos sanguíneos",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "genetica",
+      "descricao": "Polialelia, pelagem dos coelhos, sistema ABO, transfusões, falso O (Bombaim), fator Rh, eritroblastose fetal e sistema MN, com resumo e exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-grupos-sanguineos-apostila.pdf",
+      "capa": "materiais/capas/3ano-grupos-sanguineos-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "3ano-segunda-lei-apostila",
+      "titulo": "Apostila: 2ª lei de Mendel e interação gênica",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "genetica",
+      "descricao": "Di-hibridismo, 2ª lei de Mendel, fórmulas, a 2ª lei na meiose, interação gênica, epistasia, herança quantitativa e pleiotropia, com resumo e exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-segunda-lei-apostila.pdf",
+      "capa": "materiais/capas/3ano-segunda-lei-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "3ano-heranca-sexo-apostila",
+      "titulo": "Apostila: Herança e sexo; linkage",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "genetica",
+      "descricao": "Determinação do sexo, cromossomos X e Y, corpúsculo de Barr, herança ligada ao X (daltonismo e hemofilia), restrita ao Y e influenciada pelo sexo, linkage e mapas genéticos, com resumo e exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-heranca-sexo-apostila.pdf",
+      "capa": "materiais/capas/3ano-heranca-sexo-apostila.jpg",
+      "paginas": 10,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "3ano-mutacoes-apostila",
+      "titulo": "Apostila: Mutações e genética de populações",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "genetica",
+      "descricao": "Mutações gênicas e cromossômicas, fatores mutagênicos, radiação UV e raios X, radiação e ambiente, Hardy-Weinberg, variabilidade genética e genoma, com resumo e exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-mutacoes-apostila.pdf",
+      "capa": "materiais/capas/3ano-mutacoes-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-18"
     }
   ]
 }

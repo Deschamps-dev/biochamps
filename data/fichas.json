@@ -111,6 +111,76 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "mendel",
+      "titulo": "O cruzamento de Mendel",
+      "serie": "3ano",
+      "tema": "genetica",
+      "pagina": "ficha-mendel.html",
+      "capa": "primeira-lei/cruzamento.svg",
+      "descricao": "Cruze ervilhas puras amarelas e verdes e acompanhe os gametas, a F1 e o quadro de Punnett da F2, até a proporção 3 : 1.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "grupos-abo",
+      "titulo": "Hemácias e aglutinação",
+      "serie": "3ano",
+      "tema": "genetica",
+      "pagina": "ficha-grupos-abo.html",
+      "capa": "grupos-sanguineos/aglutinacao.svg",
+      "descricao": "Veja os antígenos das hemácias A, B, AB e O, os anticorpos do plasma e como acontece a aglutinação numa transfusão errada.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "segregacao",
+      "titulo": "Segregação independente na meiose",
+      "serie": "3ano",
+      "tema": "genetica",
+      "pagina": "ficha-segregacao.html",
+      "capa": "segunda-lei/meiose.svg",
+      "descricao": "Veja na metáfase I por que um di-híbrido VvRr forma quatro tipos de gameta e como surge a proporção 9 : 3 : 3 : 1.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "sexo-linkage",
+      "titulo": "Cromossomos X e Y e crossing-over",
+      "serie": "3ano",
+      "tema": "genetica",
+      "pagina": "ficha-sexo-linkage.html",
+      "capa": "heranca-sexo/xy.svg",
+      "descricao": "Explore as regiões do X e do Y, onde ficam os genes do daltonismo e o SRY, e veja o crossing-over formando recombinantes.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "mutacao-dna",
+      "titulo": "DNA, radiação e mutação",
+      "serie": "3ano",
+      "tema": "genetica",
+      "pagina": "ficha-mutacao-dna.html",
+      "capa": "mutacoes/dna.svg",
+      "descricao": "Veja na dupla-hélice uma substituição de bases, o dímero de timina causado pela luz UV, a quebra causada por raios X e o reparo.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }
