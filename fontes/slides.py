@@ -103,7 +103,7 @@ def slide_html(n, s, d):
   <div class="anel2"></div>
   <div class="logo"><img src="{{{{logo}}}}" alt="Deschamps Biologia"></div>
   <div class="texto">
-    <div class="tipo">Aulas · {d["serie"]}</div>
+    <div class="tipo">{d["serie"]}</div>
     <h1{' style="font-size:' + str(s["tam"]) + 'px"' if s.get("tam") else ""}>{md(s["titulo"])}</h1>
     <div class="barra">{md(s["sub"])}</div>
   </div>
@@ -262,7 +262,7 @@ def gerar_pptx(d, pasta_png, saida):
             an = shape(s, MSO_SHAPE.DONUT, 1920 - 290, 1080 - 290, 500, 500, fill=ROXO); an.adjustments[0] = 0.152
             an2 = shape(s, MSO_SHAPE.DONUT, 1920 - 230, 90, 110, 110, fill=MENTA); an2.adjustments[0] = 0.22
             s.shapes.add_picture(LOGO, px(640 + (1280 - 400) / 2), px(70), px(400))
-            tbox(s, 790, 450, 1000, 50, "AULAS · " + d["serie"].upper(), 15, color=VERDE, font=TIT, bold=True)
+            tbox(s, 790, 450, 1000, 50, d["serie"].upper(), 15, color=VERDE, font=TIT, bold=True)
             tam = 65 * (sl.get("tam", 130) / 130)
             tbox(s, 790, 500, 1060, 150, plano(sl["titulo"]), tam, font=TIT, bold=True)
             b = shape(s, MSO_SHAPE.ROUNDED_RECTANGLE, 790, 675, 960, 80, fill=ROXO, radius=14)
