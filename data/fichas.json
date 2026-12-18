@@ -55,6 +55,62 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "classificacao",
+      "titulo": "Degraus da classificação",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "pagina": "ficha-classificacao.html",
+      "capa": "taxonomia/categorias.svg",
+      "descricao": "Suba do domínio à espécie e veja quem fica de fora em cada categoria, até o gato doméstico.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "cladograma",
+      "titulo": "Cladograma dos vertebrados",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "pagina": "ficha-cladograma.html",
+      "capa": "filogenia/cladograma.svg",
+      "descricao": "Veja onde surgiu cada novidade evolutiva, gire um nó e descubra os grupos mono, para e polifiléticos.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "dominios",
+      "titulo": "A árvore dos três domínios",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "pagina": "ficha-dominios.html",
+      "capa": "reinos/dominios.svg",
+      "descricao": "Bacteria, Archaea e Eukarya, os reinos de eucariontes, a endossimbiose e o lugar dos vírus.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "vacina",
+      "titulo": "Vacina e memória imunológica",
+      "serie": "2ano",
+      "tema": "virus",
+      "pagina": "ficha-vacina.html",
+      "capa": "viroses/escudo.svg",
+      "descricao": "Linfócitos, anticorpos e memória, com o gráfico da 1ª e da 2ª resposta. E a diferença entre vacina e soro.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Slides · Taxonomia: categorias e regras de nomenclatura · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: 1920px 1080px; margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --fundo:#F3F3F6; --fundo2:#FCFCFE; --borda:#DCDCE2; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; background: #888; font-family: "Open Sans", Arial, sans-serif; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; margin: 0; letter-spacing: -.01em; }
+  strong { font-weight: 700; }
+  em { font-style: italic; }
+  .notas { display: none; }
+
+  .slide { width: 1920px; height: 1080px; position: relative; overflow: hidden; background: var(--fundo2); page-break-after: always; break-after: page; display: flex; flex-direction: column; padding: 56px 96px 0; font-size: 36px; line-height: 1.38; }
+  @media screen { .slide { margin: 0 auto 30px; box-shadow: 0 10px 40px rgba(0,0,0,.25); } }
+
+  /* Cabeçalho dos slides de conteúdo */
+  .topo { display: flex; justify-content: space-between; align-items: flex-start; height: 190px; flex: 0 0 auto; }
+  .topo .rot { font-family: "Archivo"; font-weight: 800; font-size: 26px; letter-spacing: .14em; text-transform: uppercase; color: var(--verde); margin: 6px 0 14px; }
+  .topo h2 { display: inline-block; font-size: 64px; line-height: 1.1; text-transform: uppercase; background: var(--menta); padding: 10px 30px 12px; border-radius: 18px; max-width: 1400px; }
+  .topo img { width: 250px; margin-top: -14px; }
+  .corpo { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; padding: 10px 0 30px; min-height: 0; }
+  .rodape { flex: 0 0 auto; height: 86px; border-top: 4px solid var(--roxo); display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: var(--cinza); }
+  .rodape b { color: var(--roxo); }
+
+  /* Tópicos */
+  ul.top { list-style: none; margin: 0; padding: 0; }
+  ul.top > li { position: relative; padding-left: 50px; margin-bottom: 20px; }
+  ul.top > li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 20px; height: 20px; border-radius: 50%; background: var(--roxo); }
+  ul.top.verde > li::before { background: var(--verde); }
+  ul.top ul { list-style: none; padding: 0; margin: 8px 0 0; font-size: 32px; color: var(--cinza); }
+  ul.top ul li { padding-left: 34px; position: relative; margin-bottom: 4px; }
+  ul.top ul li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 13px; height: 13px; border-radius: 50%; border: 3px solid var(--verde); }
+
+  /* Layout 1: texto + ilustração */
+  .l1 { display: grid; grid-template-columns: 1fr 440px; gap: 80px; align-items: center; }
+  .quad { width: 440px; height: 440px; border-radius: 40px; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 60px; position: relative; overflow: hidden; }
+  .quad::after { content: ""; position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .quad.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .quad.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .quad svg { width: 100%; height: 100%; display: block; position: relative; z-index: 1; }
+  .legenda { font-size: 24px; color: var(--cinza); text-align: center; margin-top: 14px; }
+
+  /* Layout 2: cards */
+  .cards { display: grid; gap: 40px; }
+  .cards.c2 { grid-template-columns: 1fr 1fr; }
+  .cards.c3 { grid-template-columns: 1fr 1fr 1fr; }
+  .cards.c4 { grid-template-columns: repeat(4, 1fr); gap: 30px; }
+  .card { background: var(--fundo); border-top: 10px solid var(--roxo); border-radius: 26px; padding: 40px 40px; font-size: 33px; line-height: 1.35; }
+  .card h3 { font-size: 38px; color: var(--roxo); margin-bottom: 14px; }
+  .card.dest { background: var(--menta2); border-top-color: var(--verde); }
+  .card.dest h3 { color: var(--verde); }
+  .card .ic { width: 150px; height: 150px; color: var(--roxo); --acento: var(--verde); margin-bottom: 14px; }
+  .card .ic svg { width: 100%; height: 100%; }
+  .card ul.top > li { padding-left: 38px; margin-bottom: 10px; }
+  .card ul.top > li::before { width: 15px; height: 15px; top: 15px; }
+
+  /* Layout 3: fluxo de etapas */
+  .fluxo { display: flex; align-items: stretch; gap: 0; }
+  .passo { flex: 1; background: var(--fundo); border-radius: 26px; padding: 34px 22px; font-size: 29px; line-height: 1.32; text-align: center; }
+  .passo .n { width: 78px; height: 78px; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 40px; display: grid; place-items: center; margin: 0 auto 16px; }
+  .passo h4 { font-size: 33px; color: var(--roxo); margin-bottom: 10px; }
+  .passo.g .n { background: var(--verde); }
+  .passo.g h4 { color: var(--verde); }
+  .seta { flex: 0 0 54px; display: grid; place-items: center; color: var(--roxo); font-size: 48px; font-weight: 800; }
+
+  /* Layout 4: tabela */
+  table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 31px; line-height: 1.3; }
+  th { background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; text-align: left; padding: 16px 22px; }
+  th:first-child { border-top-left-radius: 18px; }
+  th:last-child { border-top-right-radius: 18px; }
+  td { padding: 14px 22px; border-bottom: 2px solid var(--borda); vertical-align: top; }
+  td:first-child { font-weight: 700; }
+  tbody tr:nth-child(even) td { background: #EEEEF3; }
+  table.peq { font-size: 28px; }
+  table.peq td { padding: 10px 18px; }
+
+  /* Layout 5: grade 4x2 */
+  .grade { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+  .mini { background: var(--fundo); border-left: 10px solid var(--roxo); border-radius: 20px; padding: 30px 30px; font-size: 30px; line-height: 1.3; min-height: 210px; }
+  .mini:nth-child(even) { border-left-color: var(--verde); }
+  .mini h4 { font-size: 34px; margin-bottom: 8px; color: var(--preto); }
+
+  /* Layout 6: alerta */
+  .alerta { background: #FFF2E2; border-left: 16px solid var(--laranja); border-radius: 26px; padding: 40px 50px; font-size: 34px; }
+  .alerta .tag { display: inline-block; background: var(--laranja); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 24px; letter-spacing: .12em; text-transform: uppercase; padding: 6px 18px; border-radius: 40px; margin-bottom: 18px; }
+  .destaque { background: #EEEBFF; border-left: 16px solid var(--roxo); border-radius: 26px; padding: 30px 44px; font-size: 32px; }
+
+  /* Layout 7: revisão (fundo roxo) */
+  .slide.revisao { background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; }
+  .slide.revisao::after { content: ""; position: absolute; right: -200px; top: -200px; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .slide.revisao .topo .rot { color: var(--menta); }
+  .slide.revisao .topo h2 { color: var(--preto); }
+  .slide.revisao .rodape { border-top-color: var(--menta); color: rgba(255,255,255,.8); }
+  .slide.revisao .rodape b { color: var(--menta); }
+  .slide.revisao ul.top > li::before { background: var(--menta); }
+  .slide.revisao strong { color: var(--menta); }
+  .logo-branca { width: 250px; height: 190px; margin-top: -14px; border-radius: 24px; background: #fff; display: grid; place-items: center; }
+  .logo-branca img { width: 220px; margin: 0; }
+
+  /* Capa */
+  .slide.capa { padding: 0; background: var(--fundo); }
+  .capa .faixa { position: absolute; left: 0; top: 0; bottom: 0; width: 640px; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa::after { content: ""; position: absolute; left: -160px; top: -160px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 70px; top: 250px; width: 580px; height: 580px; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .anel { position: absolute; right: -210px; bottom: -210px; width: 500px; height: 500px; border-radius: 50%; border: 76px solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 120px; top: 90px; width: 110px; height: 110px; border-radius: 50%; border: 24px solid var(--menta); }
+  .capa .logo { position: absolute; left: 640px; right: 0; top: 70px; text-align: center; }
+  .capa .logo img { width: 400px; }
+  .capa .texto { position: absolute; left: 790px; right: 120px; top: 450px; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; font-size: 30px; letter-spacing: .16em; text-transform: uppercase; color: var(--verde); margin-bottom: 12px; }
+  .capa h1 { font-size: 130px; line-height: 1; margin-bottom: 30px; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 38px; padding: 14px 30px; border-radius: 14px; }
+  .capa .insta { position: absolute; left: 60px; bottom: 50px; color: #fff; font-weight: 700; font-size: 30px; }
+
+  /* Encerramento */
+  .slide.final { padding: 0; display: grid; place-items: center; background: var(--fundo); }
+  .final .fio { position: absolute; left: 300px; top: 0; bottom: 0; width: 10px; background: var(--menta); border-radius: 10px; }
+  .final .conteudo { text-align: center; position: relative; }
+  .final img { width: 560px; }
+  .final p { font-size: 36px; color: var(--cinza); margin: 20px 0 0; }
+  .final p b { color: var(--roxo); }
+  .final .anel { position: absolute; right: -160px; bottom: -160px; width: 480px; height: 480px; border-radius: 50%; border: 76px solid var(--roxo); }
+
+  .pequeno { font-size: 29px; color: var(--cinza); }
+  .centro { text-align: center; }
+  .mt { margin-top: 34px; }
+
+  /* Animação suave de entrada (só na tela) */
+  @media screen {
+    .card, .mini, .passo { animation: entra .6s ease both; }
+    .card:nth-child(2), .mini:nth-child(2), .passo:nth-child(3) { animation-delay: .12s; }
+    .card:nth-child(3), .mini:nth-child(3), .passo:nth-child(5) { animation-delay: .24s; }
+    .card:nth-child(4), .mini:nth-child(4), .passo:nth-child(7) { animation-delay: .36s; }
+    @keyframes entra { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+</head>
+<body>
+
+<!-- 1 · CAPA -->
+<section class="slide capa">
+  <div class="faixa"></div>
+  <div class="arte">{{svg:categorias}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="logo"><img src="{{logo}}" alt="Deschamps Biologia"></div>
+  <div class="texto">
+    <div class="tipo">2º ano</div>
+    <h1 style="font-size:124px">Taxonomia</h1>
+    <div class="barra">Categorias e regras de nomenclatura</div>
+  </div>
+  <div class="insta">@deschamps.bio</div>
+  <aside class="notas">Abrir perguntando: "Como organizar cerca de 2 milhões de espécies conhecidas?". Objetivo: entender as categorias taxonômicas, o conceito biológico de espécie e as regras do nome científico. Planejamento 2027, 2º ano, 1º trimestre, semanas 1–2. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Por que classificar?</div><h2>Organizar a diversidade</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Já foram descritas cerca de <strong>2 milhões de espécies</strong>, e há muitas outras por descobrir</li><li>A diversidade se organiza em <strong>padrões</strong>: mais de 1 milhão de espécies de artrópodes têm exoesqueleto e pernas articuladas</li><li><strong>Taxonomia</strong>: classifica os seres em grupos hierárquicos (<strong>táxons</strong>) e dá nome a eles</li><li><strong>Táxon</strong>: qualquer grupo de organismos reunidos por semelhanças</li></ul>
+      <div><div class="quad ">{{svg:categorias}}</div><div class="legenda">Grupos dentro de grupos</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Comparar com a organização de um supermercado ou biblioteca: a diferença é que a classificação biológica atual busca refletir o parentesco evolutivo. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">História</div><h2>De Aristóteles a Lineu</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c2">
+      <div class="card"><div class="ic">{{svg:nomes}}</div><h3>Aristóteles (384–322 a.C.)</h3><ul class="top"><li>Animais "com sangue vermelho" e "sem sangue vermelho"</li><li>Percebeu que baleias e golfinhos lembram mamíferos</li><li>Por séculos: <strong>sistemas artificiais</strong> (aquáticos, terrestres, aéreos)</li></ul></div>
+      <div class="card dest"><div class="ic">{{svg:livro}}</div><h3>Lineu (1707–1778)</h3><ul class="top verde"><li><em>Systema Naturae</em> (1ª ed. 1735)</li><li><strong>Sistema natural</strong>: agrupa pela anatomia</li><li>Criou as <strong>categorias hierárquicas</strong> e a <strong>nomenclatura binomial</strong></li></ul></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Sistema artificial junta seres muito diferentes: mosca, morcego e gaivota seriam todos "aéreos". Marcos da nomenclatura: Species Plantarum (1753) para plantas e a 10ª edição do Systema Naturae (1758) para animais. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">História</div><h2>Lineu era fixista</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="alerta">
+      <span class="tag">Atenção</span>
+      <p style="margin:0 0 20px">Lineu viveu <strong>antes de Darwin</strong>. Para ele, as espécies eram <strong>fixas e imutáveis</strong> (fixismo), e a classificação se baseava só em <strong>semelhanças</strong>.</p>
+      <p style="margin:0">A ideia de que os grupos refletem o <strong>parentesco evolutivo</strong> só veio depois de <strong>1859</strong>, com a teoria de Darwin.</p>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Pegadinha frequente: dizer que Lineu classificava pelo parentesco evolutivo. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Categorias taxonômicas</div><h2>Gato, cão e ser humano</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table class="peq">
+      <thead><tr><th style="width:25%">Categoria</th><th style="width:25%">Gato</th><th style="width:25%">Cão</th><th style="width:25%">Ser humano</th></tr></thead>
+      <tbody>
+        <tr><td>Domínio</td><td>Eukarya</td><td>Eukarya</td><td>Eukarya</td></tr>
+        <tr><td>Reino</td><td>Animalia</td><td>Animalia</td><td>Animalia</td></tr>
+        <tr><td>Filo</td><td>Chordata</td><td>Chordata</td><td>Chordata</td></tr>
+        <tr><td>Classe</td><td>Mammalia</td><td>Mammalia</td><td>Mammalia</td></tr>
+        <tr><td>Ordem</td><td>Carnivora</td><td>Carnivora</td><td>Primates</td></tr>
+        <tr><td>Família</td><td>Felidae</td><td>Canidae</td><td>Hominidae</td></tr>
+        <tr><td>Gênero</td><td><em>Felis</em></td><td><em>Canis</em></td><td><em>Homo</em></td></tr>
+        <tr><td>Espécie</td><td><em>Felis catus</em></td><td><em>Canis lupus</em></td><td><em>Homo sapiens</em></td></tr>
+      </tbody>
+    </table>
+    <p class="pequeno centro mt">Gato e cão estão juntos até a <strong>ordem</strong>; o ser humano se separa dos dois na ordem.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Quanto mais categorias dois seres compartilham, mais parecidos (e, na classificação atual, mais aparentados) eles são. Família e filo foram acrescentados depois de Lineu; domínio é recente (Woese, 1990). Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Categorias taxonômicas</div><h2>Do geral ao específico</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li><strong>Domínio → Reino → Filo → Classe → Ordem → Família → Gênero → Espécie</strong></li><li>Rumo à espécie: <strong>menos seres</strong> e <strong>mais semelhanças</strong></li><li>Mesma família ⇒ mesma ordem, classe, filo, reino e domínio (o contrário não vale)</li><li>Macete: "<strong>D</strong>ona <strong>R</strong>ita <strong>F</strong>oi <strong>C</strong>om <strong>O</strong> <strong>F</strong>ilho <strong>G</strong>anhar <strong>E</strong>xperiência"</li></ul>
+      <div><div class="quad verde">{{svg:categorias}}</div><div class="legenda">Caixas dentro de caixas</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Existem categorias intermediárias com sub e super (subfilo, superfamília, subespécie). Em plantas, alguns livros usam divisão no lugar de filo. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Espécie</div><h2>O que é uma espécie?</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li><strong>Conceito biológico</strong> (Dobzhansky e Mayr, décadas de 1930–40)</li><li>Grupo de populações que se cruzam <strong>em condições naturais</strong></li><li>e produzem <strong>descendentes férteis</strong></li><li>Ficam <strong>reprodutivamente isoladas</strong> de outras espécies</li></ul>
+      <div><div class="quad ">{{svg:cruzamento}}</div><div class="legenda">Critério reprodutivo</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Para Lineu, espécie era definida pela aparência (critério morfológico), que falha com machos e fêmeas muito diferentes ou espécies quase idênticas. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Espécie</div><h2>Híbridos e cativeiro</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c2">
+      <div class="card"><h3>Mula e bardoto</h3><ul class="top"><li>Égua (<em>Equus caballus</em>) × jumento (<em>Equus asinus</em>) = <strong>mula/burro</strong></li><li>Cavalo × jumenta = <strong>bardoto</strong></li><li>Híbridos <strong>estéreis</strong>: são espécies diferentes</li></ul></div>
+      <div class="card dest"><h3>Ligre e tigreão</h3><ul class="top verde"><li>Leão × tigre só cruzam em <strong>cativeiro</strong></li><li>Na natureza vivem em continentes diferentes</li><li>Continuam sendo <strong>espécies distintas</strong></li></ul></div>
+    </div>
+    <p class="pequeno centro mt">Limite do conceito: não serve para seres <strong>assexuados</strong> (bactérias) nem para <strong>fósseis</strong>.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Nesses casos usam-se semelhanças anatômicas, bioquímicas e de DNA. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Novas espécies</div><h2>Como surge uma nova espécie</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="fluxo">
+      <div class="passo"><div class="n">1</div><h4>Isolamento geográfico</h4>Uma barreira (rio, montanha, mar) separa duas populações</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">2</div><h4>Diversificação</h4>Mutações e seleção diferentes em cada ambiente</div>
+      <div class="seta">→</div>
+      <div class="passo"><div class="n">3</div><h4>Isolamento reprodutivo</h4>Já não se cruzam ou têm filhos estéreis: duas espécies</div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Cladogênese: divisão de uma espécie ancestral em ramos. Subespécie (raça geográfica): populações com diferenças, mas que ainda se cruzam com filhos férteis; nome com três palavras, ex.: Canis lupus familiaris. Especiação será aprofundada no 3º ano (Evolução). Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Nomenclatura</div><h2>Por que um nome científico?</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table>
+      <thead><tr><th style="width:35%">Espécie</th><th style="width:65%">Nomes populares</th></tr></thead>
+      <tbody>
+        <tr><td><em>Paroaria coronata</em></td><td>"Cardeal" no Sul; "galo-da-campina" no Pantanal</td></tr>
+        <tr><td><em>Paroaria capitata</em></td><td>"Cardeal" no Pantanal</td></tr>
+        <tr><td><em>Paroaria dominicana</em></td><td>"Galo-da-campina" no Nordeste</td></tr>
+      </tbody>
+    </table>
+    <p class="pequeno centro mt">O mesmo nome popular serve para espécies diferentes. O nome científico é <strong>único e universal</strong>.</p>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Hoje há códigos separados para animais; para plantas, algas e fungos; e para bactérias, mas as regras básicas são as mesmas. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Nomenclatura</div><h2>As regras do nome</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Em <strong>latim</strong> (ou latinizado) e <strong>destacado</strong>: itálico ou sublinhado</li><li><strong>Binomial</strong>: Gênero + epíteto específico</li><li>Gênero com <strong>maiúscula</strong>; epíteto com <strong>minúscula</strong> (<em>Trypanosoma cruzi</em>)</li><li>O epíteto <strong>nunca aparece sozinho</strong></li><li>Subespécie: <strong>trinomial</strong> (<em>Canis lupus familiaris</em>)</li></ul>
+      <div><div class="quad verde">{{svg:etiqueta}}</div><div class="legenda"><em>Homo sapiens</em></div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Subgênero entre parênteses: Aedes (Stegomyia) aegypti. Autor e ano sem itálico: Treponema pallidum Schaudinn &amp; Hoffmann, 1905. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 12 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Nomenclatura</div><h2>Abreviações e famílias</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="grade">
+      <div class="mini"><h4><em>H. sapiens</em></h4>Gênero abreviado depois da 1ª vez</div>
+      <div class="mini"><h4><em>Canis</em> sp.</h4>Uma espécie não identificada</div>
+      <div class="mini"><h4><em>Canis</em> spp.</h4>Várias espécies do gênero</div>
+      <div class="mini"><h4>-idae</h4>Família de animais: Felidae, Canidae</div>
+      <div class="mini"><h4>-aceae</h4>Família de plantas: Rosaceae, Fabaceae</div>
+      <div class="mini"><h4>Sem itálico</h4>Categorias acima do gênero</div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Musca domestica (mosca) e Curcuma domestica (planta): mesmo epíteto, seres totalmente diferentes. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Nomenclatura</div><h2>Certo ou errado?</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="alerta">
+      <span class="tag">Fique de olho</span>
+      <p style="margin:0 0 20px">Errados: "<em>Canis Familiaris</em>" (epíteto com maiúscula), "<em>solanum tuberosum</em>" (gênero com minúscula), "<em>Homo</em>" sozinho como nome de espécie.</p>
+      <p style="margin:0">Mesmo epíteto não indica parentesco: <em>Brycon cephalus</em> e <em>Mugil cephalus</em> são de <strong>gêneros diferentes</strong>. Quem indica parentesco próximo é o <strong>gênero</strong>.</p>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Treinar com os alunos escrevendo nomes no quadro. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 14 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Sistemática</div><h2>Da taxonomia à Sistemática</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Depois de Darwin (1859), os grupos devem refletir o <strong>parentesco evolutivo</strong></li><li><strong>Sistemática</strong>: estuda a biodiversidade e as relações de parentesco</li><li>Usa anatomia, embriologia, fósseis e <strong>DNA</strong></li><li>O <strong>panda-gigante</strong> é um <strong>urso</strong> (Ursidae), não parente próximo do panda-vermelho</li></ul>
+      <div><div class="quad ">{{svg:gato}}</div><div class="legenda">Classificar pelo parentesco</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">A classificação muda com novas descobertas: o cão já foi Canis familiaris e hoje costuma ser Canis lupus familiaris. Próxima aula: árvores filogenéticas e cladogramas. Fonte: Amabis e Martho, Biologia Moderna v.2, cap. 1.</aside>
+</section>
+
+<!-- 15 -->
+<section class="slide revisao">
+  <div class="topo"><div><div class="rot">Revisão</div><h2>Pegadinhas de prova</h2></div><div class="logo-branca"><img src="{{logo}}" alt=""></div></div>
+  <div class="corpo">
+    <ul class="top"><li>Lineu: categorias e nome binomial, mas era <strong>fixista</strong></li><li><strong>D R F C O F G E</strong>: do maior para o menor</li><li>Rumo à espécie: <strong>mais semelhanças</strong>, menos seres</li><li>Espécie: cruzam <strong>na natureza</strong> e têm filhos <strong>férteis</strong></li><li>Gênero <strong>maiúsculo</strong>, epíteto <strong>minúsculo</strong>, em itálico</li><li>Família: <strong>-idae</strong> (animais), <strong>-aceae</strong> (plantas)</li></ul>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Revisar com perguntas rápidas. Indicar os flashcards, o mapa mental e a ficha interativa no site Biochamps.</aside>
+</section>
+
+<!-- 16 · ENCERRAMENTO -->
+<section class="slide final">
+  <div class="fio"></div>
+  <div class="anel"></div>
+  <div class="conteudo">
+    <img src="{{logo}}" alt="Deschamps Biologia">
+    <p>@deschamps.bio</p>
+  </div>
+</section>
+
+</body>
+</html>

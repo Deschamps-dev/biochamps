@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vacina e memória imunológica · Fichas interativas · Biochamps | Deschamps Biologia</title>
+  <meta name="description" content="Materiais de Biologia para o ensino médio: slides, resumos, flashcards e mapas mentais, de graça. Deschamps Biologia.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#3815E8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=202612181400">
+</head>
+<body data-pagina="ficha" data-secao="fichas.html">
+  <main>
+    <section class="secao ficha">
+      <div class="container">
+        <a href="fichas.html" class="voltar">‹ Fichas</a>
+        <div class="ficha-topo">
+          <span class="deck-chip ficha-chip">2º ano · Vírus</span>
+          <h1>Vacina e memória imunológica</h1>
+          <p>Veja como a vacina ensina o sistema imunitário: linfócitos, anticorpos e células de memória, com o gráfico da primeira e da segunda resposta. E entenda a diferença entre vacina e soro.</p>
+        </div>
+
+        <div class="f3d">
+          <div class="f3d-palco" id="f3d-palco">
+            <p class="f3d-carregando" id="f3d-carregando">Carregando o modelo 3D...</p>
+            <div class="f3d-info" id="f3d-info" hidden><strong></strong><span></span><button aria-label="Fechar">×</button></div>
+            <span class="f3d-dica">☝ arraste para girar · dois dedos para zoom</span>
+          </div>
+          <div class="f3d-partes" id="f3d-partes" aria-label="Partes do modelo"></div>
+          <div class="f3d-passos">
+            <div class="f3d-pontos" id="f3d-pontos"></div>
+            <h2 id="f3d-passo-titulo"></h2>
+            <p id="f3d-passo-texto"></p>
+            <div class="f3d-nav">
+              <button class="botao secundario" id="f3d-ant">‹ Voltar</button>
+              <button class="botao" id="f3d-prox">Próximo ›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ficha-bloco">
+          <h2><span class="faixa">Pratique</span></h2>
+          <div id="atividades-area"></div>
+        </div>
+
+        <div class="botoes ficha-links">
+          <a class="botao" href="flashcards.html?b=2ano-viroses">Flashcards de Viroses e vacinas</a>
+          <a class="botao secundario" href="mapas.html?m=2ano-viroses">Mapa mental de Viroses e vacinas</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="application/json" id="atividades">
+  {
+    "ordenar": {
+      "titulo": "Como a vacina protege",
+      "instrucao": "Toque nas etapas na ordem em que acontecem.",
+      "etapas": [
+        "A vacina leva antígenos",
+        "Um linfócito B reconhece o antígeno",
+        "Plasmócitos produzem anticorpos",
+        "Ficam células de memória",
+        "No contato com o vírus, a resposta é rápida e forte"
+      ]
+    },
+    "perguntas": [
+      {
+        "p": "Por que a segunda resposta imunitária é mais rápida e mais intensa?",
+        "opcoes": [
+          "Por causa das células de memória",
+          "Porque o vírus enfraquece com o tempo",
+          "Porque os anticorpos da vacina nunca diminuem",
+          "Porque o soro reforça a vacina"
+        ],
+        "certa": 0,
+        "explica": "As células de memória reconhecem o antígeno de imediato e originam muitos plasmócitos, que produzem anticorpos rapidamente."
+      },
+      {
+        "p": "Uma pessoa picada por uma cobra peçonhenta deve receber",
+        "opcoes": [
+          "Soro, com anticorpos prontos de ação imediata",
+          "Vacina, para formar memória",
+          "Antibiótico",
+          "Antiviral"
+        ],
+        "certa": 0,
+        "explica": "Em emergência é preciso agir já: o soro traz anticorpos prontos (imunização passiva)."
+      },
+      {
+        "p": "O bebê que recebe anticorpos pelo leite materno tem imunização",
+        "opcoes": [
+          "Passiva natural",
+          "Ativa natural",
+          "Ativa artificial",
+          "Passiva artificial"
+        ],
+        "certa": 0,
+        "explica": "Os anticorpos vêm prontos (passiva) e chegam sem intervenção médica (natural)."
+      },
+      {
+        "p": "Que células produzem os anticorpos?",
+        "opcoes": [
+          "Plasmócitos, originados dos linfócitos B",
+          "Hemácias",
+          "Neurônios",
+          "Os próprios vírus"
+        ],
+        "certa": 0,
+        "explica": "Ativados por um antígeno, os linfócitos B originam plasmócitos, que liberam anticorpos."
+      },
+      {
+        "p": "Qual das opções é uma vantagem da vacina sobre o soro?",
+        "opcoes": [
+          "Forma memória e protege por muito tempo",
+          "Age imediatamente",
+          "Traz anticorpos prontos",
+          "Serve para tratar quem já está doente"
+        ],
+        "certa": 0,
+        "explica": "A vacina gera imunização ativa e duradoura. O soro age logo, mas a proteção é temporária."
+      }
+    ]
+  }
+  </script>
+  <script type="importmap">
+  { "imports": { "three": "./assets/vendor/three/three.module.min.js", "three/addons/": "./assets/vendor/three/" } }
+  </script>
+  <script src="assets/js/site.js?v=202612181400"></script>
+  <script src="assets/js/fichas/atividades.js?v=202612181200"></script>
+  <script type="module" src="assets/js/fichas/vacina.js?v=202612181600"></script>
+</body>
+</html>

@@ -338,6 +338,78 @@
       "capa": "materiais/capas/1ano-seres-vivos-slides.jpg",
       "paginas": 20,
       "data": "2026-12-17"
+    },
+    {
+      "id": "2ano-taxonomia-apostila",
+      "titulo": "Apostila: Taxonomia",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "descricao": "Por que classificar, de Aristóteles a Lineu, categorias taxonômicas, conceito biológico de espécie, especiação e regras de nomenclatura científica, com resumo e exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-taxonomia-apostila.pdf",
+      "capa": "materiais/capas/2ano-taxonomia-apostila.jpg",
+      "paginas": 13,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2ano-taxonomia-slides",
+      "titulo": "Taxonomia",
+      "tipo": "Slides",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "descricao": "Aula completa: categorias taxonômicas, o que é uma espécie e como escrever o nome científico.",
+      "arquivo": "materiais/2ano-taxonomia-slides.pdf",
+      "capa": "materiais/capas/2ano-taxonomia-slides.jpg",
+      "paginas": 16,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2ano-filogenia-apostila",
+      "titulo": "Apostila: Filogenia",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "descricao": "Árvores filogenéticas, homologia e analogia, cladística, como ler um cladograma, o cladograma dos vertebrados, grupos mono, para e polifiléticos e filogenia molecular, com resumo e exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-filogenia-apostila.pdf",
+      "capa": "materiais/capas/2ano-filogenia-apostila.jpg",
+      "paginas": 14,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2ano-filogenia-slides",
+      "titulo": "Filogenia",
+      "tipo": "Slides",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "descricao": "Aula completa: árvores filogenéticas e cladogramas, do vocabulário da cladística ao cladograma dos vertebrados.",
+      "arquivo": "materiais/2ano-filogenia-slides.pdf",
+      "capa": "materiais/capas/2ano-filogenia-slides.jpg",
+      "paginas": 15,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2ano-reinos-apostila",
+      "titulo": "Apostila: Domínios e reinos",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "descricao": "Critérios de classificação, de dois a cinco reinos, os três domínios, Monera, Protoctista, Fungi, Plantae e Animalia, o caso dos vírus e aspectos evolutivos, com resumo e exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-reinos-apostila.pdf",
+      "capa": "materiais/capas/2ano-reinos-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-18"
+    },
+    {
+      "id": "2ano-reinos-slides",
+      "titulo": "Domínios e reinos",
+      "tipo": "Slides",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "descricao": "Aula completa: os três domínios, os cinco reinos e as relações evolutivas entre os grandes grupos.",
+      "arquivo": "materiais/2ano-reinos-slides.pdf",
+      "capa": "materiais/capas/2ano-reinos-slides.jpg",
+      "paginas": 15,
+      "data": "2026-12-18"
     }
   ]
 }

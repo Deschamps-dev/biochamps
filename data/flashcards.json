@@ -283,6 +283,350 @@
           "img": "seres-vivos/niveis.svg"
         }
       ]
+    },
+    {
+      "id": "2ano-taxonomia",
+      "titulo": "Taxonomia",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "material": "2ano-taxonomia-slides",
+      "capa": "taxonomia/categorias.svg",
+      "descricao": "Categorias taxonômicas, conceito de espécie, especiação e regras de nomenclatura científica.",
+      "cartoes": [
+        {
+          "f": "O que é taxonomia?",
+          "v": "O ramo da Biologia que classifica os seres vivos em grupos hierárquicos (táxons) e dá nome a eles.",
+          "img": "taxonomia/categorias.svg"
+        },
+        {
+          "f": "O que é um táxon?",
+          "v": "Qualquer grupo de organismos reunidos por semelhanças, de uma espécie a um reino inteiro.",
+          "img": "taxonomia/categorias.svg"
+        },
+        {
+          "f": "Quais as duas grandes contribuições de Lineu?",
+          "v": "As categorias hierárquicas de classificação e a nomenclatura binomial (nome em latim com duas palavras).",
+          "img": "taxonomia/livro.svg"
+        },
+        {
+          "f": "Lineu classificava pelo parentesco evolutivo?",
+          "v": "Não. Ele era fixista (achava as espécies imutáveis) e agrupava só por semelhanças. A ideia de parentesco veio depois de Darwin (1859).",
+          "img": "taxonomia/livro.svg"
+        },
+        {
+          "f": "Qual a ordem das categorias, da maior para a menor?",
+          "v": "Domínio, Reino, Filo, Classe, Ordem, Família, Gênero, Espécie.",
+          "img": "taxonomia/categorias.svg"
+        },
+        {
+          "f": "Do domínio para a espécie, o que acontece com o número de seres e as semelhanças?",
+          "v": "O número de seres incluídos diminui e as semelhanças entre eles aumentam.",
+          "img": "taxonomia/categorias.svg"
+        },
+        {
+          "f": "Gato e cão se separam em qual categoria?",
+          "v": "Na família: gato é Felidae e cão é Canidae. Os dois são da ordem Carnivora.",
+          "img": "taxonomia/gato.svg"
+        },
+        {
+          "f": "Qual o conceito biológico de espécie?",
+          "v": "Populações que se cruzam em condições naturais e produzem descendentes férteis, isoladas reprodutivamente de outras (Dobzhansky e Mayr).",
+          "img": "taxonomia/cruzamento.svg"
+        },
+        {
+          "f": "Por que cavalo e jumento são espécies diferentes?",
+          "v": "Porque o cruzamento gera a mula (ou o bardoto), híbridos quase sempre estéreis.",
+          "img": "taxonomia/cruzamento.svg"
+        },
+        {
+          "f": "Quando o conceito biológico de espécie não pode ser usado?",
+          "v": "Em seres de reprodução assexuada (como bactérias) e em espécies conhecidas só por fósseis.",
+          "img": "taxonomia/cruzamento.svg"
+        },
+        {
+          "f": "Quais as etapas da especiação por isolamento geográfico?",
+          "v": "Isolamento geográfico → diversificação (mutação e seleção) → isolamento reprodutivo.",
+          "img": "taxonomia/especiacao.svg"
+        },
+        {
+          "f": "Como se escreve um nome científico?",
+          "v": "Em latim, destacado (itálico ou sublinhado), com gênero em maiúscula e epíteto específico em minúscula. Ex.: Homo sapiens.",
+          "img": "taxonomia/etiqueta.svg"
+        },
+        {
+          "f": "Como é o nome de uma subespécie?",
+          "v": "Trinomial, com o terceiro termo em minúscula. Ex.: Canis lupus familiaris.",
+          "img": "taxonomia/etiqueta.svg"
+        },
+        {
+          "f": "O que significam sp. e spp.?",
+          "v": "sp.: uma espécie não identificada do gênero (Canis sp.); spp.: várias espécies do gênero (Canis spp.).",
+          "img": "taxonomia/nomes.svg"
+        },
+        {
+          "f": "Qual a terminação do nome de família em animais e em plantas?",
+          "v": "-idae em animais (Felidae) e -aceae em plantas (Rosaceae).",
+          "img": "taxonomia/nomes.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-filogenia",
+      "titulo": "Filogenia",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "material": "2ano-filogenia-slides",
+      "capa": "filogenia/cladograma.svg",
+      "descricao": "Árvores filogenéticas, homologia e analogia, cladística, leitura de cladogramas e grupos mono, para e polifiléticos.",
+      "cartoes": [
+        {
+          "f": "O que é filogenia?",
+          "v": "A história evolutiva de um grupo de seres vivos, representada em árvores filogenéticas.",
+          "img": "filogenia/ancestral.svg"
+        },
+        {
+          "f": "Numa árvore filogenética, o que representa um nó?",
+          "v": "Um ancestral comum que se dividiu em duas linhagens (especiação).",
+          "img": "filogenia/cladograma.svg"
+        },
+        {
+          "f": "O que são grupos-irmãos?",
+          "v": "Os dois ramos que saem do mesmo nó: são os parentes mais próximos um do outro.",
+          "img": "filogenia/cladograma.svg"
+        },
+        {
+          "f": "O que são órgãos homólogos?",
+          "v": "Órgãos com a mesma origem embrionária, herdados de um ancestral comum, mesmo com funções diferentes. Ex.: braço humano e asa do morcego.",
+          "img": "filogenia/homologia.svg"
+        },
+        {
+          "f": "O que são órgãos análogos?",
+          "v": "Órgãos com função parecida, mas origens diferentes. Ex.: asa do inseto e asa da ave.",
+          "img": "filogenia/analogia.svg"
+        },
+        {
+          "f": "O que é convergência evolutiva?",
+          "v": "Formas parecidas que surgem de modo independente em grupos pouco aparentados, por adaptação ao mesmo ambiente. Ex.: tubarão e golfinho.",
+          "img": "filogenia/convergencia.svg"
+        },
+        {
+          "f": "Quem criou a cladística?",
+          "v": "O entomólogo alemão Willi Hennig, por volta de 1950.",
+          "img": "filogenia/cladograma.svg"
+        },
+        {
+          "f": "Plesiomorfia x apomorfia: qual a diferença?",
+          "v": "Plesiomorfia é uma característica ancestral; apomorfia é uma característica derivada (novidade evolutiva).",
+          "img": "filogenia/cladograma.svg"
+        },
+        {
+          "f": "O que é sinapomorfia?",
+          "v": "Uma apomorfia compartilhada por dois ou mais grupos. É a única que serve para definir um clado.",
+          "img": "filogenia/cladograma.svg"
+        },
+        {
+          "f": "Girar os ramos de um cladograma muda o parentesco?",
+          "v": "Não. O parentesco é dado pelos nós, e os ramos podem girar em torno deles sem mudar nada.",
+          "img": "filogenia/girar.svg"
+        },
+        {
+          "f": "A espécie na ponta direita do cladograma é a mais evoluída?",
+          "v": "Não. Todas as espécies atuais evoluíram pelo mesmo tempo, e nenhuma é ancestral de outra atual.",
+          "img": "filogenia/girar.svg"
+        },
+        {
+          "f": "Qual a ordem das novidades no cladograma dos vertebrados?",
+          "v": "Crânio → mandíbula → esqueleto ósseo → quatro membros → âmnio.",
+          "img": "filogenia/ancestral.svg"
+        },
+        {
+          "f": "Qual o parente vivo mais próximo das aves?",
+          "v": "O crocodilo. Aves e crocodilos são os arcossauros vivos, grupo que incluía os dinossauros.",
+          "img": "filogenia/ancestral.svg"
+        },
+        {
+          "f": "Monofilético, parafilético e polifilético: qual a diferença?",
+          "v": "Mono: ancestral + todos os descendentes. Para: falta algum descendente. Poli: reúne grupos sem o ancestral comum, por convergência.",
+          "img": "filogenia/monofiletico.svg"
+        },
+        {
+          "f": "Como o DNA ajuda a montar uma filogenia?",
+          "v": "Quanto mais parecidas as sequências de DNA, mais recente o ancestral comum. Menos diferenças = grupos-irmãos.",
+          "img": "filogenia/dna.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-reinos",
+      "titulo": "Domínios e reinos",
+      "serie": "2ano",
+      "tema": "sistematica",
+      "material": "2ano-reinos-slides",
+      "capa": "reinos/dominios.svg",
+      "descricao": "Critérios de classificação, os três domínios, os cinco reinos, vírus e aspectos evolutivos.",
+      "cartoes": [
+        {
+          "f": "Quais os três principais critérios para separar os grandes grupos?",
+          "v": "Tipo de célula (procariótica ou eucariótica), número de células e tipo de nutrição.",
+          "img": "reinos/eucarionte.svg"
+        },
+        {
+          "f": "Quais são os cinco reinos de Whittaker (1969)?",
+          "v": "Monera, Protista (Protoctista), Fungi, Plantae e Animalia.",
+          "img": "reinos/dominios.svg"
+        },
+        {
+          "f": "Quais são os três domínios e quem os propôs?",
+          "v": "Bacteria, Archaea e Eukarya, propostos por Carl Woese em 1990, com base no RNA ribossômico.",
+          "img": "reinos/dominios.svg"
+        },
+        {
+          "f": "Domínio é maior ou menor que reino?",
+          "v": "Maior. Os reinos de eucariontes estão todos dentro do domínio Eukarya.",
+          "img": "reinos/dominios.svg"
+        },
+        {
+          "f": "Arqueas são mais aparentadas com bactérias ou com eucariontes?",
+          "v": "Com os eucariontes, apesar de serem procariontes: Archaea e Eukarya são grupos-irmãos.",
+          "img": "reinos/arquea.svg"
+        },
+        {
+          "f": "Quem pertence ao reino Monera?",
+          "v": "Os procariontes: bactérias (incluindo cianobactérias) e arqueas. Unicelulares e sem núcleo.",
+          "img": "reinos/bacteria.svg"
+        },
+        {
+          "f": "Onde vivem muitas arqueas?",
+          "v": "Em ambientes extremos, como fontes termais, lagos muito salgados e fendas vulcânicas do fundo do mar.",
+          "img": "reinos/arquea.svg"
+        },
+        {
+          "f": "Quais os dois conjuntos do reino Protoctista?",
+          "v": "Protozoários (unicelulares heterotróficos) e algas (autotróficas, sem tecidos verdadeiros).",
+          "img": "reinos/protista.svg"
+        },
+        {
+          "f": "Como os fungos se alimentam?",
+          "v": "São heterotróficos por absorção: liberam enzimas no ambiente e absorvem o alimento digerido.",
+          "img": "reinos/fungo.svg"
+        },
+        {
+          "f": "Por que fungo não é planta?",
+          "v": "Não tem clorofila, a parede é de quitina (não celulose) e a reserva é glicogênio (não amido).",
+          "img": "reinos/fungo.svg"
+        },
+        {
+          "f": "O que são hifas e micélio?",
+          "v": "Hifas são os filamentos que formam o corpo dos fungos multicelulares; o conjunto de hifas é o micélio.",
+          "img": "reinos/fungo.svg"
+        },
+        {
+          "f": "Qual a marca exclusiva das plantas?",
+          "v": "O embrião multicelular protegido e nutrido pela planta-mãe. Por isso as algas não são plantas.",
+          "img": "reinos/planta.svg"
+        },
+        {
+          "f": "Quais as características do reino Animalia?",
+          "v": "Multicelulares, heterotróficos por ingestão, sem parede celular, reserva de glicogênio e fase de blástula.",
+          "img": "reinos/animal.svg"
+        },
+        {
+          "f": "Em que reino ficam os vírus?",
+          "v": "Em nenhum. Vírus são acelulares e ficam fora dos reinos e dos domínios.",
+          "img": "reinos/virus.svg"
+        },
+        {
+          "f": "O que diz a teoria da endossimbiose?",
+          "v": "Mitocôndrias e cloroplastos descendem de bactérias que passaram a viver dentro de outras células.",
+          "img": "reinos/eucarionte.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-viroses",
+      "titulo": "Viroses e vacinas",
+      "serie": "2ano",
+      "tema": "virus",
+      "material": "2ano-virus-slides",
+      "capa": "viroses/escudo.svg",
+      "descricao": "Principais viroses, transmissão, arboviroses, prevenção, vacina x soro e tratamento.",
+      "cartoes": [
+        {
+          "f": "Quais viroses são prevenidas pela vacina tríplice viral?",
+          "v": "Sarampo, rubéola e caxumba.",
+          "img": "viroses/escudo.svg"
+        },
+        {
+          "f": "Como se transmitem gripe, covid-19 e sarampo?",
+          "v": "Por gotículas e aerossóis eliminados ao tossir, espirrar e falar.",
+          "img": "viroses/escudo.svg"
+        },
+        {
+          "f": "Por que a vacina da gripe é atualizada todo ano?",
+          "v": "Porque o vírus sofre mutações frequentes nas proteínas H e N, e os anticorpos antigos passam a reconhecê-lo mal.",
+          "img": "virus/mutacao.svg"
+        },
+        {
+          "f": "Quais hepatites virais são transmitidas pela via fecal-oral? E pelo sangue e sexo?",
+          "v": "Hepatite A: fecal-oral (água e alimentos). Hepatite B: sexual, sangue e vertical. As duas têm vacina.",
+          "img": "viroses/figado.svg"
+        },
+        {
+          "f": "Que células o HIV destrói?",
+          "v": "Os linfócitos T CD4 (auxiliares). Sem tratamento, surgem doenças oportunistas (aids).",
+          "img": "viroses/linfocito.svg"
+        },
+        {
+          "f": "Como prevenir a transmissão do HIV?",
+          "v": "Preservativo, testagem, PrEP e PEP. Pessoa em tratamento com carga viral indetectável não transmite por via sexual.",
+          "img": "viroses/linfocito.svg"
+        },
+        {
+          "f": "Qual a relação entre HPV e câncer?",
+          "v": "Alguns tipos de HPV causam câncer do colo do útero e outros cânceres. Prevenção: vacina, preservativo e exame preventivo.",
+          "img": "viroses/escudo.svg"
+        },
+        {
+          "f": "Quais arboviroses o Aedes aegypti transmite?",
+          "v": "Dengue, zika, chikungunya e a febre amarela urbana.",
+          "img": "virus/mosquito.svg"
+        },
+        {
+          "f": "Qual a medida mais eficiente contra dengue, zika e chikungunya?",
+          "v": "Eliminar a água parada, onde se desenvolvem as larvas do Aedes aegypti.",
+          "img": "virus/mosquito.svg"
+        },
+        {
+          "f": "Por que não se deve matar macacos em surtos de febre amarela?",
+          "v": "Os macacos adoecem como nós e servem de sentinela. Quem transmite é o mosquito. Matar macacos é crime ambiental.",
+          "img": "virus/mosquito.svg"
+        },
+        {
+          "f": "Vacina: imunização ativa ou passiva?",
+          "v": "Ativa: o corpo produz os próprios anticorpos e células de memória. É lenta, duradoura e usada na prevenção.",
+          "img": "viroses/escudo.svg"
+        },
+        {
+          "f": "Soro: imunização ativa ou passiva?",
+          "v": "Passiva: recebe anticorpos prontos. É imediata, temporária e usada em tratamento ou emergência.",
+          "img": "viroses/grafico.svg"
+        },
+        {
+          "f": "Por que, após mordida de animal com raiva, se aplicam soro e vacina?",
+          "v": "O soro dá anticorpos prontos de ação imediata; a vacina gera anticorpos e memória, mas demora mais para agir.",
+          "img": "viroses/grafico.svg"
+        },
+        {
+          "f": "Antibiótico funciona contra vírus?",
+          "v": "Não. Antibióticos atacam estruturas exclusivas das bactérias, que os vírus não têm. O uso à toa seleciona bactérias resistentes.",
+          "img": "viroses/escudo.svg"
+        },
+        {
+          "f": "O que são antivirais? Cite exemplos.",
+          "v": "Remédios que atuam em etapas do ciclo viral: aciclovir (herpes), oseltamivir (gripe) e os antirretrovirais (HIV).",
+          "img": "viroses/linfocito.svg"
+        }
+      ]
     }
   ]
 }
