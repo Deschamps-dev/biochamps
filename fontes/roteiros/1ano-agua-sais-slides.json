@@ -1,0 +1,274 @@
+{
+ "nome": "1ano-agua-sais-slides",
+ "titulo": "Água e sais minerais",
+ "serie": "1º ano",
+ "tema": "agua-sais",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Água e sais minerais",
+   "tam": 104,
+   "sub": "Bioquímica: as substâncias inorgânicas",
+   "svg": "agua",
+   "notas": "Abrir perguntando: por que podemos ficar semanas sem comer, mas só poucos dias sem beber água? Planejamento 2027, 1º trimestre (Bioquímica). Fontes: Biologia Total (Jubilut), Bioquímica (02 Água e sais minerais); IESDE Pré-vestibular, Biologia (Substância inorgânica)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "A química da vida",
+   "titulo": "Do que os seres vivos são feitos",
+   "cab": [
+    "Grupo",
+    "Substâncias",
+    "Característica"
+   ],
+   "linhas": [
+    [
+     "**Inorgânicas**",
+     "Água e sais minerais",
+     "Existem também fora dos seres vivos"
+    ],
+    [
+     "**Orgânicas**",
+     "Carboidratos, lipídios, proteínas, vitaminas e ácidos nucleicos",
+     "Moléculas à base de carbono, típicas dos seres vivos"
+    ]
+   ],
+   "notas": "Elementos mais frequentes na matéria viva: C, H, O e N; também P, S, Na, K e Ca. Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "larg": [
+    0.22,
+    0.43,
+    0.35
+   ],
+   "nota": "A **água** é a substância mais abundante em todos os seres vivos."
+  },
+  {
+   "tipo": "l1",
+   "rot": "A molécula de água",
+   "titulo": "Uma molécula polar",
+   "svg": "agua",
+   "legenda": "H₂O: forma de V, cerca de 104,5°",
+   "itens": [
+    "Dois **hidrogênios** ligados a um **oxigênio**, em forma de V",
+    "O oxigênio puxa os elétrons e fica **δ−**; os hidrogênios ficam **δ+**",
+    "Por ter polos, a água é uma **molécula polar**",
+    "A polaridade explica quase todas as propriedades da água"
+   ],
+   "notas": "Mostrar a ficha interativa 3D da água no site (passo 1). Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "l1",
+   "rot": "A molécula de água",
+   "titulo": "Ligações de hidrogênio",
+   "svg": "pontes",
+   "legenda": "Tracejado: ligações de hidrogênio",
+   "itens": [
+    "O **H (δ+)** de uma molécula é atraído pelo **O (δ−)** da vizinha",
+    "As ligações se desfazem e se refazem o tempo todo",
+    "**Coesão**: água atrai água, formando a **tensão superficial**",
+    "**Adesão**: água atrai outras substâncias polares e sobe por tubos finos"
+   ],
+   "notas": "Exemplo: insetos que andam sobre a água (tensão superficial); subida da água nos vasos das plantas (adesão). Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "l1",
+   "rot": "Solvente",
+   "titulo": "Hidrofílicas e hidrofóbicas",
+   "svg": "ions",
+   "legenda": "NaCl dissolvido: cada íon cercado de água",
+   "itens": [
+    "A água dissolve a maioria das substâncias: **solvente universal**",
+    "**Hidrofílicas**: polares ou com carga (sal, açúcar) se dissolvem",
+    "O O (δ−) se volta para o **Na⁺**; os H (δ+) se voltam para o **Cl⁻**",
+    "**Hidrofóbicas**: apolares (óleos, gorduras) **não** se dissolvem"
+   ],
+   "notas": "Gorduras se dissolvem em solventes orgânicos (álcool, éter, acetona). Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Funções da água",
+   "titulo": "Para que serve a água",
+   "minis": [
+    [
+     "Solvente",
+     "Meio das reações químicas da célula"
+    ],
+    [
+     "Reações",
+     "**Hidrólise** (quebra com água) e síntese por desidratação"
+    ],
+    [
+     "Transporte",
+     "Sangue, seiva, urina, suor; ciclose na célula"
+    ],
+    [
+     "Temperatura",
+     "Alto **calor específico**; o suor resfria ao evaporar"
+    ],
+    [
+     "Lubrificação",
+     "Articulações, lágrima, saliva"
+    ],
+    [
+     "Proteção",
+     "Líquido em volta do encéfalo e líquido amniótico"
+    ]
+   ],
+   "notas": "Curiosidade: o gelo flutua e isola a água dos lagos, e os peixes sobrevivem ao inverno. Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Teor de água",
+   "titulo": "Quanta água há nos seres vivos?",
+   "cab": [
+    "Fator",
+    "Como influencia"
+   ],
+   "linhas": [
+    [
+     "Espécie",
+     "Ser humano adulto: cerca de **65%**; água-viva: mais de **95%**"
+    ],
+    [
+     "Idade",
+     "Quanto **mais jovem**, mais água (embrião > idoso)"
+    ],
+    [
+     "Atividade metabólica",
+     "Mais água em tecidos ativos (**nervoso, muscular**); menos em ósseo e adiposo"
+    ]
+   ],
+   "notas": "Sementes têm pouquíssima água: o metabolismo quase para; ao absorver água, germinam. Desidratação: o volume de sangue cai e ocorre taquicardia. Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "larg": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "tipo": "cards",
+   "rot": "Sais minerais",
+   "titulo": "Duas formas nos seres vivos",
+   "cards": [
+    {
+     "t": "Dissolvidos (íons)",
+     "itens": [
+      "A célula é aquosa: os sais se dissociam em **íons**",
+      "Atuam no **metabolismo**: enzimas, impulso nervoso, entrada e saída de água",
+      "Ex.: Na⁺, K⁺, Ca²⁺, Cl⁻"
+     ]
+    },
+    {
+     "t": "Imobilizados",
+     "dest": true,
+     "svg": "osso",
+     "itens": [
+      "Sais insolúveis formam **estruturas rígidas**",
+      "**Fosfato de cálcio**: ossos e dentes",
+      "**Carbonato de cálcio**: conchas, carapaças, cascas de ovo"
+     ]
+    }
+   ],
+   "notas": "Precisamos repor sais todos os dias: são eliminados pela urina e pelo suor. Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia.",
+   "cols": 2
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Principais íons",
+   "titulo": "Cada mineral, uma função",
+   "cab": [
+    "Mineral",
+    "Função",
+    "Se faltar"
+   ],
+   "linhas": [
+    [
+     "**Cálcio**",
+     "Ossos, dentes, contração muscular, coagulação",
+     "Ossos fracos"
+    ],
+    [
+     "**Ferro**",
+     "**Hemoglobina** (transporte de O₂)",
+     "Anemia ferropriva"
+    ],
+    [
+     "**Iodo**",
+     "Hormônios da **tireoide** (T3 e T4)",
+     "Bócio"
+    ],
+    [
+     "**Magnésio**",
+     "**Clorofila**; ativa enzimas",
+     "Folhas amareladas"
+    ],
+    [
+     "**Sódio e potássio**",
+     "Equilíbrio de água; **impulso nervoso**",
+     "Cãibras, fraqueza"
+    ],
+    [
+     "**Fósforo**",
+     "ATP, DNA, RNA, ossos",
+     "Ossos fracos"
+    ]
+   ],
+   "notas": "Também: flúor (dentes; falta → mais cáries), cloro (HCl do estômago), zinco/cobre/cobalto (com enzimas; cobalto na B12). Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia.",
+   "larg": [
+    0.22,
+    0.48,
+    0.3
+   ],
+   "peq": true
+  },
+  {
+   "tipo": "cards",
+   "rot": "Sais e saúde",
+   "titulo": "Quando falta ou sobra",
+   "cards": [
+    {
+     "t": "Anemia ferropriva",
+     "txt": "Pouco ferro → menos hemoglobina → cansaço e palidez",
+     "ex": "Fontes: carnes, fígado, feijão, verduras verde-escuras"
+    },
+    {
+     "t": "Bócio",
+     "txt": "Sem iodo, a tireoide aumenta de tamanho",
+     "ex": "No Brasil, a lei obriga o **sal iodado**"
+    },
+    {
+     "t": "Excesso de sódio",
+     "txt": "Associado ao aumento da **pressão arterial**",
+     "ex": "Comum em ultraprocessados e embutidos"
+    }
+   ],
+   "notas": "Fome oculta: carência de micronutrientes (ferro, iodo, zinco, vitamina A) mesmo comendo quantidade suficiente. Fonte: Biologia Total (Jubilut), Bioquímica; Guia Alimentar para a População Brasileira (Ministério da Saúde, 2014)."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Pegadinhas",
+   "titulo": "Não confunda",
+   "tag": "Atenção",
+   "paragrafos": [
+    "**Ferro** está na **hemoglobina**; **magnésio** está na **clorofila**. O **iodo** (não o enxofre nem o zinco) está nos hormônios da tireoide.",
+    "A água **não dissolve gorduras**. E o suor resfria porque a água **retira calor ao evaporar**: o calor específico da água é **alto**."
+   ],
+   "notas": "No gabarito da Biologia Total há uma questão que liga falta de iodo a hipertireoidismo: o correto é bócio (com hipotireoidismo). Corrigido nos materiais."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Água: **polar**, unida por **ligações de hidrogênio**",
+    "Solvente universal, mas **não** de gorduras",
+    "Mais água em **jovens** e tecidos **ativos**",
+    "Sais: **íons** (metabolismo) ou **imobilizados** (ossos)",
+    "Fe → hemoglobina; Mg → clorofila; I → tireoide",
+    "Falta de ferro: **anemia**; falta de iodo: **bócio**"
+   ],
+   "notas": "Revisar com perguntas rápidas. Indicar os flashcards, o mapa mental e a ficha 3D da água no site Biochamps."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

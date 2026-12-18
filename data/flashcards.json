@@ -1057,6 +1057,522 @@
           "img": "mutacoes/dna.svg"
         }
       ]
+    },
+    {
+      "id": "1ano-agua-sais",
+      "titulo": "Água e sais minerais",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "material": "1ano-agua-sais-apostila",
+      "capa": "agua-sais/agua.svg",
+      "descricao": "Polaridade, funções da água e os principais íons do corpo.",
+      "cartoes": [
+        {
+          "f": "Quais são as substâncias inorgânicas dos seres vivos?",
+          "v": "Água e sais minerais.",
+          "img": "agua-sais/gota.svg"
+        },
+        {
+          "f": "Qual é a substância mais abundante nos seres vivos?",
+          "v": "A água (cerca de 65% da massa do corpo humano adulto).",
+          "img": "agua-sais/gota.svg"
+        },
+        {
+          "f": "Por que a água é uma molécula polar?",
+          "v": "O oxigênio atrai mais os elétrons e fica parcialmente negativo; os hidrogênios ficam parcialmente positivos.",
+          "img": "agua-sais/agua.svg"
+        },
+        {
+          "f": "O que são ligações (pontes) de hidrogênio?",
+          "v": "Atrações entre o hidrogênio (δ+) de uma molécula de água e o oxigênio (δ−) de outra.",
+          "img": "agua-sais/pontes.svg"
+        },
+        {
+          "f": "Diferencie coesão e adesão.",
+          "v": "Coesão: atração entre moléculas de água (tensão superficial). Adesão: atração da água por outras substâncias polares.",
+          "img": "agua-sais/pontes.svg"
+        },
+        {
+          "f": "Por que a água é chamada de solvente universal?",
+          "v": "Porque dissolve a maioria das substâncias polares e iônicas das células, permitindo as reações químicas.",
+          "img": "agua-sais/ions.svg"
+        },
+        {
+          "f": "O que é hidrólise?",
+          "v": "Quebra de uma molécula com a entrada de água, como na digestão.",
+          "img": "agua-sais/gota.svg"
+        },
+        {
+          "f": "Como a água ajuda a controlar a temperatura?",
+          "v": "Tem alto calor específico e, ao evaporar no suor, retira calor da pele.",
+          "img": "agua-sais/termometro.svg"
+        },
+        {
+          "f": "Quem tem mais água: um jovem ou um idoso?",
+          "v": "O jovem. O teor de água diminui com a idade e é maior em tecidos com metabolismo intenso.",
+          "img": "agua-sais/gota.svg"
+        },
+        {
+          "f": "Em que formas os sais minerais aparecem nos seres vivos?",
+          "v": "Dissolvidos como íons (metabolismo) ou imobilizados em estruturas (ossos, dentes, conchas).",
+          "img": "agua-sais/osso.svg"
+        },
+        {
+          "f": "Funções do cálcio?",
+          "v": "Ossos e dentes, contração muscular, coagulação do sangue e funcionamento dos nervos.",
+          "img": "agua-sais/osso.svg"
+        },
+        {
+          "f": "Qual mineral está na hemoglobina? E na clorofila?",
+          "v": "Ferro na hemoglobina; magnésio na clorofila.",
+          "img": "agua-sais/ions.svg"
+        },
+        {
+          "f": "Que doença causa a falta de ferro?",
+          "v": "Anemia ferropriva: menos hemoglobina e menos oxigênio transportado.",
+          "img": "agua-sais/ions.svg"
+        },
+        {
+          "f": "Para que serve o iodo? O que causa sua falta?",
+          "v": "Forma os hormônios da tireoide (T3 e T4). A falta causa bócio.",
+          "img": "agua-sais/ions.svg"
+        },
+        {
+          "f": "Quais íons conduzem o impulso nervoso?",
+          "v": "Sódio e potássio, que também controlam o equilíbrio de água das células.",
+          "img": "agua-sais/ions.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-carboidratos",
+      "titulo": "Carboidratos",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "material": "1ano-carboidratos-apostila",
+      "capa": "carboidratos/glicose.svg",
+      "descricao": "Monossacarídeos, dissacarídeos e polissacarídeos de reserva e estruturais.",
+      "cartoes": [
+        {
+          "f": "De quais elementos são formados os carboidratos?",
+          "v": "Carbono, hidrogênio e oxigênio, em geral na fórmula (CH₂O)ₙ.",
+          "img": "carboidratos/glicose.svg"
+        },
+        {
+          "f": "Cite quatro funções dos carboidratos.",
+          "v": "Energética, estrutural, componente dos ácidos nucleicos e reconhecimento celular (glicocálix).",
+          "img": "carboidratos/glicose.svg"
+        },
+        {
+          "f": "Quais são as pentoses dos ácidos nucleicos?",
+          "v": "Ribose (RNA) e desoxirribose (DNA).",
+          "img": "carboidratos/glicose.svg"
+        },
+        {
+          "f": "Cite três hexoses (C₆H₁₂O₆).",
+          "v": "Glicose, frutose e galactose.",
+          "img": "carboidratos/glicose.svg"
+        },
+        {
+          "f": "Qual é o principal combustível das células?",
+          "v": "A glicose.",
+          "img": "carboidratos/glicose.svg"
+        },
+        {
+          "f": "Sacarose = ?",
+          "v": "Glicose + frutose. É o açúcar da cana e da beterraba.",
+          "img": "carboidratos/dissacarideo.svg"
+        },
+        {
+          "f": "Lactose = ?",
+          "v": "Glicose + galactose. É o açúcar do leite.",
+          "img": "carboidratos/dissacarideo.svg"
+        },
+        {
+          "f": "Maltose = ?",
+          "v": "Glicose + glicose. Surge na digestão do amido.",
+          "img": "carboidratos/dissacarideo.svg"
+        },
+        {
+          "f": "Como se forma a ligação glicosídica?",
+          "v": "Por desidratação (liberação de água). A hidrólise a desfaz.",
+          "img": "carboidratos/dissacarideo.svg"
+        },
+        {
+          "f": "Reserva de energia dos vegetais?",
+          "v": "Amido.",
+          "img": "carboidratos/amido.svg"
+        },
+        {
+          "f": "Reserva de energia dos animais e fungos? Onde fica?",
+          "v": "Glicogênio, no fígado e nos músculos.",
+          "img": "carboidratos/amido.svg"
+        },
+        {
+          "f": "Função e local da celulose?",
+          "v": "Estrutural: forma a parede celular das células vegetais.",
+          "img": "carboidratos/celulose.svg"
+        },
+        {
+          "f": "Por que os ruminantes digerem celulose?",
+          "v": "Abrigam bactérias e protozoários que produzem celulase (mutualismo).",
+          "img": "carboidratos/celulose.svg"
+        },
+        {
+          "f": "O que é a quitina?",
+          "v": "Polissacarídeo com nitrogênio que forma o exoesqueleto dos artrópodes e a parede dos fungos.",
+          "img": "carboidratos/besouro.svg"
+        },
+        {
+          "f": "O que causa a intolerância à lactose?",
+          "v": "Pouca lactase: a lactose não é digerida e é fermentada no intestino grosso.",
+          "img": "carboidratos/dissacarideo.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-lipidios",
+      "titulo": "Lipídios",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "material": "1ano-lipidios-apostila",
+      "capa": "lipidios/membrana.svg",
+      "descricao": "Glicerídeos, ceras, fosfolipídios, esteroides e carotenoides.",
+      "cartoes": [
+        {
+          "f": "Qual a característica comum dos lipídios?",
+          "v": "São pouco solúveis em água e solúveis em solventes orgânicos (apolares).",
+          "img": "lipidios/oleo.svg"
+        },
+        {
+          "f": "Ácido graxo saturado x insaturado?",
+          "v": "Saturado: só ligações simples (gorduras sólidas). Insaturado: ligações duplas (óleos líquidos).",
+          "img": "lipidios/triglicerideo.svg"
+        },
+        {
+          "f": "O que é gordura trans?",
+          "v": "Gordura formada na hidrogenação parcial de óleos; aumenta o LDL e reduz o HDL.",
+          "img": "lipidios/arteria.svg"
+        },
+        {
+          "f": "Do que é formado um triglicerídeo?",
+          "v": "Um glicerol ligado a três ácidos graxos (ligações éster).",
+          "img": "lipidios/triglicerideo.svg"
+        },
+        {
+          "f": "O que a hidrólise de um triglicerídeo libera?",
+          "v": "Glicerol e ácidos graxos (ação das lipases).",
+          "img": "lipidios/triglicerideo.svg"
+        },
+        {
+          "f": "Gordura x óleo?",
+          "v": "Gordura: sólida, saturada, geralmente animal. Óleo: líquido, insaturado, geralmente vegetal (sementes).",
+          "img": "lipidios/oleo.svg"
+        },
+        {
+          "f": "Quanta energia fornece 1 g de gordura?",
+          "v": "Cerca de 9 kcal, mais que o dobro de carboidratos e proteínas (cerca de 4 kcal).",
+          "img": "lipidios/oleo.svg"
+        },
+        {
+          "f": "Função das ceras (cerídeos)?",
+          "v": "Impermeabilizar folhas, frutos, penas e pelos; formam os favos das abelhas.",
+          "img": "lipidios/cera.svg"
+        },
+        {
+          "f": "Do que é formado um fosfolipídio?",
+          "v": "Glicerol, dois ácidos graxos e um grupo fosfato.",
+          "img": "lipidios/membrana.svg"
+        },
+        {
+          "f": "Por que os fosfolipídios formam bicamadas?",
+          "v": "Têm cabeça hidrofílica e caudas hidrofóbicas: as caudas se escondem da água no meio.",
+          "img": "lipidios/membrana.svg"
+        },
+        {
+          "f": "Funções do colesterol?",
+          "v": "Membranas animais, hormônios sexuais, cortisol, sais biliares e vitamina D.",
+          "img": "lipidios/colesterol.svg"
+        },
+        {
+          "f": "Onde há colesterol na dieta?",
+          "v": "Só em alimentos de origem animal. O fígado também produz colesterol.",
+          "img": "lipidios/colesterol.svg"
+        },
+        {
+          "f": "LDL x HDL?",
+          "v": "LDL leva colesterol aos tecidos (excesso forma placas). HDL leva o excesso de volta ao fígado.",
+          "img": "lipidios/arteria.svg"
+        },
+        {
+          "f": "O que é aterosclerose?",
+          "v": "Acúmulo de placas de gordura na parede das artérias, que estreita os vasos.",
+          "img": "lipidios/arteria.svg"
+        },
+        {
+          "f": "O que são carotenoides?",
+          "v": "Pigmentos amarelos, laranja e vermelhos; o betacaroteno é provitamina A.",
+          "img": "lipidios/oleo.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-proteinas-enzimas",
+      "titulo": "Proteínas e enzimas",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "material": "1ano-proteinas-enzimas-apostila",
+      "capa": "proteinas-enzimas/enzima.svg",
+      "descricao": "Aminoácidos, estruturas das proteínas, enzimas e os fatores que afetam sua atividade.",
+      "cartoes": [
+        {
+          "f": "Qual é a unidade das proteínas?",
+          "v": "O aminoácido. Existem 20 tipos nas proteínas dos seres vivos.",
+          "img": "proteinas-enzimas/peptideo.svg"
+        },
+        {
+          "f": "Quais grupos se ligam ao carbono central de um aminoácido?",
+          "v": "Amina (–NH₂), carboxila (–COOH), hidrogênio e o radical R, que varia.",
+          "img": "proteinas-enzimas/aminoacido.svg"
+        },
+        {
+          "f": "Aminoácido essencial x natural?",
+          "v": "Essencial: o corpo não produz, vem da dieta. Natural: o corpo produz.",
+          "img": "proteinas-enzimas/aminoacido.svg"
+        },
+        {
+          "f": "Como se forma a ligação peptídica?",
+          "v": "Entre a carboxila de um aminoácido e a amina do outro, com liberação de água.",
+          "img": "proteinas-enzimas/peptideo.svg"
+        },
+        {
+          "f": "Quantas ligações peptídicas há numa cadeia de n aminoácidos?",
+          "v": "n − 1.",
+          "img": "proteinas-enzimas/peptideo.svg"
+        },
+        {
+          "f": "Quais são os quatro níveis de estrutura de uma proteína?",
+          "v": "Primária (sequência), secundária (hélice), terciária (dobras) e quaternária (várias cadeias).",
+          "img": "proteinas-enzimas/helice.svg"
+        },
+        {
+          "f": "O que é desnaturação?",
+          "v": "Perda da forma espacial (e da função) por calor, pH ou químicos. A sequência não muda.",
+          "img": "proteinas-enzimas/ovo.svg"
+        },
+        {
+          "f": "Cite proteínas e suas funções.",
+          "v": "Colágeno (estrutural), hemoglobina (transporte), insulina (hormonal), anticorpos (defesa), actina e miosina (contração).",
+          "img": "proteinas-enzimas/peptideo.svg"
+        },
+        {
+          "f": "O que são enzimas?",
+          "v": "Proteínas catalisadoras: aceleram reações sem serem consumidas.",
+          "img": "proteinas-enzimas/enzima.svg"
+        },
+        {
+          "f": "Como a enzima acelera a reação?",
+          "v": "Diminuindo a energia de ativação.",
+          "img": "proteinas-enzimas/enzima.svg"
+        },
+        {
+          "f": "O que é o sítio ativo?",
+          "v": "Região da enzima onde o substrato se encaixa (modelo chave-fechadura).",
+          "img": "proteinas-enzimas/enzima.svg"
+        },
+        {
+          "f": "Apoenzima + cofator = ?",
+          "v": "Holoenzima (ativa). Coenzimas costumam derivar de vitaminas.",
+          "img": "proteinas-enzimas/enzima.svg"
+        },
+        {
+          "f": "O que acontece com a enzima acima da temperatura ótima?",
+          "v": "Desnatura e a atividade cai rapidamente.",
+          "img": "proteinas-enzimas/grafico.svg"
+        },
+        {
+          "f": "pH ótimo da pepsina e da tripsina?",
+          "v": "Pepsina: cerca de 2 (estômago). Tripsina: cerca de 8,5 (intestino).",
+          "img": "proteinas-enzimas/grafico.svg"
+        },
+        {
+          "f": "O que é saturação enzimática?",
+          "v": "Todos os sítios ativos estão ocupados: mais substrato não aumenta a velocidade.",
+          "img": "proteinas-enzimas/grafico.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-vitaminas",
+      "titulo": "Vitaminas e alimentação saudável",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "material": "1ano-vitaminas-apostila",
+      "capa": "vitaminas/citrico.svg",
+      "descricao": "Lipossolúveis e hidrossolúveis, avitaminoses e alimentação saudável.",
+      "cartoes": [
+        {
+          "f": "O que são vitaminas?",
+          "v": "Substâncias orgânicas necessárias em pequenas quantidades; muitas atuam como coenzimas.",
+          "img": "vitaminas/prato.svg"
+        },
+        {
+          "f": "Quais são as vitaminas lipossolúveis?",
+          "v": "A, D, E e K (ADEK).",
+          "img": "vitaminas/prato.svg"
+        },
+        {
+          "f": "Quais são as vitaminas hidrossolúveis?",
+          "v": "Complexo B e vitamina C.",
+          "img": "vitaminas/citrico.svg"
+        },
+        {
+          "f": "Por que o excesso de lipossolúveis é mais perigoso?",
+          "v": "Elas se acumulam no fígado e no tecido adiposo; as hidrossolúveis saem na urina.",
+          "img": "vitaminas/prato.svg"
+        },
+        {
+          "f": "Vitamina A: função e carência?",
+          "v": "Visão (rodopsina) e epitélios. Carência: cegueira noturna e xeroftalmia.",
+          "img": "vitaminas/olho.svg"
+        },
+        {
+          "f": "O que é provitamina A?",
+          "v": "O betacaroteno (cenoura, abóbora, mamão), que o corpo transforma em vitamina A.",
+          "img": "vitaminas/cenoura.svg"
+        },
+        {
+          "f": "Vitamina D: função e carência?",
+          "v": "Absorção de cálcio e fósforo. Carência: raquitismo (crianças) e osteomalácia.",
+          "img": "vitaminas/sol.svg"
+        },
+        {
+          "f": "Como a pele produz vitamina D?",
+          "v": "Um derivado do colesterol é transformado pela radiação ultravioleta do sol.",
+          "img": "vitaminas/sol.svg"
+        },
+        {
+          "f": "Vitamina E: função?",
+          "v": "Antioxidante; protege as membranas das células.",
+          "img": "vitaminas/folha.svg"
+        },
+        {
+          "f": "Vitamina K: função e carência?",
+          "v": "Coagulação do sangue. Carência: hemorragias.",
+          "img": "vitaminas/folha.svg"
+        },
+        {
+          "f": "B1 (tiamina): carência?",
+          "v": "Beribéri.",
+          "img": "vitaminas/prato.svg"
+        },
+        {
+          "f": "B3 (niacina): carência?",
+          "v": "Pelagra: dermatite, diarreia e demência.",
+          "img": "vitaminas/prato.svg"
+        },
+        {
+          "f": "B12: carência e fontes?",
+          "v": "Anemia perniciosa. Só existe em alimentos de origem animal.",
+          "img": "vitaminas/prato.svg"
+        },
+        {
+          "f": "Vitamina C: função e carência?",
+          "v": "Colágeno, antioxidante. Carência: escorbuto (sangramento nas gengivas).",
+          "img": "vitaminas/citrico.svg"
+        },
+        {
+          "f": "Qual a regra de ouro do Guia Alimentar brasileiro?",
+          "v": "Preferir alimentos in natura ou minimamente processados e evitar ultraprocessados.",
+          "img": "vitaminas/prato.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-acidos-nucleicos",
+      "titulo": "Ácidos nucleicos",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "material": "1ano-acidos-nucleicos-apostila",
+      "capa": "acidos-nucleicos/dna.svg",
+      "descricao": "Nucleotídeos, DNA, RNA, replicação e as diferenças entre DNA e RNA.",
+      "cartoes": [
+        {
+          "f": "Quais são os ácidos nucleicos?",
+          "v": "DNA (ácido desoxirribonucleico) e RNA (ácido ribonucleico).",
+          "img": "acidos-nucleicos/dna.svg"
+        },
+        {
+          "f": "Do que é formado um nucleotídeo?",
+          "v": "Fosfato + pentose + base nitrogenada.",
+          "img": "acidos-nucleicos/nucleotideo.svg"
+        },
+        {
+          "f": "Quais são as bases púricas? E as pirimídicas?",
+          "v": "Púricas (2 anéis): A e G. Pirimídicas (1 anel): C, T e U.",
+          "img": "acidos-nucleicos/pares.svg"
+        },
+        {
+          "f": "Qual pentose está no DNA? E no RNA?",
+          "v": "Desoxirribose no DNA; ribose no RNA.",
+          "img": "acidos-nucleicos/nucleotideo.svg"
+        },
+        {
+          "f": "Qual base é exclusiva do DNA? E do RNA?",
+          "v": "Timina no DNA; uracila no RNA.",
+          "img": "acidos-nucleicos/pares.svg"
+        },
+        {
+          "f": "Quem propôs o modelo da dupla-hélice e quando?",
+          "v": "Watson e Crick, em 1953, com dados de Rosalind Franklin, Wilkins e Chargaff.",
+          "img": "acidos-nucleicos/dna.svg"
+        },
+        {
+          "f": "Como pareiam as bases do DNA?",
+          "v": "A–T (2 ligações de hidrogênio) e C–G (3 ligações de hidrogênio).",
+          "img": "acidos-nucleicos/pares.svg"
+        },
+        {
+          "f": "O que diz a regra de Chargaff?",
+          "v": "No DNA de fita dupla, A = T e C = G.",
+          "img": "acidos-nucleicos/pares.svg"
+        },
+        {
+          "f": "DNA com 20% de A: quanto de G?",
+          "v": "T = 20%, A + T = 40%, sobram 60% para C + G: G = 30%.",
+          "img": "acidos-nucleicos/pares.svg"
+        },
+        {
+          "f": "Por que a replicação é semiconservativa?",
+          "v": "Cada DNA novo tem uma fita original e uma fita nova.",
+          "img": "acidos-nucleicos/replicacao.svg"
+        },
+        {
+          "f": "Qual enzima monta a fita nova de DNA?",
+          "v": "A DNA polimerase (a helicase separa as fitas).",
+          "img": "acidos-nucleicos/replicacao.svg"
+        },
+        {
+          "f": "Função do RNA mensageiro?",
+          "v": "Levar a mensagem do DNA até os ribossomos.",
+          "img": "acidos-nucleicos/rna.svg"
+        },
+        {
+          "f": "Função do RNA transportador e do ribossômico?",
+          "v": "RNAt transporta aminoácidos; RNAr forma os ribossomos.",
+          "img": "acidos-nucleicos/rna.svg"
+        },
+        {
+          "f": "O que são transcrição e tradução?",
+          "v": "Transcrição: DNA → RNA. Tradução: RNA → proteína, nos ribossomos.",
+          "img": "acidos-nucleicos/rna.svg"
+        },
+        {
+          "f": "O que é o ATP?",
+          "v": "Nucleotídeo com adenina, ribose e três fosfatos: a moeda de energia da célula.",
+          "img": "acidos-nucleicos/nucleotideo.svg"
+        }
+      ]
     }
   ]
 }

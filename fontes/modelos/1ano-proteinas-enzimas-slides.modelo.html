@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Slides · Proteínas e enzimas · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: 1920px 1080px; margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --fundo:#F3F3F6; --fundo2:#FCFCFE; --borda:#DCDCE2; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; background: #888; font-family: "Open Sans", Arial, sans-serif; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; margin: 0; letter-spacing: -.01em; }
+  strong { font-weight: 700; }
+  em { font-style: italic; }
+  .notas { display: none; }
+
+  .slide { width: 1920px; height: 1080px; position: relative; overflow: hidden; background: var(--fundo2); page-break-after: always; break-after: page; display: flex; flex-direction: column; padding: 56px 96px 0; font-size: 36px; line-height: 1.38; }
+  @media screen { .slide { margin: 0 auto 30px; box-shadow: 0 10px 40px rgba(0,0,0,.25); } }
+
+  /* Cabeçalho dos slides de conteúdo */
+  .topo { display: flex; justify-content: space-between; align-items: flex-start; height: 190px; flex: 0 0 auto; }
+  .topo .rot { font-family: "Archivo"; font-weight: 800; font-size: 26px; letter-spacing: .14em; text-transform: uppercase; color: var(--verde); margin: 6px 0 14px; }
+  .topo h2 { display: inline-block; font-size: 64px; line-height: 1.1; text-transform: uppercase; background: var(--menta); padding: 10px 30px 12px; border-radius: 18px; max-width: 1400px; }
+  .topo img { width: 250px; margin-top: -14px; }
+  .corpo { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; padding: 10px 0 30px; min-height: 0; }
+  .rodape { flex: 0 0 auto; height: 86px; border-top: 4px solid var(--roxo); display: flex; justify-content: space-between; align-items: center; font-size: 26px; color: var(--cinza); }
+  .rodape b { color: var(--roxo); }
+
+  /* Tópicos */
+  ul.top { list-style: none; margin: 0; padding: 0; }
+  ul.top > li { position: relative; padding-left: 50px; margin-bottom: 20px; }
+  ul.top > li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 20px; height: 20px; border-radius: 50%; background: var(--roxo); }
+  ul.top.verde > li::before { background: var(--verde); }
+  ul.top ul { list-style: none; padding: 0; margin: 8px 0 0; font-size: 32px; color: var(--cinza); }
+  ul.top ul li { padding-left: 34px; position: relative; margin-bottom: 4px; }
+  ul.top ul li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 13px; height: 13px; border-radius: 50%; border: 3px solid var(--verde); }
+
+  /* Layout 1: texto + ilustração */
+  .l1 { display: grid; grid-template-columns: 1fr 440px; gap: 80px; align-items: center; }
+  .quad { width: 440px; height: 440px; border-radius: 40px; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 60px; position: relative; overflow: hidden; }
+  .quad::after { content: ""; position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .quad.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .quad.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .quad svg { width: 100%; height: 100%; display: block; position: relative; z-index: 1; }
+  .legenda { font-size: 24px; color: var(--cinza); text-align: center; margin-top: 14px; }
+
+  /* Layout 2: cards */
+  .cards { display: grid; gap: 40px; }
+  .cards.c2 { grid-template-columns: 1fr 1fr; }
+  .cards.c3 { grid-template-columns: 1fr 1fr 1fr; }
+  .cards.c4 { grid-template-columns: repeat(4, 1fr); gap: 30px; }
+  .card { background: var(--fundo); border-top: 10px solid var(--roxo); border-radius: 26px; padding: 40px 40px; font-size: 33px; line-height: 1.35; }
+  .card h3 { font-size: 38px; color: var(--roxo); margin-bottom: 14px; }
+  .card.dest { background: var(--menta2); border-top-color: var(--verde); }
+  .card.dest h3 { color: var(--verde); }
+  .card .ic { width: 150px; height: 150px; color: var(--roxo); --acento: var(--verde); margin-bottom: 14px; }
+  .card .ic svg { width: 100%; height: 100%; }
+  .card ul.top > li { padding-left: 38px; margin-bottom: 10px; }
+  .card ul.top > li::before { width: 15px; height: 15px; top: 15px; }
+
+  /* Layout 3: fluxo de etapas */
+  .fluxo { display: flex; align-items: stretch; gap: 0; }
+  .passo { flex: 1; background: var(--fundo); border-radius: 26px; padding: 34px 22px; font-size: 29px; line-height: 1.32; text-align: center; }
+  .passo .n { width: 78px; height: 78px; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 40px; display: grid; place-items: center; margin: 0 auto 16px; }
+  .passo h4 { font-size: 33px; color: var(--roxo); margin-bottom: 10px; }
+  .passo.g .n { background: var(--verde); }
+  .passo.g h4 { color: var(--verde); }
+  .seta { flex: 0 0 54px; display: grid; place-items: center; color: var(--roxo); font-size: 48px; font-weight: 800; }
+
+  /* Layout 4: tabela */
+  table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 31px; line-height: 1.3; }
+  th { background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; text-align: left; padding: 16px 22px; }
+  th:first-child { border-top-left-radius: 18px; }
+  th:last-child { border-top-right-radius: 18px; }
+  td { padding: 14px 22px; border-bottom: 2px solid var(--borda); vertical-align: top; }
+  td:first-child { font-weight: 700; }
+  tbody tr:nth-child(even) td { background: #EEEEF3; }
+  table.peq { font-size: 28px; }
+  table.peq td { padding: 10px 18px; }
+
+  /* Layout 5: grade 4x2 */
+  .grade { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+  .mini { background: var(--fundo); border-left: 10px solid var(--roxo); border-radius: 20px; padding: 30px 30px; font-size: 30px; line-height: 1.3; min-height: 210px; }
+  .mini:nth-child(even) { border-left-color: var(--verde); }
+  .mini h4 { font-size: 34px; margin-bottom: 8px; color: var(--preto); }
+
+  /* Layout 6: alerta */
+  .alerta { background: #FFF2E2; border-left: 16px solid var(--laranja); border-radius: 26px; padding: 40px 50px; font-size: 34px; }
+  .alerta .tag { display: inline-block; background: var(--laranja); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 24px; letter-spacing: .12em; text-transform: uppercase; padding: 6px 18px; border-radius: 40px; margin-bottom: 18px; }
+  .destaque { background: #EEEBFF; border-left: 16px solid var(--roxo); border-radius: 26px; padding: 30px 44px; font-size: 32px; }
+
+  /* Layout 7: revisão (fundo roxo) */
+  .slide.revisao { background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; }
+  .slide.revisao::after { content: ""; position: absolute; right: -200px; top: -200px; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .slide.revisao .topo .rot { color: var(--menta); }
+  .slide.revisao .topo h2 { color: var(--preto); }
+  .slide.revisao .rodape { border-top-color: var(--menta); color: rgba(255,255,255,.8); }
+  .slide.revisao .rodape b { color: var(--menta); }
+  .slide.revisao ul.top > li::before { background: var(--menta); }
+  .slide.revisao strong { color: var(--menta); }
+  .logo-branca { width: 250px; height: 190px; margin-top: -14px; border-radius: 24px; background: #fff; display: grid; place-items: center; }
+  .logo-branca img { width: 220px; margin: 0; }
+
+  /* Capa */
+  .slide.capa { padding: 0; background: var(--fundo); }
+  .capa .faixa { position: absolute; left: 0; top: 0; bottom: 0; width: 640px; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa::after { content: ""; position: absolute; left: -160px; top: -160px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 70px; top: 250px; width: 580px; height: 580px; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .anel { position: absolute; right: -210px; bottom: -210px; width: 500px; height: 500px; border-radius: 50%; border: 76px solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 120px; top: 90px; width: 110px; height: 110px; border-radius: 50%; border: 24px solid var(--menta); }
+  .capa .logo { position: absolute; left: 640px; right: 0; top: 70px; text-align: center; }
+  .capa .logo img { width: 400px; }
+  .capa .texto { position: absolute; left: 790px; right: 120px; top: 450px; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; font-size: 30px; letter-spacing: .16em; text-transform: uppercase; color: var(--verde); margin-bottom: 12px; }
+  .capa h1 { font-size: 130px; line-height: 1; margin-bottom: 30px; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 38px; padding: 14px 30px; border-radius: 14px; }
+  .capa .insta { position: absolute; left: 60px; bottom: 50px; color: #fff; font-weight: 700; font-size: 30px; }
+
+  /* Encerramento */
+  .slide.final { padding: 0; display: grid; place-items: center; background: var(--fundo); }
+  .final .fio { position: absolute; left: 300px; top: 0; bottom: 0; width: 10px; background: var(--menta); border-radius: 10px; }
+  .final .conteudo { text-align: center; position: relative; }
+  .final img { width: 560px; }
+  .final p { font-size: 36px; color: var(--cinza); margin: 20px 0 0; }
+  .final p b { color: var(--roxo); }
+  .final .anel { position: absolute; right: -160px; bottom: -160px; width: 480px; height: 480px; border-radius: 50%; border: 76px solid var(--roxo); }
+
+  .pequeno { font-size: 29px; color: var(--cinza); }
+  .centro { text-align: center; }
+  .mt { margin-top: 34px; }
+
+  /* Animação suave de entrada (só na tela) */
+  @media screen {
+    .card, .mini, .passo { animation: entra .6s ease both; }
+    .card:nth-child(2), .mini:nth-child(2), .passo:nth-child(3) { animation-delay: .12s; }
+    .card:nth-child(3), .mini:nth-child(3), .passo:nth-child(5) { animation-delay: .24s; }
+    .card:nth-child(4), .mini:nth-child(4), .passo:nth-child(7) { animation-delay: .36s; }
+    @keyframes entra { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+</head>
+<body>
+
+<!-- 1 · CAPA -->
+<section class="slide capa">
+  <div class="faixa"></div>
+  <div class="arte">{{svg:enzima}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="logo"><img src="{{logo}}" alt="Deschamps Biologia"></div>
+  <div class="texto">
+    <div class="tipo">1º ano</div>
+    <h1 style="font-size:92px">Proteínas e enzimas</h1>
+    <div class="barra">Aminoácidos, estrutura e catálise</div>
+  </div>
+  <div class="insta">@deschamps.bio</div>
+  <aside class="notas">Abrir perguntando: por que a clara do ovo fica branca e dura quando cozinha? Planejamento 2027, 1º trimestre (Bioquímica). Fontes: Biologia Total (Jubilut), Bioquímica (04 Proteínas); IESDE Pré-vestibular, Biologia (Proteínas); Lehninger, Princípios de Bioquímica, cap. 8 (enzimas).</aside>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Aminoácidos</div><h2>O aminoácido</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Proteínas são <strong>macromoléculas de aminoácidos</strong> (C, H, O, N e geralmente S)</li><li>Aminoácido: <strong>carbono central</strong> + grupo <strong>amina</strong> + <strong>carboxila</strong> + H + <strong>radical R</strong></li><li>O <strong>radical R</strong> é o que muda de um aminoácido para outro</li><li>São <strong>20</strong> aminoácidos nas proteínas</li></ul>
+      <div><div class="quad ">{{svg:aminoacido}}</div><div class="legenda">Carbono central e o radical R</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia.</aside>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Aminoácidos</div><h2>Naturais e essenciais</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="cards c2">
+      <div class="card"><h3>Naturais (não essenciais)</h3><ul class="top"><li>O corpo <strong>produz</strong></li><li>Podem ser feitos a partir de outros</li></ul></div>
+      <div class="card dest"><h3>Essenciais</h3><ul class="top verde"><li>O corpo <strong>não produz</strong></li><li>Precisam vir da <strong>alimentação</strong></li><li>Para adultos são <strong>9</strong></li></ul></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Nove essenciais: fenilalanina, histidina, isoleucina, leucina, lisina, metionina, treonina, triptofano e valina. Arroz com feijão se complementam. Atenção: o IESDE lista a tirosina como essencial, o que está desatualizado. Conferido em fontes de nutrição (USP).</aside>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Ligação peptídica</div><h2>Ligação peptídica</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Une a <strong>carboxila</strong> de um aminoácido à <strong>amina</strong> do outro</li><li>Libera <strong>água</strong>: síntese por <strong>desidratação</strong></li><li><strong>n aminoácidos → n − 1 ligações</strong> peptídicas</li><li>Dipeptídeo, tripeptídeo... <strong>polipeptídeo</strong></li></ul>
+      <div><div class="quad verde">{{svg:peptideo}}</div><div class="legenda">Aminoácidos unidos em cadeia</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Fonte: Biologia Total (Jubilut), Bioquímica.</aside>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Estrutura</div><h2>Quatro níveis de estrutura</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="grade">
+      <div class="mini"><h4>Primária</h4><strong>Sequência</strong> de aminoácidos</div>
+      <div class="mini"><h4>Secundária</h4><strong>Hélice</strong> ou folha, por ligações de hidrogênio</div>
+      <div class="mini"><h4>Terciária</h4><strong>Dobras</strong> da cadeia no espaço</div>
+      <div class="mini"><h4>Quaternária</h4><strong>Várias cadeias</strong> juntas (ex.: hemoglobina)</div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">A forma determina a função. Anemia falciforme: troca de um aminoácido na hemoglobina muda a forma e a função. Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia.</aside>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Desnaturação</div><h2>Desnaturação</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li><strong>Calor, pH ou químicos</strong> desfazem a forma da proteína</li><li>A proteína <strong>perde a função</strong></li><li>A <strong>sequência de aminoácidos não muda</strong></li><li>Ex.: clara de ovo cozida, febre muito alta</li></ul>
+      <div><div class="quad ">{{svg:ovo}}</div><div class="legenda">A clara cozida não volta a ser crua</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Fonte: Biologia Total (Jubilut), Bioquímica.</aside>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Funções</div><h2>Funções das proteínas</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="grade">
+      <div class="mini"><h4>Estrutural</h4>Colágeno, queratina</div>
+      <div class="mini"><h4>Enzimática</h4>Enzimas digestivas</div>
+      <div class="mini"><h4>Transporte</h4>Hemoglobina (O₂)</div>
+      <div class="mini"><h4>Hormonal</h4>Insulina</div>
+      <div class="mini"><h4>Defesa</h4>Anticorpos</div>
+      <div class="mini"><h4>Contrátil</h4>Actina e miosina</div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia.</aside>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Enzimas</div><h2>Enzimas: catalisadores</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="l1">
+      <ul class="top"><li>Aceleram reações <strong>diminuindo a energia de ativação</strong></li><li><strong>Não são consumidas</strong>: agem de novo</li><li>São <strong>específicas</strong>: o substrato encaixa no <strong>sítio ativo</strong></li><li>Modelo <strong>chave-fechadura</strong></li></ul>
+      <div><div class="quad ">{{svg:grafico}}</div><div class="legenda">Atividade enzimática e temperatura</div></div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Mostrar a ficha 3D da enzima no site. Fonte: Lehninger cap. 8; Biologia Total (Jubilut), Bioquímica.</aside>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Enzimas</div><h2>Como a enzima age</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="fluxo">
+      <div class="passo g"><div class="n">1</div><h4>Encaixe</h4>Substrato entra no sítio ativo</div>
+      <div class="seta">→</div>
+      <div class="passo g"><div class="n">2</div><h4>Complexo</h4>Enzima–substrato: a reação ocorre</div>
+      <div class="seta">→</div>
+      <div class="passo g"><div class="n">3</div><h4>Liberação</h4>Produtos saem; enzima livre</div>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Fonte: Lehninger cap. 8; Biologia Total (Jubilut), Bioquímica.</aside>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Fatores</div><h2>O que afeta a atividade</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <table>
+      <thead><tr><th style="width:25%">Fator</th><th style="width:75%">Efeito</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Temperatura</strong></td><td>Aumenta até a temperatura ótima; acima dela, a enzima <strong>desnatura</strong></td></tr>
+        <tr><td><strong>pH</strong></td><td>Cada enzima tem um <strong>pH ótimo</strong> (pepsina: ácido; enzimas do intestino: básico)</td></tr>
+        <tr><td><strong>Substrato</strong></td><td>Mais substrato, mais velocidade, até a <strong>saturação</strong></td></tr>
+        <tr><td><strong>Inibidores</strong></td><td>Moléculas que ocupam ou alteram o sítio ativo</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Cofatores: apoenzima + cofator (íon ou coenzima, muitas vezes vitamina) = holoenzima. Fonte: Biologia Total (Jubilut), Bioquímica; Lehninger.</aside>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="topo"><div><div class="rot">Pegadinhas</div><h2>Não confunda</h2></div><img src="{{logo}}" alt=""></div>
+  <div class="corpo">
+    <div class="alerta">
+      <span class="tag">Atenção</span>
+      <p style="margin:0 0 20px">Na desnaturação a proteína perde a <strong>forma</strong>, mas <strong>não</strong> a sequência de aminoácidos.</p>
+      <p style="margin:0">Enzimas <strong>não fornecem energia</strong> à reação: elas <strong>diminuem a energia de ativação</strong>. E <strong>não são gastas</strong> na reação.</p>
+    </div>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Fonte: Biologia Total (Jubilut), Bioquímica; Lehninger.</aside>
+</section>
+
+<!-- 12 -->
+<section class="slide revisao">
+  <div class="topo"><div><div class="rot">Revisão</div><h2>Pegadinhas de prova</h2></div><div class="logo-branca"><img src="{{logo}}" alt=""></div></div>
+  <div class="corpo">
+    <ul class="top"><li>20 aminoácidos; <strong>9 essenciais</strong></li><li>n aminoácidos → <strong>n − 1</strong> ligações</li><li>Estrutura primária = <strong>sequência</strong></li><li>Desnaturação: muda a forma, <strong>não</strong> a sequência</li><li>Enzimas: <strong>sítio ativo</strong>, específicas, não consumidas</li><li>Temperatura e <strong>pH ótimos</strong></li></ul>
+  </div>
+  <div class="rodape"><span>@deschamps.bio</span><span><b>Deschamps</b> | Biologia</span></div>
+  <aside class="notas">Revisar com perguntas rápidas. Indicar os flashcards, o mapa mental e a ficha 3D da enzima no site Biochamps.</aside>
+</section>
+
+<!-- 13 · ENCERRAMENTO -->
+<section class="slide final">
+  <div class="fio"></div>
+  <div class="anel"></div>
+  <div class="conteudo">
+    <img src="{{logo}}" alt="Deschamps Biologia">
+    <p>@deschamps.bio</p>
+  </div>
+</section>
+
+</body>
+</html>

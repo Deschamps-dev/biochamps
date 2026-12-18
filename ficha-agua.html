@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>A molécula de água · Fichas interativas · Biochamps | Deschamps Biologia</title>
+  <meta name="description" content="Materiais de Biologia para o ensino médio: apostilas, flashcards, mapas mentais e fichas interativas, de graça. Deschamps Biologia.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#3815E8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=202612181345">
+</head>
+<body data-pagina="ficha" data-secao="fichas.html">
+  <main>
+    <section class="secao ficha">
+      <div class="container">
+        <a href="fichas.html" class="voltar">‹ Fichas</a>
+        <div class="ficha-topo">
+          <span class="deck-chip ficha-chip">1º ano · Bioquímica</span>
+          <h1>A molécula de água</h1>
+          <p>Veja a água polar em 3D, as ligações de hidrogênio entre as moléculas e o sal se dissolvendo, com cada íon cercado de água.</p>
+        </div>
+
+        <div class="f3d">
+          <div class="f3d-palco" id="f3d-palco">
+            <p class="f3d-carregando" id="f3d-carregando">Carregando o modelo 3D...</p>
+            <div class="f3d-info" id="f3d-info" hidden><strong></strong><span></span><button aria-label="Fechar">×</button></div>
+            <span class="f3d-dica">☝ arraste para girar · dois dedos para zoom</span>
+          </div>
+          <div class="f3d-partes" id="f3d-partes" aria-label="Partes do modelo"></div>
+          <div class="f3d-passos">
+            <div class="f3d-pontos" id="f3d-pontos"></div>
+            <h2 id="f3d-passo-titulo"></h2>
+            <p id="f3d-passo-texto"></p>
+            <div class="f3d-nav">
+              <button class="botao secundario" id="f3d-ant">‹ Voltar</button>
+              <button class="botao" id="f3d-prox">Próximo ›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ficha-bloco">
+          <h2><span class="faixa">Pratique</span></h2>
+          <div id="atividades-area"></div>
+        </div>
+
+        <div class="botoes ficha-links">
+          <a class="botao" href="flashcards.html?b=1ano-agua-sais">Flashcards: Água e sais</a>
+          <a class="botao secundario" href="mapas.html?m=1ano-agua-sais">Mapa mental: Água e sais</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="application/json" id="atividades">
+  {
+    "ordenar": {
+      "titulo": "O sal se dissolve",
+      "instrucao": "Ordene o que acontece quando o sal de cozinha é colocado na água.",
+      "etapas": [
+        "Os cristais de NaCl entram em contato com a água",
+        "Os polos da água atraem os íons Na⁺ e Cl⁻",
+        "O oxigênio (δ−) se volta para o Na⁺ e os hidrogênios (δ+) para o Cl⁻",
+        "Os íons se separam do cristal",
+        "Cada íon fica cercado por moléculas de água"
+      ]
+    },
+    "perguntas": [
+      {
+        "p": "A água é uma molécula polar porque",
+        "opcoes": [
+          "O oxigênio atrai mais os elétrons que o hidrogênio",
+          "Tem só um átomo",
+          "É apolar como o óleo",
+          "Não forma ligações"
+        ],
+        "certa": 0,
+        "explica": "O oxigênio fica parcialmente negativo (δ−) e os hidrogênios, parcialmente positivos (δ+)."
+      },
+      {
+        "p": "A atração entre o hidrogênio de uma molécula de água e o oxigênio de outra é a ligação",
+        "opcoes": [
+          "De hidrogênio",
+          "Peptídica",
+          "Glicosídica",
+          "Éster"
+        ],
+        "certa": 0,
+        "explica": "As ligações de hidrogênio explicam a coesão e o alto calor específico da água."
+      },
+      {
+        "p": "O suor resfria o corpo porque a água",
+        "opcoes": [
+          "Retira calor ao evaporar",
+          "Tem baixo calor específico",
+          "Dissolve gorduras",
+          "Produz frio"
+        ],
+        "certa": 0,
+        "explica": "Para evaporar, a água absorve muito calor da pele."
+      },
+      {
+        "p": "O mineral presente na hemoglobina é o",
+        "opcoes": [
+          "Ferro",
+          "Magnésio",
+          "Iodo",
+          "Flúor"
+        ],
+        "certa": 0,
+        "explica": "A falta de ferro causa anemia ferropriva. O magnésio está na clorofila."
+      }
+    ]
+  }
+  </script>
+  <script type="importmap">
+  { "imports": { "three": "./assets/vendor/three/three.module.min.js", "three/addons/": "./assets/vendor/three/" } }
+  </script>
+  <script src="assets/js/site.js?v=202612181345"></script>
+  <script src="assets/js/fichas/atividades.js?v=202612181345"></script>
+  <script type="module" src="assets/js/fichas/agua.js?v=202612181345"></script>
+</body>
+</html>

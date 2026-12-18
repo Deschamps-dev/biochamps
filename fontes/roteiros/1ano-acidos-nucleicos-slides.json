@@ -1,0 +1,230 @@
+{
+ "nome": "1ano-acidos-nucleicos-slides",
+ "titulo": "Ácidos nucleicos",
+ "serie": "1º ano",
+ "tema": "acidos-nucleicos",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Ácidos nucleicos",
+   "tam": 96,
+   "sub": "DNA, RNA e ATP",
+   "svg": "dna",
+   "notas": "Abrir perguntando: onde fica a 'receita' que faz você ter a cor dos seus olhos? Planejamento 2027, 1º trimestre (Bioquímica). Fontes: Biologia Total (Jubilut), Bioquímica (06 Ácidos nucleicos); IESDE Pré-vestibular, Biologia."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Nucleotídeo",
+   "titulo": "O nucleotídeo",
+   "svg": "nucleotideo",
+   "legenda": "Fosfato + pentose + base",
+   "itens": [
+    "DNA e RNA são **polímeros de nucleotídeos**",
+    "Nucleotídeo = **fosfato + pentose + base nitrogenada**",
+    "Pentose: **desoxirribose** (DNA) ou **ribose** (RNA)",
+    "Fosfato e açúcar formam o **esqueleto** da fita"
+   ],
+   "notas": "Mostrar a ficha 3D DNA e RNA no site (passo 1). Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Bases",
+   "titulo": "Bases nitrogenadas",
+   "cards": [
+    {
+     "t": "Purinas",
+     "itens": [
+      "**Dois anéis**",
+      "**Adenina (A)** e **guanina (G)**"
+     ]
+    },
+    {
+     "t": "Pirimidinas",
+     "dest": true,
+     "itens": [
+      "**Um anel**",
+      "**Citosina (C)**, **timina (T)** e **uracila (U)**"
+     ]
+    }
+   ],
+   "notas": "Macete: 'PURo AGora' (purinas A e G). T só no DNA; U só no RNA. Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia.",
+   "cols": 2
+  },
+  {
+   "tipo": "l1",
+   "rot": "DNA",
+   "titulo": "A dupla-hélice",
+   "svg": "dna",
+   "legenda": "Modelo de Watson e Crick (1953)",
+   "itens": [
+    "Duas fitas enroladas em **dupla-hélice**",
+    "Fitas **complementares** e **antiparalelas**",
+    "**A–T** (2 ligações de H) e **C–G** (3 ligações de H)",
+    "Regra de Chargaff: **A = T** e **C = G**"
+   ],
+   "notas": "Rosalind Franklin obteve as imagens de difração de raios X usadas no modelo. Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Pareamento",
+   "titulo": "Calculando bases",
+   "passos": [
+    [
+     "Dado",
+     "30% de A"
+    ],
+    [
+     "Pareamento",
+     "T = A = 30%"
+    ],
+    [
+     "Resto",
+     "C + G = 40% → C = G = 20%"
+    ]
+   ],
+   "notas": "Exercício típico de prova. Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "verde": true
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Duplicação",
+   "titulo": "Duplicação semiconservativa",
+   "passos": [
+    [
+     "Abrir",
+     "A **helicase** separa as fitas"
+    ],
+    [
+     "Copiar",
+     "A **DNA polimerase** monta a fita nova"
+    ],
+    [
+     "Resultado",
+     "Cada DNA: **1 fita antiga + 1 nova**"
+    ]
+   ],
+   "notas": "Experimento de Meselson e Stahl (1958) confirmou o modelo semiconservativo. Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "DNA × RNA",
+   "titulo": "Comparando",
+   "cab": [
+    "",
+    "DNA",
+    "RNA"
+   ],
+   "linhas": [
+    [
+     "Fitas",
+     "**Dupla**",
+     "**Simples**"
+    ],
+    [
+     "Pentose",
+     "Desoxirribose",
+     "**Ribose**"
+    ],
+    [
+     "Bases",
+     "A, T, C, G",
+     "A, **U**, C, G"
+    ],
+    [
+     "Função",
+     "Guarda a informação",
+     "Leva a informação e faz proteínas"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia.",
+   "larg": [
+    0.24,
+    0.38,
+    0.38
+   ]
+  },
+  {
+   "tipo": "grade",
+   "rot": "RNA",
+   "titulo": "Tipos de RNA",
+   "minis": [
+    [
+     "RNAm",
+     "**Mensageiro**: leva a mensagem do DNA"
+    ],
+    [
+     "RNAt",
+     "**Transportador**: leva aminoácidos"
+    ],
+    [
+     "RNAr",
+     "**Ribossômico**: forma os ribossomos"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Dogma central",
+   "titulo": "Do gene à proteína",
+   "passos": [
+    [
+     "DNA",
+     "Guarda a informação"
+    ],
+    [
+     "Transcrição",
+     "DNA → **RNA**"
+    ],
+    [
+     "Tradução",
+     "RNA → **proteína**"
+    ]
+   ],
+   "notas": "Detalhes em Genética/Biologia molecular. Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "verde": true
+  },
+  {
+   "tipo": "l1",
+   "rot": "ATP",
+   "titulo": "ATP: a moeda de energia",
+   "svg": "replicacao",
+   "legenda": "Nucleotídeos também guardam energia",
+   "itens": [
+    "**Adenina + ribose + 3 fosfatos**",
+    "Energia guardada nas ligações entre os fosfatos",
+    "ATP → ADP + fosfato **libera energia**",
+    "Usada na contração muscular, no transporte e na síntese de moléculas"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Pegadinhas",
+   "titulo": "Não confunda",
+   "tag": "Atenção",
+   "paragrafos": [
+    "**Uracila** só no RNA; **timina** só no DNA. A **ribose** está no RNA e no ATP.",
+    "Duplicação é **semiconservativa**: as duas moléculas-filhas têm uma fita antiga, não uma molécula 'toda nova' e outra 'toda antiga'."
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Nucleotídeo: **fosfato + pentose + base**",
+    "Purinas: **A e G**; pirimidinas: C, T, U",
+    "A–T (2 H) e **C–G (3 H)**",
+    "Chargaff: A = T, C = G",
+    "RNA: fita simples, **ribose, uracila**",
+    "ATP: **adenina + ribose + 3 fosfatos**"
+   ],
+   "notas": "Revisar com perguntas rápidas. Indicar os flashcards, o mapa mental e a ficha 3D DNA e RNA no site Biochamps."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

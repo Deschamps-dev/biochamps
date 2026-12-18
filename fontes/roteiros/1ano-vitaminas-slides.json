@@ -1,0 +1,222 @@
+{
+ "nome": "1ano-vitaminas-slides",
+ "titulo": "Vitaminas",
+ "serie": "1º ano",
+ "tema": "vitaminas",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Vitaminas",
+   "tam": 120,
+   "sub": "Pequenas quantidades, grandes funções",
+   "svg": "prato",
+   "notas": "Abrir perguntando: por que os marinheiros das grandes navegações tinham gengivas sangrando? Planejamento 2027, 1º trimestre (Bioquímica). Fontes: Biologia Total (Jubilut), Bioquímica (05 Vitaminas); IESDE Pré-vestibular, Biologia (Vitaminas); Guia Alimentar para a População Brasileira (Ministério da Saúde, 2014)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "O que são",
+   "titulo": "Vitaminas",
+   "svg": "citrico",
+   "legenda": "Frutas cítricas: vitamina C",
+   "itens": [
+    "Substâncias **orgânicas** necessárias em **pequenas quantidades**",
+    "Não fornecem energia nem formam estruturas",
+    "Muitas funcionam como **coenzimas**",
+    "A falta causa **avitaminoses** (doenças de carência)"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Classificação",
+   "titulo": "Dois grupos",
+   "cards": [
+    {
+     "t": "Lipossolúveis: A, D, E, K",
+     "itens": [
+      "Dissolvem-se em **gordura**",
+      "São **armazenadas** (fígado)",
+      "Excesso pode **intoxicar**"
+     ]
+    },
+    {
+     "t": "Hidrossolúveis: B e C",
+     "dest": true,
+     "itens": [
+      "Dissolvem-se em **água**",
+      "Excesso sai na **urina**",
+      "Precisam de **ingestão regular**"
+     ]
+    }
+   ],
+   "notas": "Macete: 'ADEK' são lipossolúveis. Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "cols": 2
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Lipossolúveis",
+   "titulo": "Vitaminas A, D, E e K",
+   "cab": [
+    "Vitamina",
+    "Função",
+    "Carência",
+    "Fontes"
+   ],
+   "linhas": [
+    [
+     "**A**",
+     "Visão (rodopsina), pele e mucosas",
+     "Cegueira noturna, xeroftalmia",
+     "Fígado, gema; betacaroteno da cenoura"
+    ],
+    [
+     "**D**",
+     "Absorção de **cálcio**",
+     "**Raquitismo**",
+     "Sol na pele; peixes, gema"
+    ],
+    [
+     "**E**",
+     "Antioxidante",
+     "Rara",
+     "Óleos vegetais, castanhas"
+    ],
+    [
+     "**K**",
+     "**Coagulação**",
+     "Hemorragias",
+     "Folhas verdes; bactérias intestinais"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia.",
+   "larg": [
+    0.12,
+    0.3,
+    0.26,
+    0.32
+   ],
+   "peq": true
+  },
+  {
+   "tipo": "l1",
+   "rot": "Vitamina D",
+   "titulo": "Vitamina D e o sol",
+   "svg": "sol",
+   "legenda": "Raios UV ativam a vitamina D",
+   "itens": [
+    "Na pele, um derivado do **colesterol** vira vitamina D com **raios UV**",
+    "Ajuda o intestino a **absorver cálcio**",
+    "Falta: **raquitismo** (crianças) e osteomalácia (adultos)",
+    "Pouca exposição ao sol aumenta o risco"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Hidrossolúveis",
+   "titulo": "Complexo B e vitamina C",
+   "cab": [
+    "Vitamina",
+    "Carência",
+    "Fontes"
+   ],
+   "linhas": [
+    [
+     "**B1** (tiamina)",
+     "**Beribéri**",
+     "Cereais integrais, leguminosas"
+    ],
+    [
+     "**B3** (niacina)",
+     "**Pelagra**",
+     "Carnes, peixes, amendoim"
+    ],
+    [
+     "**B9** (ácido fólico)",
+     "Anemia; malformações do tubo neural",
+     "Folhas verde-escuras, feijão"
+    ],
+    [
+     "**B12**",
+     "**Anemia perniciosa**",
+     "**Só origem animal**"
+    ],
+    [
+     "**C**",
+     "**Escorbuto**",
+     "Frutas cítricas, acerola, goiaba"
+    ]
+   ],
+   "notas": "B2: queilose. B6: dermatites. Cozinhar por muito tempo destrói parte das hidrossolúveis. Fonte: Biologia Total (Jubilut), Bioquímica; IESDE Pré-vestibular, Biologia.",
+   "larg": [
+    0.3,
+    0.35,
+    0.35
+   ],
+   "peq": true
+  },
+  {
+   "tipo": "l1",
+   "rot": "Visão",
+   "titulo": "Vitamina A e a visão",
+   "svg": "olho",
+   "legenda": "Rodopsina: pigmento da retina",
+   "itens": [
+    "Forma a **rodopsina**, pigmento da retina",
+    "Falta: **cegueira noturna** e xeroftalmia",
+    "**Betacaroteno** (cenoura, abóbora, manga) vira vitamina A",
+    "Excesso por suplementos pode intoxicar"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Alimentação",
+   "titulo": "Guia Alimentar",
+   "cards": [
+    {
+     "t": "In natura",
+     "txt": "Frutas, verduras, legumes, arroz, feijão, ovos, carnes, leite: a **base**"
+    },
+    {
+     "t": "Ingredientes",
+     "txt": "Óleos, sal e açúcar: com **moderação**"
+    },
+    {
+     "t": "Ultraprocessados",
+     "dest": true,
+     "txt": "Salgadinhos, refrigerantes, biscoitos recheados: **evitar**"
+    }
+   ],
+   "notas": "Guia Alimentar para a População Brasileira (Ministério da Saúde, 2014): 'a regra de ouro' é preferir alimentos in natura ou minimamente processados."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Pegadinhas",
+   "titulo": "Não confunda",
+   "tag": "Atenção",
+   "paragrafos": [
+    "Vitaminas **não fornecem energia**. Lipossolúveis: **A, D, E, K**. A **B12** só existe naturalmente em alimentos **de origem animal**.",
+    "Escorbuto = falta de **C**; raquitismo = falta de **D**; cegueira noturna = falta de **A**; hemorragias = falta de **K**."
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Bioquímica."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Vitaminas: orgânicas, **pequenas doses**, muitas são coenzimas",
+    "**ADEK**: lipossolúveis, armazenadas",
+    "B e C: hidrossolúveis, excesso na **urina**",
+    "D: **sol** + cálcio nos ossos",
+    "B12: **origem animal**",
+    "C: **escorbuto**"
+   ],
+   "notas": "Revisar com perguntas rápidas. Indicar os flashcards, o mapa mental e a ficha 3D das vitaminas no site Biochamps."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

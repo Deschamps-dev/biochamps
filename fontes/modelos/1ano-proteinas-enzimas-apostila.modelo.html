@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Proteínas e enzimas · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:enzima}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:42pt">Proteínas e enzimas</h1>
+    <div class="barra">Bioquímica · aminoácidos e catálise</div>
+    <p class="sub">Como os aminoácidos formam as proteínas e como as enzimas aceleram as reações da vida.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que são proteínas</li>
+    <li>Aminoácidos</li>
+    <li>A ligação peptídica</li>
+    <li>A estrutura das proteínas</li>
+    <li>Desnaturação</li>
+    <li>Funções das proteínas</li>
+    <li>Enzimas: catalisadores biológicos</li>
+    <li>Como a enzima funciona</li>
+    <li>Fatores que afetam a atividade enzimática</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta apostila cobre duas semanas de aula. Os <strong>gráficos de atividade enzimática</strong> (capítulo 9) caem muito no ENEM: treine a leitura deles. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que são proteínas</h2></div>
+  <p>As <strong>proteínas</strong> são <strong>macromoléculas</strong>, isto é, moléculas muito grandes, formadas por unidades chamadas <strong>aminoácidos</strong>. Além de carbono, hidrogênio e oxigênio, todas têm <strong>nitrogênio</strong>, e a maioria tem também <strong>enxofre</strong>.</p>
+  <p>Depois da água, as proteínas são as substâncias mais abundantes nas células animais. Quase tudo o que uma célula faz depende de proteínas: acelerar reações (enzimas), transportar oxigênio (hemoglobina), transmitir mensagens (hormônios), formar estruturas (colágeno) e defender o corpo (anticorpos).</p>
+  <div class="fig">
+    <div class="arte">{{svg:peptideo}}</div>
+    <div class="leg"><strong>Uma proteína é um "colar" de aminoácidos.</strong> Existem 20 tipos de aminoácidos, combinados em sequências diferentes, como letras formando palavras.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O que diferencia uma proteína de outra é o <strong>número</strong>, o <strong>tipo</strong> e a <strong>sequência</strong> dos aminoácidos. A insulina bovina tem 51 aminoácidos; a hemoglobina humana tem 574.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Aminoácidos</h2></div>
+  <p>Todo aminoácido tem um <strong>carbono central</strong> (carbono alfa) ligado a quatro grupos:</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:aminoacido}}</div>
+    <div class="leg"><strong>Fórmula geral de um aminoácido.</strong> O grupo R muda de um aminoácido para outro. Os outros três grupos são iguais em todos.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:32%">Grupo</th><th>Característica</th></tr></thead>
+    <tbody>
+      <tr><td>Amina (–NH₂)</td><td>Tem caráter <strong>básico</strong></td></tr>
+      <tr><td>Carboxila (–COOH)</td><td>Tem caráter <strong>ácido</strong></td></tr>
+      <tr><td>Hidrogênio (–H)</td><td>Um átomo de hidrogênio</td></tr>
+      <tr><td>Radical (–R)</td><td><strong>Varia</strong> de um aminoácido para outro: pode ser um simples H ou grupos mais complexos, com C, H, O, N e S</td></tr>
+    </tbody>
+  </table>
+  <h3>Essenciais e naturais</h3>
+  <p>Existem <strong>20 aminoácidos</strong> que formam as proteínas dos seres vivos. Plantas produzem todos eles. Nós, animais, produzimos alguns e precisamos obter outros pela alimentação.</p>
+  <div class="ciclos">
+    <div class="ciclo">
+      <h4>Naturais (não essenciais)</h4>
+      <ol>
+        <li>O corpo <strong>consegue produzir</strong>.</li>
+        <li>Ex.: alanina, glicina, glutamina, serina.</li>
+      </ol>
+    </div>
+    <div class="ciclo g">
+      <h4>Essenciais</h4>
+      <ol>
+        <li>O corpo <strong>não produz</strong>: precisam vir da <strong>alimentação</strong>.</li>
+        <li>No adulto são nove: fenilalanina, histidina, isoleucina, leucina, lisina, metionina, treonina, triptofano e valina.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Carnes, ovos e leite têm todos os aminoácidos essenciais. O <strong>arroz com feijão</strong> também é uma boa combinação: um fornece os aminoácidos que faltam no outro.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>A ligação peptídica</h2></div>
+  <p>Os aminoácidos se unem por <strong>ligações peptídicas</strong>, formadas entre o grupo <strong>carboxila</strong> de um aminoácido e o grupo <strong>amina</strong> do seguinte. Como nos carboidratos, a união libera uma molécula de <strong>água</strong>: é uma <strong>síntese por desidratação</strong>.</p>
+  <ul class="marcadores">
+    <li>Dois aminoácidos unidos formam um <strong>dipeptídeo</strong>; três, um tripeptídeo; muitos, um <strong>polipeptídeo</strong>. Uma proteína é formada por um ou mais polipeptídeos.</li>
+    <li>Na digestão, as ligações peptídicas são quebradas por <strong>hidrólise</strong>, no estômago e no intestino, e os aminoácidos são absorvidos.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Cada ligação une dois aminoácidos. Então, uma cadeia com <strong><em>n</em> aminoácidos</strong> tem <strong><em>n</em> − 1 ligações peptídicas</strong> e libera <em>n</em> − 1 moléculas de água ao ser formada. Uma proteína de 100 aminoácidos tem 99 ligações.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>A estrutura das proteínas</h2></div>
+  <p>Uma proteína não fica esticada como um fio. A cadeia se enrola e se dobra até assumir uma <strong>forma tridimensional</strong> própria, e é dessa forma que depende a sua função. Descrevemos a estrutura em quatro níveis:</p>
+  <table>
+    <thead><tr><th style="width:20%">Nível</th><th>O que é</th></tr></thead>
+    <tbody>
+      <tr><td>Primária</td><td>A <strong>sequência</strong> de aminoácidos, unidos por ligações peptídicas. Determina todos os outros níveis.</td></tr>
+      <tr><td>Secundária</td><td>A cadeia se enrola em <strong>hélice</strong> (alfa-hélice) ou forma folhas pregueadas, mantidas por <strong>ligações de hidrogênio</strong>.</td></tr>
+      <tr><td>Terciária</td><td>A hélice se dobra sobre si mesma e forma uma estrutura <strong>tridimensional</strong>, globular ou fibrosa.</td></tr>
+      <tr><td>Quaternária</td><td>Duas ou mais <strong>cadeias polipeptídicas</strong> se associam numa só proteína. Ex.: a <strong>hemoglobina</strong> tem quatro cadeias, cada uma com um grupo heme que contém ferro.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte">{{svg:helice}}</div>
+    <div class="leg"><strong>Alfa-hélice.</strong> A cadeia de aminoácidos se enrola como uma mola, e as voltas são mantidas por ligações de hidrogênio.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Na <strong>anemia falciforme</strong>, a troca de <strong>um único aminoácido</strong> (ácido glutâmico por valina) na cadeia beta da hemoglobina muda a forma da proteína. As hemácias ficam em forma de foice e transportam mal o oxigênio. Uma mudança na estrutura primária altera tudo.</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Desnaturação</h2></div>
+  <p>Quando uma proteína é submetida a <strong>temperatura elevada</strong>, a <strong>variações de pH</strong> ou a certas substâncias (como a ureia), as ligações que mantêm sua forma se rompem e ela perde a configuração espacial. Com isso, perde também sua <strong>atividade biológica</strong>. Esse processo é a <strong>desnaturação</strong>.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:ovo}}</div>
+    <div class="leg"><strong>Clara cozida.</strong> O calor desnatura a albumina: a clara fica branca e sólida e não volta a ser transparente quando esfria.</div>
+  </div>
+  <ul class="marcadores">
+    <li>Na desnaturação, a <strong>sequência de aminoácidos não muda</strong>: nenhuma ligação peptídica é rompida. O que se perde é a forma.</li>
+    <li>Na maioria dos casos, especialmente por calor ou pH extremos, a desnaturação é <strong>irreversível</strong>. Algumas proteínas, em condições suaves, podem recuperar a forma original.</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Desnaturação ≠ digestão.</strong> Na digestão, as ligações peptídicas são quebradas por hidrólise e a proteína vira aminoácidos. Na desnaturação, a cadeia continua inteira, só perde a forma.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Funções das proteínas</h2></div>
+  <table>
+    <thead><tr><th style="width:22%">Função</th><th>O que faz</th><th style="width:28%">Exemplos</th></tr></thead>
+    <tbody>
+      <tr><td>Estrutural</td><td>Forma estruturas do corpo, como pele, tendões, cartilagens, unhas, pelos, e participa das membranas</td><td>Colágeno, elastina, queratina</td></tr>
+      <tr><td>Enzimática</td><td>Acelera (catalisa) reações químicas</td><td>Amilase, pepsina, tripsina, catalase</td></tr>
+      <tr><td>Transporte</td><td>Transporta substâncias</td><td>Hemoglobina (O₂ no sangue), mioglobina (O₂ nos músculos)</td></tr>
+      <tr><td>Hormonal</td><td>Mensageiro químico</td><td>Insulina e glucagon (glicose do sangue), hormônio do crescimento</td></tr>
+      <tr><td>Defesa</td><td>Reconhece e neutraliza invasores</td><td>Anticorpos (imunoglobulinas)</td></tr>
+      <tr><td>Contrátil</td><td>Movimento e contração muscular</td><td>Actina e miosina</td></tr>
+      <tr><td>Coagulação</td><td>Forma o coágulo que estanca sangramentos</td><td>Fibrinogênio</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O <strong>leite materno</strong> contém <strong>anticorpos</strong>, que são proteínas. Eles protegem o bebê nos primeiros meses de vida. A <strong>insulina</strong> também é uma proteína, por isso não pode ser tomada por via oral: seria digerida no estômago.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Enzimas: catalisadores biológicos</h2></div>
+  <p>As <strong>enzimas</strong> são proteínas que funcionam como <strong>catalisadores</strong>: aumentam a velocidade das reações químicas sem serem consumidas. Ao final da reação, a enzima sai inalterada e pode ser usada de novo, milhares de vezes por segundo. Sem enzimas, a maioria das reações do metabolismo seria lenta demais para manter a vida.</p>
+  <h3>Energia de ativação</h3>
+  <p>Para uma reação acontecer, as moléculas precisam receber um "empurrão" inicial de energia, a <strong>energia de ativação</strong>. É como empurrar uma pedra até o alto de uma colina antes que ela role sozinha. As enzimas <strong>diminuem a energia de ativação</strong>, e por isso a reação fica muito mais rápida.</p>
+  <ul class="marcadores">
+    <li>Quase todas as enzimas são proteínas. A exceção são as <strong>ribozimas</strong>, moléculas de RNA com ação catalítica.</li>
+    <li>Como são proteínas, sua produção é comandada pelo <strong>DNA</strong>. É por meio das enzimas que o DNA controla o metabolismo.</li>
+    <li>Os nomes das enzimas costumam terminar em <strong>-ase</strong>: amilase (amido), lipase (lipídios), protease (proteínas), lactase (lactose).</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Enzimas <strong>não aumentam</strong> a energia de ativação, <strong>não são consumidas</strong> na reação e <strong>não mudam</strong> os produtos formados. Elas apenas fazem a reação acontecer mais depressa.</p>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>Como a enzima funciona</h2></div>
+  <p>A substância sobre a qual a enzima atua é o <strong>substrato</strong>. Ele se encaixa numa região específica da enzima, o <strong>sítio ativo</strong> (ou centro ativo), onde a reação acontece. Depois, os <strong>produtos</strong> se soltam e a enzima fica livre para um novo substrato.</p>
+  <div class="fig">
+    <div class="arte">{{svg:enzima}}</div>
+    <div class="leg"><strong>Encaixe enzima-substrato.</strong> O substrato (destaque) se encaixa no sítio ativo, como uma chave na fechadura.</div>
+  </div>
+  <h3>Especificidade</h3>
+  <p>O encaixe entre substrato e sítio ativo é muito preciso, por isso cada enzima atua sobre um substrato específico. Esse modelo é conhecido como <strong>chave-fechadura</strong>. Hoje se sabe que o sítio ativo também se ajusta um pouco ao substrato quando ele chega (<strong>encaixe induzido</strong>). A forma do sítio ativo depende da forma da enzima inteira: se a enzima se deforma, o substrato não encaixa mais.</p>
+  <h3>Cofatores e coenzimas</h3>
+  <p>Algumas enzimas só funcionam ligadas a outra substância, o <strong>cofator</strong>. A parte proteica sozinha (inativa) é a <strong>apoenzima</strong>; unida ao cofator, forma a <strong>holoenzima</strong>, ativa.</p>
+  <table>
+    <thead><tr><th style="width:26%">Tipo de cofator</th><th>Exemplos</th></tr></thead>
+    <tbody>
+      <tr><td>Íons metálicos</td><td>Zinco, ferro, magnésio, manganês, cobre</td></tr>
+      <tr><td>Coenzimas (orgânicas)</td><td>Muitas derivam de <strong>vitaminas</strong>, principalmente do complexo B</td></tr>
+    </tbody>
+  </table>
+  <h3>Zimogênios</h3>
+  <p>Algumas enzimas digestivas são produzidas na forma <strong>inativa</strong>, chamada <strong>zimogênio</strong>, e só são ativadas no local onde vão atuar. Assim não digerem as células que as produzem. Exemplos: o <strong>pepsinogênio</strong> vira pepsina no estômago; o <strong>tripsinogênio</strong>, feito no pâncreas, vira tripsina no intestino (duodeno).</p>
+</section>
+
+<!-- ============ 09 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">09</span><h2>Fatores que afetam a atividade enzimática</h2></div>
+  <h3>Temperatura</h3>
+  <p>Até certo ponto, o aumento da temperatura acelera as reações. Cada enzima tem uma <strong>temperatura ótima</strong>, em que sua atividade é máxima. Acima dela, a enzima começa a se <strong>desnaturar</strong> e a atividade cai rapidamente. Nas enzimas humanas, a temperatura ótima fica entre <strong>35 °C e 40 °C</strong>.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:grafico}}</div>
+    <div class="leg"><strong>Atividade × temperatura.</strong> A atividade sobe até a temperatura ótima (linha tracejada) e depois cai rapidamente, por desnaturação.</div>
+  </div>
+  <p>Em temperaturas baixas, as enzimas ficam pouco ativas, mas em geral não se desnaturam: ao reaquecer, voltam a funcionar. É por isso que a geladeira conserva os alimentos.</p>
+  <h3>pH</h3>
+  <p>Cada enzima também tem um <strong>pH ótimo</strong>. Fora dele, a forma da enzima se altera e a atividade diminui.</p>
+  <table>
+    <thead><tr><th style="width:30%">Enzima</th><th style="width:30%">Onde atua</th><th>pH ótimo aproximado</th></tr></thead>
+    <tbody>
+      <tr><td>Pepsina</td><td>Estômago</td><td>2 (ácido)</td></tr>
+      <tr><td>Amilase salivar (ptialina)</td><td>Boca</td><td>6,8 (quase neutro)</td></tr>
+      <tr><td>Tripsina</td><td>Intestino</td><td>8,5 (básico)</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Gráficos de atividade × temperatura e de atividade × pH têm a forma de um <strong>"sino"</strong>: sobem até o ponto ótimo e depois caem. Na prova, procure o pico do gráfico: ele indica a temperatura ou o pH ótimo daquela enzima.</p>
+  </div>
+  <h3>Concentração de substrato</h3>
+  <p>Com mais substrato, mais encontros com a enzima e mais velocidade, até que todos os sítios ativos estejam ocupados. A partir daí, a velocidade para de aumentar: as enzimas estão <strong>saturadas</strong>. O gráfico sobe e forma um "platô".</p>
+  <h3>Concentração de enzima</h3>
+  <p>Havendo substrato suficiente, quanto <strong>mais enzima</strong>, maior a velocidade da reação.</p>
+  <h3>Inibidores</h3>
+  <ul class="marcadores">
+    <li><strong>Inibidor competitivo</strong>: tem forma parecida com a do substrato e ocupa o sítio ativo, "competindo" com ele.</li>
+    <li><strong>Inibidor não competitivo</strong>: liga-se a outra região da enzima e muda sua forma, de modo que o substrato não encaixa.</li>
+    <li><strong>Retroinibição</strong> (feedback negativo): o produto final de uma sequência de reações, em excesso, inibe uma enzima do começo da sequência e freia a própria produção.</li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Bactérias que vivem em fontes termais têm enzimas que resistem a temperaturas próximas da fervura da água. Uma delas, a <strong>Taq polimerase</strong>, é usada em laboratório para copiar DNA, inclusive nos testes de PCR.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Proteínas: macromoléculas de <strong>aminoácidos</strong> (C, H, O, N e geralmente S).</li>
+      <li>Aminoácido: carbono central + <strong>amina</strong> + <strong>carboxila</strong> + H + <strong>radical R</strong> (o que varia). São 20.</li>
+      <li><strong>Essenciais</strong> vêm da dieta; <strong>naturais</strong> são produzidos pelo corpo.</li>
+      <li><strong>Ligação peptídica</strong> (desidratação): <em>n</em> aminoácidos → <em>n</em> − 1 ligações.</li>
+      <li>Estruturas: <strong>primária</strong> (sequência), secundária (hélice), terciária (dobras), quaternária (várias cadeias, ex.: hemoglobina).</li>
+      <li><strong>Desnaturação</strong>: perda da forma por calor, pH ou químicos; a sequência não muda.</li>
+      <li>Funções: estrutural, <strong>enzimática</strong>, transporte, hormonal, defesa, contrátil.</li>
+      <li>Enzimas <strong>diminuem a energia de ativação</strong>, são <strong>específicas</strong> (sítio ativo, chave-fechadura) e não são consumidas.</li>
+      <li>Apoenzima + cofator (íon ou <strong>coenzima</strong>, muitas vezes vitamina) = holoenzima.</li>
+      <li>Atividade depende de <strong>temperatura</strong> e <strong>pH</strong> ótimos, da concentração de substrato (saturação) e de inibidores.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>A unidade formadora das proteínas é o</p>
+    <ol>
+      <li>a) nucleotídeo.</li>
+      <li>b) monossacarídeo.</li>
+      <li>c) aminoácido.</li>
+      <li>d) ácido graxo.</li>
+      <li>e) glicerol.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span>Um polipeptídeo formado por 150 aminoácidos apresenta</p>
+    <ol>
+      <li>a) 150 ligações peptídicas.</li>
+      <li>b) 149 ligações peptídicas.</li>
+      <li>c) 151 ligações peptídicas.</li>
+      <li>d) 75 ligações peptídicas.</li>
+      <li>e) 300 ligações peptídicas.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span>Aminoácidos essenciais são aqueles que</p>
+    <ol class="longas">
+      <li>a) existem em maior quantidade nas proteínas.</li>
+      <li>b) o organismo não produz e precisa obter na alimentação.</li>
+      <li>c) são produzidos pelo fígado a partir de gordura.</li>
+      <li>d) só existem em alimentos vegetais.</li>
+      <li>e) não participam da formação de proteínas.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span>Ao fritar um ovo, a clara transparente fica branca e firme. Esse fenômeno é chamado de</p>
+    <ol class="longas">
+      <li>a) hidrólise, pois as ligações peptídicas são quebradas.</li>
+      <li>b) desnaturação, pois a proteína perde sua forma espacial.</li>
+      <li>c) digestão, pois a proteína vira aminoácidos.</li>
+      <li>d) síntese, pois novas proteínas são formadas.</li>
+      <li>e) saturação, pois os sítios ativos ficam ocupados.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span>As enzimas aceleram as reações químicas porque</p>
+    <ol class="longas">
+      <li>a) aumentam a energia de ativação.</li>
+      <li>b) diminuem a energia de ativação.</li>
+      <li>c) são consumidas na reação.</li>
+      <li>d) mudam os produtos da reação.</li>
+      <li>e) atuam sobre qualquer substrato.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span>A hemoglobina, formada por quatro cadeias polipeptídicas associadas, é um exemplo de proteína com estrutura</p>
+    <ol>
+      <li>a) primária apenas.</li>
+      <li>b) secundária apenas.</li>
+      <li>c) quaternária.</li>
+      <li>d) desnaturada.</li>
+      <li>e) linear.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>A pepsina atua no estômago e a tripsina no intestino. Se colocarmos pepsina num meio com pH 8,5, espera-se que ela</p>
+    <ol class="longas">
+      <li>a) funcione melhor, pois o pH é mais alto.</li>
+      <li>b) tenha sua atividade muito reduzida, pois seu pH ótimo é ácido, próximo de 2.</li>
+      <li>c) se transforme em tripsina.</li>
+      <li>d) aumente a energia de ativação.</li>
+      <li>e) não seja afetada, pois enzimas não dependem do pH.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>Num experimento, a velocidade de uma reação enzimática aumentou com a concentração de substrato até certo ponto e depois se manteve constante. Isso ocorreu porque</p>
+    <ol class="longas">
+      <li>a) a enzima foi desnaturada.</li>
+      <li>b) todos os sítios ativos das enzimas estavam ocupados (saturação).</li>
+      <li>c) o substrato acabou.</li>
+      <li>d) a temperatura diminuiu.</li>
+      <li>e) a enzima foi consumida.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>Sobre a temperatura e as enzimas humanas, é correto afirmar que</p>
+    <ol class="longas">
+      <li>a) quanto maior a temperatura, sempre maior a atividade.</li>
+      <li>b) a atividade é máxima perto de 35–40 °C e cai acima disso por desnaturação.</li>
+      <li>c) todas as enzimas têm a mesma temperatura ótima de 70 °C.</li>
+      <li>d) o frio destrói definitivamente as enzimas.</li>
+      <li>e) a temperatura não interfere na forma da enzima.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>Anticorpos presentes no leite materno, insulina e actina são, respectivamente, proteínas de função</p>
+    <ol class="longas">
+      <li>a) defesa, hormonal e contrátil.</li>
+      <li>b) enzimática, estrutural e defesa.</li>
+      <li>c) hormonal, defesa e transporte.</li>
+      <li>d) transporte, enzimática e hormonal.</li>
+      <li>e) defesa, transporte e estrutural.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Uma febre muito alta e prolongada pode ser perigosa para o organismo. Relacione esse perigo com o funcionamento das enzimas.</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">12</span>(Discursiva) Explique o modelo chave-fechadura e por que ele ajuda a entender a especificidade das enzimas.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. C.</strong> Proteínas são polímeros de aminoácidos. Nucleotídeos formam ácidos nucleicos; monossacarídeos formam polissacarídeos.</div>
+  <div class="item"><strong>2. B.</strong> <em>n</em> aminoácidos formam <em>n</em> − 1 ligações peptídicas: 150 − 1 = 149.</div>
+  <div class="item"><strong>3. B.</strong> Essenciais são os que o corpo não sintetiza; precisam vir da dieta.</div>
+  <div class="item"><strong>4. B.</strong> O calor desfaz a forma da albumina (desnaturação). As ligações peptídicas não são rompidas, então não é hidrólise nem digestão.</div>
+  <div class="item"><strong>5. B.</strong> As enzimas diminuem a energia de ativação, não são consumidas e não alteram os produtos.</div>
+  <div class="item"><strong>6. C.</strong> A associação de mais de uma cadeia polipeptídica caracteriza a estrutura quaternária.</div>
+  <div class="item"><strong>7. B.</strong> O pH ótimo da pepsina é ácido, próximo de 2. Em pH 8,5 sua forma se altera e a atividade cai muito.</div>
+  <div class="item"><strong>8. B.</strong> Com os sítios ativos todos ocupados, acrescentar substrato não aumenta mais a velocidade: as enzimas estão saturadas.</div>
+  <div class="item"><strong>9. B.</strong> A atividade aumenta até a temperatura ótima (35–40 °C nas enzimas humanas) e cai acima dela por desnaturação. O frio reduz a atividade, mas em geral não destrói a enzima.</div>
+  <div class="item"><strong>10. A.</strong> Anticorpos: defesa; insulina: hormônio; actina: contração muscular.</div>
+  <div class="item"><strong>11.</strong> Temperaturas muito acima da ótima alteram a forma das enzimas (desnaturação). O sítio ativo se deforma, o substrato não encaixa e as reações do metabolismo ficam lentas, o que pode prejudicar o funcionamento das células.</div>
+  <div class="item"><strong>12.</strong> O substrato se encaixa no sítio ativo da enzima como uma chave numa fechadura. Como o encaixe depende de formas complementares, cada enzima atua apenas sobre um substrato (ou poucos semelhantes), o que explica sua especificidade.</div>
+  </div>
+</section>
+
+</body>
+</html>

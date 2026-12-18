@@ -1774,6 +1774,846 @@
           ]
         }
       ]
+    },
+    {
+      "id": "1ano-agua-sais",
+      "titulo": "Água e sais minerais",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "material": "1ano-agua-sais-apostila",
+      "baralho": "1ano-agua-sais",
+      "capa": "agua-sais/agua.svg",
+      "descricao": "Polaridade, funções da água e os principais íons do corpo.",
+      "ramos": [
+        {
+          "t": "Química da vida",
+          "img": "agua-sais/gota.svg",
+          "filhos": [
+            {
+              "t": "Inorgânicas",
+              "n": "Água e sais minerais."
+            },
+            {
+              "t": "Orgânicas",
+              "n": "Carboidratos, lipídios, proteínas, vitaminas, ácidos nucleicos."
+            },
+            {
+              "t": "C, H, O, N",
+              "n": "Elementos mais frequentes."
+            }
+          ]
+        },
+        {
+          "t": "A molécula de água",
+          "img": "agua-sais/agua.svg",
+          "filhos": [
+            {
+              "t": "H₂O polar",
+              "n": "O (δ−) e H (δ+)."
+            },
+            {
+              "t": "Ligações de hidrogênio",
+              "n": "Unem as moléculas."
+            },
+            {
+              "t": "Coesão",
+              "n": "Tensão superficial."
+            },
+            {
+              "t": "Adesão",
+              "n": "Atração por substâncias polares."
+            }
+          ]
+        },
+        {
+          "t": "Funções da água",
+          "img": "agua-sais/termometro.svg",
+          "filhos": [
+            {
+              "t": "Solvente universal",
+              "n": "Meio das reações."
+            },
+            {
+              "t": "Hidrólise",
+              "n": "Quebra com entrada de água."
+            },
+            {
+              "t": "Transporte",
+              "n": "Sangue, seiva, ciclose."
+            },
+            {
+              "t": "Temperatura",
+              "n": "Alto calor específico; suor."
+            },
+            {
+              "t": "Lubrificação",
+              "n": "Articulações, lágrima, saliva."
+            }
+          ]
+        },
+        {
+          "t": "Teor de água",
+          "img": "agua-sais/gota.svg",
+          "filhos": [
+            {
+              "t": "Espécie",
+              "n": "Água-viva: mais de 95%."
+            },
+            {
+              "t": "Idade",
+              "n": "Mais jovem, mais água."
+            },
+            {
+              "t": "Metabolismo",
+              "n": "Mais ativo, mais água."
+            }
+          ]
+        },
+        {
+          "t": "Sais minerais",
+          "img": "agua-sais/osso.svg",
+          "filhos": [
+            {
+              "t": "Dissolvidos",
+              "n": "Íons: metabolismo."
+            },
+            {
+              "t": "Imobilizados",
+              "n": "Ossos, dentes, conchas."
+            }
+          ]
+        },
+        {
+          "t": "Principais íons",
+          "img": "agua-sais/ions.svg",
+          "filhos": [
+            {
+              "t": "Cálcio",
+              "n": "Ossos, contração, coagulação."
+            },
+            {
+              "t": "Ferro",
+              "n": "Hemoglobina."
+            },
+            {
+              "t": "Magnésio",
+              "n": "Clorofila."
+            },
+            {
+              "t": "Iodo",
+              "n": "Hormônios da tireoide."
+            },
+            {
+              "t": "Sódio e potássio",
+              "n": "Impulso nervoso."
+            },
+            {
+              "t": "Fósforo",
+              "n": "ATP, DNA, ossos."
+            }
+          ]
+        },
+        {
+          "t": "Saúde",
+          "img": "agua-sais/ions.svg",
+          "filhos": [
+            {
+              "t": "Anemia ferropriva",
+              "n": "Falta de ferro."
+            },
+            {
+              "t": "Bócio",
+              "n": "Falta de iodo; sal iodado."
+            },
+            {
+              "t": "Excesso de sódio",
+              "n": "Pressão alta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-carboidratos",
+      "titulo": "Carboidratos",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "material": "1ano-carboidratos-apostila",
+      "baralho": "1ano-carboidratos",
+      "capa": "carboidratos/glicose.svg",
+      "descricao": "Monossacarídeos, dissacarídeos e polissacarídeos de reserva e estruturais.",
+      "ramos": [
+        {
+          "t": "O que são",
+          "img": "carboidratos/glicose.svg",
+          "filhos": [
+            {
+              "t": "C, H e O",
+              "n": "Fórmula (CH₂O)ₙ."
+            },
+            {
+              "t": "Sinônimos",
+              "n": "Glicídios, açúcares, hidratos de carbono."
+            }
+          ]
+        },
+        {
+          "t": "Funções",
+          "img": "carboidratos/glicose.svg",
+          "filhos": [
+            {
+              "t": "Energética",
+              "n": "Glicose, amido, glicogênio."
+            },
+            {
+              "t": "Estrutural",
+              "n": "Celulose, quitina."
+            },
+            {
+              "t": "Ácidos nucleicos",
+              "n": "Ribose, desoxirribose."
+            },
+            {
+              "t": "Reconhecimento",
+              "n": "Glicocálix."
+            }
+          ]
+        },
+        {
+          "t": "Monossacarídeos",
+          "img": "carboidratos/glicose.svg",
+          "filhos": [
+            {
+              "t": "Pentoses",
+              "n": "Ribose (RNA), desoxirribose (DNA)."
+            },
+            {
+              "t": "Hexoses",
+              "n": "Glicose, frutose, galactose."
+            }
+          ]
+        },
+        {
+          "t": "Dissacarídeos",
+          "img": "carboidratos/dissacarideo.svg",
+          "filhos": [
+            {
+              "t": "Sacarose",
+              "n": "Glicose + frutose."
+            },
+            {
+              "t": "Lactose",
+              "n": "Glicose + galactose."
+            },
+            {
+              "t": "Maltose",
+              "n": "Glicose + glicose."
+            },
+            {
+              "t": "Ligação glicosídica",
+              "n": "Desidratação; hidrólise desfaz."
+            }
+          ]
+        },
+        {
+          "t": "Reserva",
+          "img": "carboidratos/amido.svg",
+          "filhos": [
+            {
+              "t": "Amido",
+              "n": "Vegetais."
+            },
+            {
+              "t": "Glicogênio",
+              "n": "Animais e fungos; fígado e músculos."
+            }
+          ]
+        },
+        {
+          "t": "Estruturais",
+          "img": "carboidratos/celulose.svg",
+          "filhos": [
+            {
+              "t": "Celulose",
+              "n": "Parede celular vegetal; fibras."
+            },
+            {
+              "t": "Celulase",
+              "n": "Produzida por micro-organismos."
+            },
+            {
+              "t": "Quitina",
+              "n": "Artrópodes e fungos."
+            }
+          ]
+        },
+        {
+          "t": "Alimentação",
+          "img": "carboidratos/pao.svg",
+          "filhos": [
+            {
+              "t": "Fontes de amido",
+              "n": "Arroz, milho, trigo, mandioca."
+            },
+            {
+              "t": "Excesso",
+              "n": "Vira gordura."
+            },
+            {
+              "t": "Intolerância à lactose",
+              "n": "Falta de lactase."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-lipidios",
+      "titulo": "Lipídios",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "material": "1ano-lipidios-apostila",
+      "baralho": "1ano-lipidios",
+      "capa": "lipidios/membrana.svg",
+      "descricao": "Glicerídeos, ceras, fosfolipídios, esteroides e carotenoides.",
+      "ramos": [
+        {
+          "t": "O que são",
+          "img": "lipidios/oleo.svg",
+          "filhos": [
+            {
+              "t": "Insolúveis em água",
+              "n": "Apolares."
+            },
+            {
+              "t": "Solventes orgânicos",
+              "n": "Álcool, éter, clorofórmio."
+            }
+          ]
+        },
+        {
+          "t": "Ácidos graxos",
+          "img": "lipidios/triglicerideo.svg",
+          "filhos": [
+            {
+              "t": "Saturados",
+              "n": "Ligações simples; gorduras."
+            },
+            {
+              "t": "Insaturados",
+              "n": "Ligações duplas; óleos."
+            },
+            {
+              "t": "Trans",
+              "n": "Hidrogenação parcial; LDL alto."
+            }
+          ]
+        },
+        {
+          "t": "Glicerídeos",
+          "img": "lipidios/triglicerideo.svg",
+          "filhos": [
+            {
+              "t": "Triglicerídeo",
+              "n": "Glicerol + 3 ácidos graxos."
+            },
+            {
+              "t": "Reserva",
+              "n": "Cerca de 9 kcal/g."
+            },
+            {
+              "t": "Isolante térmico",
+              "n": "Baleias, focas."
+            }
+          ]
+        },
+        {
+          "t": "Ceras",
+          "img": "lipidios/cera.svg",
+          "filhos": [
+            {
+              "t": "Impermeabilização",
+              "n": "Folhas, frutos, penas."
+            },
+            {
+              "t": "Favos",
+              "n": "Cera das abelhas."
+            }
+          ]
+        },
+        {
+          "t": "Fosfolipídios",
+          "img": "lipidios/membrana.svg",
+          "filhos": [
+            {
+              "t": "Composição",
+              "n": "Glicerol + 2 ácidos graxos + fosfato."
+            },
+            {
+              "t": "Anfipáticos",
+              "n": "Cabeça hidrofílica, caudas hidrofóbicas."
+            },
+            {
+              "t": "Bicamada",
+              "n": "Base das membranas."
+            }
+          ]
+        },
+        {
+          "t": "Esteroides",
+          "img": "lipidios/colesterol.svg",
+          "filhos": [
+            {
+              "t": "Colesterol",
+              "n": "Membranas animais."
+            },
+            {
+              "t": "Derivados",
+              "n": "Hormônios sexuais, vitamina D, sais biliares."
+            },
+            {
+              "t": "LDL e HDL",
+              "n": "Excesso de LDL: aterosclerose."
+            }
+          ]
+        },
+        {
+          "t": "Carotenoides",
+          "img": "lipidios/oleo.svg",
+          "filhos": [
+            {
+              "t": "Pigmentos",
+              "n": "Amarelo, laranja, vermelho."
+            },
+            {
+              "t": "Betacaroteno",
+              "n": "Provitamina A."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-proteinas-enzimas",
+      "titulo": "Proteínas e enzimas",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "material": "1ano-proteinas-enzimas-apostila",
+      "baralho": "1ano-proteinas-enzimas",
+      "capa": "proteinas-enzimas/enzima.svg",
+      "descricao": "Aminoácidos, estruturas das proteínas, enzimas e os fatores que afetam sua atividade.",
+      "ramos": [
+        {
+          "t": "Aminoácidos",
+          "img": "proteinas-enzimas/aminoacido.svg",
+          "filhos": [
+            {
+              "t": "Estrutura",
+              "n": "Amina, carboxila, H e radical R."
+            },
+            {
+              "t": "20 tipos",
+              "n": "Combinados em sequências."
+            },
+            {
+              "t": "Essenciais",
+              "n": "Vêm da dieta."
+            }
+          ]
+        },
+        {
+          "t": "Ligação peptídica",
+          "img": "proteinas-enzimas/peptideo.svg",
+          "filhos": [
+            {
+              "t": "Desidratação",
+              "n": "Carboxila + amina."
+            },
+            {
+              "t": "n − 1",
+              "n": "Ligações em n aminoácidos."
+            }
+          ]
+        },
+        {
+          "t": "Estrutura",
+          "img": "proteinas-enzimas/helice.svg",
+          "filhos": [
+            {
+              "t": "Primária",
+              "n": "Sequência."
+            },
+            {
+              "t": "Secundária",
+              "n": "Alfa-hélice."
+            },
+            {
+              "t": "Terciária",
+              "n": "Dobras 3D."
+            },
+            {
+              "t": "Quaternária",
+              "n": "Várias cadeias (hemoglobina)."
+            }
+          ]
+        },
+        {
+          "t": "Desnaturação",
+          "img": "proteinas-enzimas/ovo.svg",
+          "filhos": [
+            {
+              "t": "Causas",
+              "n": "Calor, pH, químicos."
+            },
+            {
+              "t": "Efeito",
+              "n": "Perde forma e função."
+            },
+            {
+              "t": "Sequência",
+              "n": "Não muda."
+            }
+          ]
+        },
+        {
+          "t": "Funções",
+          "img": "proteinas-enzimas/peptideo.svg",
+          "filhos": [
+            {
+              "t": "Estrutural",
+              "n": "Colágeno, queratina."
+            },
+            {
+              "t": "Transporte",
+              "n": "Hemoglobina."
+            },
+            {
+              "t": "Hormonal",
+              "n": "Insulina."
+            },
+            {
+              "t": "Defesa",
+              "n": "Anticorpos."
+            },
+            {
+              "t": "Contrátil",
+              "n": "Actina e miosina."
+            }
+          ]
+        },
+        {
+          "t": "Enzimas",
+          "img": "proteinas-enzimas/enzima.svg",
+          "filhos": [
+            {
+              "t": "Catalisadores",
+              "n": "Não são consumidas."
+            },
+            {
+              "t": "Energia de ativação",
+              "n": "Diminuem."
+            },
+            {
+              "t": "Sítio ativo",
+              "n": "Chave-fechadura."
+            },
+            {
+              "t": "Cofatores",
+              "n": "Íons e coenzimas (vitaminas)."
+            }
+          ]
+        },
+        {
+          "t": "Fatores",
+          "img": "proteinas-enzimas/grafico.svg",
+          "filhos": [
+            {
+              "t": "Temperatura",
+              "n": "Ótima 35–40 °C (humanas)."
+            },
+            {
+              "t": "pH",
+              "n": "Pepsina 2; tripsina 8,5."
+            },
+            {
+              "t": "Substrato",
+              "n": "Saturação."
+            },
+            {
+              "t": "Inibidores",
+              "n": "Competitivos e não competitivos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-vitaminas",
+      "titulo": "Vitaminas e alimentação saudável",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "material": "1ano-vitaminas-apostila",
+      "baralho": "1ano-vitaminas",
+      "capa": "vitaminas/citrico.svg",
+      "descricao": "Lipossolúveis e hidrossolúveis, avitaminoses e alimentação saudável.",
+      "ramos": [
+        {
+          "t": "O que são",
+          "img": "vitaminas/prato.svg",
+          "filhos": [
+            {
+              "t": "Pequenas quantidades",
+              "n": "Não dão energia."
+            },
+            {
+              "t": "Coenzimas",
+              "n": "Ajudam as enzimas."
+            },
+            {
+              "t": "Avitaminose",
+              "n": "Doença de carência."
+            }
+          ]
+        },
+        {
+          "t": "Lipossolúveis",
+          "img": "vitaminas/prato.svg",
+          "filhos": [
+            {
+              "t": "A, D, E, K",
+              "n": "Dissolvem em lipídios."
+            },
+            {
+              "t": "Armazenadas",
+              "n": "Excesso tóxico."
+            }
+          ]
+        },
+        {
+          "t": "Hidrossolúveis",
+          "img": "vitaminas/citrico.svg",
+          "filhos": [
+            {
+              "t": "Complexo B e C",
+              "n": "Dissolvem em água."
+            },
+            {
+              "t": "Urina",
+              "n": "Excesso eliminado."
+            }
+          ]
+        },
+        {
+          "t": "A, D, E, K",
+          "img": "vitaminas/cenoura.svg",
+          "filhos": [
+            {
+              "t": "A",
+              "n": "Visão; cegueira noturna."
+            },
+            {
+              "t": "D",
+              "n": "Cálcio; raquitismo."
+            },
+            {
+              "t": "E",
+              "n": "Antioxidante."
+            },
+            {
+              "t": "K",
+              "n": "Coagulação; hemorragias."
+            }
+          ]
+        },
+        {
+          "t": "Complexo B e C",
+          "img": "vitaminas/citrico.svg",
+          "filhos": [
+            {
+              "t": "B1",
+              "n": "Beribéri."
+            },
+            {
+              "t": "B3",
+              "n": "Pelagra."
+            },
+            {
+              "t": "B12",
+              "n": "Anemia perniciosa; origem animal."
+            },
+            {
+              "t": "C",
+              "n": "Escorbuto; colágeno."
+            }
+          ]
+        },
+        {
+          "t": "Vitamina D e o sol",
+          "img": "vitaminas/sol.svg",
+          "filhos": [
+            {
+              "t": "Pele + UV",
+              "n": "Derivado do colesterol vira vitamina D."
+            },
+            {
+              "t": "Ossos",
+              "n": "Absorção de cálcio."
+            }
+          ]
+        },
+        {
+          "t": "Alimentação saudável",
+          "img": "vitaminas/prato.svg",
+          "filhos": [
+            {
+              "t": "In natura",
+              "n": "Base da alimentação."
+            },
+            {
+              "t": "Ultraprocessados",
+              "n": "Evitar."
+            },
+            {
+              "t": "Fome oculta",
+              "n": "Falta de micronutrientes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-acidos-nucleicos",
+      "titulo": "Ácidos nucleicos",
+      "serie": "1ano",
+      "tema": "bioquimica",
+      "material": "1ano-acidos-nucleicos-apostila",
+      "baralho": "1ano-acidos-nucleicos",
+      "capa": "acidos-nucleicos/dna.svg",
+      "descricao": "Nucleotídeos, DNA, RNA, replicação e as diferenças entre DNA e RNA.",
+      "ramos": [
+        {
+          "t": "Nucleotídeo",
+          "img": "acidos-nucleicos/nucleotideo.svg",
+          "filhos": [
+            {
+              "t": "Fosfato",
+              "n": "Igual em DNA e RNA."
+            },
+            {
+              "t": "Pentose",
+              "n": "Desoxirribose ou ribose."
+            },
+            {
+              "t": "Base",
+              "n": "A, G, C, T, U."
+            }
+          ]
+        },
+        {
+          "t": "Bases",
+          "img": "acidos-nucleicos/pares.svg",
+          "filhos": [
+            {
+              "t": "Púricas",
+              "n": "A e G (2 anéis)."
+            },
+            {
+              "t": "Pirimídicas",
+              "n": "C, T e U (1 anel)."
+            }
+          ]
+        },
+        {
+          "t": "DNA",
+          "img": "acidos-nucleicos/dna.svg",
+          "filhos": [
+            {
+              "t": "Dupla-hélice",
+              "n": "Watson e Crick, 1953."
+            },
+            {
+              "t": "Pareamento",
+              "n": "A–T (2), C–G (3)."
+            },
+            {
+              "t": "Chargaff",
+              "n": "A = T; C = G."
+            },
+            {
+              "t": "Local",
+              "n": "Núcleo, mitocôndrias, cloroplastos."
+            }
+          ]
+        },
+        {
+          "t": "Replicação",
+          "img": "acidos-nucleicos/replicacao.svg",
+          "filhos": [
+            {
+              "t": "Helicase",
+              "n": "Separa as fitas."
+            },
+            {
+              "t": "DNA polimerase",
+              "n": "Monta a fita nova."
+            },
+            {
+              "t": "Semiconservativa",
+              "n": "Uma fita velha + uma nova."
+            }
+          ]
+        },
+        {
+          "t": "RNA",
+          "img": "acidos-nucleicos/rna.svg",
+          "filhos": [
+            {
+              "t": "Fita simples",
+              "n": "Ribose e uracila."
+            },
+            {
+              "t": "RNAm",
+              "n": "Mensagem."
+            },
+            {
+              "t": "RNAt",
+              "n": "Aminoácidos."
+            },
+            {
+              "t": "RNAr",
+              "n": "Ribossomos."
+            }
+          ]
+        },
+        {
+          "t": "Fluxo da informação",
+          "img": "acidos-nucleicos/rna.svg",
+          "filhos": [
+            {
+              "t": "Transcrição",
+              "n": "DNA → RNA."
+            },
+            {
+              "t": "Tradução",
+              "n": "RNA → proteína."
+            }
+          ]
+        },
+        {
+          "t": "ATP",
+          "img": "acidos-nucleicos/nucleotideo.svg",
+          "filhos": [
+            {
+              "t": "Composição",
+              "n": "Adenina + ribose + 3 fosfatos."
+            },
+            {
+              "t": "Função",
+              "n": "Moeda de energia."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
