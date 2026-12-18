@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Biochamps | Deschamps Biologia</title>
-  <meta name="description" content="Materiais de Biologia para o ensino médio: slides, resumos, flashcards e mapas mentais, de graça. Deschamps Biologia.">
+  <meta name="description" content="Apostilas de Biologia para o ensino médio, com flashcards, mapas mentais, fichas interativas e slides, de graça. Deschamps Biologia.">
   <link rel="icon" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=202612172150">
+  <link rel="stylesheet" href="assets/css/site.css?v=202612181300">
 </head>
 <body data-pagina="inicio">
   <main>
@@ -20,9 +20,9 @@
       <div class="container">
         <div>
           <h1>A sala de aula de Biologia, <span class="destaque">sempre aberta</span>.</h1>
-          <p>Flashcards, mapas mentais, fichas interativas, apostilas e slides do professor Deschamps para estudar quando e onde quiser. Tudo gratuito.</p>
+          <p>Apostilas completas do professor Deschamps para ler no celular ou baixar, com flashcards, mapas mentais, fichas interativas e slides para estudar quando e onde quiser. Tudo gratuito.</p>
           <div class="botoes">
-            <a class="botao" href="flashcards.html">Estudar com flashcards</a>
+            <a class="botao" href="apostilas.html">Ler as apostilas</a>
             <a class="botao secundario" href="#series-titulo">Escolher minha série</a>
           </div>
         </div>
@@ -30,11 +30,25 @@
       </div>
     </section>
 
+    <section class="vitrine-apostilas" aria-labelledby="apostilas-titulo">
+      <div class="container">
+        <div class="vitrine-cabeca">
+          <span class="vitrine-icone" data-icone="apostilas"></span>
+          <div>
+            <h2 id="apostilas-titulo">Apostilas</h2>
+            <p>A teoria completa de cada assunto, no padrão das aulas. Leia aqui ou baixe em PDF.</p>
+          </div>
+        </div>
+        <div class="grade grade-apostilas" id="apostilas-recentes"></div>
+        <a class="botao botao-menta" href="apostilas.html">Ver todas as apostilas →</a>
+      </div>
+    </section>
+
     <section class="secao">
       <div class="container">
         <div class="secao-titulo"><h2><span class="faixa">Para estudar</span></h2></div>
         <div class="atalhos">
-          <a class="atalho destaque-principal" href="flashcards.html">
+          <a class="atalho" href="flashcards.html">
             <span class="atalho-icone" data-icone="flashcards"></span>
             <span class="atalho-texto"><strong>Flashcards</strong><small>Revise pergunta e resposta e memorize de vez.</small></span>
           </a>
@@ -45,13 +59,8 @@
           <a class="atalho" href="fichas.html">
             <span class="atalho-icone" data-icone="fichas"></span>
             <span class="atalho-texto"><strong>Fichas interativas</strong><small>Modelos 3D e animações para explorar.</small></span>
-            <span class="selo">Novo</span>
           </a>
-          <a class="atalho" href="materiais.html?tipo=apostila">
-            <span class="atalho-icone" data-icone="apostilas"></span>
-            <span class="atalho-texto"><strong>Apostilas</strong><small>Teoria completa para ler e baixar.</small></span>
-          </a>
-          <a class="atalho" href="materiais.html?tipo=slides">
+          <a class="atalho" href="slides.html">
             <span class="atalho-icone" data-icone="slides"></span>
             <span class="atalho-texto"><strong>Slides</strong><small>Os slides das aulas.</small></span>
           </a>
@@ -66,13 +75,7 @@
       </div>
     </section>
 
-    <section class="secao" style="padding-top:0">
-      <div class="container">
-        <div class="secao-titulo"><h2>Novidades</h2><a href="materiais.html">Ver todos →</a></div>
-        <div class="grade" id="recentes"></div>
-      </div>
-    </section>
   </main>
-  <script src="assets/js/site.js?v=202612172150"></script>
+  <script src="assets/js/site.js?v=202612181300"></script>
 </body>
 </html>

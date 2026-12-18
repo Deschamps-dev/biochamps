@@ -191,7 +191,7 @@ a.cartao:hover { transform: translateY(-2px); border-color: var(--roxo); color: 
 
   /* barra de abas fixa embaixo, como num aplicativo */
   .abas {
-    display: grid; grid-template-columns: repeat(5, 1fr);
+    display: grid; grid-template-columns: repeat(6, 1fr);
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
     background: var(--branco); border-top: 1px solid var(--borda);
     padding-bottom: env(safe-area-inset-bottom);
@@ -203,6 +203,8 @@ a.cartao:hover { transform: translateY(-2px); border-color: var(--roxo); color: 
     -webkit-tap-highlight-color: transparent;
   }
   .abas svg { width: 24px; height: 24px; }
+  .abas a { font-size: .64rem; letter-spacing: -.01em; }
+  .abas a.aba-destaque { color: var(--roxo); font-weight: 700; }
   .abas a[aria-current="page"] { color: var(--roxo); }
   .abas a[aria-current="page"] svg { background: var(--menta-suave); border-radius: 999px; padding: 2px 12px; box-sizing: content-box; }
 
@@ -385,7 +387,7 @@ a.cartao:hover { transform: translateY(-2px); border-color: var(--roxo); color: 
 }
 
 /* Atalhos da página inicial (ordem de prioridade) */
-.atalhos { display: grid; gap: .9rem; grid-template-columns: 1.3fr 1fr 1fr; }
+.atalhos { display: grid; gap: .9rem; grid-template-columns: repeat(4, 1fr); }
 .atalho {
   position: relative; display: flex; flex-direction: column; gap: .8rem; text-decoration: none; color: var(--preto);
   background: var(--branco); border: 1px solid var(--borda); border-radius: 20px; padding: 1.2rem; box-shadow: var(--sombra);
@@ -398,32 +400,21 @@ a.cartao:hover { transform: translateY(-2px); border-color: var(--roxo); color: 
 .atalho-texto strong { display: block; font-family: var(--titulo); font-weight: 800; font-size: 1.15rem; line-height: 1.2; }
 .atalho-texto small { display: block; color: var(--cinza); font-size: .88rem; line-height: 1.4; margin-top: .2rem; }
 .atalho .selo { position: absolute; top: 1rem; right: 1rem; }
-.atalho.destaque-principal {
-  grid-row: span 2; justify-content: flex-end; color: var(--branco); border: 0; min-height: 220px; overflow: hidden;
-  background: radial-gradient(circle at 100% 0%, rgba(62,255,182,.5), transparent 45%), linear-gradient(150deg, #3815E8, #2509B0);
-  box-shadow: 0 14px 34px rgba(56,21,232,.3);
-}
-.atalho.destaque-principal .atalho-icone { background: rgba(255,255,255,.16); color: var(--menta); width: 64px; height: 64px; border-radius: 18px; }
-.atalho.destaque-principal .atalho-icone svg { width: 36px; height: 36px; }
-.atalho.destaque-principal strong { font-size: 1.7rem; }
-.atalho.destaque-principal small { color: #DCD6FF; font-size: .95rem; }
-.atalho.destaque-principal:hover { color: var(--branco); }
 .atalho:nth-child(2) .atalho-icone { background: #E9E4FF; color: var(--roxo); }
 .atalho:nth-child(3) .atalho-icone { background: #FFE9D6; color: #C25E00; }
-.atalho:nth-child(4) .atalho-icone, .atalho:nth-child(5) .atalho-icone { background: var(--fundo); color: var(--preto); }
+.atalho:nth-child(4) .atalho-icone { background: var(--fundo); color: var(--preto); }
 
 /* Seletor Apostilas | Slides */
 .segmentos { display: inline-grid; grid-auto-flow: column; background: var(--branco); border: 1px solid var(--borda); border-radius: 14px; padding: 4px; gap: 4px; margin-bottom: 1rem; }
 .segmento { font: inherit; font-weight: 700; border: 0; background: transparent; color: var(--cinza); padding: .55rem 1.2rem; border-radius: 10px; cursor: pointer; min-height: 42px; }
 .segmento[aria-pressed="true"] { background: var(--roxo); color: var(--branco); }
 
-@media (max-width: 900px) { .atalhos { grid-template-columns: repeat(2, 1fr); } .atalho.destaque-principal { grid-row: auto; grid-column: span 2; min-height: 170px; } }
+@media (max-width: 900px) { .atalhos { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 720px) {
   .atalhos { gap: .7rem; }
   .atalho { padding: 1rem; border-radius: 18px; gap: .6rem; }
   .atalho-texto small { text-align: left; font-size: .82rem; }
   .atalho .selo { top: .8rem; right: .8rem; font-size: .66rem; }
-  .atalho.destaque-principal { min-height: 150px; }
   .segmentos { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; }
 }
 
@@ -636,3 +627,50 @@ details[open] > .nos { animation: abrir .25s ease; }
 .trimestre-cabeca { margin-bottom: 1.2rem; }
 .trimestre-cabeca .trimestre-titulo { margin-bottom: .4rem; }
 .trimestre-nome { display: block; font-weight: 700; color: var(--cinza); font-size: .95rem; }
+
+/* ===== Apostilas: o destaque do site ===== */
+.menu a.menu-destaque { color: var(--roxo); font-weight: 700; }
+.menu a.menu-destaque[aria-current="page"] { color: var(--branco); }
+
+.vitrine-apostilas {
+  position: relative; overflow: hidden; color: var(--branco); padding-block: 2.75rem 3rem;
+  background: radial-gradient(circle at 100% 0%, rgba(62,255,182,.45), transparent 40%), linear-gradient(150deg, #3815E8, #2509B0);
+}
+.vitrine-cabeca { display: flex; gap: 1rem; align-items: center; margin-bottom: 1.5rem; }
+.vitrine-icone { flex: none; width: 64px; height: 64px; border-radius: 18px; display: grid; place-items: center; background: rgba(255,255,255,.16); color: var(--menta); }
+.vitrine-icone svg { width: 36px; height: 36px; }
+.vitrine-apostilas h2 { font-size: clamp(1.9rem, 4vw, 2.5rem); color: var(--branco); }
+.vitrine-apostilas .vitrine-cabeca p { margin: .2rem 0 0; color: #DCD6FF; max-width: 38rem; }
+.vitrine-apostilas .grade { margin-bottom: 1.5rem; }
+.vitrine-apostilas .vazio { color: #DCD6FF; }
+.vitrine-apostilas .cartao { border: 0; box-shadow: 0 10px 28px rgba(10,0,80,.35); }
+.botao-menta { background: var(--menta); border-color: var(--menta); color: var(--preto); }
+.botao-menta:hover { background: var(--branco); border-color: var(--branco); color: var(--roxo); }
+
+/* cartões de apostila: capa em pé (A4), maiores que os de slides */
+.grade-apostilas { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.material-apostila .capa { aspect-ratio: 600 / 850; object-fit: cover; }
+.material-apostila .corpo { gap: .25rem; }
+.material-apostila h3 { font-size: 1.1rem; }
+.material-apostila p { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; font-size: .88rem; }
+.grade-slides { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.material-slides h3 { font-size: 1.05rem; }
+.material-slides p { font-size: .88rem; }
+
+.cabecalho-apostilas { background: linear-gradient(150deg, #3815E8, #2509B0); color: var(--branco); border-bottom: 0; }
+.cabecalho-apostilas p { color: #DCD6FF; }
+
+.grupo-titulo { font-family: var(--titulo); font-weight: 800; font-size: 1rem; text-transform: uppercase; letter-spacing: .04em; color: var(--cinza); margin: 1.25rem 0 .7rem; }
+.grupo-titulo.grupo-apostilas { color: var(--roxo); }
+
+@media (max-width: 720px) {
+  .vitrine-apostilas { padding-block: 2rem 2.25rem; }
+  .vitrine-cabeca { flex-direction: column; text-align: center; gap: .7rem; }
+  .vitrine-apostilas .vitrine-cabeca p { text-align: center; }
+  .vitrine-apostilas .botao { width: 100%; justify-content: center; }
+  .grade-apostilas { grid-template-columns: repeat(2, 1fr); gap: .7rem; }
+  .material-apostila .corpo { padding: .7rem .75rem .85rem; }
+  .material-apostila h3 { font-size: .98rem; line-height: 1.25; }
+  .material-apostila p { display: none; }
+  .material-apostila .rotulo { font-size: .66rem; }
+}

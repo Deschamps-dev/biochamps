@@ -28,8 +28,8 @@ Um tema do planejamento pode ter vários assuntos, cada um com seus próprios ar
 
 ## Estrutura
 
-- `index.html`, `serie.html`, `materiais.html`, `material.html`: páginas
-- Ordem de prioridade: flashcards, mapas mentais, fichas interativas, apostilas e slides
+- `index.html`, `serie.html`, `apostilas.html`, `slides.html`, `material.html`: páginas (`materiais.html` só redireciona endereços antigos)
+- As apostilas são o destaque do site (vitrine logo abaixo do topo da página inicial e primeiro item do menu); flashcards, mapas mentais, fichas interativas e slides ficam juntos em "Para estudar"
 - `flashcards.html`: baralhos; `mapas.html` e `fichas.html`: em construção
 - Em `data/materiais.json`, `tipo` é `Apostila` ou `Slides`
 - `assets/css/site.css`: visual (cores e fontes da identidade Deschamps Biologia)

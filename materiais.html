@@ -2,35 +2,15 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Materiais · Biochamps | Deschamps Biologia</title>
-  <meta name="description" content="Materiais de Biologia para o ensino médio: slides, resumos, flashcards e mapas mentais, de graça. Deschamps Biologia.">
-  <link rel="icon" href="assets/img/favicon.png">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="manifest" href="manifest.webmanifest">
-  <meta name="theme-color" content="#3815E8">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=202612172150">
+  <title>Biochamps | Deschamps Biologia</title>
+  <script>
+    // Endereço antigo: apostilas e slides agora têm páginas separadas
+    const q = new URLSearchParams(location.search);
+    const destino = q.get("tipo") === "slides" ? "slides.html" : "apostilas.html";
+    q.delete("tipo");
+    location.replace(destino + (q.toString() ? "?" + q : ""));
+  </script>
+  <meta http-equiv="refresh" content="0; url=apostilas.html">
 </head>
-<body data-pagina="materiais">
-  <main>
-    <section class="cabecalho-pagina">
-      <div class="container">
-        <h1>Apostilas e slides</h1>
-        <p>Apostilas e slides das aulas para ler no celular ou baixar. Filtre pela sua série ou busque por um assunto.</p>
-      </div>
-    </section>
-    <section class="secao">
-      <div class="container">
-        <div class="segmentos" id="tipos" role="group" aria-label="Tipo de material"></div>
-        <div class="filtros" id="filtros"></div>
-        <p><input class="busca" id="busca" type="search" placeholder="Buscar: vírus, mitose, genética..." aria-label="Buscar materiais"></p>
-        <div class="grade" id="lista"></div>
-      </div>
-    </section>
-  </main>
-  <script src="assets/js/site.js?v=202612172150"></script>
-</body>
+<body><p><a href="apostilas.html">Ir para as apostilas</a></p></body>
 </html>
