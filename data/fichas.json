@@ -489,6 +489,20 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "dna-recombinante",
+      "titulo": "Bactéria que faz insulina",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "pagina": "ficha-dna-recombinante.html",
+      "capa": "engenharia-genetica/plasmideo.svg",
+      "descricao": "Corte o plasmídeo e o gene humano com a mesma enzima, cole com a ligase, devolva à bactéria e veja as cópias produzirem insulina.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

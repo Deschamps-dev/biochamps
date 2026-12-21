@@ -734,6 +734,18 @@
       "capa": "materiais/capas/2ano-cordados-apostila.jpg",
       "paginas": 13,
       "data": "2026-12-21"
+    },
+    {
+      "id": "3ano-engenharia-genetica-apostila",
+      "titulo": "Apostila: Engenharia genética e transgênicos",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "descricao": "Engenharia genética: enzimas de restrição, DNA ligase e plasmídeos, DNA recombinante e insulina, PCR e eletroforese, OGM e transgênicos, riscos, benefícios e lei brasileira, melhoramento genético, controle de pragas, terapia gênica e CRISPR, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-engenharia-genetica-apostila.pdf",
+      "capa": "materiais/capas/3ano-engenharia-genetica-apostila.jpg",
+      "paginas": 14,
+      "data": "2026-12-21"
     }
   ]
 }

@@ -4404,6 +4404,144 @@
           ]
         }
       ]
+    },
+    {
+      "id": "3ano-engenharia-genetica",
+      "titulo": "Engenharia genética e transgênicos",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "material": "3ano-engenharia-genetica-apostila",
+      "baralho": "3ano-engenharia-genetica",
+      "capa": "engenharia-genetica/plasmideo.svg",
+      "descricao": "Ferramentas, DNA recombinante, PCR e eletroforese, transgênicos, melhoramento e controle de pragas.",
+      "ramos": [
+        {
+          "t": "Ferramentas",
+          "img": "engenharia-genetica/tesoura.svg",
+          "filhos": [
+            {
+              "t": "Restrição",
+              "n": "Corta em sequência específica."
+            },
+            {
+              "t": "Ligase",
+              "n": "Une os fragmentos."
+            },
+            {
+              "t": "Vetor",
+              "n": "Plasmídeo ou vírus."
+            }
+          ]
+        },
+        {
+          "t": "DNA recombinante",
+          "img": "engenharia-genetica/plasmideo.svg",
+          "filhos": [
+            {
+              "t": "Código universal",
+              "n": "Genes funcionam entre espécies."
+            },
+            {
+              "t": "Insulina",
+              "n": "Feita por bactérias."
+            },
+            {
+              "t": "Clonagem gênica",
+              "n": "Muitas cópias do gene."
+            }
+          ]
+        },
+        {
+          "t": "Análise do DNA",
+          "img": "engenharia-genetica/gel.svg",
+          "filhos": [
+            {
+              "t": "PCR",
+              "n": "2ⁿ cópias."
+            },
+            {
+              "t": "Eletroforese",
+              "n": "Separa por tamanho."
+            },
+            {
+              "t": "Polo positivo",
+              "n": "Destino do DNA."
+            }
+          ]
+        },
+        {
+          "t": "Transgênicos",
+          "img": "engenharia-genetica/milho.svg",
+          "filhos": [
+            {
+              "t": "OGM",
+              "n": "DNA alterado em laboratório."
+            },
+            {
+              "t": "Bt",
+              "n": "Toxina contra lagartas."
+            },
+            {
+              "t": "Rótulo T",
+              "n": "Acima de 1%."
+            }
+          ]
+        },
+        {
+          "t": "Melhoramento",
+          "img": "engenharia-genetica/gado.svg",
+          "filhos": [
+            {
+              "t": "Seleção artificial",
+              "n": "Escolhe quem reproduz."
+            },
+            {
+              "t": "Endogamia",
+              "n": "Mais homozigose."
+            },
+            {
+              "t": "Hibridação",
+              "n": "Vigor do híbrido."
+            }
+          ]
+        },
+        {
+          "t": "Controle de pragas",
+          "img": "engenharia-genetica/mosquito.svg",
+          "filhos": [
+            {
+              "t": "Biológico",
+              "n": "Inimigo natural."
+            },
+            {
+              "t": "Insetos estéreis",
+              "n": "Não deixam filhotes."
+            },
+            {
+              "t": "Wolbachia",
+              "n": "Menos dengue."
+            }
+          ]
+        },
+        {
+          "t": "Terapia gênica",
+          "img": "engenharia-genetica/bacteria.svg",
+          "filhos": [
+            {
+              "t": "Vírus modificado",
+              "n": "Leva o gene."
+            },
+            {
+              "t": "Somática",
+              "n": "Não passa aos filhos."
+            },
+            {
+              "t": "CRISPR-Cas9",
+              "n": "Edita o gene."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

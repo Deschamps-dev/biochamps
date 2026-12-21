@@ -1,0 +1,295 @@
+{
+ "nome": "3ano-engenharia-genetica-slides",
+ "titulo": "Engenharia genética e transgênicos",
+ "serie": "3º ano",
+ "tema": "engenharia-genetica",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Engenharia genética",
+   "sub": "DNA recombinante, transgênicos e melhoramento",
+   "svg": "plasmideo",
+   "notas": "Abrir perguntando: de onde vem a insulina da farmácia? Planejamento 2027, 3º ano, semanas 1 e 2 do 2º trimestre.",
+   "tam": 84
+  },
+  {
+   "tipo": "cards",
+   "rot": "Biotecnologia",
+   "titulo": "Clássica × moderna",
+   "cards": [
+    {
+     "t": "Clássica",
+     "svg": "bacteria",
+     "itens": [
+      "Fermentação: pão, iogurte",
+      "Cruzamentos e **seleção**"
+     ]
+    },
+    {
+     "t": "Moderna",
+     "svg": "plasmideo",
+     "itens": [
+      "**Engenharia genética**",
+      "Transfere ou edita **genes**"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "O código genético universal é o que permite passar genes entre espécies.",
+   "cols": 2
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Ferramentas",
+   "titulo": "Tesoura, cola e veículo",
+   "cab": [
+    "Ferramenta",
+    "Função",
+    "Comparação"
+   ],
+   "linhas": [
+    [
+     "Enzima de restrição",
+     "Corta em sequência específica",
+     "Tesoura"
+    ],
+    [
+     "DNA ligase",
+     "Une os fragmentos",
+     "Cola"
+    ],
+    [
+     "Vetor",
+     "Leva o gene: plasmídeo ou vírus",
+     "Veículo"
+    ],
+    [
+     "Célula hospedeira",
+     "Copia o gene e faz a proteína",
+     "Fábrica"
+    ]
+   ],
+   "notas": "Enzimas de restrição são defesa das bactérias contra bacteriófagos. Pontas coesivas: mesma enzima no gene e no plasmídeo.",
+   "larg": [
+    0.3,
+    0.48,
+    0.22
+   ]
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "DNA recombinante",
+   "titulo": "Insulina feita por bactérias",
+   "passos": [
+    [
+     "Cortar",
+     "Mesma enzima no gene e no plasmídeo"
+    ],
+    [
+     "Colar",
+     "DNA ligase une"
+    ],
+    [
+     "Inserir",
+     "Plasmídeo entra na bactéria"
+    ],
+    [
+     "Multiplicar",
+     "Bactérias copiam o gene"
+    ],
+    [
+     "Produzir",
+     "Insulina é purificada"
+    ]
+   ],
+   "notas": "Cohen e Boyer, 1973. Insulina recombinante aprovada em 1982. A bactéria não retira íntrons: usa-se cDNA ou gene sintético.",
+   "verde": false
+  },
+  {
+   "tipo": "l1",
+   "rot": "PCR",
+   "titulo": "A máquina de copiar DNA",
+   "svg": "pcr",
+   "legenda": "Dobra a cada ciclo",
+   "itens": [
+    "**Desnaturação**: o calor separa as fitas",
+    "**Anelamento**: os *primers* se ligam",
+    "**Extensão**: a polimerase monta as fitas",
+    "Após **n** ciclos: **2ⁿ** cópias"
+   ],
+   "notas": "Taq polimerase vem de bactéria de fonte termal. 30 ciclos: mais de 1 bilhão de cópias.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "l1",
+   "rot": "Eletroforese",
+   "titulo": "Separando por tamanho",
+   "svg": "gel",
+   "legenda": "Menores vão mais longe",
+   "itens": [
+    "DNA é **negativo**: vai ao polo **positivo**",
+    "Fragmentos **menores** correm mais",
+    "Cada faixa: fragmentos do mesmo tamanho",
+    "Usada em perícia e paternidade"
+   ],
+   "notas": "Desenhar um gel no quadro e pedir que os alunos ordenem os fragmentos."
+  },
+  {
+   "tipo": "cards",
+   "rot": "OGM e transgênicos",
+   "titulo": "Não são sinônimos",
+   "cards": [
+    {
+     "t": "OGM",
+     "svg": "tesoura",
+     "itens": [
+      "DNA alterado em **laboratório**",
+      "Pode ser só com genes da própria espécie"
+     ]
+    },
+    {
+     "t": "Transgênico",
+     "svg": "milho",
+     "itens": [
+      "Recebeu gene de **outra espécie**",
+      "Todo transgênico é OGM"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Nem todo OGM é transgênico.",
+   "cols": 2
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Transgênicos",
+   "titulo": "Exemplos que caem na prova",
+   "cab": [
+    "Organismo",
+    "Gene de",
+    "Resultado"
+   ],
+   "linhas": [
+    [
+     "Milho e algodão Bt",
+     "*Bacillus thuringiensis*",
+     "Toxina contra lagartas"
+    ],
+    [
+     "Soja",
+     "Bactéria do solo",
+     "Tolera herbicida"
+    ],
+    [
+     "Arroz dourado",
+     "Milho e bactéria",
+     "Betacaroteno (vitamina A)"
+    ],
+    [
+     "Bactéria",
+     "Ser humano",
+     "Insulina"
+    ]
+   ],
+   "notas": "Inserção por Agrobacterium ou biobalística.",
+   "larg": [
+    0.3,
+    0.34,
+    0.36
+   ]
+  },
+  {
+   "tipo": "grade",
+   "rot": "Debate",
+   "titulo": "Benefícios, riscos e lei",
+   "minis": [
+    [
+     "Benefícios",
+     "Menos perdas, medicamentos, nutrientes"
+    ],
+    [
+     "Riscos",
+     "Resistência, fluxo gênico, dependência de sementes"
+    ],
+    [
+     "Lei",
+     "Biossegurança (11.105/2005) e CTNBio"
+    ],
+    [
+     "Rótulo",
+     "T no triângulo acima de 1%"
+    ]
+   ],
+   "notas": "Dividir a turma em grupos para um debate com argumentos científicos, ambientais e econômicos."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Melhoramento genético",
+   "titulo": "Sem mexer direto no DNA",
+   "cards": [
+    {
+     "t": "Endogamia",
+     "svg": "gado",
+     "itens": [
+      "Cruza **aparentados**",
+      "Aumenta a **homozigose**"
+     ]
+    },
+    {
+     "t": "Hibridação",
+     "svg": "milho",
+     "itens": [
+      "Cruza **linhagens diferentes**",
+      "**Vigor do híbrido**"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Menos variabilidade, mais risco: fome da batata na Irlanda, década de 1840.",
+   "cols": 2
+  },
+  {
+   "tipo": "l1",
+   "rot": "Controle de pragas",
+   "titulo": "Além do inseticida",
+   "svg": "mosquito",
+   "legenda": "Aedes com Wolbachia",
+   "itens": [
+    "**Biológico**: inimigo natural da praga",
+    "**Insetos estéreis**: cruzam sem deixar filhotes",
+    "***Wolbachia***: reduz a transmissão da dengue",
+    "Inseticida **seleciona** resistentes"
+   ],
+   "notas": "Wolbachia não é transgenia. Petrolina (PE) recebeu o método em 2021.",
+   "cor": "laranja"
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Terapia gênica e CRISPR",
+   "titulo": "Corrigir genes",
+   "paragrafos": [
+    "**Terapia gênica** leva uma cópia normal do gene às células do paciente.",
+    "**CRISPR-Cas9**: o RNA guia acha o alvo e a Cas9 corta. Em células somáticas, a mudança **não** passa aos filhos."
+   ],
+   "notas": "No Brasil, a Lei de Biossegurança proíbe engenharia genética em células germinais e embriões humanos.",
+   "tag": "Atenção",
+   "roxo": true
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Restrição **corta**, ligase **une**",
+    "DNA vai ao polo **positivo**; menores correm mais",
+    "PCR: **2ⁿ** cópias",
+    "Todo transgênico é **OGM**, o contrário não vale",
+    "Inseticida **seleciona**, não cria resistência",
+    "Endogamia: **homozigose**; hibridação: **heterozigose**"
+   ],
+   "notas": "Revisão rápida: peça aos alunos que expliquem cada item com as próprias palavras."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

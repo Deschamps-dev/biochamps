@@ -2959,6 +2959,97 @@
           "img": "cordados/ave.svg"
         }
       ]
+    },
+    {
+      "id": "3ano-engenharia-genetica",
+      "titulo": "Engenharia genética e transgênicos",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "material": "3ano-engenharia-genetica-apostila",
+      "capa": "engenharia-genetica/plasmideo.svg",
+      "descricao": "DNA recombinante, enzimas de restrição, PCR, eletroforese, transgênicos, melhoramento e controle de pragas.",
+      "cartoes": [
+        {
+          "f": "O que é engenharia genética?",
+          "v": "Conjunto de técnicas para isolar, cortar, unir, copiar e transferir trechos de DNA.",
+          "img": "engenharia-genetica/plasmideo.svg"
+        },
+        {
+          "f": "O que faz a enzima de restrição?",
+          "v": "Corta o DNA em uma sequência específica de bases. É a tesoura.",
+          "img": "engenharia-genetica/tesoura.svg"
+        },
+        {
+          "f": "O que faz a DNA ligase?",
+          "v": "Une os fragmentos de DNA. É a cola.",
+          "img": "engenharia-genetica/tesoura.svg"
+        },
+        {
+          "f": "O que é um plasmídeo?",
+          "v": "DNA circular pequeno das bactérias, usado como vetor para levar genes.",
+          "img": "engenharia-genetica/plasmideo.svg"
+        },
+        {
+          "f": "Por que usar a mesma enzima no gene e no plasmídeo?",
+          "v": "Para que as pontas coesivas sejam complementares e se encaixem.",
+          "img": "engenharia-genetica/tesoura.svg"
+        },
+        {
+          "f": "Por que uma bactéria consegue fazer insulina humana?",
+          "v": "Porque o código genético é praticamente universal.",
+          "img": "engenharia-genetica/bacteria.svg"
+        },
+        {
+          "f": "O que é DNA recombinante?",
+          "v": "Molécula formada pela união de DNA de origens diferentes.",
+          "img": "engenharia-genetica/plasmideo.svg"
+        },
+        {
+          "f": "Para que serve a PCR?",
+          "v": "Copiar um trecho de DNA milhões de vezes: 2ⁿ cópias após n ciclos.",
+          "img": "engenharia-genetica/pcr.svg"
+        },
+        {
+          "f": "Na eletroforese, quem vai mais longe?",
+          "v": "Os fragmentos menores, em direção ao polo positivo.",
+          "img": "engenharia-genetica/gel.svg"
+        },
+        {
+          "f": "OGM ou transgênico: qual a diferença?",
+          "v": "OGM teve o DNA alterado em laboratório; transgênico recebeu gene de outra espécie.",
+          "img": "engenharia-genetica/milho.svg"
+        },
+        {
+          "f": "O que é o milho Bt?",
+          "v": "Milho com gene da bactéria Bacillus thuringiensis, que produz proteína tóxica para lagartas.",
+          "img": "engenharia-genetica/milho.svg"
+        },
+        {
+          "f": "O que indica o T no triângulo amarelo?",
+          "v": "Que o produto tem mais de 1% de ingrediente transgênico.",
+          "img": "engenharia-genetica/milho.svg"
+        },
+        {
+          "f": "O que é vigor do híbrido?",
+          "v": "Superioridade dos descendentes do cruzamento de linhagens diferentes, com alta heterozigose.",
+          "img": "engenharia-genetica/gado.svg"
+        },
+        {
+          "f": "O que é controle biológico?",
+          "v": "Uso de inimigos naturais (predador, parasita ou microrganismo) contra a praga.",
+          "img": "engenharia-genetica/mosquito.svg"
+        },
+        {
+          "f": "Mosquito com Wolbachia é transgênico?",
+          "v": "Não. Ele leva uma bactéria que dificulta a multiplicação dos vírus, sem mudar seus genes.",
+          "img": "engenharia-genetica/mosquito.svg"
+        },
+        {
+          "f": "O que é CRISPR-Cas9?",
+          "v": "Técnica de edição: o RNA guia acha o alvo e a Cas9 corta o DNA.",
+          "img": "engenharia-genetica/tesoura.svg"
+        }
+      ]
     }
   ]
 }
