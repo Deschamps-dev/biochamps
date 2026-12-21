@@ -3888,6 +3888,144 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2ano-morfologia-vegetal",
+      "titulo": "Morfologia e fisiologia vegetal",
+      "serie": "2ano",
+      "tema": "botanica",
+      "material": "2ano-morfologia-vegetal-apostila",
+      "baralho": "2ano-morfologia-vegetal",
+      "capa": "morfologia/planta.svg",
+      "descricao": "Raiz, caule, folha, flor, fruto, semente, transporte de seivas, estômatos e hormônios.",
+      "ramos": [
+        {
+          "t": "Tecidos",
+          "img": "morfologia/planta.svg",
+          "filhos": [
+            {
+              "t": "Meristemas",
+              "n": "Crescimento."
+            },
+            {
+              "t": "Xilema",
+              "n": "Seiva bruta, células mortas."
+            },
+            {
+              "t": "Floema",
+              "n": "Seiva elaborada, células vivas."
+            }
+          ]
+        },
+        {
+          "t": "Raiz",
+          "img": "morfologia/raiz.svg",
+          "filhos": [
+            {
+              "t": "Zona pilífera",
+              "n": "Absorção."
+            },
+            {
+              "t": "Tuberosa",
+              "n": "Cenoura, mandioca."
+            },
+            {
+              "t": "Mangue",
+              "n": "Escora e pneumatóforo."
+            }
+          ]
+        },
+        {
+          "t": "Caule",
+          "img": "morfologia/planta.svg",
+          "filhos": [
+            {
+              "t": "Gemas",
+              "n": "Apical e laterais."
+            },
+            {
+              "t": "Subterrâneos",
+              "n": "Tubérculo, rizoma, bulbo."
+            },
+            {
+              "t": "Cladódio",
+              "n": "Cacto."
+            }
+          ]
+        },
+        {
+          "t": "Folha",
+          "img": "morfologia/estomato.svg",
+          "filhos": [
+            {
+              "t": "Partes",
+              "n": "Limbo, pecíolo, bainha."
+            },
+            {
+              "t": "Estômatos",
+              "n": "Trocas gasosas."
+            },
+            {
+              "t": "Modificadas",
+              "n": "Espinhos, gavinhas, brácteas."
+            }
+          ]
+        },
+        {
+          "t": "Flor e fruto",
+          "img": "morfologia/fruto.svg",
+          "filhos": [
+            {
+              "t": "Ovário → fruto",
+              "n": "Óvulo → semente."
+            },
+            {
+              "t": "Tipos",
+              "n": "Baga, drupa, legume."
+            },
+            {
+              "t": "Pseudofrutos",
+              "n": "Caju, maçã, morango."
+            }
+          ]
+        },
+        {
+          "t": "Transporte",
+          "img": "morfologia/planta.svg",
+          "filhos": [
+            {
+              "t": "Coesão-tensão",
+              "n": "Transpiração puxa água."
+            },
+            {
+              "t": "Münch",
+              "n": "Fonte → dreno."
+            },
+            {
+              "t": "Anel de Malpighi",
+              "n": "Sem floema, raiz morre."
+            }
+          ]
+        },
+        {
+          "t": "Hormônios",
+          "img": "morfologia/tropismo.svg",
+          "filhos": [
+            {
+              "t": "Auxina",
+              "n": "Tropismos, dominância apical."
+            },
+            {
+              "t": "Etileno",
+              "n": "Amadurecimento."
+            },
+            {
+              "t": "Ácido abscísico",
+              "n": "Fecha estômatos."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

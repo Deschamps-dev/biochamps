@@ -1,0 +1,234 @@
+{
+ "nome": "2ano-morfologia-vegetal-slides",
+ "titulo": "Morfologia e fisiologia vegetal",
+ "serie": "2º ano",
+ "tema": "morfologia",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Morfologia e fisiologia vegetal",
+   "sub": "Órgãos, transporte e hormônios",
+   "svg": "planta",
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 7). Fonte: Biologia Total (Jubilut), Fisiologia Vegetal; Histologia Vegetal; Hormônios Vegetais.",
+   "tam": 110
+  },
+  {
+   "tipo": "cards",
+   "rot": "Tecidos condutores",
+   "titulo": "Xilema e floema",
+   "cards": [
+    {
+     "t": "Xilema",
+     "itens": [
+      "**Seiva bruta**: água e sais",
+      "Células **mortas**",
+      "Sobe da raiz"
+     ]
+    },
+    {
+     "t": "Floema",
+     "dest": true,
+     "itens": [
+      "**Seiva elaborada**: sacarose",
+      "Células **vivas**",
+      "Das folhas aos drenos"
+     ]
+    }
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 7). Fonte: Biologia Total (Jubilut), Fisiologia Vegetal; Histologia Vegetal; Hormônios Vegetais."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Raiz",
+   "titulo": "Fixar e absorver",
+   "svg": "raiz",
+   "itens": [
+    "**Coifa** protege a ponta",
+    "**Zona pilífera**: absorção",
+    "Tuberosas: cenoura, mandioca",
+    "Mangue: escora e **pneumatóforo**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 7). Fonte: Biologia Total (Jubilut), Fisiologia Vegetal; Histologia Vegetal; Hormônios Vegetais."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Caule",
+   "titulo": "Caules diferentes",
+   "cab": [
+    "Tipo",
+    "Exemplo",
+    "Detalhe"
+   ],
+   "linhas": [
+    [
+     "Estipe",
+     "Coqueiro",
+     "Sem ramos"
+    ],
+    [
+     "Colmo",
+     "Cana, bambu",
+     "Nós visíveis"
+    ],
+    [
+     "Tubérculo",
+     "Batata-inglesa",
+     "Gemas = olhos"
+    ],
+    [
+     "Bulbo",
+     "Cebola",
+     "Catafilos"
+    ],
+    [
+     "Cladódio",
+     "Cacto",
+     "Faz fotossíntese"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 7). Fonte: Biologia Total (Jubilut), Fisiologia Vegetal; Histologia Vegetal; Hormônios Vegetais."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Folha",
+   "titulo": "Fábrica e janela",
+   "svg": "estomato",
+   "legenda": "Estômato",
+   "itens": [
+    "Limbo, pecíolo, bainha",
+    "**Mesofilo**: fotossíntese",
+    "**Estômatos**: CO₂ entra, vapor sai"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 7). Fonte: Biologia Total (Jubilut), Fisiologia Vegetal; Histologia Vegetal; Hormônios Vegetais."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Flor",
+   "titulo": "Do ovário ao fruto",
+   "svg": "florcorte",
+   "itens": [
+    "**Estames**: pólen",
+    "**Pistilo**: estigma, estilete, ovário",
+    "Ovário → **fruto**; óvulo → **semente**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 7). Fonte: Biologia Total (Jubilut), Fisiologia Vegetal; Histologia Vegetal; Hormônios Vegetais."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Frutos",
+   "titulo": "Frutos e pseudofrutos",
+   "minis": [
+    [
+     "Baga",
+     "Tomate, uva, mamão"
+    ],
+    [
+     "Drupa",
+     "Manga, pêssego, coco"
+    ],
+    [
+     "Legume",
+     "Feijão, ervilha"
+    ],
+    [
+     "Pseudofruto",
+     "Caju, maçã, morango"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 7). Fonte: Biologia Total (Jubilut), Fisiologia Vegetal; Histologia Vegetal; Hormônios Vegetais."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Transporte",
+   "titulo": "Como as seivas andam",
+   "cards": [
+    {
+     "t": "Coesão-tensão",
+     "itens": [
+      "**Transpiração** puxa a água",
+      "Coesão mantém a coluna"
+     ]
+    },
+    {
+     "t": "Fluxo em massa (Münch)",
+     "dest": true,
+     "itens": [
+      "Sacarose entra no floema",
+      "Pressão leva da **fonte** ao **dreno**"
+     ]
+    }
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 7). Fonte: Biologia Total (Jubilut), Fisiologia Vegetal; Histologia Vegetal; Hormônios Vegetais."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Experimento",
+   "titulo": "Anel de Malpighi",
+   "tag": "Cai muito",
+   "paragrafos": [
+    "Retirar um anel da **casca** remove o **floema**, mas não o xilema.",
+    "A água continua subindo, mas o açúcar não chega às raízes: elas morrem, e a árvore também."
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 7). Fonte: Biologia Total (Jubilut), Fisiologia Vegetal; Histologia Vegetal; Hormônios Vegetais."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Hormônios",
+   "titulo": "Os cinco hormônios",
+   "cab": [
+    "Hormônio",
+    "Efeito principal"
+   ],
+   "linhas": [
+    [
+     "Auxina",
+     "Alongamento, tropismos, dominância apical"
+    ],
+    [
+     "Giberelina",
+     "Alongamento do caule, germinação"
+    ],
+    [
+     "Citocinina",
+     "Divisão celular"
+    ],
+    [
+     "Etileno",
+     "Amadurecimento dos frutos"
+    ],
+    [
+     "Ácido abscísico",
+     "Fecha estômatos, dormência"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 7). Fonte: Biologia Total (Jubilut), Fisiologia Vegetal; Histologia Vegetal; Hormônios Vegetais."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Tropismos",
+   "titulo": "Crescer para a luz",
+   "svg": "tropismo",
+   "itens": [
+    "Auxina vai ao lado **sombreado**",
+    "Esse lado cresce mais",
+    "Caule: foto **+**, gravi **−**",
+    "Raiz: foto **−**, gravi **+**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 7). Fonte: Biologia Total (Jubilut), Fisiologia Vegetal; Histologia Vegetal; Hormônios Vegetais."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Batata-inglesa é **caule**",
+    "Floema fica na **casca**",
+    "Caju é **pseudofruto**",
+    "Seca: **ácido abscísico** fecha estômatos"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D Por dentro da planta."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

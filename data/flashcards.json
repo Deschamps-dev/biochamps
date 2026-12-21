@@ -2605,6 +2605,97 @@
           "img": "plantas/flor.svg"
         }
       ]
+    },
+    {
+      "id": "2ano-morfologia-vegetal",
+      "titulo": "Morfologia e fisiologia vegetal",
+      "serie": "2ano",
+      "tema": "botanica",
+      "material": "2ano-morfologia-vegetal-apostila",
+      "capa": "morfologia/planta.svg",
+      "descricao": "Raiz, caule, folha, flor, fruto, semente, transporte de seivas, estômatos e hormônios.",
+      "cartoes": [
+        {
+          "f": "Meristema primário × secundário?",
+          "v": "Primário: crescimento em comprimento (pontas). Secundário (câmbio, felogênio): em espessura.",
+          "img": "morfologia/planta.svg"
+        },
+        {
+          "f": "Xilema × floema?",
+          "v": "Xilema: células mortas, seiva bruta (água e sais). Floema: células vivas, seiva elaborada (sacarose).",
+          "img": "morfologia/planta.svg"
+        },
+        {
+          "f": "Onde a raiz absorve água?",
+          "v": "Na zona pilífera, pelos pelos absorventes.",
+          "img": "morfologia/raiz.svg"
+        },
+        {
+          "f": "Para que serve a coifa?",
+          "v": "Protege o meristema da ponta da raiz enquanto ela avança no solo.",
+          "img": "morfologia/raiz.svg"
+        },
+        {
+          "f": "Batata-inglesa é raiz?",
+          "v": "Não: é tubérculo, um caule com gemas. Cenoura, mandioca e batata-doce são raízes.",
+          "img": "morfologia/planta.svg"
+        },
+        {
+          "f": "Pneumatóforos?",
+          "v": "Raízes respiratórias que saem do solo encharcado do mangue.",
+          "img": "morfologia/raiz.svg"
+        },
+        {
+          "f": "Partes de uma folha?",
+          "v": "Limbo, pecíolo e bainha; nervuras com xilema e floema.",
+          "img": "morfologia/planta.svg"
+        },
+        {
+          "f": "O que é o estômato?",
+          "v": "Duas células-guarda e o ostíolo: entrada de CO₂ e saída de vapor de água.",
+          "img": "morfologia/estomato.svg"
+        },
+        {
+          "f": "O que fecha os estômatos na seca?",
+          "v": "O ácido abscísico.",
+          "img": "morfologia/estomato.svg"
+        },
+        {
+          "f": "Partes da flor?",
+          "v": "Sépalas, pétalas, estames (antera com pólen) e pistilo (estigma, estilete, ovário).",
+          "img": "morfologia/florcorte.svg"
+        },
+        {
+          "f": "Pericarpo?",
+          "v": "Parede do fruto: epicarpo, mesocarpo e endocarpo.",
+          "img": "morfologia/fruto.svg"
+        },
+        {
+          "f": "O que é pseudofruto?",
+          "v": "Parte carnosa que não vem do ovário: caju (pedúnculo), maçã e morango (receptáculo).",
+          "img": "morfologia/fruto.svg"
+        },
+        {
+          "f": "Como a água sobe no xilema?",
+          "v": "Coesão-tensão: a transpiração puxa a coluna de água, mantida pela coesão.",
+          "img": "morfologia/planta.svg"
+        },
+        {
+          "f": "Por que o anel de Malpighi mata a planta?",
+          "v": "Remove o floema: as raízes ficam sem seiva elaborada e morrem.",
+          "img": "morfologia/planta.svg"
+        },
+        {
+          "f": "Fototropismo e auxina?",
+          "v": "A auxina vai para o lado sombreado, que cresce mais: o caule curva para a luz.",
+          "img": "morfologia/tropismo.svg"
+        },
+        {
+          "f": "Hormônio do amadurecimento?",
+          "v": "Etileno, um gás.",
+          "img": "morfologia/fruto.svg"
+        }
+      ]
     }
   ]
 }

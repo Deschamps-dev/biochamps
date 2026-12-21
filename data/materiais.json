@@ -686,6 +686,18 @@
       "capa": "materiais/capas/2ano-grupos-vegetais-apostila.jpg",
       "paginas": 11,
       "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-morfologia-vegetal-apostila",
+      "titulo": "Apostila: Morfologia e fisiologia vegetal",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "botanica",
+      "descricao": "Órgãos e tecidos das angiospermas, raiz (regiões e tipos), caule (tipos e gemas), folha e estômatos, flor, fruto (pericarpo, tipos, pseudofrutos) e semente, transporte de seiva bruta (coesão-tensão) e elaborada (Münch), anel de Malpighi, transpiração, hormônios vegetais e tropismos, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-morfologia-vegetal-apostila.pdf",
+      "capa": "materiais/capas/2ano-morfologia-vegetal-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-21"
     }
   ]
 }
