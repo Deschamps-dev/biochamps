@@ -1,0 +1,181 @@
+{
+ "nome": "1ano-fotossintese-slides",
+ "titulo": "Fotossíntese e quimiossíntese",
+ "serie": "1º ano",
+ "tema": "fotossintese",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Fotossíntese",
+   "sub": "Luz que vira alimento e oxigênio",
+   "svg": "folha",
+   "notas": "Planejamento 2027, 2º trimestre (Metabolismo energético). Fonte: Biologia Total (Jubilut), 12 Fotossíntese; 14 Fermentação e Quimiossíntese.",
+   "tam": 96
+  },
+  {
+   "tipo": "l1",
+   "rot": "Equação",
+   "titulo": "A equação da fotossíntese",
+   "svg": "equacao",
+   "legenda": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂",
+   "itens": [
+    "Reagentes: **CO₂ e água**",
+    "Produtos: **glicose e O₂**",
+    "Completa: 6 CO₂ + **12 H₂O** → C₆H₁₂O₆ + 6 O₂ + 6 H₂O",
+    "Plantas, algas e cianobactérias"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Fotossíntese."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "História",
+   "titulo": "Quem descobriu",
+   "passos": [
+    [
+     "Priestley, 1771",
+     "Planta \"renova\" o ar"
+    ],
+    [
+     "Ingenhousz, 1779",
+     "Só com luz"
+    ],
+    [
+     "Engelmann, 1882",
+     "Azul e vermelho"
+    ],
+    [
+     "Ruben e Kamen, 1941",
+     "O₂ vem da água"
+    ]
+   ],
+   "notas": "Van Niel (década de 1930) propôs a origem do O₂ na água comparando bactérias que usam H₂S. Fonte: Biologia Total (Jubilut), 12 Fotossíntese."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Pigmentos",
+   "titulo": "Clorofila e luz",
+   "svg": "espectro",
+   "legenda": "Absorção da clorofila",
+   "itens": [
+    "**Clorofila a** (principal) e b; **carotenoides**",
+    "Absorve **azul-violeta e vermelho**",
+    "**Reflete o verde**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Fotossíntese.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "cards",
+   "rot": "Fase clara",
+   "titulo": "Nos tilacoides",
+   "cards": [
+    {
+     "t": "Fotólise",
+     "itens": [
+      "Água é quebrada",
+      "Libera **O₂**"
+     ]
+    },
+    {
+     "t": "Fotofosforilação",
+     "dest": true,
+     "itens": [
+      "Produz **ATP**",
+      "Cíclica: só ATP"
+     ]
+    },
+    {
+     "t": "NADP",
+     "itens": [
+      "Vira **NADPH**",
+      "Leva hidrogênios"
+     ]
+    }
+   ],
+   "notas": "Fotossistemas I (P700) e II (P680). Fonte: Biologia Total (Jubilut), 12 Fotossíntese.",
+   "cols": 3
+  },
+  {
+   "tipo": "l1",
+   "rot": "Fase química",
+   "titulo": "Ciclo de Calvin",
+   "svg": "calvin",
+   "legenda": "No estroma",
+   "itens": [
+    "**Rubisco** fixa o CO₂ na ribulose-bifosfato",
+    "Gasta **ATP e NADPH**",
+    "Forma açúcar → **glicose**",
+    "\"Escura\" **não** quer dizer à noite"
+   ],
+   "notas": "Para 1 glicose: 6 CO₂, 18 ATP, 12 NADPH. Fonte: Biologia Total (Jubilut), 12 Fotossíntese."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Fatores limitantes",
+   "titulo": "O que controla a velocidade",
+   "minis": [
+    [
+     "Luz",
+     "Aumenta até a saturação"
+    ],
+    [
+     "CO₂",
+     "Aumenta até a saturação"
+    ],
+    [
+     "Temperatura",
+     "Ótima; depois as enzimas desnaturam"
+    ],
+    [
+     "Água",
+     "Falta fecha os estômatos"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Fotossíntese."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Compensação",
+   "titulo": "Ponto de compensação fótico",
+   "svg": "compensacao",
+   "legenda": "Fotossíntese = respiração",
+   "itens": [
+    "Abaixo: a planta **gasta mais** do que produz",
+    "No ponto: trocas gasosas **nulas**",
+    "Acima: **cresce**",
+    "**Heliófitas**: ponto alto; **umbrófilas**: baixo"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Fotossíntese.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "l1",
+   "rot": "Quimiossíntese",
+   "titulo": "Sem luz",
+   "svg": "quimio",
+   "legenda": "Bactérias nitrificantes",
+   "itens": [
+    "Energia da **oxidação de substâncias inorgânicas**",
+    "*Nitrosomonas*: NH₃ → NO₂⁻; *Nitrobacter*: NO₂⁻ → NO₃⁻",
+    "Ferrobactérias e sulfobactérias",
+    "**Não** confundir com fixadoras de N₂ (*Rhizobium*)"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 14 Fermentação e Quimiossíntese (corrigido: nitrificantes não são fixadoras de N₂)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "O₂ vem da **água**",
+    "Calvin: **estroma**; fase clara: **tilacoides**",
+    "Luz verde: **menos** aproveitada",
+    "Fase escura depende da clara",
+    "Quimiossíntese **não usa luz**"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D Dentro do cloroplasto."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

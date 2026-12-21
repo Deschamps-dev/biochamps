@@ -1,0 +1,161 @@
+{
+ "nome": "1ano-membrana-slides",
+ "titulo": "Membrana plasmática",
+ "serie": "1º ano",
+ "tema": "membrana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Membrana plasmática",
+   "sub": "A fronteira da célula",
+   "svg": "mosaico",
+   "notas": "Planejamento 2027, 2º trimestre (Microscopia e citologia). Fonte: Biologia Total (Jubilut), 08 Membrana Plasmática; IESDE Pré-vestibular, Biologia (Características gerais da célula).",
+   "tam": 80
+  },
+  {
+   "tipo": "l1",
+   "rot": "Estrutura",
+   "titulo": "Mosaico fluido",
+   "svg": "mosaico",
+   "legenda": "Singer e Nicolson, 1972",
+   "itens": [
+    "**Bicamada de fosfolipídios** com proteínas",
+    "Cabeças **hidrofílicas**, caudas **hidrofóbicas**",
+    "Moléculas se movem: membrana **fluida**",
+    "**Glicocálix**: carboidratos de reconhecimento"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 08 Membrana Plasmática."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Permeabilidade",
+   "titulo": "Permeabilidade seletiva",
+   "tag": "Ideia central",
+   "paragrafos": [
+    "A membrana **escolhe** o que entra e o que sai.",
+    "Moléculas **pequenas e apolares** (O₂, CO₂) passam fácil; **íons e moléculas grandes** precisam de proteínas."
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 08 Membrana Plasmática."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Transporte passivo",
+   "titulo": "Difusão",
+   "cards": [
+    {
+     "t": "Difusão simples",
+     "svg": "difusao",
+     "itens": [
+      "Do **mais** para o **menos** concentrado",
+      "Direto pela bicamada (O₂, CO₂)",
+      "**Sem gasto de ATP**"
+     ]
+    },
+    {
+     "t": "Difusão facilitada",
+     "dest": true,
+     "itens": [
+      "A favor do gradiente",
+      "Com **proteínas** carreadoras ou canais",
+      "Ex.: **glicose**, íons; sem ATP"
+     ]
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 08 Membrana Plasmática."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Transporte passivo",
+   "titulo": "Osmose",
+   "svg": "osmose",
+   "legenda": "A água vai para onde há mais soluto",
+   "itens": [
+    "Passagem de **água** por membrana semipermeável",
+    "Do meio **hipotônico** para o **hipertônico**",
+    "Aquaporinas facilitam a passagem"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 08 Membrana Plasmática.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Osmose",
+   "titulo": "Células em diferentes meios",
+   "cab": [
+    "Meio",
+    "Hemácia",
+    "Célula vegetal"
+   ],
+   "linhas": [
+    [
+     "Hipotônico",
+     "Incha e pode **estourar** (hemólise)",
+     "Fica **túrgida** (a parede segura)"
+    ],
+    [
+     "Isotônico",
+     "Normal",
+     "Normal (flácida)"
+    ],
+    [
+     "Hipertônico",
+     "**Murcha** (crenação)",
+     "**Plasmólise**"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 08 Membrana Plasmática."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Transporte ativo",
+   "titulo": "Bomba de sódio e potássio",
+   "svg": "bomba",
+   "legenda": "3 Na⁺ saem, 2 K⁺ entram",
+   "itens": [
+    "**Contra** o gradiente de concentração",
+    "**Gasta ATP**",
+    "Mantém mais **Na⁺ fora** e mais **K⁺ dentro**",
+    "Essencial para o **impulso nervoso**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 08 Membrana Plasmática."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Em bloco",
+   "titulo": "Endocitose e exocitose",
+   "cards": [
+    {
+     "t": "Fagocitose",
+     "svg": "endocitose",
+     "txt": "Englobamento de partículas sólidas por pseudópodes (amebas, macrófagos)"
+    },
+    {
+     "t": "Pinocitose",
+     "txt": "Englobamento de gotículas de líquido"
+    },
+    {
+     "t": "Exocitose",
+     "dest": true,
+     "txt": "Vesículas se fundem à membrana e liberam o conteúdo"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 08 Membrana Plasmática.",
+   "cols": 3
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Osmose: água vai para o **hipertônico**",
+    "Difusão facilitada **não gasta** ATP",
+    "Bomba Na⁺/K⁺: **3 Na⁺ fora, 2 K⁺ dentro**",
+    "Hemácia em água destilada: **hemólise**",
+    "Plasmólise: vegetal em meio **hipertônico**"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D Membrana e transportes."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

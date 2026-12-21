@@ -1,0 +1,188 @@
+{
+ "nome": "1ano-respiracao-slides",
+ "titulo": "Respiração celular e fermentação",
+ "serie": "1º ano",
+ "tema": "respiracao",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Respiração celular",
+   "sub": "Quebrando a glicose para fazer ATP",
+   "svg": "mitocondria",
+   "notas": "Planejamento 2027, 2º trimestre (Metabolismo energético). Fonte: Biologia Total (Jubilut), 13 Respiração Celular; 14 Fermentação e Quimiossíntese; 13 Mitocôndria e ATP.",
+   "tam": 90
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Equação",
+   "titulo": "Respiração aeróbia",
+   "tag": "Equação geral",
+   "paragrafos": [
+    "**C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energia**",
+    "Três etapas: **glicólise** (citosol), **ciclo de Krebs** (matriz) e **cadeia respiratória** (cristas)."
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 13 Respiração Celular."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Etapa 1",
+   "titulo": "Glicólise",
+   "svg": "glicolise",
+   "legenda": "Glicose (6C) → 2 piruvatos (3C)",
+   "itens": [
+    "No **citosol**, **sem O₂**",
+    "Gasta 2 ATP e produz 4: **saldo 2 ATP**",
+    "Forma **2 NADH**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 13 Respiração Celular."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Etapa 2",
+   "titulo": "Ciclo de Krebs",
+   "svg": "krebs",
+   "legenda": "Na matriz mitocondrial",
+   "itens": [
+    "Piruvato → **acetil-CoA** + CO₂",
+    "Por volta: 2 CO₂, 3 NADH, 1 FADH₂, 1 ATP",
+    "**Duas voltas** por glicose",
+    "Total de **6 CO₂** com o acetil-CoA"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 13 Respiração Celular.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "l1",
+   "rot": "Etapa 3",
+   "titulo": "Cadeia respiratória",
+   "svg": "cadeia",
+   "legenda": "Nas cristas",
+   "itens": [
+    "NADH e FADH₂ entregam **elétrons**",
+    "Bombeamento de H⁺ e **ATP sintase**",
+    "**O₂ = aceptor final** → forma **água**",
+    "Produz a **maior parte** do ATP"
+   ],
+   "notas": "Cianeto bloqueia a cadeia. Fonte: Biologia Total (Jubilut), 13 Respiração Celular."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Saldo",
+   "titulo": "ATP por glicose",
+   "cab": [
+    "Etapa",
+    "Local",
+    "ATP"
+   ],
+   "linhas": [
+    [
+     "Glicólise",
+     "Citosol",
+     "2"
+    ],
+    [
+     "Krebs",
+     "Matriz",
+     "2"
+    ],
+    [
+     "Cadeia respiratória",
+     "Cristas",
+     "A grande maioria"
+    ],
+    [
+     "**Total**",
+     "",
+     "**cerca de 30 a 32**"
+    ]
+   ],
+   "notas": "Livros e provas clássicos usam 36 ou 38; valores atuais estimam 30 a 32. Fonte: Biologia Total (Jubilut), 13 Respiração Celular."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Fermentação",
+   "titulo": "Sem oxigênio",
+   "cards": [
+    {
+     "t": "Alcoólica",
+     "svg": "levedura",
+     "itens": [
+      "**Etanol + CO₂**",
+      "Leveduras",
+      "Pão, cerveja, vinho"
+     ]
+    },
+    {
+     "t": "Lática",
+     "dest": true,
+     "svg": "musculo",
+     "itens": [
+      "**Ácido lático**, sem CO₂",
+      "Lactobacilos, músculo, hemácias",
+      "Iogurte e queijos"
+     ]
+    }
+   ],
+   "notas": "Rende 2 ATP (glicólise). Fermentação acética usa O₂ (Acetobacter). Fonte: Biologia Total (Jubilut), 14 Fermentação e Quimiossíntese."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparação",
+   "titulo": "Respiração × fermentação",
+   "cab": [
+    "",
+    "Respiração aeróbia",
+    "Fermentação"
+   ],
+   "linhas": [
+    [
+     "O₂",
+     "Sim",
+     "Não"
+    ],
+    [
+     "Quebra",
+     "Completa",
+     "Parcial"
+    ],
+    [
+     "Local",
+     "Citosol + mitocôndria",
+     "Citosol"
+    ],
+    [
+     "ATP",
+     "~30–32",
+     "2"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 13 Respiração Celular; 14 Fermentação e Quimiossíntese."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Músculo",
+   "titulo": "Ácido lático e dor",
+   "tag": "Cuidado",
+   "paragrafos": [
+    "Durante o esforço intenso, o músculo faz **fermentação lática** e a acidez contribui para a **fadiga**.",
+    "A dor do **dia seguinte** não é causada por acúmulo de ácido lático: ele é removido em poucas horas; a dor tardia vem de **microlesões** nas fibras."
+   ],
+   "notas": "Atualização em relação a apostilas antigas que atribuem a dor tardia ao ácido lático."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Glicólise no **citosol**",
+    "Krebs na **matriz**; cadeia nas **cristas**",
+    "O₂ é o **aceptor final**",
+    "Fermentação: **2 ATP**",
+    "Lática **não** libera CO₂"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D Respiração celular passo a passo."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

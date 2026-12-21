@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Respiração celular e fermentação · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:mitocondria}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:36pt">Respiração<br>celular</h1>
+    <div class="barra">Metabolismo energético · respiração celular e fermentação</div>
+    <p class="sub">Como a célula quebra a glicose, passo a passo, para recarregar o ATP, com ou sem oxigênio.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Visão geral da respiração aeróbia</li>
+    <li>Glicólise</li>
+    <li>Ciclo de Krebs</li>
+    <li>Cadeia respiratória</li>
+    <li>O saldo de ATP</li>
+    <li>Fermentação</li>
+    <li>Respiração, fermentação e o oxigênio</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Revise antes a apostila <strong>Energia e ATP</strong> (fosforilação e transportadores NAD e FAD) e o capítulo sobre <strong>mitocôndrias</strong> da apostila de <strong>Organelas citoplasmáticas</strong>. Compare cada etapa com a apostila de <strong>Fotossíntese</strong>: os dois processos se completam. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Visão geral da respiração aeróbia</h2></div>
+  <p>A <strong>respiração celular aeróbia</strong> é o processo em que a célula quebra completamente a <strong>glicose</strong>, usando <strong>gás oxigênio</strong>, e aproveita a energia liberada para produzir <strong>ATP</strong>. Os produtos finais são <strong>gás carbônico</strong> e <strong>água</strong>.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energia</strong> (parte dela fica guardada em ATP e o restante se perde como calor). Compare com a fotossíntese: os reagentes de uma são os produtos da outra.</p>
+  </div>
+  <p>A glicose não é "queimada" de uma vez. Ela é quebrada em muitas pequenas reações, controladas por enzimas, que liberam a energia aos poucos. Essas reações são agrupadas em <strong>três etapas</strong>:</p>
+  <table>
+    <thead><tr><th style="width:26%">Etapa</th><th style="width:30%">Onde ocorre</th><th>Precisa de O₂?</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Glicólise</strong></td><td><strong>Citosol</strong> (hialoplasma)</td><td>Não</td></tr>
+      <tr><td><strong>Ciclo de Krebs</strong></td><td><strong>Matriz</strong> da mitocôndria</td><td>Indiretamente: só continua se a cadeia respiratória funcionar</td></tr>
+      <tr><td><strong>Cadeia respiratória</strong></td><td><strong>Cristas</strong> (membrana interna) da mitocôndria</td><td><strong>Sim</strong>: o O₂ é o aceptor final</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte">{{svg:mitocondria}}</div>
+    <div class="leg"><strong>Mitocôndria.</strong> Duas membranas; a interna forma dobras, as cristas, onde fica a cadeia respiratória. O espaço interno é a matriz, onde ocorre o ciclo de Krebs.</div>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Glicólise</h2></div>
+  <p>A <strong>glicólise</strong> ("quebra da glicose") acontece no <strong>citosol</strong> e não usa oxigênio. Nela, uma molécula de glicose, com <strong>6 carbonos</strong>, é dividida em <strong>duas moléculas de ácido pirúvico</strong> (piruvato), com <strong>3 carbonos</strong> cada.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:glicolise}}</div>
+    <div class="leg"><strong>Glicólise.</strong> A glicose (6C) é quebrada em duas moléculas de ácido pirúvico (3C).</div>
+  </div>
+  <ul class="marcadores">
+    <li>No início, a célula <strong>gasta 2 ATP</strong> para ativar a glicose.</li>
+    <li>Depois, <strong>produz 4 ATP</strong>. O <strong>saldo é de 2 ATP</strong> por glicose.</li>
+    <li>São retirados hidrogênios, que formam <strong>2 NADH</strong>.</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A glicólise é comum à <strong>respiração aeróbia</strong> e à <strong>fermentação</strong>. Ela acontece em praticamente todos os seres vivos, o que indica que é um processo muito antigo na história da vida.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Ciclo de Krebs</h2></div>
+  <p>Na presença de oxigênio, o ácido pirúvico entra na <strong>mitocôndria</strong>. Na matriz, cada piruvato perde um carbono na forma de <strong>CO₂</strong>, perde hidrogênios (forma <strong>NADH</strong>) e se liga à coenzima A, formando o <strong>acetil-CoA</strong>, com 2 carbonos.</p>
+  <p>O acetil-CoA entra no <strong>ciclo de Krebs</strong> (ou ciclo do ácido cítrico), uma sequência circular de reações na <strong>matriz mitocondrial</strong>. O grupo acetil se une a uma molécula de 4 carbonos, forma o <strong>ácido cítrico</strong> (6 carbonos) e, ao longo do ciclo, é desmontado até que a molécula de 4 carbonos se regenere.</p>
+  <div class="fig">
+    <div class="arte">{{svg:krebs}}</div>
+    <div class="leg"><strong>Ciclo de Krebs.</strong> A cada volta, os carbonos do acetil saem como CO₂, e os hidrogênios são recolhidos por NAD e FAD.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:40%">A cada volta do ciclo</th><th>Por glicose (duas voltas)</th></tr></thead>
+    <tbody>
+      <tr><td>2 CO₂</td><td>4 CO₂</td></tr>
+      <tr><td>3 NADH e 1 FADH₂</td><td>6 NADH e 2 FADH₂</td></tr>
+      <tr><td>1 ATP</td><td>2 ATP</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Somando os 2 CO₂ da formação do acetil-CoA com os 4 CO₂ do ciclo de Krebs, chegamos aos <strong>6 CO₂</strong> da equação geral. É desse CO₂ que vem o gás carbônico que você expira.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Cadeia respiratória</h2></div>
+  <p>A maior parte da energia da glicose ainda está nos elétrons e hidrogênios carregados pelo <strong>NADH</strong> e pelo <strong>FADH₂</strong>. Eles são entregues à <strong>cadeia respiratória</strong> (cadeia transportadora de elétrons), um conjunto de proteínas presas às <strong>cristas mitocondriais</strong>.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:cadeia}}</div>
+    <div class="leg"><strong>Cadeia respiratória.</strong> Os elétrons passam de proteína em proteína até o oxigênio, que forma água. A energia liberada no caminho é usada para produzir ATP.</div>
+  </div>
+  <ul class="etapas">
+    <li>Os elétrons passam de um transportador para o seguinte (entre eles, os <strong>citocromos</strong>), liberando energia a cada passagem.</li>
+    <li>Essa energia é usada para bombear íons <strong>H⁺</strong> da matriz para o espaço entre as duas membranas, onde eles se acumulam.</li>
+    <li>Os H⁺ voltam para a matriz passando por uma enzima, a <strong>ATP sintase</strong>, que usa esse fluxo para produzir ATP. Esse processo é a <strong>fosforilação oxidativa</strong>.</li>
+    <li>No final, os elétrons e os H⁺ se juntam ao <strong>oxigênio</strong>, formando <strong>água</strong>.</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O <strong>O₂ é o aceptor final de elétrons (e de hidrogênios)</strong> da cadeia respiratória. Sem ele, a cadeia para, o NADH não é reciclado e o ciclo de Krebs também para. É por isso que precisamos respirar.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O <strong>cianeto</strong> é um veneno potente porque bloqueia uma das proteínas finais da cadeia respiratória. Mesmo com oxigênio disponível, as células deixam de produzir ATP pela via aeróbia.</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>O saldo de ATP</h2></div>
+  <table>
+    <thead><tr><th style="width:34%">Etapa</th><th style="width:26%">Local</th><th>ATP por glicose</th></tr></thead>
+    <tbody>
+      <tr><td>Glicólise</td><td>Citosol</td><td>2 (saldo), mais 2 NADH</td></tr>
+      <tr><td>Ciclo de Krebs</td><td>Matriz</td><td>2, mais NADH e FADH₂</td></tr>
+      <tr><td>Cadeia respiratória</td><td>Cristas</td><td>A grande maioria, usando os NADH e FADH₂</td></tr>
+      <tr><td><strong>Total</strong></td><td></td><td><strong>cerca de 30 a 32 ATP</strong></td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Muitos livros e provas usam o valor clássico de <strong>36 ou 38 ATP</strong> por glicose. Medidas mais recentes indicam um rendimento real menor, de cerca de <strong>30 a 32 ATP</strong>. O que importa é perceber que a respiração aeróbia rende <strong>muito mais</strong> do que a fermentação (2 ATP).</p>
+  </div>
+  <p>Além da glicose, a célula pode respirar <strong>ácidos graxos</strong> (das gorduras) e, em menor grau, <strong>aminoácidos</strong>. Eles são convertidos em acetil-CoA ou em outras moléculas do ciclo de Krebs e seguem pelo mesmo caminho.</p>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Fermentação</h2></div>
+  <p>A <strong>fermentação</strong> é a quebra <strong>parcial</strong> da glicose <strong>sem uso de oxigênio</strong>. Ela ocorre toda no <strong>citosol</strong> e tem duas partes:</p>
+  <ul class="etapas">
+    <li><strong>Glicólise</strong>: igual à da respiração; rende <strong>2 ATP</strong>, 2 NADH e 2 ácidos pirúvicos.</li>
+    <li><strong>Reciclagem do NAD</strong>: o ácido pirúvico recebe os hidrogênios do NADH e se transforma no produto final. Assim o NAD fica livre e a glicólise pode continuar.</li>
+  </ul>
+  <p>O <strong>saldo é de 2 ATP</strong> por glicose. Os produtos finais ainda são moléculas orgânicas com bastante energia, porque a glicose não foi quebrada por completo.</p>
+  <div class="ciclos">
+    <div class="ciclo">
+      <h4>Fermentação alcoólica</h4>
+      <ol>
+        <li>Produtos: <strong>álcool etílico</strong> (etanol) e <strong>CO₂</strong>.</li>
+        <li>Realizada por <strong>leveduras</strong>, como <em>Saccharomyces cerevisiae</em>.</li>
+        <li>Usos: pão (o CO₂ faz a massa crescer), cerveja, vinho e álcool combustível.</li>
+      </ol>
+    </div>
+    <div class="ciclo g">
+      <h4>Fermentação lática</h4>
+      <ol>
+        <li>Produto: <strong>ácido lático</strong> (lactato). <strong>Não libera CO₂</strong>.</li>
+        <li>Realizada por <strong>lactobacilos</strong> e outras bactérias; também pelas <strong>células musculares</strong> em esforço intenso e pelas <strong>hemácias</strong>, que não têm mitocôndrias.</li>
+        <li>Usos: iogurte, coalhada e queijos.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="fig">
+    <div class="arte">{{svg:levedura}}</div>
+    <div class="leg"><strong>Leveduras.</strong> Fungos unicelulares que fazem respiração aeróbia quando há oxigênio e fermentação alcoólica quando ele falta.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A produção de <strong>vinagre</strong> é chamada de fermentação acética, mas é diferente das outras: bactérias do gênero <em>Acetobacter</em> transformam o etanol em <strong>ácido acético</strong> usando <strong>oxigênio</strong>. Por isso o vinho exposto ao ar "avinagra".</p>
+  </div>
+  <div class="fig">
+    <div class="arte verde">{{svg:musculo}}</div>
+    <div class="leg"><strong>Músculo em esforço intenso.</strong> Quando o oxigênio não chega rápido o bastante, as fibras musculares complementam a produção de ATP com fermentação lática.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Por muito tempo se disse que a dor muscular do dia seguinte a um exercício pesado era causada pelo acúmulo de ácido lático. Hoje se sabe que o lactato é removido do músculo em poucas horas (boa parte é levada ao fígado e transformada de novo em glicose) e que essa dor tardia está ligada a <strong>pequenas lesões nas fibras musculares</strong>. Durante o esforço, porém, a fermentação lática e a acidez do músculo participam da sensação de <strong>fadiga</strong>.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Respiração, fermentação e o oxigênio</h2></div>
+  <table>
+    <thead><tr><th style="width:24%"></th><th style="width:38%">Respiração aeróbia</th><th>Fermentação</th></tr></thead>
+    <tbody>
+      <tr><td>Uso de O₂</td><td>Sim</td><td>Não</td></tr>
+      <tr><td>Quebra da glicose</td><td><strong>Completa</strong></td><td><strong>Parcial</strong></td></tr>
+      <tr><td>Local (eucariontes)</td><td>Citosol e mitocôndria</td><td>Só citosol</td></tr>
+      <tr><td>Produtos</td><td>CO₂ e H₂O</td><td>Etanol e CO₂, ou ácido lático</td></tr>
+      <tr><td>Rendimento</td><td>Cerca de 30 a 32 ATP (36–38 nos livros clássicos)</td><td>2 ATP</td></tr>
+    </tbody>
+  </table>
+  <p>Conforme a relação com o oxigênio, os organismos podem ser:</p>
+  <ul class="marcadores">
+    <li><strong>Aeróbios</strong>: dependem de O₂ (a maioria dos animais e plantas).</li>
+    <li><strong>Anaeróbios estritos</strong>: não usam O₂, que pode até ser tóxico para eles. Ex.: a bactéria do tétano (<em>Clostridium tetani</em>) e a do botulismo (<em>Clostridium botulinum</em>).</li>
+    <li><strong>Anaeróbios facultativos</strong>: respiram quando há O₂ e fermentam quando ele falta. Ex.: <strong>leveduras</strong>.</li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Algumas bactérias fazem <strong>respiração anaeróbia</strong>: têm cadeia respiratória, mas o aceptor final de elétrons não é o O₂, e sim outra substância, como o nitrato ou o sulfato. Não confunda respiração anaeróbia com fermentação, que não tem cadeia respiratória.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energia</strong>.</li>
+      <li><strong>Glicólise</strong> (citosol, sem O₂): glicose → 2 ácido pirúvico; saldo 2 ATP e 2 NADH.</li>
+      <li>Piruvato → <strong>acetil-CoA</strong> na matriz, liberando CO₂.</li>
+      <li><strong>Ciclo de Krebs</strong> (matriz): libera CO₂; produz NADH, FADH₂ e 2 ATP por glicose.</li>
+      <li><strong>Cadeia respiratória</strong> (cristas): elétrons do NADH e FADH₂ → <strong>O₂ (aceptor final)</strong> → água; ATP sintase produz a maior parte do ATP.</li>
+      <li>Rendimento: cerca de 30–32 ATP (36–38 nos livros clássicos).</li>
+      <li><strong>Fermentação</strong> (citosol, sem O₂): 2 ATP. Alcoólica → etanol + CO₂ (leveduras). Lática → ácido lático (lactobacilos, músculo, hemácias).</li>
+      <li>Aeróbios, anaeróbios estritos (<em>Clostridium</em>) e facultativos (leveduras).</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span><span class="fonte">(UFRGS 2014)</span> A rota metabólica da respiração celular responsável pela maior produção de ATP é</p>
+    <ol class="longas">
+      <li>a) a glicólise, que ocorre no citoplasma.</li>
+      <li>b) a fermentação, que ocorre na membrana externa da mitocôndria.</li>
+      <li>c) a oxidação do piruvato, que ocorre na membrana externa da mitocôndria.</li>
+      <li>d) a cadeia de transporte de elétrons, que ocorre na membrana interna da mitocôndria.</li>
+      <li>e) o ciclo do ácido cítrico, que ocorre na matriz da mitocôndria.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span><span class="fonte">(ACAFE 2014)</span> Sobre o processo de obtenção de energia pelos seres vivos é correto afirmar, exceto:</p>
+    <ol class="longas">
+      <li>a) A respiração anaeróbica é o processo de extração de energia de compostos orgânicos sem a utilização do O₂ como aceptor final de elétrons.</li>
+      <li>b) A respiração aeróbica compreende três fases, que ocorrem no interior das mitocôndrias: glicólise, ciclo de Krebs e cadeia respiratória.</li>
+      <li>c) A quebra da glicose através da fermentação produz 2 ATPs como saldo energético.</li>
+      <li>d) Ao contrário da fermentação alcoólica, a fermentação lática não produz CO₂.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span>Uma pessoa intoxicada por cianeto continua respirando normalmente, mas suas células deixam de produzir ATP pela via aeróbia. Isso ocorre porque o cianeto</p>
+    <ol class="longas">
+      <li>a) impede a entrada de glicose nas células.</li>
+      <li>b) bloqueia a glicólise no citosol.</li>
+      <li>c) bloqueia a cadeia respiratória, impedindo a transferência dos elétrons até o oxigênio.</li>
+      <li>d) destrói os ribossomos.</li>
+      <li>e) transforma o oxigênio em gás carbônico.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span><span class="fonte">(FUVEST 2009)</span> Considere os átomos de carbono de uma molécula de amido armazenada na semente de uma árvore. O carbono volta ao ambiente, na forma inorgânica, se o amido for:</p>
+    <ol class="longas">
+      <li>a) usado diretamente como substrato da respiração pelo embrião da planta ou por um herbívoro.</li>
+      <li>b) digerido e a glicose resultante for usada na respiração pelo embrião da planta ou por um herbívoro.</li>
+      <li>c) digerido pelo embrião da planta e a glicose resultante for usada como substrato da fotossíntese.</li>
+      <li>d) digerido por um herbívoro e a glicose resultante for usada na síntese de substâncias de reserva.</li>
+      <li>e) usado diretamente como substrato da fotossíntese pelo embrião da planta.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span><span class="fonte">(ENEM 2012)</span> Para preparar uma massa básica de pão, deve-se misturar apenas farinha, água, sal e fermento. Parte do trabalho deixa-se para o fungo presente no fermento: ele utiliza amido e açúcares da farinha em reações químicas que resultam na produção de alguns outros compostos importantes no processo de crescimento da massa. Antes de assar, é importante que a massa seja deixada num recipiente por algumas horas para que o processo de fermentação ocorra. Esse período de espera é importante para que a massa cresça, pois é quando ocorre a</p>
+    <ol class="longas">
+      <li>a) reprodução do fungo na massa.</li>
+      <li>b) formação de dióxido de carbono.</li>
+      <li>c) liberação de energia pelos fungos.</li>
+      <li>d) transformação da água líquida em vapor d'água.</li>
+      <li>e) evaporação do álcool formado na decomposição dos açúcares.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span><span class="fonte">(UFRGS 2010, adaptada)</span> Assinale a alternativa que preenche corretamente as lacunas do enunciado a seguir, na ordem em que aparecem.</p>
+    <p>A fermentação é um processo utilizado por diferentes organismos para obtenção de energia. Ela pode ser láctica ou alcoólica. Na fermentação ............., realizada por ................, ocorre a formação de ................. e ............... .</p>
+    <ol class="longas">
+      <li>a) láctica – bactérias – ácido láctico – CO₂</li>
+      <li>b) alcoólica – leveduras – etanol – CO₂</li>
+      <li>c) alcoólica – bactérias – etanol – ácido pirúvico</li>
+      <li>d) láctica – leveduras – etanol – ácido pirúvico</li>
+      <li>e) láctica – bactérias – ácido pirúvico – CO₂</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span><span class="fonte">(FUVEST 2013)</span> A lei 7678 de 1988 define que "vinho é a bebida obtida pela fermentação alcoólica do mosto simples de uva sã, fresca e madura". Na produção de vinho, são utilizadas leveduras anaeróbicas facultativas. Os pequenos produtores adicionam essas leveduras ao mosto (uvas esmagadas, suco e cascas) com os tanques abertos, para que elas se reproduzam mais rapidamente. Posteriormente, os tanques são hermeticamente fechados. Nessas condições, pode-se afirmar, corretamente, que</p>
+    <ol class="longas">
+      <li>a) o vinho se forma somente após o fechamento dos tanques, pois, na fase anterior, os produtos da ação das leveduras são a água e o gás carbônico.</li>
+      <li>b) o vinho começa a ser formado já com os tanques abertos, pois o produto da ação das leveduras, nessa fase, é utilizado depois como substrato para a fermentação.</li>
+      <li>c) a fermentação ocorre principalmente durante a reprodução das leveduras, pois esses organismos necessitam de grande aporte de energia para sua multiplicação.</li>
+      <li>d) a fermentação só é possível se, antes, houver um processo de respiração aeróbica que forneça energia para as etapas posteriores, que são anaeróbicas.</li>
+      <li>e) o vinho se forma somente quando os tanques voltam a ser abertos, após a fermentação se completar, para que as leveduras realizem respiração aeróbica.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span><span class="fonte">(ENEM 2013, adaptada)</span> A fabricação de cerveja envolve a atuação de enzimas amilases sobre as moléculas de amido da cevada. Sob temperatura de cerca de 65 °C, ocorre a conversão do amido em maltose e glicose. O caldo obtido (mosto) é fervido para a inativação das enzimas. Após o resfriamento e a filtração, são adicionados o lúpulo e a levedura para que ocorra a fermentação. A cerveja sofre maturação de 4 a 40 dias, para ser engarrafada e pasteurizada. Dentre as etapas descritas, a atividade biológica no processo ocorre durante o(a)</p>
+    <ol class="longas">
+      <li>a) filtração do mosto.</li>
+      <li>b) resfriamento do mosto.</li>
+      <li>c) pasteurização da bebida.</li>
+      <li>d) fermentação da maltose e da glicose.</li>
+      <li>e) inativação enzimática no aquecimento.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>As hemácias dos mamíferos obtêm energia apenas por fermentação lática. Isso se explica porque elas</p>
+    <ol class="longas">
+      <li>a) vivem em um ambiente sem oxigênio.</li>
+      <li>b) não possuem citosol.</li>
+      <li>c) produzem etanol e CO₂.</li>
+      <li>d) consomem todo o oxigênio que transportam.</li>
+      <li>e) não possuem mitocôndrias, onde ocorrem o ciclo de Krebs e a cadeia respiratória.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Uma levedura foi cultivada em glicose, primeiro com oxigênio e depois sem oxigênio. Em qual das situações ela consumiu glicose mais rapidamente para obter a mesma quantidade de energia? Justifique comparando o rendimento de ATP dos dois processos.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. D.</strong> A cadeia transportadora de elétrons, nas cristas (membrana interna), produz a grande maioria do ATP.</div>
+  <div class="item"><strong>2. B.</strong> É a única incorreta: a glicólise ocorre no citosol, e não dentro da mitocôndria.</div>
+  <div class="item"><strong>3. C.</strong> O cianeto bloqueia a cadeia respiratória; sem a passagem de elétrons até o O₂, a fosforilação oxidativa para.</div>
+  <div class="item"><strong>4. B.</strong> O amido precisa ser digerido em glicose, que é quebrada na respiração; o carbono volta ao ambiente como CO₂.</div>
+  <div class="item"><strong>5. B.</strong> A fermentação alcoólica das leveduras libera CO₂, que forma bolhas e faz a massa crescer.</div>
+  <div class="item"><strong>6. B.</strong> A fermentação alcoólica é feita por leveduras e produz etanol e CO₂. A lática, feita por bactérias, produz ácido lático, sem CO₂.</div>
+  <div class="item"><strong>7. A.</strong> Com os tanques abertos, há oxigênio: as leveduras respiram, produzindo água e CO₂, e se multiplicam. Fechados os tanques, falta O₂ e elas passam a fermentar, produzindo o álcool.</div>
+  <div class="item"><strong>8. D.</strong> A atividade biológica é a das leveduras vivas, que fermentam a maltose e a glicose.</div>
+  <div class="item"><strong>9. E.</strong> Sem mitocôndrias, as hemácias maduras dos mamíferos não fazem as etapas mitocondriais da respiração e dependem da glicólise seguida de fermentação lática.</div>
+  <div class="item"><strong>10.</strong> <strong>Sem oxigênio.</strong> Na fermentação, cada glicose rende apenas 2 ATP; na respiração aeróbia, cerca de 30 a 32 ATP. Para obter a mesma energia fermentando, a levedura precisa quebrar muito mais glicose.</div>
+  </div>
+</section>
+
+</body>
+</html>

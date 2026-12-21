@@ -1,0 +1,175 @@
+{
+ "nome": "1ano-organelas-slides",
+ "titulo": "Citoplasma e organelas",
+ "serie": "1º ano",
+ "tema": "organelas",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Citoplasma e organelas",
+   "sub": "A fábrica celular",
+   "svg": "golgi",
+   "notas": "Planejamento 2027, 2º trimestre (Microscopia e citologia). Fonte: Biologia Total (Jubilut), Citoplasma (mapa); 10 Citoplasma II; IESDE Pré-vestibular, Biologia.",
+   "tam": 80
+  },
+  {
+   "tipo": "l1",
+   "rot": "Citoplasma",
+   "titulo": "Citosol e ribossomos",
+   "svg": "reticulo",
+   "legenda": "Ribossomos no retículo rugoso",
+   "itens": [
+    "**Citosol**: fluido com água, íons e proteínas",
+    "**Ribossomos**: RNAr + proteínas, **sem membrana**",
+    "Fazem a **síntese de proteínas**",
+    "Livres no citosol ou presos ao **RER**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Citoplasma II."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Retículo endoplasmático",
+   "titulo": "Rugoso × liso",
+   "cards": [
+    {
+     "t": "RER (rugoso)",
+     "svg": "reticulo",
+     "itens": [
+      "**Ribossomos** aderidos",
+      "Proteínas para **exportação**",
+      "Abundante em células secretoras"
+     ]
+    },
+    {
+     "t": "REL (liso)",
+     "dest": true,
+     "itens": [
+      "**Sem** ribossomos",
+      "Síntese de **lipídios** e esteroides",
+      "**Desintoxicação** (fígado)"
+     ]
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Citoplasma II."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Golgi",
+   "titulo": "Complexo golgiense",
+   "svg": "golgi",
+   "legenda": "Pilha de bolsas achatadas",
+   "itens": [
+    "**Modifica, empacota** e endereça",
+    "Forma **vesículas de secreção**",
+    "Forma **lisossomos** e o **acrossomo**",
+    "Produz polissacarídeos (como a parede vegetal)"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Citoplasma II.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Secreção",
+   "titulo": "O caminho de uma proteína",
+   "passos": [
+    [
+     "Ribossomo/RER",
+     "Síntese"
+    ],
+    [
+     "Vesícula",
+     "Transporte"
+    ],
+    [
+     "Golgi",
+     "Empacota"
+    ],
+    [
+     "Exocitose",
+     "Liberação"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Citoplasma II. Mostrar a ficha 3D A fábrica celular."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Digestão",
+   "titulo": "Lisossomos e peroxissomos",
+   "cards": [
+    {
+     "t": "Lisossomos",
+     "svg": "lisossomo",
+     "itens": [
+      "Enzimas **hidrolíticas**",
+      "**Heterofagia**: digere o que entrou",
+      "**Autofagia**: recicla organelas"
+     ]
+    },
+    {
+     "t": "Peroxissomos",
+     "dest": true,
+     "itens": [
+      "Oxidam substâncias",
+      "**Catalase**: H₂O₂ → água + O₂"
+     ]
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Citoplasma II."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Energia",
+   "titulo": "Mitocôndrias e cloroplastos",
+   "cards": [
+    {
+     "t": "Mitocôndria",
+     "svg": "mitocondria",
+     "itens": [
+      "**Respiração celular**",
+      "Cristas e matriz",
+      "Todas as eucarióticas"
+     ]
+    },
+    {
+     "t": "Cloroplasto",
+     "dest": true,
+     "svg": "cloroplasto",
+     "itens": [
+      "**Fotossíntese**",
+      "Tilacoides e estroma",
+      "Plantas e algas"
+     ]
+    }
+   ],
+   "notas": "Ambos têm DNA e ribossomos próprios (endossimbiose). Fonte: Biologia Total (Jubilut), 13 Mitocôndria e ATP; 10 Citoplasma II."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Citoesqueleto",
+   "titulo": "Citoesqueleto e centríolos",
+   "svg": "citoesqueleto",
+   "legenda": "Rede de filamentos",
+   "itens": [
+    "**Microtúbulos**, **microfilamentos** e filamentos intermediários",
+    "Forma, movimento e transporte interno",
+    "**Centríolos**: originam **cílios e flagelos**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Citoplasma II."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "RER: proteínas; REL: **lipídios**",
+    "Golgi **não fabrica** proteína: empacota",
+    "Lisossomo vem do **Golgi**",
+    "Autofagia ≠ heterofagia",
+    "Mitocôndria e cloroplasto têm **DNA**"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D A fábrica celular."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

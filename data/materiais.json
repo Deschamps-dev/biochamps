@@ -542,6 +542,102 @@
       "capa": "materiais/capas/1ano-acidos-nucleicos-apostila.jpg",
       "paginas": 10,
       "data": "2026-12-18"
+    },
+    {
+      "id": "1ano-microscopia-apostila",
+      "titulo": "Apostila: Microscopia e teoria celular",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "citologia",
+      "descricao": "História da microscopia (Hooke, Leeuwenhoek), microscópio óptico e suas partes, cálculo do aumento, resolução, microscópios eletrônicos de transmissão e de varredura, unidades de medida e teoria celular, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-microscopia-apostila.pdf",
+      "capa": "materiais/capas/1ano-microscopia-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "1ano-tipos-celulares-apostila",
+      "titulo": "Apostila: Tipos celulares",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "citologia",
+      "descricao": "Componentes comuns a todas as células, células procarióticas e eucarióticas, estrutura das bactérias, diferenças entre célula animal e vegetal, parede celular, vacúolo e teoria da endossimbiose, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-tipos-celulares-apostila.pdf",
+      "capa": "materiais/capas/1ano-tipos-celulares-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "1ano-membrana-apostila",
+      "titulo": "Apostila: Membrana plasmática",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "citologia",
+      "descricao": "Modelo do mosaico fluido, glicocálix, permeabilidade seletiva, difusão simples e facilitada, osmose em células animais e vegetais, bomba de sódio e potássio, endocitose, exocitose e especializações da membrana, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-membrana-apostila.pdf",
+      "capa": "materiais/capas/1ano-membrana-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "1ano-organelas-apostila",
+      "titulo": "Apostila: Citoplasma e organelas",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "citologia",
+      "descricao": "Citosol, ribossomos, retículo endoplasmático rugoso e liso, complexo golgiense, lisossomos, peroxissomos, vacúolos, mitocôndrias, cloroplastos, citoesqueleto, centríolos, cílios e flagelos, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-organelas-apostila.pdf",
+      "capa": "materiais/capas/1ano-organelas-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "1ano-nucleo-apostila",
+      "titulo": "Apostila: Núcleo celular",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "citologia",
+      "descricao": "Carioteca e poros, nucleoplasma, cromatina (eucromatina e heterocromatina), nucléolo, cromossomos e cromátides, centrômero, cariótipo humano, células haploides e diploides e síntese de proteínas, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-nucleo-apostila.pdf",
+      "capa": "materiais/capas/1ano-nucleo-apostila.jpg",
+      "paginas": 10,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "1ano-atp-apostila",
+      "titulo": "Apostila: Energia e ATP",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "metabolismo-energetico",
+      "descricao": "Anabolismo e catabolismo, estrutura e hidrólise do ATP, fosforilação, transportadores de hidrogênio (NAD, FAD e NADP), seres autótrofos e heterótrofos e os processos energéticos, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-atp-apostila.pdf",
+      "capa": "materiais/capas/1ano-atp-apostila.jpg",
+      "paginas": 10,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "1ano-fotossintese-apostila",
+      "titulo": "Apostila: Fotossíntese e quimiossíntese",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "metabolismo-energetico",
+      "descricao": "Equação da fotossíntese e origem do oxigênio, experimentos históricos, cloroplasto e pigmentos, fase clara (fotólise e fotofosforilação), ciclo de Calvin, fatores limitantes, ponto de compensação fótico e quimiossíntese, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-fotossintese-apostila.pdf",
+      "capa": "materiais/capas/1ano-fotossintese-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "1ano-respiracao-apostila",
+      "titulo": "Apostila: Respiração celular e fermentação",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "metabolismo-energetico",
+      "descricao": "Equação da respiração aeróbia, glicólise, formação do acetil-CoA, ciclo de Krebs, cadeia respiratória e fosforilação oxidativa, saldo de ATP, fermentação alcoólica e lática e organismos aeróbios e anaeróbios, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-respiracao-apostila.pdf",
+      "capa": "materiais/capas/1ano-respiracao-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-21"
     }
   ]
 }

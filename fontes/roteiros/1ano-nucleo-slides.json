@@ -1,0 +1,146 @@
+{
+ "nome": "1ano-nucleo-slides",
+ "titulo": "Núcleo celular",
+ "serie": "1º ano",
+ "tema": "nucleo",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Núcleo",
+   "sub": "O centro de comando",
+   "svg": "nucleo",
+   "notas": "Planejamento 2027, 2º trimestre (Microscopia e citologia). IESDE Pré-vestibular, Biologia (Núcleos procarionte e eucarionte); Fonte: Biologia Total (Jubilut), 07 A célula.",
+   "tam": 120
+  },
+  {
+   "tipo": "l1",
+   "rot": "Componentes",
+   "titulo": "O núcleo interfásico",
+   "svg": "nucleo",
+   "legenda": "Carioteca, cromatina e nucléolo",
+   "itens": [
+    "**Carioteca**: duas membranas com **poros**",
+    "**Nucleoplasma**",
+    "**Cromatina**: DNA + histonas",
+    "**Nucléolo**: produz RNA ribossômico"
+   ],
+   "notas": "IESDE Pré-vestibular, Biologia (Núcleos)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Carioteca",
+   "titulo": "Os poros nucleares",
+   "svg": "poro",
+   "legenda": "Portas de entrada e saída",
+   "itens": [
+    "RNA **sai** para o citoplasma",
+    "Proteínas **entram** no núcleo",
+    "Membrana externa ligada ao **retículo**"
+   ],
+   "notas": "IESDE Pré-vestibular, Biologia (Núcleos).",
+   "cor": "verde"
+  },
+  {
+   "tipo": "cards",
+   "rot": "Cromatina",
+   "titulo": "Eucromatina × heterocromatina",
+   "cards": [
+    {
+     "t": "Eucromatina",
+     "svg": "cromatina",
+     "txt": "Menos condensada; genes ativos"
+    },
+    {
+     "t": "Heterocromatina",
+     "dest": true,
+     "txt": "Mais condensada; pouco ativa"
+    }
+   ],
+   "notas": "IESDE Pré-vestibular, Biologia (Núcleos)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Cromossomos",
+   "titulo": "O cromossomo",
+   "svg": "cromossomo",
+   "legenda": "Duas cromátides-irmãs",
+   "itens": [
+    "Na divisão, a cromatina se **condensa**",
+    "Cromossomo duplicado: **2 cromátides-irmãs**",
+    "Unidas pelo **centrômero**"
+   ],
+   "notas": "IESDE Pré-vestibular, Biologia (Núcleos)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Cariótipo",
+   "titulo": "O cariótipo humano",
+   "svg": "cariotipo",
+   "legenda": "23 pares",
+   "itens": [
+    "**46 cromossomos** nas células somáticas",
+    "**22 pares de autossomos** + **1 par sexual**",
+    "Mulher **46,XX**; homem **46,XY**",
+    "Gametas: **23** (haploides)"
+   ],
+   "notas": "IESDE Pré-vestibular, Biologia (Núcleos).",
+   "cor": "verde"
+  },
+  {
+   "tipo": "cards",
+   "rot": "Ploidia",
+   "titulo": "Diploide × haploide",
+   "cards": [
+    {
+     "t": "Diploide (2n)",
+     "txt": "Pares de homólogos: células do corpo (2n = 46)"
+    },
+    {
+     "t": "Haploide (n)",
+     "dest": true,
+     "txt": "Um cromossomo de cada par: gametas (n = 23)"
+    }
+   ],
+   "notas": "IESDE Pré-vestibular, Biologia (Núcleos)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Síntese de proteínas",
+   "titulo": "Do gene à proteína",
+   "passos": [
+    [
+     "Transcrição",
+     "DNA → RNAm (núcleo)"
+    ],
+    [
+     "Saída",
+     "RNAm pelos poros"
+    ],
+    [
+     "Tradução",
+     "Ribossomo lê os códons"
+    ],
+    [
+     "Proteína",
+     "RNAt trazem aminoácidos"
+    ]
+   ],
+   "notas": "Ampliação sugerida no planejamento. IESDE Pré-vestibular, Biologia (Núcleos)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Nucléolo: **RNAr**, sem membrana",
+    "Cromátides-irmãs ≠ homólogos",
+    "46 = **23 pares**",
+    "Transcrição no **núcleo**; tradução no **citoplasma**",
+    "Códon está no **RNAm**; anticódon no **RNAt**"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D O núcleo e os cromossomos."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

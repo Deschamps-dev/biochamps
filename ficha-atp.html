@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ATP, a moeda de energia · Fichas interativas · Biochamps | Deschamps Biologia</title>
+  <meta name="description" content="Materiais de Biologia para o ensino médio: apostilas, flashcards, mapas mentais e fichas interativas, de graça. Deschamps Biologia.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#3815E8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=202612181345">
+</head>
+<body data-pagina="ficha" data-secao="fichas.html">
+  <main>
+    <section class="secao ficha">
+      <div class="container">
+        <a href="fichas.html" class="voltar">‹ Fichas</a>
+        <div class="ficha-topo">
+          <span class="deck-chip ficha-chip">1º ano · Metabolismo energético</span>
+          <h1>ATP, a moeda de energia</h1>
+          <p>Monte a molécula de ATP, quebre o último fosfato para liberar energia e recarregue o ADP no ciclo ATP–ADP.</p>
+        </div>
+
+        <div class="f3d">
+          <div class="f3d-palco" id="f3d-palco">
+            <p class="f3d-carregando" id="f3d-carregando">Carregando o modelo 3D...</p>
+            <div class="f3d-info" id="f3d-info" hidden><strong></strong><span></span><button aria-label="Fechar">×</button></div>
+            <span class="f3d-dica">☝ arraste para girar · dois dedos para zoom</span>
+          </div>
+          <div class="f3d-partes" id="f3d-partes" aria-label="Partes do modelo"></div>
+          <div class="f3d-passos">
+            <div class="f3d-pontos" id="f3d-pontos"></div>
+            <h2 id="f3d-passo-titulo"></h2>
+            <p id="f3d-passo-texto"></p>
+            <div class="f3d-nav">
+              <button class="botao secundario" id="f3d-ant">‹ Voltar</button>
+              <button class="botao" id="f3d-prox">Próximo ›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ficha-bloco">
+          <h2><span class="faixa">Pratique</span></h2>
+          <div id="atividades-area"></div>
+        </div>
+
+        <div class="botoes ficha-links">
+          <a class="botao" href="flashcards.html?b=1ano-atp">Flashcards: Energia e ATP</a>
+          <a class="botao secundario" href="mapas.html?m=1ano-atp">Mapa mental: Energia e ATP</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="application/json" id="atividades">
+  {
+    "ordenar": {
+      "titulo": "O ciclo do ATP",
+      "instrucao": "Ordene o caminho da energia na célula.",
+      "etapas": [
+        "A glicose é quebrada na respiração celular",
+        "A energia liberada liga um fosfato ao ADP",
+        "Forma-se ATP",
+        "O ATP é hidrolisado em ADP + Pi",
+        "A energia é usada em contração, transporte ou síntese"
+      ]
+    },
+    "perguntas": [
+      {
+        "p": "O ATP é formado por adenina, ribose e",
+        "opcoes": [
+          "Três fosfatos",
+          "Dois fosfatos",
+          "Um aminoácido",
+          "Desoxirribose"
+        ],
+        "certa": 0,
+        "explica": "Adenina + ribose = adenosina; com três fosfatos, ATP."
+      },
+      {
+        "p": "A reação ATP + H₂O → ADP + Pi + energia é uma",
+        "opcoes": [
+          "Hidrólise",
+          "Fosforilação",
+          "Fotossíntese",
+          "Fermentação"
+        ],
+        "certa": 0,
+        "explica": "A água quebra a ligação do último fosfato."
+      },
+      {
+        "p": "Seres que produzem a própria matéria orgânica são",
+        "opcoes": [
+          "Autótrofos",
+          "Heterótrofos",
+          "Decompositores",
+          "Consumidores"
+        ],
+        "certa": 0,
+        "explica": "Fotossintetizantes e quimiossintetizantes são autótrofos."
+      },
+      {
+        "p": "A principal reserva de energia de longo prazo nos animais é",
+        "opcoes": [
+          "Gordura e glicogênio",
+          "ATP",
+          "ADP",
+          "Amido"
+        ],
+        "certa": 0,
+        "explica": "O ATP é usado e reciclado continuamente; não é reserva."
+      }
+    ]
+  }
+  </script>
+  <script type="importmap">
+  { "imports": { "three": "./assets/vendor/three/three.module.min.js", "three/addons/": "./assets/vendor/three/" } }
+  </script>
+  <script src="assets/js/site.js?v=202612181345"></script>
+  <script src="assets/js/fichas/atividades.js?v=202612181345"></script>
+  <script type="module" src="assets/js/fichas/atp.js?v=202612181345"></script>
+</body>
+</html>
