@@ -475,6 +475,20 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "cordados",
+      "titulo": "Cordados por dentro",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "pagina": "ficha-cordados.html",
+      "capa": "cordados/coracao.svg",
+      "descricao": "Veja o plano básico de um cordado, a notocorda dar lugar às vértebras, os corações de 2, 3 e 4 cavidades lado a lado e o embrião dentro do ovo amniótico.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

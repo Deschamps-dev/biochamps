@@ -722,6 +722,18 @@
       "capa": "materiais/capas/2ano-invertebrados-apostila.jpg",
       "paginas": 10,
       "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-cordados-apostila",
+      "titulo": "Apostila: Cordados",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "descricao": "Cordados: as quatro características do filo, protocordados (ascídias e anfioxo), agnatos, peixes cartilaginosos e ósseos, anfíbios, répteis e o ovo amniótico, serpentes peçonhentas, aves e adaptações ao voo, mamíferos (monotremados, marsupiais e placentários), quadro comparativo e conquista do ambiente terrestre, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-cordados-apostila.pdf",
+      "capa": "materiais/capas/2ano-cordados-apostila.jpg",
+      "paginas": 13,
+      "data": "2026-12-21"
     }
   ]
 }

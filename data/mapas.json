@@ -4284,6 +4284,126 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2ano-cordados",
+      "titulo": "Cordados",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "material": "2ano-cordados-apostila",
+      "baralho": "2ano-cordados",
+      "capa": "cordados/peixe.svg",
+      "descricao": "Protocordados, peixes, anfíbios, répteis, aves e mamíferos comparados.",
+      "ramos": [
+        {
+          "t": "Cordados",
+          "img": "cordados/plano.svg",
+          "filhos": [
+            {
+              "t": "Notocorda",
+              "n": "Vira coluna nos vertebrados."
+            },
+            {
+              "t": "Tubo nervoso",
+              "n": "Dorsal e oco."
+            },
+            {
+              "t": "Protocordados",
+              "n": "Ascídia e anfioxo."
+            }
+          ]
+        },
+        {
+          "t": "Peixes",
+          "img": "cordados/peixe.svg",
+          "filhos": [
+            {
+              "t": "Cartilaginosos",
+              "n": "Tubarão, raia."
+            },
+            {
+              "t": "Ósseos",
+              "n": "Opérculo, bexiga natatória."
+            },
+            {
+              "t": "Coração",
+              "n": "2 cavidades."
+            }
+          ]
+        },
+        {
+          "t": "Anfíbios",
+          "img": "cordados/sapo.svg",
+          "filhos": [
+            {
+              "t": "Pele úmida",
+              "n": "Respiração cutânea."
+            },
+            {
+              "t": "Metamorfose",
+              "n": "Girino vira adulto."
+            },
+            {
+              "t": "Coração",
+              "n": "3 cavidades."
+            }
+          ]
+        },
+        {
+          "t": "Répteis",
+          "img": "cordados/lagarto.svg",
+          "filhos": [
+            {
+              "t": "Escamas",
+              "n": "Queratina, pele seca."
+            },
+            {
+              "t": "Ovo amniótico",
+              "n": "Âmnio, alantoide..."
+            },
+            {
+              "t": "Peçonhentas",
+              "n": "Soro específico."
+            }
+          ]
+        },
+        {
+          "t": "Aves",
+          "img": "cordados/ave.svg",
+          "filhos": [
+            {
+              "t": "Penas",
+              "n": "Endotérmicas."
+            },
+            {
+              "t": "Voo",
+              "n": "Ossos ocos, sacos aéreos."
+            },
+            {
+              "t": "Coração",
+              "n": "4 cavidades."
+            }
+          ]
+        },
+        {
+          "t": "Mamíferos",
+          "img": "cordados/coracao.svg",
+          "filhos": [
+            {
+              "t": "Pelos e mamas",
+              "n": "Marcas do grupo."
+            },
+            {
+              "t": "Diafragma",
+              "n": "Ventilação."
+            },
+            {
+              "t": "Grupos",
+              "n": "Monotremados, marsupiais, placentários."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

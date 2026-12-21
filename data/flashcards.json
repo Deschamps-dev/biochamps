@@ -2868,6 +2868,97 @@
           "img": "invertebrados/estrela.svg"
         }
       ]
+    },
+    {
+      "id": "2ano-cordados",
+      "titulo": "Cordados",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "material": "2ano-cordados-apostila",
+      "capa": "cordados/peixe.svg",
+      "descricao": "Protocordados, peixes, anfíbios, répteis, aves e mamíferos comparados.",
+      "cartoes": [
+        {
+          "f": "As 4 características dos cordados?",
+          "v": "Notocorda, tubo nervoso dorsal, fendas faríngeas e cauda pós-anal, em alguma fase da vida.",
+          "img": "cordados/plano.svg"
+        },
+        {
+          "f": "Ascídia × anfioxo?",
+          "v": "Ascídia: características só na larva. Anfioxo: a vida toda.",
+          "img": "cordados/plano.svg"
+        },
+        {
+          "f": "O que falta à lampreia?",
+          "v": "Mandíbula: é um agnato.",
+          "img": "cordados/peixe.svg"
+        },
+        {
+          "f": "Peixe cartilaginoso: 3 marcas?",
+          "v": "Sem opérculo, sem bexiga natatória, válvula espiral no intestino; fecundação interna.",
+          "img": "cordados/peixe.svg"
+        },
+        {
+          "f": "Para que serve a bexiga natatória?",
+          "v": "Regula a flutuação dos peixes ósseos.",
+          "img": "cordados/peixe.svg"
+        },
+        {
+          "f": "Coração dos peixes?",
+          "v": "2 cavidades (átrio e ventrículo); circulação simples, só sangue venoso passa por ele.",
+          "img": "cordados/coracao.svg"
+        },
+        {
+          "f": "Como o sapo adulto respira?",
+          "v": "Por pulmões, pela pele úmida e pela mucosa da boca.",
+          "img": "cordados/sapo.svg"
+        },
+        {
+          "f": "Coração dos anfíbios?",
+          "v": "3 cavidades (2 átrios, 1 ventrículo); circulação dupla e incompleta.",
+          "img": "cordados/coracao.svg"
+        },
+        {
+          "f": "Anexos do ovo amniótico?",
+          "v": "Âmnio, cório, alantoide e saco vitelínico.",
+          "img": "cordados/ovo.svg"
+        },
+        {
+          "f": "Função da alantoide?",
+          "v": "Guardar excretas e participar das trocas gasosas.",
+          "img": "cordados/ovo.svg"
+        },
+        {
+          "f": "Por que répteis e aves excretam ácido úrico?",
+          "v": "É pouco tóxico e sai quase sem água.",
+          "img": "cordados/lagarto.svg"
+        },
+        {
+          "f": "O que é a fosseta loreal?",
+          "v": "Órgão que detecta calor: jararaca, cascavel e surucucu. A coral não tem.",
+          "img": "cordados/lagarto.svg"
+        },
+        {
+          "f": "Adaptações das aves ao voo?",
+          "v": "Penas, ossos pneumáticos, sacos aéreos e quilha.",
+          "img": "cordados/ave.svg"
+        },
+        {
+          "f": "Marcas exclusivas dos mamíferos?",
+          "v": "Pelos e glândulas mamárias; também diafragma e hemácias sem núcleo.",
+          "img": "cordados/coracao.svg"
+        },
+        {
+          "f": "Monotremado, marsupial, placentário?",
+          "v": "Ornitorrinco põe ovos; gambá tem marsúpio; ser humano tem placenta.",
+          "img": "cordados/coracao.svg"
+        },
+        {
+          "f": "Quais vertebrados são endotérmicos?",
+          "v": "Aves e mamíferos.",
+          "img": "cordados/ave.svg"
+        }
+      ]
     }
   ]
 }
