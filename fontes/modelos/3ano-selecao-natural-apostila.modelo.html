@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Seleção natural, sexual e artificial · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; break-inside: avoid; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 1mm 11mm; min-height: 8.5mm; margin-bottom: 1mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+
+  /* ===== Diagramas (cladogramas e esquemas) ===== */
+  .diagrama { margin: 4mm 0 5mm; break-inside: avoid; background: var(--fundo); border-radius: 4mm; padding: 4mm 5mm 3mm; }
+  .diagrama svg { width: 100%; height: auto; display: block; font-family: "Open Sans", Arial, sans-serif; }
+  .diagrama .leg { font-size: 9.4pt; color: var(--cinza); margin-top: 2mm; text-align: justify; }
+  .diagrama .leg strong { color: var(--preto); }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+
+  /* ===== Genética ===== */
+  table.punnett { width: auto; margin: 3mm auto 4mm; font-size: 10.5pt; }
+  table.punnett th, table.punnett td { text-align: center; padding: 2mm 5mm; border: 1px solid var(--borda); font-weight: 600; }
+  table.punnett th { border-radius: 0 !important; }
+  table.punnett td:first-child { background: var(--roxo); color: #fff; font-family: "Archivo"; }
+  table.punnett td.d { background: #EEEBFF; }
+  table.punnett td.r { background: var(--menta2); }
+  .conta { background: var(--fundo); border-radius: 3mm; padding: 3mm 5mm; margin: 3mm 0; break-inside: avoid; font-size: 10pt; }
+  .conta p { margin: 0 0 1.2mm; text-align: left; }
+  .conta p:last-child { margin-bottom: 0; }
+  .razao { font-family: "Archivo"; font-weight: 800; color: var(--roxo); }
+</style>
+</head>
+<body>
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:mariposa}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:40pt">Seleção natural</h1>
+    <div class="barra">Natural, sexual e artificial</div>
+    <p class="sub">Mariposas, pavões, superbactérias e cachorros: como a reprodução desigual muda uma população.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Variabilidade genética</li>
+    <li>Seleção natural em ação</li>
+    <li>Tipos de seleção</li>
+    <li>Adaptações</li>
+    <li>Seleção sexual</li>
+    <li>Seleção artificial</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta é a terceira de cinco apostilas sobre <strong>Evolução</strong>. Antes dela vêm <strong>Teorias evolutivas</strong> e <strong>Evidências da evolução</strong>. Depois vêm <strong>Especiação e tempo geológico</strong> e <strong>Evolução humana</strong>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Variabilidade genética</h2></div>
+  <p>A seleção só funciona se houver <strong>diferenças hereditárias</strong> entre os indivíduos. Se todos fossem iguais, nenhum teria vantagem. Essa variedade é a <strong>variabilidade genética</strong>.</p>
+  <table>
+    <thead><tr><th style="width:30%">Fonte</th><th>O que faz</th><th>Existe em</th></tr></thead>
+    <tbody>
+      <tr><td>Mutação</td><td>Cria <strong>alelos novos</strong>, ao acaso. Fonte primária.</td><td>Todos os seres vivos</td></tr>
+      <tr><td>Crossing-over</td><td>Troca pedaços entre cromossomos homólogos, na meiose.</td><td>Quem faz meiose</td></tr>
+      <tr><td>Segregação independente</td><td>Distribui ao acaso os cromossomos nos gametas.</td><td>Quem faz meiose</td></tr>
+      <tr><td>Fecundação</td><td>Junta genes de dois genitores.</td><td>Reprodução sexuada</td></tr>
+      <tr><td>Fluxo gênico</td><td>Traz alelos de outra população.</td><td>Populações em contato</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A reprodução <strong>assexuada</strong> gera descendentes quase idênticos: só a <strong>mutação</strong> traz novidade. A <strong>sexuada</strong> embaralha os genes a cada geração. Por isso populações sexuadas costumam ter mais chance de sobreviver a uma mudança do ambiente.</p>
+  </div>
+  <div class="fig">
+    <div class="arte">{{svg:genes}}</div>
+    <div class="leg"><strong>Frequência em movimento.</strong> Em cima, a população antes da seleção. Embaixo, depois: os mesmos tipos continuam, mas a <strong>proporção</strong> mudou. É isso que chamamos de evolução.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Uma mutação não é boa nem ruim por si só. <strong>Depende do ambiente.</strong> O alelo da anemia falciforme causa doença em homozigose, mas em heterozigose dá resistência à malária. Onde há muita malária, ele foi mantido pela seleção.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Seleção natural em ação</h2></div>
+  <p><strong>Seleção natural</strong> é a sobrevivência e, principalmente, a <strong>reprodução desigual</strong> de indivíduos com características hereditárias diferentes. O resultado, ao longo das gerações, é a <strong>adaptação</strong> da população ao ambiente.</p>
+  <h3>O caso das mariposas</h3>
+  <p>A mariposa <strong><em>Biston betularia</strong></em> vive na Inglaterra e descansa de dia sobre troncos de árvore. Há uma forma <strong>clara</strong>, salpicada, e uma <strong>escura</strong> (melânica). A cor é hereditária.</p>
+  <ol class="etapas">
+    <li><strong>Antes da indústria.</strong> Os troncos eram claros, cobertos de liquens. As escuras apareciam mais, eram comidas pelas aves e continuavam raras.</li>
+    <li><strong>Com a fuligem.</strong> No século XIX, a poluição matou os liquens e escureceu os troncos. As claras passaram a ser as mais vistas. Em regiões industriais, as escuras se tornaram a grande maioria.</li>
+    <li><strong>Com o ar limpo.</strong> Depois das leis contra a poluição, na década de 1950, os troncos clarearam, e as escuras voltaram a ser raras.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte verde">{{svg:mariposa}}</div>
+    <div class="leg"><strong>Foi mesmo a ave?</strong> Entre 2002 e 2007, o biólogo Michael Majerus soltou <strong>4.864 mariposas</strong> em uma área de ar limpo e acompanhou quais eram comidas. As escuras sobreviveram menos a cada dia. A predação por aves foi confirmada como a causa principal.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A poluição <strong>não escureceu</strong> as mariposas, e elas <strong>não mudaram de cor para se esconder</strong>. A forma escura já existia, por mutação. O ambiente mudou <strong>quem sobrevivia mais</strong>. É a pegadinha mais comum sobre este tema.</p>
+  </div>
+  <h3>Superbactérias</h3>
+  <p>Em uma população de bactérias podem existir algumas <strong>resistentes</strong> a certo antibiótico, por mutação ou por genes recebidos de outras bactérias. O antibiótico mata as sensíveis, e as resistentes se multiplicam sem competição.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:superbacteria}}</div>
+    <div class="leg"><strong>O remédio seleciona, não cria.</strong> Por isso não se deve tomar antibiótico sem receita, nem contra <strong>vírus</strong>, em que ele não funciona. Siga a dose e o tempo que o profissional de saúde indicar.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>As bactérias podem passar genes de resistência umas às outras por <strong>conjugação</strong>, em plasmídeos. Assim, a resistência pode saltar até entre espécies diferentes de bactérias.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Tipos de seleção</h2></div>
+  <p>Uma característica como altura ou tamanho do bico varia em muitos graus. A seleção pode agir de três modos sobre essa variação.</p>
+  <div class="diagrama">
+<svg viewBox="0 0 640 210"><g stroke="#141414" stroke-width="1.5" fill="none"><path d="M20 160h180M230 160h180M440 160h180"/></g><g fill="none" stroke="#9A9AA6" stroke-width="2.5" stroke-dasharray="5 4"><path d="M35 158C75 158 75 60 105 60S135 158 180 158"/><path d="M245 158C285 158 290 70 320 70S355 158 395 158"/><path d="M455 158C495 158 500 60 530 60S565 158 605 158"/></g><g fill="none" stroke="#1C8D70" stroke-width="4"><path d="M75 158C110 158 115 50 145 50S175 158 198 158"/><path d="M285 158C305 158 306 30 320 30S335 158 355 158"/><path d="M448 158C470 158 472 62 490 62S510 140 530 140 552 62 572 62 592 158 612 158"/></g><g font-size="14" font-weight="700" text-anchor="middle" fill="#3815E8"><text x="110" y="22">Direcional</text><text x="320" y="18">Estabilizadora</text><text x="530" y="22">Disruptiva</text></g><g font-size="12" text-anchor="middle" fill="#55555F"><text x="110" y="182">favorece um extremo</text><text x="320" y="182">favorece o intermediário</text><text x="530" y="182">favorece os dois extremos</text></g></svg>
+    <p class="leg"><strong>Curvas de distribuição.</strong> A linha tracejada é a população antes da seleção. A verde é depois. O eixo horizontal mostra a característica, e o vertical, o número de indivíduos.</p>
+  </div>
+  <table>
+    <thead><tr><th style="width:22%">Tipo</th><th>O que acontece</th><th>Exemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Direcional</td><td>Um <strong>extremo</strong> é favorecido e a média se desloca.</td><td>Bactérias resistentes; tentilhões de bico maior depois da seca.</td></tr>
+      <tr><td>Estabilizadora</td><td>O <strong>intermediário</strong> é favorecido e os extremos diminuem.</td><td>Peso dos bebês ao nascer: muito baixo ou muito alto traz mais riscos.</td></tr>
+      <tr><td>Disruptiva</td><td>Os <strong>dois extremos</strong> são favorecidos, e o intermediário diminui.</td><td>Aves africanas com bico grande ou pequeno, para sementes duras ou macias.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte">{{svg:curva}}</div>
+    <div class="leg"><strong>Estabilizadora não é "sem seleção".</strong> Ela elimina os extremos e mantém a média. É comum em ambientes que mudam pouco.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A seleção <strong>disruptiva</strong> pode dividir uma população em dois grupos diferentes. Se eles passarem a cruzar só entre si, podem até formar espécies novas, assunto da próxima apostila.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Adaptações</h2></div>
+  <p><strong>Adaptação</strong> é a característica hereditária que aumenta a chance de sobreviver e se reproduzir em certo ambiente e que foi mantida pela seleção natural.</p>
+  <table>
+    <thead><tr><th style="width:26%">Adaptação</th><th>Como funciona</th><th>Exemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Camuflagem</td><td>O ser vivo se confunde com o ambiente, pela cor ou pela forma.</td><td>Bicho-pau, polvo, mariposas.</td></tr>
+      <tr><td>Aposematismo</td><td>Cores fortes avisam que o animal é perigoso ou tem gosto ruim.</td><td>Sapos venenosos, cobra-coral.</td></tr>
+      <tr><td>Mimetismo batesiano</td><td>Uma espécie <strong>inofensiva</strong> se parece com outra perigosa.</td><td>Falsa-coral e coral-verdadeira.</td></tr>
+      <tr><td>Mimetismo mülleriano</td><td>Duas espécies <strong>perigosas ou de gosto ruim</strong> se parecem, e o predador aprende mais rápido.</td><td>Certas borboletas amazônicas.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte verde">{{svg:folha}}</div>
+    <div class="leg"><strong>Henry Bates na Amazônia.</strong> O mimetismo batesiano leva o nome do naturalista inglês que estudou borboletas no Brasil no século XIX. Ele viajou para cá com Alfred Wallace.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Não tente diferenciar coral falsa de verdadeira pela cor. As regras populares <strong>falham no Brasil</strong>. Fique longe e chame os bombeiros ou o órgão ambiental. Em caso de picada, procure o hospital: o tratamento é o soro.</p>
+  </div>
+  <h3>Aclimatação não é adaptação evolutiva</h3>
+  <p>Quem sobe para uma cidade muito alta produz mais hemácias em algumas semanas. É uma resposta do <strong>indivíduo</strong>, que desaparece quando ele volta. Chama-se <strong>aclimatação</strong>, e não passa aos filhos.</p>
+  <h3>A evolução não é perfeita</h3>
+  <p>A seleção trabalha com o que existe. Nossa coluna, herdada de ancestrais quadrúpedes, sustenta o corpo em pé, mas tem dores frequentes. "Suficiente para se reproduzir" é o que conta, não a perfeição.</p>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Seleção sexual</h2></div>
+  <p>Darwin notou algo estranho: a cauda enorme do <strong>pavão</strong> atrapalha a fuga. Como a seleção natural permitiria isso? Porque a cauda aumenta as chances de <strong>conseguir parceiras</strong>. É a <strong>seleção sexual</strong>, que favorece características ligadas ao sucesso no acasalamento.</p>
+  <table>
+    <thead><tr><th style="width:32%">Forma</th><th>Como age</th><th>Exemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Escolha do parceiro (intersexual)</td><td>Um sexo, muitas vezes a fêmea, escolhe. Favorece cores, cantos e danças.</td><td>Pavão, tangarás, aves-do-paraíso.</td></tr>
+      <tr><td>Disputa entre rivais (intrassexual)</td><td>Indivíduos do mesmo sexo competem. Favorece tamanho, chifres e força.</td><td>Leões-marinhos, veados.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte">{{svg:pavao}}</div>
+    <div class="leg"><strong>Dimorfismo sexual.</strong> Quando machos e fêmeas da mesma espécie têm aparência diferente, a seleção sexual costuma ser parte da explicação. A pavoa, discreta, fica camuflada enquanto choca os ovos.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A seleção sexual e a natural podem puxar para <strong>lados opostos</strong>. A cauda cresce até o ponto em que o ganho em parceiras não compensa mais o risco de ser caçado.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Seleção artificial</h2></div>
+  <p>Na <strong>seleção artificial</strong>, quem decide quais indivíduos se reproduzem são as <strong>pessoas</strong>. Foi assim que surgiram as raças de cães, o gado leiteiro e quase todos os vegetais que comemos.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:cao}}</div>
+    <div class="leg"><strong>Um ancestral, centenas de raças.</strong> Do chihuahua ao dogue alemão, todos os cães são da mesma espécie e descendem de lobos antigos, domesticados há mais de 15 mil anos. A maioria das raças atuais foi criada nos últimos dois séculos.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Couve, repolho, brócolis, couve-flor e couve-de-bruxelas são a <strong>mesma espécie</strong>, <em>Brassica oleracea</em>. Os agricultores selecionaram partes diferentes da planta: folhas, gemas ou flores.</p>
+  </div>
+  <table>
+    <thead><tr><th style="width:24%">Comparação</th><th>Natural</th><th>Artificial</th></tr></thead>
+    <tbody>
+      <tr><td>Quem seleciona</td><td>O ambiente</td><td>O ser humano</td></tr>
+      <tr><td>O que é favorecido</td><td>O que ajuda a sobreviver e reproduzir</td><td>O que interessa às pessoas</td></tr>
+      <tr><td>Variabilidade</td><td>Pode ser mantida</td><td>Em geral diminui muito</td></tr>
+      <tr><td>Velocidade</td><td>Costuma ser lenta</td><td>Costuma ser rápida</td></tr>
+    </tbody>
+  </table>
+  <p>Raças muito selecionadas concentram alelos prejudiciais. Cães de focinho muito curto, como o buldogue, têm dificuldade para respirar. Cruzar só animais aparentados, a <strong>endogamia</strong>, aumenta a homozigose e as doenças recessivas.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Atenção à palavra <strong>"seleciona"</strong>. Quando pessoas escolhem reprodutores, é seleção artificial. Quando usam inseticida e <strong>sem querer</strong> favorecem insetos resistentes, é seleção <strong>natural</strong>: ninguém escolheu quais iriam se reproduzir.</p>
+  </div>
+  <h3>Corrija a frase</h3>
+  <p>Muitas questões de prova trazem frases que dão <strong>intenção</strong> à natureza. Compare:</p>
+  <table>
+    <thead><tr><th style="width:46%">Frase errada</th><th>Como a Biologia explica</th></tr></thead>
+    <tbody>
+      <tr><td>"As mariposas escureceram para se esconder."</td><td>As escuras já existiam e, com a fuligem, foram menos comidas e deixaram mais descendentes.</td></tr>
+      <tr><td>"A bactéria ficou resistente porque tomei antibiótico."</td><td>O antibiótico matou as sensíveis. As resistentes, que já existiam, se multiplicaram.</td></tr>
+      <tr><td>"O cacto criou espinhos para economizar água."</td><td>Entre os ancestrais havia variação. Os que perdiam menos água sobreviveram e se reproduziram mais.</td></tr>
+      <tr><td>"Sobrevive sempre o mais forte."</td><td>Deixa mais descendentes o mais <strong>adaptado</strong> àquele ambiente, que pode ser o menor ou o mais discreto.</td></tr>
+      <tr><td>"O indivíduo evoluiu."</td><td>O indivíduo não evolui. Quem evolui é a <strong>população</strong>, ao longo das gerações.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>Para revisar antes da prova</h3>
+    <ul>
+      <li>Sem <strong>variabilidade genética</strong> não há seleção. Fontes: mutação, crossing-over, segregação, fecundação e fluxo gênico.</li>
+      <li><strong>Seleção natural</strong>: reprodução desigual conforme o ambiente. Leva à <strong>adaptação</strong> da população.</li>
+      <li><strong><em>Biston betularia</strong></em>: a forma escura <strong>já existia</strong>; a poluição mudou quem era visto pelas aves.</li>
+      <li>Antibiótico e inseticida <strong>selecionam</strong> resistentes; não os criam.</li>
+      <li><strong>Direcional</strong>: um extremo. <strong>Estabilizadora</strong>: a média. <strong>Disruptiva</strong>: os dois extremos.</li>
+      <li><strong>Camuflagem</strong> esconde; <strong>aposematismo</strong> avisa; <strong>mimetismo</strong> imita outra espécie.</li>
+      <li><strong>Aclimatação</strong> é do indivíduo e não é herdada.</li>
+      <li><strong>Seleção sexual</strong>: favorece quem consegue mais parceiros (cauda do pavão).</li>
+      <li><strong>Seleção artificial</strong>: o ser humano escolhe os reprodutores; reduz a variabilidade.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>No século XIX, em regiões industriais da Inglaterra, mariposas escuras se tornaram comuns. A explicação correta é que</p>
+    <ol class="longas">
+      <li>a) a fuligem tingiu as asas das mariposas.</li>
+      <li>b) as mariposas claras escureceram para se esconder.</li>
+      <li>c) a poluição causou a mutação necessária.</li>
+      <li>d) as escuras, já existentes, ficaram menos visíveis às aves e deixaram mais descendentes.</li>
+      <li>e) as aves passaram a preferir mariposas escuras.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Bebês com peso intermediário ao nascer têm, historicamente, maior sobrevivência que os muito leves ou muito pesados. É um caso de seleção</p>
+    <ol>
+      <li>a) direcional.</li>
+      <li>b) estabilizadora.</li>
+      <li>c) disruptiva.</li>
+      <li>d) sexual.</li>
+      <li>e) artificial.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Em uma ilha só há sementes muito grandes ou muito pequenas. Aves de bico médio têm dificuldade com ambas. Espera-se uma seleção</p>
+    <ol>
+      <li>a) direcional, para bicos grandes.</li>
+      <li>b) estabilizadora, para bicos médios.</li>
+      <li>c) sexual, para bicos coloridos.</li>
+      <li>d) artificial, para bicos pequenos.</li>
+      <li>e) disruptiva, para bicos grandes e pequenos.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>A falsa-coral, inofensiva, tem cores parecidas com as da coral-verdadeira. Esse é um exemplo de</p>
+    <ol>
+      <li>a) mimetismo batesiano.</li>
+      <li>b) mimetismo mülleriano.</li>
+      <li>c) camuflagem.</li>
+      <li>d) aclimatação.</li>
+      <li>e) dimorfismo sexual.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>A cauda do pavão macho dificulta a fuga de predadores, mas se manteve na espécie porque</p>
+    <ol>
+      <li>a) serve de camuflagem.</li>
+      <li>b) é uma característica adquirida pelo uso.</li>
+      <li>c) aumenta o sucesso no acasalamento.</li>
+      <li>d) é prejudicial e vai sumir na próxima geração.</li>
+      <li>e) foi escolhida por criadores.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Uma pessoa que passou um mês em uma cidade a 3.600 m de altitude teve aumento no número de hemácias. Essa mudança é</p>
+    <ol>
+      <li>a) evolução, pois houve mudança no corpo.</li>
+      <li>b) aclimatação, que não passa aos descendentes.</li>
+      <li>c) seleção natural direcional.</li>
+      <li>d) mutação vantajosa.</li>
+      <li>e) herança de caracteres adquiridos.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Brócolis, couve e repolho pertencem à mesma espécie e foram obtidos de um ancestral selvagem por</p>
+    <ol>
+      <li>a) seleção sexual.</li>
+      <li>b) deriva genética.</li>
+      <li>c) mimetismo.</li>
+      <li>d) transgenia.</li>
+      <li>e) seleção artificial.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Uma lavoura com reprodução assexuada foi destruída por um fungo, enquanto outra, com reprodução sexuada, perdeu só parte das plantas. A causa mais provável é que a segunda</p>
+    <ol>
+      <li>a) tinha maior variabilidade genética.</li>
+      <li>b) sofreu mutações para resistir ao fungo.</li>
+      <li>c) foi exposta a menos luz.</li>
+      <li>d) era formada por clones.</li>
+      <li>e) se acostumou com o fungo.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Pacientes usaram um antibiótico por conta própria várias vezes, e a infecção deixou de responder. O que ocorreu na população de bactérias foi</p>
+    <ol class="longas">
+      <li>a) aprendizado.</li>
+      <li>b) aclimatação das células humanas.</li>
+      <li>c) mutação causada pela necessidade.</li>
+      <li>d) aumento da frequência de bactérias resistentes por seleção.</li>
+      <li>e) transformação das bactérias em vírus.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Diferencie seleção natural de seleção artificial, com um exemplo de cada.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Por que a variabilidade genética é importante para a sobrevivência de uma espécie quando o ambiente muda?</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>(Discursiva) Corrija a frase: "O bicho-pau ficou parecido com um galho para enganar os predadores".</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. D.</strong> A variação era anterior à poluição. Mudou a pressão seletiva.</div>
+  <div class="item"><strong>2. B.</strong> A média é favorecida, e os extremos diminuem.</div>
+  <div class="item"><strong>3. E.</strong> Os dois extremos levam vantagem sobre o intermediário.</div>
+  <div class="item"><strong>4. A.</strong> Uma espécie inofensiva se beneficia por parecer perigosa.</div>
+  <div class="item"><strong>5. C.</strong> É a seleção sexual, por escolha das fêmeas.</div>
+  <div class="item"><strong>6. B.</strong> É um ajuste fisiológico reversível do indivíduo.</div>
+  <div class="item"><strong>7. E.</strong> Os agricultores escolheram, por gerações, plantas com a característica desejada.</div>
+  <div class="item"><strong>8. A.</strong> A recombinação gerou plantas diferentes, e algumas eram resistentes.</div>
+  <div class="item"><strong>9. D.</strong> As sensíveis morreram, e as resistentes se multiplicaram.</div>
+  <div class="item"><strong>10.</strong> Na natural, o ambiente define quais variantes se reproduzem mais (mariposas <em>Biston</em>). Na artificial, as pessoas escolhem os reprodutores (raças de cães).</div>
+  <div class="item"><strong>11.</strong> Porque aumenta a chance de já existirem indivíduos com características vantajosas na nova condição. Se todos forem iguais e sensíveis, a população pode desaparecer.</div>
+  <div class="item"><strong>12.</strong> Entre os ancestrais havia variação. Os mais parecidos com galhos eram menos vistos, sobreviviam mais e deixavam mais descendentes. Com as gerações, essa aparência ficou comum. Não houve intenção.</div>
+  </div>
+</section>
+</body>
+</html>

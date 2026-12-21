@@ -1,0 +1,258 @@
+{
+ "nome": "3ano-especiacao-slides",
+ "titulo": "Especiação e tempo geológico",
+ "serie": "3º ano",
+ "tema": "especiacao",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Especiação",
+   "sub": "Isolamento reprodutivo e tempo geológico",
+   "svg": "ilhas",
+   "notas": "Abrir perguntando: por que a mula não tem filhotes? Planejamento 2027, 3º ano, semana 9 do 2º trimestre.",
+   "tam": 115
+  },
+  {
+   "tipo": "l1",
+   "rot": "Espécie",
+   "titulo": "O que é uma espécie",
+   "svg": "mula",
+   "legenda": "Mula: híbrido estéril",
+   "itens": [
+    "Cruzam na **natureza**",
+    "Geram descendentes **férteis**",
+    "Isoladas de outros grupos",
+    "Mula: 63 cromossomos, quase sempre **estéril**"
+   ],
+   "notas": "Conceito biológico de Mayr, 1942. Não serve para bactérias e fósseis."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Especiação",
+   "titulo": "Alopátrica: a mais conhecida",
+   "passos": [
+    [
+     "População",
+     "Fluxo gênico livre"
+    ],
+    [
+     "Barreira",
+     "Rio, montanha, mar"
+    ],
+    [
+     "Diferenças",
+     "Mutação, seleção, deriva"
+    ],
+    [
+     "Isolamento",
+     "Não geram férteis"
+    ]
+   ],
+   "notas": "Exemplo: esquilos nas bordas do Grand Canyon.",
+   "verde": true
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Especiação",
+   "titulo": "Com ou sem barreira",
+   "cab": [
+    "Tipo",
+    "Como",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Alopátrica",
+     "Barreira física",
+     "Tentilhões de Galápagos"
+    ],
+    [
+     "Peripátrica",
+     "Grupo pequeno isolado",
+     "Colonização de ilha"
+    ],
+    [
+     "Simpátrica",
+     "No mesmo lugar",
+     "Plantas poliploides"
+    ]
+   ],
+   "notas": "Cladogênese divide a linhagem; anagênese a modifica sem dividir.",
+   "larg": [
+    0.27,
+    0.36,
+    0.37
+   ]
+  },
+  {
+   "tipo": "cards",
+   "rot": "Isolamento reprodutivo",
+   "titulo": "Formou zigoto?",
+   "cards": [
+    {
+     "t": "Pré-zigótico: não",
+     "svg": "barreira",
+     "itens": [
+      "Hábitat, época",
+      "**Comportamento**",
+      "Mecânico, gamético"
+     ]
+    },
+    {
+     "t": "Pós-zigótico: sim",
+     "svg": "mula",
+     "itens": [
+      "Híbrido inviável",
+      "Híbrido **estéril**",
+      "Netos fracos"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Vaga-lumes: cada espécie pisca em um ritmo.",
+   "cols": 2
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Tempo geológico",
+   "titulo": "4,6 bilhões de anos",
+   "cab": [
+    "Divisão",
+    "Início",
+    "Marca"
+   ],
+   "linhas": [
+    [
+     "Pré-Cambriano",
+     "4,6 bilhões",
+     "Bactérias, depois eucariontes"
+    ],
+    [
+     "Paleozoica",
+     "539 milhões",
+     "Peixes, plantas, anfíbios"
+    ],
+    [
+     "Mesozoica",
+     "252 milhões",
+     "Dinossauros, flores"
+    ],
+    [
+     "Cenozoica",
+     "66 milhões",
+     "Mamíferos, ser humano"
+    ]
+   ],
+   "notas": "Datas da Comissão Internacional de Estratigrafia. Pré-Cambriano é nome informal para Hadeano, Arqueano e Proterozoico.",
+   "larg": [
+    0.3,
+    0.27,
+    0.43
+   ]
+  },
+  {
+   "tipo": "l1",
+   "rot": "Tempo geológico",
+   "titulo": "A Terra em 24 horas",
+   "svg": "relogio",
+   "legenda": "Uma escala para comparar",
+   "itens": [
+    "Animais comuns: perto de **21h10**",
+    "Fim dos dinossauros: **23h39**",
+    "*Homo sapiens*: últimos **6 segundos**",
+    "Humanos e dinossauros **não conviveram**"
+   ],
+   "notas": "Aves são dinossauros que sobreviveram.",
+   "cor": "laranja"
+  },
+  {
+   "tipo": "l1",
+   "rot": "Continentes",
+   "titulo": "Pangeia",
+   "svg": "pangeia",
+   "legenda": "Um só bloco de terra",
+   "itens": [
+    "Formada no fim da **Paleozoica**",
+    "Separou-se a partir da **Mesozoica**",
+    "Isolou populações inteiras",
+    "Fósseis iguais no Brasil e na África"
+   ],
+   "notas": "Mesosaurus é o exemplo clássico.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Extinções",
+   "titulo": "As cinco grandes",
+   "cab": [
+    "Fim do",
+    "Quando",
+    "Causa mais aceita"
+   ],
+   "linhas": [
+    [
+     "Ordoviciano",
+     "444 Ma",
+     "Glaciação"
+    ],
+    [
+     "Devoniano",
+     "372 Ma",
+     "Falta de oxigênio no mar"
+    ],
+    [
+     "Permiano",
+     "252 Ma",
+     "Vulcanismo; a **maior**"
+    ],
+    [
+     "Triássico",
+     "201 Ma",
+     "Vulcanismo"
+    ],
+    [
+     "Cretáceo",
+     "66 Ma",
+     "Asteroide"
+    ]
+   ],
+   "notas": "Discutir a possível sexta extinção, causada pelo ser humano.",
+   "larg": [
+    0.28,
+    0.24,
+    0.48
+   ],
+   "peq": true
+  },
+  {
+   "tipo": "l1",
+   "rot": "Paleontologia",
+   "titulo": "O que os fósseis contam",
+   "svg": "trilobita",
+   "legenda": "Trilobita: fóssil-guia",
+   "itens": [
+    "Estuda a vida do **passado**",
+    "**Fóssil-guia**: curta duração, ampla área",
+    "Conchas na serra: ali já foi **mar**",
+    "Não é **arqueologia**"
+   ],
+   "notas": "Trilobitas indicam a era Paleozoica."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Descendentes precisam ser **férteis**",
+    "Barreira geográfica **não basta**",
+    "Mula: isolamento **pós-zigótico**",
+    "Poliploidia: especiação **simpátrica**",
+    "Maior extinção: **Permiano**",
+    "Paleo, meso, ceno: **antigo, meio, recente**"
+   ],
+   "notas": "Revisão rápida: peça aos alunos que expliquem cada item com as próprias palavras."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

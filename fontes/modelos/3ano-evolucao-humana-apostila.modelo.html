@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Evolução humana e diversidade · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; break-inside: avoid; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 1mm 11mm; min-height: 8.5mm; margin-bottom: 1mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+
+  /* ===== Diagramas (cladogramas e esquemas) ===== */
+  .diagrama { margin: 4mm 0 5mm; break-inside: avoid; background: var(--fundo); border-radius: 4mm; padding: 4mm 5mm 3mm; }
+  .diagrama svg { width: 100%; height: auto; display: block; font-family: "Open Sans", Arial, sans-serif; }
+  .diagrama .leg { font-size: 9.4pt; color: var(--cinza); margin-top: 2mm; text-align: justify; }
+  .diagrama .leg strong { color: var(--preto); }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+
+  /* ===== Genética ===== */
+  table.punnett { width: auto; margin: 3mm auto 4mm; font-size: 10.5pt; }
+  table.punnett th, table.punnett td { text-align: center; padding: 2mm 5mm; border: 1px solid var(--borda); font-weight: 600; }
+  table.punnett th { border-radius: 0 !important; }
+  table.punnett td:first-child { background: var(--roxo); color: #fff; font-family: "Archivo"; }
+  table.punnett td.d { background: #EEEBFF; }
+  table.punnett td.r { background: var(--menta2); }
+  .conta { background: var(--fundo); border-radius: 3mm; padding: 3mm 5mm; margin: 3mm 0; break-inside: avoid; font-size: 10pt; }
+  .conta p { margin: 0 0 1.2mm; text-align: left; }
+  .conta p:last-child { margin-bottom: 0; }
+  .razao { font-family: "Archivo"; font-weight: 800; color: var(--roxo); }
+</style>
+</head>
+<body>
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:cranio}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:38pt">Evolução<br>humana</h1>
+    <div class="barra">Diversidade e usos indevidos da teoria</div>
+    <p class="sub">De onde viemos, por que somos todos parentes e como a teoria da evolução foi distorcida para justificar injustiças.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Nosso lugar entre os primatas</li>
+    <li>O que mudou na nossa linhagem</li>
+    <li>Os hominíneos</li>
+    <li>Da África para o mundo</li>
+    <li>Diversidade humana</li>
+    <li>Usos indevidos da teoria</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta é a última de cinco apostilas sobre <strong>Evolução</strong>. Antes dela vêm <strong>Teorias evolutivas</strong>, <strong>Evidências da evolução</strong>, <strong>Seleção natural</strong> e <strong>Especiação e tempo geológico</strong>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Nosso lugar entre os primatas</h2></div>
+  <p>O ser humano é um <strong>primata</strong>, como os macacos, os lêmures, os gorilas e os chimpanzés. Os primatas compartilham características herdadas de ancestrais comuns:</p>
+  <ul class="marcadores">
+    <li>mãos que <strong>agarram</strong>, em geral com polegar opositor;</li>
+    <li><strong>olhos voltados para a frente</strong>, com boa visão de profundidade;</li>
+    <li><strong>unhas</strong> no lugar de garras na maioria dos dedos;</li>
+    <li>cérebro grande em relação ao corpo e longo cuidado com os filhotes.</li>
+  </ul>
+  <p>Nossos parentes vivos mais próximos são o <strong>chimpanzé</strong> e o <strong>bonobo</strong>. Quando comparamos trechos correspondentes do DNA, a diferença entre nós e o chimpanzé é de cerca de <strong>1,2%</strong>.</p>
+  <div class="fig">
+    <div class="arte">{{svg:arvore}}</div>
+    <div class="leg"><strong>Primos, não avós.</strong> Humanos e chimpanzés descendem de um <strong>ancestral comum</strong> que viveu na África, provavelmente entre <strong>6 e 8 milhões de anos</strong> atrás. Ele não era nem humano nem chimpanzé. As duas linhagens mudaram desde então.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>"O homem veio do macaco" é uma frase <strong>errada</strong>. Nenhum macaco atual é nosso ancestral. Também não faz sentido perguntar por que os chimpanzés "ainda não evoluíram": eles evoluíram tanto tempo quanto nós, em outra direção.</p>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Hominíneos</strong> são os seres humanos e todos os parentes extintos que vieram <strong>depois</strong> da separação da linhagem do chimpanzé. <em>Australopithecus</em> é hominíneo. Chimpanzé, não.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>O que mudou na nossa linhagem</h2></div>
+  <p>As características humanas <strong>não surgiram juntas</strong>. Primeiro veio o andar sobre dois pés. O cérebro grande chegou milhões de anos depois.</p>
+  <table>
+    <thead><tr><th style="width:24%">Característica</th><th>Quando aparece</th><th>O que permitiu</th></tr></thead>
+    <tbody>
+      <tr><td>Bipedalismo</td><td>Sinais já nos primeiros hominíneos; bem claro há cerca de 4 milhões de anos</td><td>Andar no chão com gasto menor de energia e com as mãos livres.</td></tr>
+      <tr><td>Ferramentas de pedra</td><td>Conjuntos comuns a partir de cerca de 2,6 milhões de anos</td><td>Cortar carne e quebrar ossos.</td></tr>
+      <tr><td>Aumento do cérebro</td><td>Principalmente nos últimos 2 milhões de anos, no gênero <em>Homo</em></td><td>Planejar, cooperar e ensinar.</td></tr>
+      <tr><td>Uso do fogo</td><td>Evidências antigas são discutidas; frequente há algumas centenas de milhares de anos</td><td>Cozinhar, aquecer, iluminar e afastar predadores.</td></tr>
+      <tr><td>Linguagem e arte</td><td>Difícil de datar; símbolos são frequentes no <em>Homo sapiens</em></td><td>Transmitir <strong>cultura</strong> entre gerações.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte verde">{{svg:pegada}}</div>
+    <div class="leg"><strong>Pegadas de Laetoli.</strong> Na Tanzânia, há cerca de <strong>3,6 milhões de anos</strong>, hominíneos caminharam sobre cinza vulcânica úmida. As pegadas endureceram e mostram um andar bípede, muito antes do cérebro grande.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>A <strong>bacia</strong> larga e curta, a coluna em forma de S e o dedão do pé alinhado com os outros são marcas do bipedalismo. Um osso já pode revelar como o animal andava.</p>
+  </div>
+  <h3>Evolução cultural</h3>
+  <p>Além dos genes, transmitimos conhecimento. A <strong>cultura</strong> passa de uma pessoa a outra pelo ensino, sem depender de mutação, e muda muito mais rápido que o DNA. Agricultura, escrita, vacinas e internet são herança cultural.</p>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Os hominíneos</h2></div>
+  <table>
+    <thead><tr><th style="width:24%">Espécie</th><th>Quando viveu</th><th>O que saber</th></tr></thead>
+    <tbody>
+      <tr><td><em>Sahelanthropus tchadensis</em></td><td>Cerca de 7 milhões de anos</td><td>Um dos candidatos a hominíneo mais antigo. Achado no Chade.</td></tr>
+      <tr><td><em>Australopithecus afarensis</em></td><td>3,85 a 2,95 milhões</td><td><strong>Lucy</strong>, da Etiópia. Bípede, mas com cérebro de cerca de um terço do nosso.</td></tr>
+      <tr><td><em>Homo habilis</em></td><td>2,4 a 1,4 milhões</td><td>Cérebro um pouco maior. Associado a ferramentas de pedra.</td></tr>
+      <tr><td><em>Homo erectus</em></td><td>1,89 milhão a 110 mil</td><td>Corpo de proporções parecidas com as nossas. Espalhou-se pela África e pela Ásia.</td></tr>
+      <tr><td><em>Homo neanderthalensis</em></td><td>400 mil a 40 mil</td><td>Europa e oeste da Ásia. Cérebro tão grande quanto o nosso.</td></tr>
+      <tr><td><em>Homo sapiens</em></td><td>Desde cerca de 300 mil</td><td>Nós. Fósseis mais antigos em <strong>Jebel Irhoud</strong>, no Marrocos.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte laranja">{{svg:cranio}}</div>
+    <div class="leg"><strong>Ler um crânio.</strong> Na nossa espécie a caixa craniana é alta e arredondada, a face é pequena e recuada, e existe <strong>queixo</strong>. Em hominíneos mais antigos, a face é projetada para a frente, e muitos têm uma saliência óssea acima dos olhos.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Aquele desenho de um macaco que vai se levantando até virar homem <strong>está errado</strong>. A evolução humana é uma <strong>árvore com muitos ramos</strong>. Várias espécies viveram ao mesmo tempo, e a maioria se extinguiu. Só restou um ramo: o nosso.</p>
+  </div>
+  <h3>Os neandertais</h3>
+  <p>Viveram em regiões frias, caçavam grandes animais, controlavam o fogo e, em alguns casos, <strong>enterravam seus mortos</strong>. Não eram brutos sem inteligência. Eles e nós descendemos de um ancestral comum de mais de 500 mil anos atrás.</p>
+  <div class="fig">
+    <div class="arte">{{svg:dna}}</div>
+    <div class="leg"><strong>Um pouco de neandertal.</strong> O DNA extraído de ossos mostrou que <em>Homo sapiens</em> e neandertais <strong>se cruzaram</strong>. Por isso, pessoas com ancestrais de fora da África têm cerca de <strong>1% a 4%</strong> de DNA de origem neandertal. Também houve cruzamento com os <strong>denisovanos</strong>, conhecidos por poucos fósseis da Ásia.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Se cruzaram, eram a mesma espécie? O conceito biológico tem limites. A maioria dos cientistas trata os neandertais como espécie separada, próxima da nossa, com cruzamentos ocasionais.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Da África para o mundo</h2></div>
+  <p>O <em>Homo sapiens</em> surgiu na <strong>África</strong>. Os fósseis mais antigos estão lá, e é lá que se encontra a <strong>maior diversidade genética</strong> humana.</p>
+  <ol class="etapas">
+    <li><strong>Origem.</strong> Populações africanas de <em>Homo sapiens</em>, há cerca de 300 mil anos.</li>
+    <li><strong>Saída.</strong> Pequenos grupos deixaram a África. A saída que deu origem à maior parte das populações atuais de outros continentes ocorreu há menos de 100 mil anos.</li>
+    <li><strong>Expansão.</strong> Eles ocuparam a Ásia, a Oceania e a Europa, onde encontraram outros hominíneos.</li>
+    <li><strong>Chegada às Américas.</strong> Na era glacial, o mar mais baixo ligou a Ásia ao Alasca pela região do <strong>estreito de Bering</strong>.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte verde">{{svg:mapa}}</div>
+    <div class="leg"><strong>Efeito fundador.</strong> Cada grupo pequeno que partia levava só uma parte dos alelos da população original. Por isso, a diversidade genética tende a diminuir com a distância da África. É a <strong>deriva genética</strong> na nossa história.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p><strong>Luzia</strong> é o nome do crânio de uma mulher encontrado em Lagoa Santa, em Minas Gerais, com cerca de <strong>11 mil anos</strong>. É um dos fósseis humanos mais antigos das Américas. No Piauí, o Parque Nacional da <strong>Serra da Capivara</strong> guarda milhares de pinturas rupestres. A data da chegada dos primeiros grupos ainda é debatida.</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Diversidade humana</h2></div>
+  <p>Duas pessoas quaisquer do planeta têm o DNA cerca de <strong>99,6% igual</strong>. Somos uma espécie <strong>jovem</strong> e que sempre se misturou.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A maior parte da variação genética humana está <strong>dentro</strong> de cada população, e não <strong>entre</strong> elas. Duas pessoas do mesmo grupo podem ser mais diferentes entre si que duas de continentes distintos.</p>
+  </div>
+  <h3>Existem raças humanas?</h3>
+  <p><strong>Biologicamente, não.</strong> As características mudam aos poucos de uma região para outra, sem fronteiras, e cada uma varia de um jeito. Não há um conjunto de genes que separe a humanidade em grupos. <strong>Raça</strong> é uma <strong>construção social</strong>: uma classificação criada pelas sociedades.</p>
+  <p>Dizer isso <strong>não</strong> significa que o racismo não exista. Ele é real e tem efeitos na vida, na saúde e na renda das pessoas.</p>
+  <h3>A cor da pele</h3>
+  <div class="fig">
+    <div class="arte laranja">{{svg:sol}}</div>
+    <div class="leg"><strong>Um exemplo de seleção.</strong> A <strong>melanina</strong> protege a pele da radiação ultravioleta, que destrói o <strong>folato</strong>, vitamina essencial na gestação. Já a produção de <strong>vitamina D</strong> precisa de um pouco dessa radiação. Onde há muito sol, a pele escura foi favorecida. Onde há pouco, a pele clara.</div>
+  </div>
+  <p>A cor da pele depende de <strong>muitos genes</strong> e indica a radiação do lugar onde viveram os ancestrais. Ela não informa nada sobre inteligência, caráter ou capacidade.</p>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Usos indevidos da teoria</h2></div>
+  <p>A teoria da evolução explica <strong>como</strong> a vida muda. Ela não diz como a sociedade <strong>deve</strong> ser. Mesmo assim, foi distorcida para justificar desigualdade, racismo e violência.</p>
+  <table>
+    <thead><tr><th style="width:22%">Ideia</th><th>O que defendia</th><th>Por que está errada</th></tr></thead>
+    <tbody>
+      <tr><td>Darwinismo social</td><td>Os ricos e as nações dominantes seriam os "mais aptos". Ligada a Herbert <strong>Spencer</strong>, autor da expressão "sobrevivência do mais apto".</td><td>Riqueza e poder dependem da história e da sociedade. Aptidão, na Biologia, é deixar descendentes em certo ambiente.</td></tr>
+      <tr><td>Racismo científico</td><td>Haveria raças superiores e inferiores.</td><td>Não há raças biológicas na nossa espécie, nem grupo "mais evoluído".</td></tr>
+      <tr><td>Eugenia</td><td>"Melhorar" a população controlando quem podia ter filhos. Termo criado por Francis <strong>Galton</strong>, em <strong>1883</strong>.</td><td>Usou preconceito como se fosse ciência, ignorou o ambiente e violou direitos humanos.</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Passar do que <strong>é</strong> para o que <strong>deve ser</strong> é um erro de raciocínio. A natureza não serve de regra moral. A <strong>cooperação</strong> e o cuidado com os vulneráveis também fazem parte da nossa evolução.</p>
+  </div>
+  <h3>Eugenia no Brasil</h3>
+  <p>Em <strong>1918</strong> foi fundada a <strong>Sociedade Eugênica de São Paulo</strong>. O médico <strong>Renato Kehl</strong> foi o principal divulgador do movimento e editou o <em>Boletim de Eugenia</em> entre 1929 e 1933. A ideia chegou à lei: a <strong>Constituição de 1934</strong> mandava estimular a "educação eugênica".</p>
+  <h3>O nazismo</h3>
+  <div class="fig">
+    <div class="arte">{{svg:vela}}</div>
+    <div class="leg"><strong>Para lembrar.</strong> Na Alemanha nazista, a eugenia virou política de Estado. Uma lei de <strong>1933</strong> levou à esterilização forçada de cerca de 400 mil pessoas. Um programa de assassinatos matou cerca de 250 mil pessoas com deficiência. No <strong>Holocausto</strong>, seis milhões de judeus foram assassinados.</div>
+  </div>
+  <p>Também foram perseguidos e mortos ciganos (roma e sinti), poloneses, prisioneiros de guerra soviéticos, homossexuais, testemunhas de Jeová e opositores políticos. Nada disso tinha base científica.</p>
+  <h3>O que diz a lei brasileira</h3>
+  <div class="fig">
+    <div class="arte verde">{{svg:balanca}}</div>
+    <div class="leg"><strong>Racismo é crime.</strong> A Constituição de 1988 o define como crime <strong>inafiançável e imprescritível</strong>. A Lei <strong>7.716/1989</strong> estabelece as punições. Desde a Lei <strong>14.532/2023</strong>, a <strong>injúria racial</strong> é tratada como crime de racismo, com pena de 2 a 5 anos de reclusão e multa.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A ciência é feita por pessoas e pode ser usada para o mal. Por isso existem comitês de ética, leis e debate público. Conhecer esses erros ajuda a reconhecer quando eles voltam com outra roupa, como em promessas de "bebês melhores" por seleção genética.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>Para revisar antes da prova</h3>
+    <ul>
+      <li>Humanos e chimpanzés têm um <strong>ancestral comum</strong>, de cerca de 6 a 8 milhões de anos. Não viemos dos macacos atuais.</li>
+      <li><strong>Hominíneos</strong>: nossa linhagem depois dessa separação.</li>
+      <li>Primeiro o <strong>bipedalismo</strong>; muito depois, o <strong>cérebro grande</strong>.</li>
+      <li>A evolução humana é uma <strong>árvore ramificada</strong>, não uma fila.</li>
+      <li><em>Homo sapiens</em>: surgiu na <strong>África</strong>, há cerca de <strong>300 mil anos</strong>, e cruzou com neandertais.</li>
+      <li>Somos cerca de <strong>99,6% iguais</strong> no DNA. A maior variação está <strong>dentro</strong> das populações.</li>
+      <li><strong>Raça</strong> é construção social, não categoria biológica. O <strong>racismo</strong> é real e é crime.</li>
+      <li><strong>Darwinismo social</strong> e <strong>eugenia</strong> distorceram a teoria para justificar injustiças.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Sobre o parentesco entre seres humanos e chimpanzés, é correto afirmar que</p>
+    <ol>
+      <li>a) os humanos descendem dos chimpanzés atuais.</li>
+      <li>b) os chimpanzés são humanos que não evoluíram.</li>
+      <li>c) não há parentesco entre eles.</li>
+      <li>d) os dois descendem de um ancestral comum.</li>
+      <li>e) os chimpanzés descendem dos humanos.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Lucy, um <em>Australopithecus afarensis</em>, tinha bacia e pernas de bípede e cérebro pequeno. Isso mostra que</p>
+    <ol>
+      <li>a) o cérebro grande surgiu antes do andar bípede.</li>
+      <li>b) o andar bípede surgiu antes do cérebro grande.</li>
+      <li>c) as duas características surgiram juntas.</li>
+      <li>d) Lucy pertencia ao gênero <em>Homo</em>.</li>
+      <li>e) Lucy era um chimpanzé.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>A figura de uma fila que vai do macaco ao homem moderno é criticada porque</p>
+    <ol class="longas">
+      <li>a) o ser humano não é um primata.</li>
+      <li>b) não existem fósseis de hominíneos.</li>
+      <li>c) os hominíneos surgiram na América.</li>
+      <li>d) os macacos atuais vieram do ser humano.</li>
+      <li>e) sugere uma linha única, quando houve vários ramos que conviveram.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Pessoas com ancestrais de fora da África têm cerca de 1% a 4% de DNA de origem neandertal. Esse dado indica que</p>
+    <ol class="longas">
+      <li>a) houve cruzamento entre <em>Homo sapiens</em> e neandertais.</li>
+      <li>b) descendemos diretamente apenas dos neandertais.</li>
+      <li>c) os neandertais ainda existem.</li>
+      <li>d) os neandertais surgiram depois de nós.</li>
+      <li>e) o DNA se transformou por uso e desuso.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>A maior diversidade genética humana é encontrada em populações da África. A explicação é que</p>
+    <ol class="longas">
+      <li>a) lá ocorrem mais mutações por causa do calor.</li>
+      <li>b) os outros continentes não têm genes próprios.</li>
+      <li>c) a espécie surgiu lá, e só pequenos grupos partiram para outras regiões.</li>
+      <li>d) os africanos pertencem a outra espécie.</li>
+      <li>e) não houve seleção natural na África.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Do ponto de vista biológico, falar em raças humanas é inadequado porque</p>
+    <ol class="longas">
+      <li>a) todas as pessoas têm DNA idêntico.</li>
+      <li>b) a maior parte da variação genética está dentro das populações, sem fronteiras nítidas entre elas.</li>
+      <li>c) a cor da pele não é hereditária.</li>
+      <li>d) o racismo não existe.</li>
+      <li>e) cada continente tem uma espécie.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Em regiões de muita radiação solar, a pele escura foi favorecida pela seleção porque a melanina</p>
+    <ol class="longas">
+      <li>a) reduz a destruição do folato pela radiação ultravioleta.</li>
+      <li>b) aumenta a inteligência.</li>
+      <li>c) impede qualquer produção de vitamina D.</li>
+      <li>d) surge pela necessidade de se proteger.</li>
+      <li>e) transforma luz em alimento.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>O darwinismo social está errado porque</p>
+    <ol class="longas">
+      <li>a) Darwin negava a seleção natural.</li>
+      <li>b) não existe variação entre pessoas.</li>
+      <li>c) a evolução só ocorre em bactérias.</li>
+      <li>d) usa um conceito biológico para justificar desigualdades que têm origem histórica e social.</li>
+      <li>e) defende a igualdade de direitos.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>A eugenia, termo criado por Galton em 1883, propunha</p>
+    <ol class="longas">
+      <li>a) proteger espécies ameaçadas.</li>
+      <li>b) produzir vacinas para todos.</li>
+      <li>c) garantir direitos iguais.</li>
+      <li>d) estudar fósseis humanos.</li>
+      <li>e) controlar a reprodução humana com base em critérios de suposta superioridade.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Corrija a frase "o homem veio do macaco".</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Diferencie evolução biológica de evolução cultural.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>(Discursiva) Se raças humanas não existem na Biologia, por que ainda é preciso combater o racismo?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. D.</strong> As duas linhagens se separaram há cerca de 6 a 8 milhões de anos e mudaram desde então.</div>
+  <div class="item"><strong>2. B.</strong> Os fósseis mostram o bipedalismo milhões de anos antes do grande aumento do cérebro.</div>
+  <div class="item"><strong>3. E.</strong> A evolução humana é ramificada, e a maioria dos ramos se extinguiu.</div>
+  <div class="item"><strong>4. A.</strong> O DNA antigo revelou o cruzamento entre os dois grupos fora da África.</div>
+  <div class="item"><strong>5. C.</strong> Cada grupo que partia levava parte dos alelos: é o efeito fundador.</div>
+  <div class="item"><strong>6. B.</strong> Raça é uma construção social. O racismo, porém, é real.</div>
+  <div class="item"><strong>7. A.</strong> O folato é essencial na gestação. Onde há pouca radiação, a pele clara facilita produzir vitamina D.</div>
+  <div class="item"><strong>8. D.</strong> Aptidão biológica não é riqueza nem poder, e a natureza não é regra moral.</div>
+  <div class="item"><strong>9. E.</strong> Ela inspirou leis de esterilização forçada e foi política de Estado no nazismo.</div>
+  <div class="item"><strong>10.</strong> Seres humanos e macacos atuais têm ancestrais comuns. O nosso com o chimpanzé viveu há cerca de 6 a 8 milhões de anos e não era nenhum dos dois. As linhagens se separaram e evoluíram de forma independente.</div>
+  <div class="item"><strong>11.</strong> A biológica depende de variação genética herdada e muda ao longo de gerações. A cultural é transmitida por ensino e aprendizado, até entre pessoas sem parentesco, e pode mudar muito rápido.</div>
+  <div class="item"><strong>12.</strong> Porque raça existe como construção social, usada para discriminar. Essa discriminação afeta renda, saúde, segurança e oportunidades. No Brasil, racismo é crime inafiançável e imprescritível.</div>
+  </div>
+</section>
+</body>
+</html>

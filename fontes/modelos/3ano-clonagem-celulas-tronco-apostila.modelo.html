@@ -99,9 +99,9 @@
   .ciclo.g h4 { color: var(--verde); }
   .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
   .ciclo li { margin-bottom: 1.5mm; text-align: left; }
-  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
-  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
-  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; break-inside: avoid; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 1mm 11mm; min-height: 8.5mm; margin-bottom: 1mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
 
   /* ===== Resumo ===== */
   .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }

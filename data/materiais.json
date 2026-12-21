@@ -770,6 +770,66 @@
       "capa": "materiais/capas/3ano-bioetica-apostila.jpg",
       "paginas": 12,
       "data": "2026-12-21"
+    },
+    {
+      "id": "3ano-teorias-evolutivas-apostila",
+      "titulo": "Apostila: Teorias evolutivas",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "descricao": "O que é evolução, fixismo, Lamarck (uso e desuso e caracteres adquiridos), Darwin e a viagem do Beagle, Wallace e Malthus, seleção natural, tentilhões de Galápagos, neodarwinismo, deriva genética e quadro comparativo das teorias, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-teorias-evolutivas-apostila.pdf",
+      "capa": "materiais/capas/3ano-teorias-evolutivas-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "3ano-evidencias-evolucao-apostila",
+      "titulo": "Apostila: Evidências da evolução",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "descricao": "Fósseis, fossilização e datação, fósseis de transição, homologia e analogia, irradiação e convergência, órgãos vestigiais, embriologia comparada, bioquímica comparada, relógio molecular e biogeografia, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-evidencias-evolucao-apostila.pdf",
+      "capa": "materiais/capas/3ano-evidencias-evolucao-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "3ano-selecao-natural-apostila",
+      "titulo": "Apostila: Seleção natural, sexual e artificial",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "descricao": "Variabilidade genética, seleção natural com o caso das mariposas Biston betularia e das superbactérias, seleção direcional, estabilizadora e disruptiva, camuflagem, aposematismo e mimetismo, seleção sexual e seleção artificial, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-selecao-natural-apostila.pdf",
+      "capa": "materiais/capas/3ano-selecao-natural-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "3ano-especiacao-apostila",
+      "titulo": "Apostila: Especiação e tempo geológico",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "descricao": "Conceito biológico de espécie, especiação alopátrica, peripátrica, parapátrica e simpátrica, isolamento pré e pós-zigótico, anagênese e cladogênese, escala do tempo geológico, Pangeia, extinções em massa e paleontologia, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-especiacao-apostila.pdf",
+      "capa": "materiais/capas/3ano-especiacao-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "3ano-evolucao-humana-apostila",
+      "titulo": "Apostila: Evolução humana e diversidade",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "descricao": "Primatas e ancestral comum, bipedalismo e cérebro, hominíneos, neandertais, saída da África, povoamento das Américas, diversidade humana, cor da pele, darwinismo social, eugenia e leis contra o racismo, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-evolucao-humana-apostila.pdf",
+      "capa": "materiais/capas/3ano-evolucao-humana-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-21"
     }
   ]
 }

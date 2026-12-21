@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Os crânios da nossa linhagem · Fichas interativas · Biochamps | Deschamps Biologia</title>
+  <meta name="description" content="Materiais de Biologia para o ensino médio: apostilas, flashcards, mapas mentais e fichas interativas, de graça. Deschamps Biologia.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#3815E8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=202612181345">
+</head>
+<body data-pagina="ficha" data-secao="fichas.html">
+  <main>
+    <section class="secao ficha">
+      <div class="container">
+        <a href="fichas.html" class="voltar">‹ Fichas</a>
+        <div class="ficha-topo">
+          <span class="deck-chip ficha-chip">3º ano · Evolução</span>
+          <h1>Os crânios da nossa linhagem</h1>
+          <p>Compare cinco crânios em 3D, veja o cérebro crescer e a face recuar, e descubra por que a nossa história é uma árvore, e não uma fila.</p>
+        </div>
+
+        <div class="f3d">
+          <div class="f3d-palco" id="f3d-palco">
+            <p class="f3d-carregando" id="f3d-carregando">Carregando o modelo 3D...</p>
+            <div class="f3d-info" id="f3d-info" hidden><strong></strong><span></span><button aria-label="Fechar">×</button></div>
+            <span class="f3d-dica">☝ arraste para girar · dois dedos para zoom</span>
+          </div>
+          <div class="f3d-partes" id="f3d-partes" aria-label="Partes do modelo"></div>
+          <div class="f3d-passos">
+            <div class="f3d-pontos" id="f3d-pontos"></div>
+            <h2 id="f3d-passo-titulo"></h2>
+            <p id="f3d-passo-texto"></p>
+            <div class="f3d-nav">
+              <button class="botao secundario" id="f3d-ant">‹ Voltar</button>
+              <button class="botao" id="f3d-prox">Próximo ›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ficha-bloco">
+          <h2><span class="faixa">Pratique</span></h2>
+          <div id="atividades-area"></div>
+        </div>
+
+        <div class="botoes ficha-links">
+          <a class="botao" href="flashcards.html?b=3ano-evolucao-humana">Flashcards: Evolução humana e diversidade</a>
+          <a class="botao secundario" href="mapas.html?m=3ano-evolucao-humana">Mapa mental: Evolução humana e diversidade</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="application/json" id="atividades">
+  {
+    "ordenar": {
+      "titulo": "Do mais antigo ao mais recente",
+      "instrucao": "Ordene os hominíneos pela época em que surgiram.",
+      "etapas": [
+        "Australopithecus afarensis",
+        "Homo habilis",
+        "Homo erectus",
+        "Homo neanderthalensis",
+        "Homo sapiens"
+      ]
+    },
+    "perguntas": [
+      {
+        "p": "Qual destas marcas só aparece bem definida no Homo sapiens?",
+        "opcoes": [
+          "O queixo",
+          "O andar bípede",
+          "Os dentes",
+          "A caixa craniana"
+        ],
+        "certa": 0,
+        "explica": "Os outros hominíneos não têm o queixo saliente como o nosso."
+      },
+      {
+        "p": "Lucy tinha cérebro pequeno e andava sobre dois pés. O que isso mostra?",
+        "opcoes": [
+          "O bipedalismo surgiu antes do cérebro grande",
+          "O cérebro cresceu primeiro",
+          "Lucy era chimpanzé",
+          "As duas marcas surgiram juntas"
+        ],
+        "certa": 0,
+        "explica": "O aumento do cérebro veio milhões de anos depois."
+      },
+      {
+        "p": "Por que a evolução humana não é uma fila?",
+        "opcoes": [
+          "Várias espécies viveram ao mesmo tempo",
+          "Só existiu uma espécie",
+          "Os fósseis não têm idade",
+          "Os macacos vieram depois"
+        ],
+        "certa": 0,
+        "explica": "É uma árvore com muitos ramos extintos."
+      },
+      {
+        "p": "Ter cérebro grande torna uma espécie mais evoluída?",
+        "opcoes": [
+          "Não, evolução não é escada de progresso",
+          "Sim, sempre",
+          "Só nos primatas",
+          "Só se houver linguagem"
+        ],
+        "certa": 0,
+        "explica": "Cada linhagem se adapta ao seu ambiente."
+      }
+    ]
+  }
+  </script>
+  <script type="importmap">
+  { "imports": { "three": "./assets/vendor/three/three.module.min.js", "three/addons/": "./assets/vendor/three/" } }
+  </script>
+  <script src="assets/js/site.js?v=202612181345"></script>
+  <script src="assets/js/fichas/atividades.js?v=202612181345"></script>
+  <script type="module" src="assets/js/fichas/hominineos.js?v=202612181345"></script>
+</body>
+</html>

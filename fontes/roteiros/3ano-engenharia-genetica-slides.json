@@ -7,7 +7,7 @@
   {
    "tipo": "capa",
    "titulo": "Engenharia genética",
-   "sub": "DNA recombinante, transgênicos e melhoramento",
+   "sub": "DNA recombinante e transgênicos",
    "svg": "plasmideo",
    "notas": "Abrir perguntando: de onde vem a insulina da farmácia? Planejamento 2027, 3º ano, semanas 1 e 2 do 2º trimestre.",
    "tam": 84
@@ -257,7 +257,7 @@
    "itens": [
     "**Biológico**: inimigo natural da praga",
     "**Insetos estéreis**: cruzam sem deixar filhotes",
-    "***Wolbachia***: reduz a transmissão da dengue",
+    "*Wolbachia*: reduz a transmissão da dengue",
     "Inseticida **seleciona** resistentes"
    ],
    "notas": "Wolbachia não é transgenia. Petrolina (PE) recebeu o método em 2021.",
