@@ -2782,6 +2782,92 @@
           "img": "vermes/lombriga.svg"
         }
       ]
+    },
+    {
+      "id": "2ano-invertebrados",
+      "titulo": "Anelídeos, moluscos, artrópodes e equinodermos",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "material": "2ano-invertebrados-apostila",
+      "capa": "invertebrados/caranguejo.svg",
+      "descricao": "Anelídeos, moluscos, artrópodes, metamorfose dos insetos e equinodermos.",
+      "cartoes": [
+        {
+          "f": "Marca dos anelídeos?",
+          "v": "Corpo dividido em anéis (metameria) e circulação fechada.",
+          "img": "invertebrados/minhoca.svg"
+        },
+        {
+          "f": "Como a minhoca respira?",
+          "v": "Pela pele (cutânea), que precisa estar úmida.",
+          "img": "invertebrados/minhoca.svg"
+        },
+        {
+          "f": "Reprodução da minhoca?",
+          "v": "Hermafrodita, fecundação cruzada, clitelo forma o casulo; desenvolvimento direto.",
+          "img": "invertebrados/minhoca.svg"
+        },
+        {
+          "f": "Partes do corpo de um molusco?",
+          "v": "Cabeça, pé e massa visceral; o manto produz a concha.",
+          "img": "invertebrados/polvo.svg"
+        },
+        {
+          "f": "O que é a rádula?",
+          "v": "Estrutura raspadora com dentículos; ausente nos bivalves.",
+          "img": "invertebrados/polvo.svg"
+        },
+        {
+          "f": "Por que bivalves acumulam poluentes?",
+          "v": "São filtradores: retêm partículas e microrganismos da água.",
+          "img": "invertebrados/polvo.svg"
+        },
+        {
+          "f": "Moluscos com circulação fechada?",
+          "v": "Os cefalópodes: polvo, lula e náutilo.",
+          "img": "invertebrados/polvo.svg"
+        },
+        {
+          "f": "Do que é feito o exoesqueleto?",
+          "v": "De quitina. Não cresce: o animal faz mudas (ecdises), controladas pela ecdisona.",
+          "img": "invertebrados/caranguejo.svg"
+        },
+        {
+          "f": "Inseto: patas e antenas?",
+          "v": "3 pares de patas, 1 par de antenas; cabeça, tórax e abdome.",
+          "img": "invertebrados/inseto.svg"
+        },
+        {
+          "f": "Aracnídeo: patas e antenas?",
+          "v": "4 pares de patas e nenhuma antena; cefalotórax e abdome.",
+          "img": "invertebrados/aranha.svg"
+        },
+        {
+          "f": "Crustáceo: antenas e respiração?",
+          "v": "2 pares de antenas e brânquias.",
+          "img": "invertebrados/caranguejo.svg"
+        },
+        {
+          "f": "Respiração dos insetos?",
+          "v": "Traqueal: tubos levam o ar direto às células.",
+          "img": "invertebrados/inseto.svg"
+        },
+        {
+          "f": "Holometábolo × hemimetábolo?",
+          "v": "Holo: ovo, larva, pupa, adulto. Hemi: ovo, ninfa, adulto.",
+          "img": "invertebrados/metamorfose.svg"
+        },
+        {
+          "f": "O que é o sistema ambulacral?",
+          "v": "Canais com água do mar que movem os pés ambulacrais dos equinodermos.",
+          "img": "invertebrados/estrela.svg"
+        },
+        {
+          "f": "Por que equinodermos são próximos dos cordados?",
+          "v": "Ambos são deuterostômios: o blastóporo vira ânus.",
+          "img": "invertebrados/estrela.svg"
+        }
+      ]
     }
   ]
 }

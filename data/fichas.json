@@ -461,6 +461,20 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "invertebrados",
+      "titulo": "Invertebrados em movimento",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "pagina": "ficha-invertebrados.html",
+      "capa": "invertebrados/inseto.svg",
+      "descricao": "Veja a minhoca se mover pelos anéis, o caramujo deslizar sobre o pé, a borboleta passar pela metamorfose completa e a estrela-do-mar andar com os pés ambulacrais.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

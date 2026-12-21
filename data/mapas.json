@@ -4164,6 +4164,126 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2ano-invertebrados",
+      "titulo": "Anelídeos, moluscos, artrópodes e equinodermos",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "material": "2ano-invertebrados-apostila",
+      "baralho": "2ano-invertebrados",
+      "capa": "invertebrados/caranguejo.svg",
+      "descricao": "Anelídeos, moluscos, artrópodes, metamorfose dos insetos e equinodermos.",
+      "ramos": [
+        {
+          "t": "Anelídeos",
+          "img": "invertebrados/minhoca.svg",
+          "filhos": [
+            {
+              "t": "Metameria",
+              "n": "Corpo em anéis."
+            },
+            {
+              "t": "Circulação fechada",
+              "n": "Hemoglobina."
+            },
+            {
+              "t": "Grupos",
+              "n": "Minhoca, poliqueto, sanguessuga."
+            }
+          ]
+        },
+        {
+          "t": "Moluscos",
+          "img": "invertebrados/polvo.svg",
+          "filhos": [
+            {
+              "t": "Corpo mole",
+              "n": "Pé, manto, concha."
+            },
+            {
+              "t": "Classes",
+              "n": "Gastrópode, bivalve, cefalópode."
+            },
+            {
+              "t": "Cefalópodes",
+              "n": "Circulação fechada."
+            }
+          ]
+        },
+        {
+          "t": "Artrópodes",
+          "img": "invertebrados/caranguejo.svg",
+          "filhos": [
+            {
+              "t": "Exoesqueleto",
+              "n": "Quitina; mudas."
+            },
+            {
+              "t": "Patas articuladas",
+              "n": "Maior filo."
+            },
+            {
+              "t": "Circulação aberta",
+              "n": "Hemolinfa."
+            }
+          ]
+        },
+        {
+          "t": "Classes",
+          "img": "invertebrados/aranha.svg",
+          "filhos": [
+            {
+              "t": "Insetos",
+              "n": "6 patas, 2 antenas."
+            },
+            {
+              "t": "Aracnídeos",
+              "n": "8 patas, sem antenas."
+            },
+            {
+              "t": "Crustáceos",
+              "n": "4 antenas, brânquias."
+            }
+          ]
+        },
+        {
+          "t": "Metamorfose",
+          "img": "invertebrados/metamorfose.svg",
+          "filhos": [
+            {
+              "t": "Ametábolo",
+              "n": "Traça."
+            },
+            {
+              "t": "Hemimetábolo",
+              "n": "Ninfa: barata."
+            },
+            {
+              "t": "Holometábolo",
+              "n": "Larva e pupa: borboleta."
+            }
+          ]
+        },
+        {
+          "t": "Equinodermos",
+          "img": "invertebrados/estrela.svg",
+          "filhos": [
+            {
+              "t": "Marinhos",
+              "n": "Simetria radial no adulto."
+            },
+            {
+              "t": "Ambulacral",
+              "n": "Pés ambulacrais."
+            },
+            {
+              "t": "Deuterostômios",
+              "n": "Como os cordados."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

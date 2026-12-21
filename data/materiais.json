@@ -710,6 +710,18 @@
       "capa": "materiais/capas/2ano-poriferos-vermes-apostila.jpg",
       "paginas": 11,
       "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-invertebrados-apostila",
+      "titulo": "Apostila: Anelídeos, moluscos, artrópodes e equinodermos",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "descricao": "Invertebrados celomados: anelídeos (metameria, oligoquetos, poliquetos e hirudíneos), moluscos (gastrópodes, bivalves e cefalópodes), artrópodes (exoesqueleto, mudas, insetos, aracnídeos, crustáceos, quilópodes e diplópodes, tipos de metamorfose e importância) e equinodermos (sistema ambulacral), com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-invertebrados-apostila.pdf",
+      "capa": "materiais/capas/2ano-invertebrados-apostila.jpg",
+      "paginas": 10,
+      "data": "2026-12-21"
     }
   ]
 }
