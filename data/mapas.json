@@ -3772,6 +3772,122 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2ano-grupos-vegetais",
+      "titulo": "Grupos vegetais",
+      "serie": "2ano",
+      "tema": "botanica",
+      "material": "2ano-grupos-vegetais-apostila",
+      "baralho": "2ano-grupos-vegetais",
+      "capa": "plantas/samambaia.svg",
+      "descricao": "Briófitas, pteridófitas, gimnospermas, angiospermas e a evolução da reprodução.",
+      "ramos": [
+        {
+          "t": "Plantae",
+          "img": "plantas/folhas.svg",
+          "filhos": [
+            {
+              "t": "Embrião protegido",
+              "n": "Embriófitas."
+            },
+            {
+              "t": "Origem",
+              "n": "Algas verdes."
+            },
+            {
+              "t": "Ciclo",
+              "n": "Alternância de gerações."
+            }
+          ]
+        },
+        {
+          "t": "Briófitas",
+          "img": "plantas/musgo.svg",
+          "filhos": [
+            {
+              "t": "Avasculares",
+              "n": "Pequenas, úmidas."
+            },
+            {
+              "t": "Gametófito dominante",
+              "n": "Musgos, hepáticas."
+            },
+            {
+              "t": "Água",
+              "n": "Anterozoides nadam."
+            }
+          ]
+        },
+        {
+          "t": "Pteridófitas",
+          "img": "plantas/samambaia.svg",
+          "filhos": [
+            {
+              "t": "Vasculares",
+              "n": "Xilema e floema."
+            },
+            {
+              "t": "Sem sementes",
+              "n": "Soros e esporos."
+            },
+            {
+              "t": "Prótalo",
+              "n": "Gametófito pequeno."
+            }
+          ]
+        },
+        {
+          "t": "Gimnospermas",
+          "img": "plantas/pinheiro.svg",
+          "filhos": [
+            {
+              "t": "Semente nua",
+              "n": "Sem fruto."
+            },
+            {
+              "t": "Pólen e tubo polínico",
+              "n": "Sem água."
+            },
+            {
+              "t": "Exemplos",
+              "n": "Pinheiro, araucária."
+            }
+          ]
+        },
+        {
+          "t": "Angiospermas",
+          "img": "plantas/flor.svg",
+          "filhos": [
+            {
+              "t": "Flor e fruto",
+              "n": "Ovário vira fruto."
+            },
+            {
+              "t": "Dupla fecundação",
+              "n": "Zigoto 2n, endosperma 3n."
+            },
+            {
+              "t": "Polinização",
+              "n": "Animais e vento."
+            }
+          ]
+        },
+        {
+          "t": "Mono × eudicot",
+          "img": "plantas/folhas.svg",
+          "filhos": [
+            {
+              "t": "Monocotiledôneas",
+              "n": "Nervuras paralelas, milho."
+            },
+            {
+              "t": "Eudicotiledôneas",
+              "n": "Nervuras em rede, feijão."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

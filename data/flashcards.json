@@ -2519,6 +2519,92 @@
           "img": "fungos/micose.svg"
         }
       ]
+    },
+    {
+      "id": "2ano-grupos-vegetais",
+      "titulo": "Grupos vegetais",
+      "serie": "2ano",
+      "tema": "botanica",
+      "material": "2ano-grupos-vegetais-apostila",
+      "capa": "plantas/samambaia.svg",
+      "descricao": "Briófitas, pteridófitas, gimnospermas, angiospermas e a evolução da reprodução.",
+      "cartoes": [
+        {
+          "f": "De que grupo vieram as plantas?",
+          "v": "Das algas verdes: clorofilas a e b, amido e parede de celulose.",
+          "img": "plantas/folhas.svg"
+        },
+        {
+          "f": "O que é alternância de gerações?",
+          "v": "Esporófito (2n) forma esporos por meiose; gametófito (n) forma gametas por mitose.",
+          "img": "plantas/ciclo.svg"
+        },
+        {
+          "f": "Fase dominante nas briófitas?",
+          "v": "O gametófito (n). O esporófito cresce sobre ele e depende dele.",
+          "img": "plantas/musgo.svg"
+        },
+        {
+          "f": "Por que musgos são pequenos?",
+          "v": "São avasculares: a água passa de célula a célula por difusão.",
+          "img": "plantas/musgo.svg"
+        },
+        {
+          "f": "Por que briófitas e pteridófitas precisam de água?",
+          "v": "Os anterozoides têm flagelos e nadam até a oosfera.",
+          "img": "plantas/musgo.svg"
+        },
+        {
+          "f": "Novidade das pteridófitas?",
+          "v": "Vasos condutores: xilema (água e sais) e floema (seiva com açúcares).",
+          "img": "plantas/samambaia.svg"
+        },
+        {
+          "f": "O que são os soros?",
+          "v": "Grupos de esporângios na face inferior das folhas das samambaias.",
+          "img": "plantas/samambaia.svg"
+        },
+        {
+          "f": "O que é o prótalo?",
+          "v": "O gametófito das pteridófitas: pequeno, verde, em forma de coração e independente.",
+          "img": "plantas/samambaia.svg"
+        },
+        {
+          "f": "Novidades das gimnospermas?",
+          "v": "Semente, grão de pólen e tubo polínico: fecundação sem água.",
+          "img": "plantas/pinheiro.svg"
+        },
+        {
+          "f": "O pinhão é fruto?",
+          "v": "Não. É semente nua; gimnospermas não têm flores nem frutos.",
+          "img": "plantas/pinheiro.svg"
+        },
+        {
+          "f": "Novidades das angiospermas?",
+          "v": "Flor e fruto. O ovário vira fruto e o óvulo vira semente.",
+          "img": "plantas/flor.svg"
+        },
+        {
+          "f": "O que é a dupla fecundação?",
+          "v": "Um núcleo espermático + oosfera = zigoto (2n); outro + 2 núcleos polares = endosperma (3n).",
+          "img": "plantas/flor.svg"
+        },
+        {
+          "f": "Monocotiledônea: como reconhecer?",
+          "v": "1 cotilédone, nervuras paralelas, raiz fasciculada, flores trímeras. Ex.: milho.",
+          "img": "plantas/folhas.svg"
+        },
+        {
+          "f": "Eudicotiledônea: como reconhecer?",
+          "v": "2 cotilédones, nervuras em rede, raiz pivotante. Ex.: feijão.",
+          "img": "plantas/folhas.svg"
+        },
+        {
+          "f": "Tomate é fruto?",
+          "v": "Sim: desenvolve-se do ovário e guarda as sementes.",
+          "img": "plantas/flor.svg"
+        }
+      ]
     }
   ]
 }

@@ -674,6 +674,18 @@
       "capa": "materiais/capas/2ano-fungos-apostila.jpg",
       "paginas": 11,
       "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-grupos-vegetais-apostila",
+      "titulo": "Apostila: Grupos vegetais",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "botanica",
+      "descricao": "Características do Reino Plantae e os desafios da vida na terra, alternância de gerações, briófitas, pteridófitas, gimnospermas e angiospermas (flor, polinização, dupla fecundação, frutos), monocotiledôneas e eudicotiledôneas e as novidades evolutivas de cada grupo, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-grupos-vegetais-apostila.pdf",
+      "capa": "materiais/capas/2ano-grupos-vegetais-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-21"
     }
   ]
 }

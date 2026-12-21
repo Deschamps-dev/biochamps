@@ -419,6 +419,20 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "plantas",
+      "titulo": "A conquista da terra",
+      "serie": "2ano",
+      "tema": "botanica",
+      "pagina": "ficha-plantas.html",
+      "capa": "plantas/samambaia.svg",
+      "descricao": "Compare musgo, samambaia, pinheiro e planta com flor: veja os anterozoides nadando, os vasos condutores, o pólen ao vento e a flor virando fruto.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

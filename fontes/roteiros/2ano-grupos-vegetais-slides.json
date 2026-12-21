@@ -1,0 +1,198 @@
+{
+ "nome": "2ano-grupos-vegetais-slides",
+ "titulo": "Grupos vegetais",
+ "serie": "2º ano",
+ "tema": "plantas",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Grupos vegetais",
+   "sub": "Das briófitas às angiospermas",
+   "svg": "samambaia",
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 5–6). Fonte: Biologia Total (Jubilut), Briófitas e Pteridófitas; Gimnospermas e Angiospermas.",
+   "tam": 110
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Reino Plantae",
+   "titulo": "Quatro grupos, três novidades",
+   "cab": [
+    "Grupo",
+    "Vasos",
+    "Sementes",
+    "Flores e frutos"
+   ],
+   "linhas": [
+    [
+     "Briófitas",
+     "Não",
+     "Não",
+     "Não"
+    ],
+    [
+     "Pteridófitas",
+     "Sim",
+     "Não",
+     "Não"
+    ],
+    [
+     "Gimnospermas",
+     "Sim",
+     "Nuas",
+     "Não"
+    ],
+    [
+     "Angiospermas",
+     "Sim",
+     "No fruto",
+     "Sim"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 5–6). Fonte: Biologia Total (Jubilut), Briófitas e Pteridófitas; Gimnospermas e Angiospermas."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Ciclo de vida",
+   "titulo": "Alternância de gerações",
+   "svg": "ciclo",
+   "itens": [
+    "**Esporófito 2n**: meiose → esporos",
+    "**Gametófito n**: mitose → gametas",
+    "Fecundação → zigoto 2n"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 5–6). Fonte: Biologia Total (Jubilut), Briófitas e Pteridófitas; Gimnospermas e Angiospermas."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Briófitas",
+   "titulo": "Musgos e hepáticas",
+   "svg": "musgo",
+   "itens": [
+    "**Avasculares** e pequenas",
+    "**Gametófito dominante**",
+    "Anterozoides **nadam** na água"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 5–6). Fonte: Biologia Total (Jubilut), Briófitas e Pteridófitas; Gimnospermas e Angiospermas."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Pteridófitas",
+   "titulo": "Samambaias e avencas",
+   "svg": "samambaia",
+   "itens": [
+    "Primeiras com **vasos condutores**",
+    "**Soros** sob as folhas",
+    "Gametófito: **prótalo**",
+    "Ainda dependem de água"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 5–6). Fonte: Biologia Total (Jubilut), Briófitas e Pteridófitas; Gimnospermas e Angiospermas. Carvão mineral do Carbonífero."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Gimnospermas",
+   "titulo": "Sementes nuas",
+   "svg": "pinheiro",
+   "itens": [
+    "**Estróbilos** (pinhas)",
+    "**Pólen** pelo vento",
+    "**Tubo polínico**: fecundação sem água",
+    "Pinhão é **semente**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 5–6). Fonte: Biologia Total (Jubilut), Briófitas e Pteridófitas; Gimnospermas e Angiospermas."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Angiospermas",
+   "titulo": "Flores e frutos",
+   "svg": "flor",
+   "itens": [
+    "**Ovário → fruto**",
+    "**Óvulo → semente**",
+    "Polinizadores: abelhas, aves, morcegos"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 5–6). Fonte: Biologia Total (Jubilut), Briófitas e Pteridófitas; Gimnospermas e Angiospermas."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Angiospermas",
+   "titulo": "Dupla fecundação",
+   "tag": "Exclusiva",
+   "paragrafos": [
+    "Núcleo espermático + **oosfera** → zigoto **2n** (embrião).",
+    "Núcleo espermático + **2 núcleos polares** → **endosperma 3n** (reserva)."
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 5–6). Fonte: Biologia Total (Jubilut), Briófitas e Pteridófitas; Gimnospermas e Angiospermas."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Angiospermas",
+   "titulo": "Mono × eudicotiledôneas",
+   "cab": [
+    "",
+    "Mono",
+    "Eudicot"
+   ],
+   "linhas": [
+    [
+     "Cotilédones",
+     "1",
+     "2"
+    ],
+    [
+     "Nervuras",
+     "Paralelas",
+     "Em rede"
+    ],
+    [
+     "Raiz",
+     "Fasciculada",
+     "Pivotante"
+    ],
+    [
+     "Exemplos",
+     "Milho, arroz, cana",
+     "Feijão, laranja, ipê"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 5–6). Fonte: Biologia Total (Jubilut), Briófitas e Pteridófitas; Gimnospermas e Angiospermas."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Evolução",
+   "titulo": "Cada vez menos água",
+   "passos": [
+    [
+     "Briófitas",
+     "Embrião protegido"
+    ],
+    [
+     "Pteridófitas",
+     "Vasos condutores"
+    ],
+    [
+     "Gimnospermas",
+     "Semente e pólen"
+    ],
+    [
+     "Angiospermas",
+     "Flor e fruto"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 5–6). Fonte: Biologia Total (Jubilut), Briófitas e Pteridófitas; Gimnospermas e Angiospermas."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Meiose forma **esporos**, não gametas",
+    "Briófita: **gametófito** dominante",
+    "Pinhão é **semente**, não fruto",
+    "Tomate e pepino são **frutos**"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D A conquista da terra."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}
