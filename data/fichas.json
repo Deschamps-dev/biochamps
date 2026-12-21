@@ -405,6 +405,20 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "cogumelo",
+      "titulo": "Do esporo ao cogumelo",
+      "serie": "2ano",
+      "tema": "fungos",
+      "pagina": "ficha-cogumelo.html",
+      "capa": "fungos/cogumelo.svg",
+      "descricao": "Veja o micélio crescer no solo e digerir uma folha, o cogumelo surgir e soltar esporos, a micorriza abraçar a raiz e a levedura brotar.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

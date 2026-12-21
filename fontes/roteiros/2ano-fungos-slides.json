@@ -1,0 +1,235 @@
+{
+ "nome": "2ano-fungos-slides",
+ "titulo": "Fungos e micoses",
+ "serie": "2º ano",
+ "tema": "fungos",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Fungos e micoses",
+   "sub": "Decompositores, parceiros e parasitas",
+   "svg": "cogumelo",
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 4). Fonte: Biologia Total (Jubilut), Fungos.",
+   "tam": 110
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Reino Fungi",
+   "titulo": "Fungo não é planta",
+   "cab": [
+    "Característica",
+    "Fungos",
+    "Plantas"
+   ],
+   "linhas": [
+    [
+     "Nutrição",
+     "Heterótrofos por absorção",
+     "Fotossíntese"
+    ],
+    [
+     "Parede",
+     "Quitina",
+     "Celulose"
+    ],
+    [
+     "Reserva",
+     "Glicogênio",
+     "Amido"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 4). Fonte: Biologia Total (Jubilut), Fungos."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Corpo",
+   "titulo": "Hifas e micélio",
+   "svg": "hifas",
+   "itens": [
+    "**Hifas**: septadas ou cenocíticas",
+    "**Micélio**: conjunto de hifas",
+    "Cogumelo = **corpo de frutificação**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 4). Fonte: Biologia Total (Jubilut), Fungos."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Nutrição",
+   "titulo": "Digestão fora do corpo",
+   "tag": "Conceito-chave",
+   "paragrafos": [
+    "As hifas **liberam enzimas** no ambiente e depois **absorvem** as moléculas pequenas.",
+    "Podem ser **decompositores**, **parasitas** ou **mutualísticos**."
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 4). Fonte: Biologia Total (Jubilut), Fungos."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Reprodução",
+   "titulo": "Esporos e brotos",
+   "cards": [
+    {
+     "t": "Assexuada",
+     "svg": "levedura",
+     "itens": [
+      "**Esporos** por mitose",
+      "**Brotamento** nas leveduras",
+      "Fragmentação"
+     ]
+    },
+    {
+     "t": "Sexuada",
+     "dest": true,
+     "itens": [
+      "Fusão de hifas",
+      "**Meiose** forma esporos",
+      "Gera variabilidade"
+     ]
+    }
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 4). Fonte: Biologia Total (Jubilut), Fungos."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Grupos",
+   "titulo": "Classificados pelos esporos",
+   "cab": [
+    "Grupo",
+    "Marca",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Quitrídios",
+     "Zoósporos flagelados",
+     "Batrachochytrium"
+    ],
+    [
+     "Zigomicetos",
+     "Zigosporângio",
+     "Rhizopus (bolor do pão)"
+    ],
+    [
+     "Ascomicetos",
+     "Asco",
+     "Leveduras, Penicillium"
+    ],
+    [
+     "Basidiomicetos",
+     "Basídio",
+     "Cogumelos, orelha-de-pau"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 4). Fonte: Biologia Total (Jubilut), Fungos."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Mutualismo",
+   "titulo": "Micorrizas e liquens",
+   "cards": [
+    {
+     "t": "Micorrizas",
+     "svg": "hifas",
+     "itens": [
+      "Fungo + **raiz**",
+      "Água e sais ↔ açúcares"
+     ]
+    },
+    {
+     "t": "Liquens",
+     "dest": true,
+     "svg": "liquen",
+     "itens": [
+      "Fungo + **alga** ou cianobactéria",
+      "**Pioneiros** e **bioindicadores**"
+     ]
+    }
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 4). Fonte: Biologia Total (Jubilut), Fungos."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Ser humano",
+   "titulo": "Úteis e perigosos",
+   "minis": [
+    [
+     "Fermentação",
+     "Pão, cerveja, vinho"
+    ],
+    [
+     "Remédios",
+     "Penicilina, ciclosporina"
+    ],
+    [
+     "Alimentos",
+     "Cogumelos, queijos"
+    ],
+    [
+     "Prejuízos",
+     "Bolor, aflatoxinas"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 4). Fonte: Biologia Total (Jubilut), Fungos."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Micoses",
+   "titulo": "Doenças causadas por fungos",
+   "cab": [
+    "Micose",
+    "Como pega",
+    "Onde atinge"
+   ],
+   "linhas": [
+    [
+     "Tinhas",
+     "Contato, pisos úmidos",
+     "Pele, unhas, couro cabeludo"
+    ],
+    [
+     "Candidíase",
+     "Queda da imunidade",
+     "Boca (sapinho), vagina"
+    ],
+    [
+     "Esporotricose",
+     "Arranhão de gato",
+     "Pele"
+    ],
+    [
+     "Histoplasmose",
+     "Esporos com fezes de morcego",
+     "Pulmões"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 4). Fonte: Biologia Total (Jubilut), Fungos."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Prevenção",
+   "titulo": "Calor e umidade ajudam o fungo",
+   "svg": "micose",
+   "itens": [
+    "**Secar bem** a pele",
+    "Não compartilhar toalhas",
+    "Chinelo no vestiário",
+    "Tratamento: **antifúngico**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 4). Fonte: Biologia Total (Jubilut), Fungos."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Fungo **não** faz fotossíntese",
+    "Reserva é **glicogênio**, não amido",
+    "Esporo de fungo **é** reprodução",
+    "Antibiótico **não** cura micose"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D Do esporo ao cogumelo."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

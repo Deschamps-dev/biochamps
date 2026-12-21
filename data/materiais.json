@@ -662,6 +662,18 @@
       "capa": "materiais/capas/2ano-protistas-apostila.jpg",
       "paginas": 13,
       "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-fungos-apostila",
+      "titulo": "Apostila: Fungos e micoses",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "fungos",
+      "descricao": "Características do Reino Fungi (quitina, glicogênio, heterotrofia por absorção), hifas e micélio, reprodução por esporos e brotamento, quitrídios, zigomicetos, ascomicetos e basidiomicetos, decomposição, micorrizas e liquens, fermentação, alimentos, penicilina e micotoxinas, e as principais micoses com prevenção, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-fungos-apostila.pdf",
+      "capa": "materiais/capas/2ano-fungos-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-21"
     }
   ]
 }

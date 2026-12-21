@@ -2433,6 +2433,92 @@
           "img": "protistas/alga.svg"
         }
       ]
+    },
+    {
+      "id": "2ano-fungos",
+      "titulo": "Fungos e micoses",
+      "serie": "2ano",
+      "tema": "fungos",
+      "material": "2ano-fungos-apostila",
+      "capa": "fungos/cogumelo.svg",
+      "descricao": "Hifas e micélio, nutrição, reprodução, grupos, micorrizas, liquens e micoses.",
+      "cartoes": [
+        {
+          "f": "Fungos fazem fotossíntese?",
+          "v": "Não. São heterótrofos: absorvem nutrientes depois de digerir o alimento fora do corpo.",
+          "img": "fungos/cogumelo.svg"
+        },
+        {
+          "f": "Parede e reserva dos fungos?",
+          "v": "Parede de quitina; reserva de glicogênio, como nos animais.",
+          "img": "fungos/levedura.svg"
+        },
+        {
+          "f": "Hifa e micélio?",
+          "v": "Hifas são filamentos de células; o conjunto de hifas é o micélio.",
+          "img": "fungos/hifas.svg"
+        },
+        {
+          "f": "Hifas septadas × cenocíticas?",
+          "v": "Septadas têm paredes transversais; cenocíticas não têm septos e são multinucleadas.",
+          "img": "fungos/hifas.svg"
+        },
+        {
+          "f": "O que é o cogumelo?",
+          "v": "O corpo de frutificação: estrutura de hifas compactadas que produz esporos.",
+          "img": "fungos/cogumelo.svg"
+        },
+        {
+          "f": "Digestão extracorpórea?",
+          "v": "As hifas liberam enzimas no ambiente e depois absorvem as moléculas digeridas.",
+          "img": "fungos/hifas.svg"
+        },
+        {
+          "f": "Como as leveduras se reproduzem?",
+          "v": "Principalmente por brotamento: um broto cresce e se solta da célula-mãe.",
+          "img": "fungos/levedura.svg"
+        },
+        {
+          "f": "Para que servem os esporos?",
+          "v": "Reprodução e dispersão pelo vento, água ou animais.",
+          "img": "fungos/bolor.svg"
+        },
+        {
+          "f": "Ascomicetos × basidiomicetos?",
+          "v": "Ascomicetos: esporos em ascos (leveduras, Penicillium). Basidiomicetos: esporos em basídios (cogumelos).",
+          "img": "fungos/cogumelo.svg"
+        },
+        {
+          "f": "O que são micorrizas?",
+          "v": "Fungo + raiz: o fungo dá água e sais minerais; a planta dá matéria orgânica.",
+          "img": "fungos/hifas.svg"
+        },
+        {
+          "f": "O que é um líquen?",
+          "v": "Fungo + alga verde ou cianobactéria. Pioneiro e bioindicador de poluição do ar.",
+          "img": "fungos/liquen.svg"
+        },
+        {
+          "f": "Por que o pão cresce?",
+          "v": "A levedura faz fermentação alcoólica e libera CO₂, que forma bolhas na massa.",
+          "img": "fungos/levedura.svg"
+        },
+        {
+          "f": "Qual fungo deu origem à penicilina?",
+          "v": "Um fungo do gênero Penicillium, observado por Fleming em 1928.",
+          "img": "fungos/bolor.svg"
+        },
+        {
+          "f": "O que são aflatoxinas?",
+          "v": "Toxinas de Aspergillus em grãos úmidos; lesam o fígado e podem causar câncer.",
+          "img": "fungos/bolor.svg"
+        },
+        {
+          "f": "Como prevenir micoses de pele?",
+          "v": "Secar bem a pele, não compartilhar toalhas e calçados, chinelo em vestiários.",
+          "img": "fungos/micose.svg"
+        }
+      ]
     }
   ]
 }

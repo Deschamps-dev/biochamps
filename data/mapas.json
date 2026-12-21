@@ -3634,6 +3634,144 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2ano-fungos",
+      "titulo": "Fungos e micoses",
+      "serie": "2ano",
+      "tema": "fungos",
+      "material": "2ano-fungos-apostila",
+      "baralho": "2ano-fungos",
+      "capa": "fungos/cogumelo.svg",
+      "descricao": "Hifas e micélio, nutrição, reprodução, grupos, micorrizas, liquens e micoses.",
+      "ramos": [
+        {
+          "t": "Características",
+          "img": "fungos/cogumelo.svg",
+          "filhos": [
+            {
+              "t": "Eucariontes heterótrofos",
+              "n": "Sem clorofila."
+            },
+            {
+              "t": "Quitina",
+              "n": "Parede celular."
+            },
+            {
+              "t": "Glicogênio",
+              "n": "Reserva, como animais."
+            }
+          ]
+        },
+        {
+          "t": "Corpo",
+          "img": "fungos/hifas.svg",
+          "filhos": [
+            {
+              "t": "Hifas",
+              "n": "Septadas ou cenocíticas."
+            },
+            {
+              "t": "Micélio",
+              "n": "Conjunto de hifas."
+            },
+            {
+              "t": "Corpo de frutificação",
+              "n": "O cogumelo."
+            }
+          ]
+        },
+        {
+          "t": "Reprodução",
+          "img": "fungos/levedura.svg",
+          "filhos": [
+            {
+              "t": "Esporos",
+              "n": "Assexuados e sexuados."
+            },
+            {
+              "t": "Brotamento",
+              "n": "Leveduras."
+            },
+            {
+              "t": "Fragmentação",
+              "n": "Pedaço de hifa."
+            }
+          ]
+        },
+        {
+          "t": "Grupos",
+          "img": "fungos/bolor.svg",
+          "filhos": [
+            {
+              "t": "Zigomicetos",
+              "n": "Bolor do pão."
+            },
+            {
+              "t": "Ascomicetos",
+              "n": "Leveduras, Penicillium."
+            },
+            {
+              "t": "Basidiomicetos",
+              "n": "Cogumelos."
+            }
+          ]
+        },
+        {
+          "t": "Ecologia",
+          "img": "fungos/liquen.svg",
+          "filhos": [
+            {
+              "t": "Decompositores",
+              "n": "Reciclam nutrientes."
+            },
+            {
+              "t": "Micorrizas",
+              "n": "Fungo + raiz."
+            },
+            {
+              "t": "Liquens",
+              "n": "Fungo + alga."
+            }
+          ]
+        },
+        {
+          "t": "Ser humano",
+          "img": "fungos/levedura.svg",
+          "filhos": [
+            {
+              "t": "Fermentação",
+              "n": "Pão, bebidas."
+            },
+            {
+              "t": "Penicilina",
+              "n": "Antibiótico."
+            },
+            {
+              "t": "Aflatoxinas",
+              "n": "Grãos úmidos."
+            }
+          ]
+        },
+        {
+          "t": "Micoses",
+          "img": "fungos/micose.svg",
+          "filhos": [
+            {
+              "t": "Pele",
+              "n": "Tinhas, candidíase, pano branco."
+            },
+            {
+              "t": "Inalação",
+              "n": "Histoplasmose, criptococose."
+            },
+            {
+              "t": "Prevenção",
+              "n": "Secar a pele."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
