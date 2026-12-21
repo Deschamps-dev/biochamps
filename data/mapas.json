@@ -2614,6 +2614,772 @@
           ]
         }
       ]
+    },
+    {
+      "id": "1ano-microscopia",
+      "titulo": "Microscopia e teoria celular",
+      "serie": "1ano",
+      "tema": "citologia",
+      "material": "1ano-microscopia-apostila",
+      "baralho": "1ano-microscopia",
+      "capa": "microscopia/microscopio.svg",
+      "descricao": "Microscópio óptico e eletrônico, aumento e resolução, unidades de medida e teoria celular.",
+      "ramos": [
+        {
+          "t": "Histórico",
+          "img": "microscopia/hooke.svg",
+          "filhos": [
+            {
+              "t": "Hooke (1665)",
+              "n": "Cortiça; termo \"célula\"."
+            },
+            {
+              "t": "Leeuwenhoek",
+              "n": "Microrganismos vivos."
+            }
+          ]
+        },
+        {
+          "t": "Microscópio óptico",
+          "img": "microscopia/microscopio.svg",
+          "filhos": [
+            {
+              "t": "Ocular e objetiva",
+              "n": "Aumento total = ocular × objetiva."
+            },
+            {
+              "t": "Parafusos",
+              "n": "Macro e micrométrico: foco."
+            },
+            {
+              "t": "Luz",
+              "n": "Vê células vivas; até ~0,2 µm."
+            }
+          ]
+        },
+        {
+          "t": "Microscópio eletrônico",
+          "img": "microscopia/eletronico.svg",
+          "filhos": [
+            {
+              "t": "MET",
+              "n": "Interior, cortes finos."
+            },
+            {
+              "t": "MEV",
+              "n": "Superfície em relevo."
+            },
+            {
+              "t": "Limite",
+              "n": "Material morto, no vácuo."
+            }
+          ]
+        },
+        {
+          "t": "Medidas",
+          "img": "microscopia/escala.svg",
+          "filhos": [
+            {
+              "t": "Micrômetro",
+              "n": "1 µm = 0,001 mm."
+            },
+            {
+              "t": "Nanômetro",
+              "n": "1 nm = 0,001 µm."
+            },
+            {
+              "t": "Olho humano",
+              "n": "Resolve ~0,1 mm."
+            }
+          ]
+        },
+        {
+          "t": "Teoria celular",
+          "img": "microscopia/teoria.svg",
+          "filhos": [
+            {
+              "t": "Schleiden e Schwann",
+              "n": "Todos os seres vivos são feitos de células."
+            },
+            {
+              "t": "Virchow",
+              "n": "Toda célula vem de outra."
+            },
+            {
+              "t": "Exceção",
+              "n": "Vírus: acelulares."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-tipos-celulares",
+      "titulo": "Tipos celulares",
+      "serie": "1ano",
+      "tema": "citologia",
+      "material": "1ano-tipos-celulares-apostila",
+      "baralho": "1ano-tipos-celulares",
+      "capa": "tipos-celulares/eucariotica.svg",
+      "descricao": "Células procariótica e eucariótica, célula animal e vegetal e endossimbiose.",
+      "ramos": [
+        {
+          "t": "Todas as células",
+          "img": "tipos-celulares/eucariotica.svg",
+          "filhos": [
+            {
+              "t": "Membrana",
+              "n": "Limite da célula."
+            },
+            {
+              "t": "Citoplasma",
+              "n": "Citosol + estruturas."
+            },
+            {
+              "t": "Ribossomos e DNA",
+              "n": "Presentes em todas."
+            }
+          ]
+        },
+        {
+          "t": "Procariótica",
+          "img": "tipos-celulares/bacteria.svg",
+          "filhos": [
+            {
+              "t": "Sem carioteca",
+              "n": "DNA no nucleoide."
+            },
+            {
+              "t": "Sem organelas membranosas",
+              "n": "Só ribossomos."
+            },
+            {
+              "t": "Exemplos",
+              "n": "Bactérias e arqueias."
+            }
+          ]
+        },
+        {
+          "t": "Eucariótica",
+          "img": "tipos-celulares/eucariotica.svg",
+          "filhos": [
+            {
+              "t": "Núcleo",
+              "n": "Carioteca."
+            },
+            {
+              "t": "Organelas",
+              "n": "Membranosas."
+            },
+            {
+              "t": "Exemplos",
+              "n": "Protistas, fungos, plantas, animais."
+            }
+          ]
+        },
+        {
+          "t": "Animal x vegetal",
+          "img": "tipos-celulares/vegetal.svg",
+          "filhos": [
+            {
+              "t": "Vegetal",
+              "n": "Parede, cloroplastos, vacúolo, amido."
+            },
+            {
+              "t": "Animal",
+              "n": "Centríolos, glicogênio."
+            }
+          ]
+        },
+        {
+          "t": "Endossimbiose",
+          "img": "tipos-celulares/endossimbiose.svg",
+          "filhos": [
+            {
+              "t": "Origem",
+              "n": "Procariontes englobados."
+            },
+            {
+              "t": "Evidências",
+              "n": "DNA próprio, ribossomos, dupla membrana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-membrana",
+      "titulo": "Membrana plasmática",
+      "serie": "1ano",
+      "tema": "citologia",
+      "material": "1ano-membrana-apostila",
+      "baralho": "1ano-membrana",
+      "capa": "membrana/mosaico.svg",
+      "descricao": "Mosaico fluido, difusão, osmose, transporte ativo, endocitose e exocitose.",
+      "ramos": [
+        {
+          "t": "Estrutura",
+          "img": "membrana/mosaico.svg",
+          "filhos": [
+            {
+              "t": "Mosaico fluido",
+              "n": "Singer e Nicolson, 1972."
+            },
+            {
+              "t": "Bicamada lipídica",
+              "n": "Fosfolipídios."
+            },
+            {
+              "t": "Glicocálix",
+              "n": "Reconhecimento celular."
+            }
+          ]
+        },
+        {
+          "t": "Transporte passivo",
+          "img": "membrana/difusao.svg",
+          "filhos": [
+            {
+              "t": "Difusão simples",
+              "n": "O₂, CO₂."
+            },
+            {
+              "t": "Difusão facilitada",
+              "n": "Proteínas; glicose."
+            },
+            {
+              "t": "Sem ATP",
+              "n": "A favor do gradiente."
+            }
+          ]
+        },
+        {
+          "t": "Osmose",
+          "img": "membrana/osmose.svg",
+          "filhos": [
+            {
+              "t": "Água",
+              "n": "Hipotônico → hipertônico."
+            },
+            {
+              "t": "Hemácia",
+              "n": "Hemólise ou crenação."
+            },
+            {
+              "t": "Vegetal",
+              "n": "Turgência ou plasmólise."
+            }
+          ]
+        },
+        {
+          "t": "Transporte ativo",
+          "img": "membrana/bomba.svg",
+          "filhos": [
+            {
+              "t": "Contra o gradiente",
+              "n": "Gasta ATP."
+            },
+            {
+              "t": "Bomba Na⁺/K⁺",
+              "n": "3 Na⁺ saem, 2 K⁺ entram."
+            }
+          ]
+        },
+        {
+          "t": "Em bloco",
+          "img": "membrana/endocitose.svg",
+          "filhos": [
+            {
+              "t": "Fagocitose",
+              "n": "Partículas sólidas."
+            },
+            {
+              "t": "Pinocitose",
+              "n": "Líquidos."
+            },
+            {
+              "t": "Exocitose",
+              "n": "Secreção."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-organelas",
+      "titulo": "Citoplasma e organelas",
+      "serie": "1ano",
+      "tema": "citologia",
+      "material": "1ano-organelas-apostila",
+      "baralho": "1ano-organelas",
+      "capa": "organelas/golgi.svg",
+      "descricao": "Ribossomos, retículos, Golgi, lisossomos, mitocôndrias, cloroplastos e citoesqueleto.",
+      "ramos": [
+        {
+          "t": "Síntese",
+          "img": "organelas/reticulo.svg",
+          "filhos": [
+            {
+              "t": "Ribossomos",
+              "n": "Proteínas."
+            },
+            {
+              "t": "RER",
+              "n": "Proteínas para exportação."
+            },
+            {
+              "t": "REL",
+              "n": "Lipídios; desintoxicação."
+            }
+          ]
+        },
+        {
+          "t": "Golgi",
+          "img": "organelas/golgi.svg",
+          "filhos": [
+            {
+              "t": "Empacotar",
+              "n": "Vesículas de secreção."
+            },
+            {
+              "t": "Formar",
+              "n": "Lisossomos e acrossomo."
+            }
+          ]
+        },
+        {
+          "t": "Digestão",
+          "img": "organelas/lisossomo.svg",
+          "filhos": [
+            {
+              "t": "Lisossomos",
+              "n": "Hetero e autofagia."
+            },
+            {
+              "t": "Peroxissomos",
+              "n": "Catalase; H₂O₂."
+            }
+          ]
+        },
+        {
+          "t": "Energia",
+          "img": "organelas/mitocondria.svg",
+          "filhos": [
+            {
+              "t": "Mitocôndria",
+              "n": "Respiração; ATP."
+            },
+            {
+              "t": "Cloroplasto",
+              "n": "Fotossíntese."
+            },
+            {
+              "t": "DNA próprio",
+              "n": "Endossimbiose."
+            }
+          ]
+        },
+        {
+          "t": "Citoesqueleto",
+          "img": "organelas/citoesqueleto.svg",
+          "filhos": [
+            {
+              "t": "Forma e movimento",
+              "n": "Microtúbulos e microfilamentos."
+            },
+            {
+              "t": "Centríolos",
+              "n": "Originam cílios e flagelos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-nucleo",
+      "titulo": "Núcleo celular",
+      "serie": "1ano",
+      "tema": "citologia",
+      "material": "1ano-nucleo-apostila",
+      "baralho": "1ano-nucleo",
+      "capa": "nucleo/nucleo.svg",
+      "descricao": "Carioteca, cromatina, nucléolo, cromossomos, cariótipo e síntese de proteínas.",
+      "ramos": [
+        {
+          "t": "Envoltório",
+          "img": "nucleo/poro.svg",
+          "filhos": [
+            {
+              "t": "Carioteca",
+              "n": "Duas membranas."
+            },
+            {
+              "t": "Poros",
+              "n": "Trocas com o citoplasma."
+            }
+          ]
+        },
+        {
+          "t": "Cromatina",
+          "img": "nucleo/cromatina.svg",
+          "filhos": [
+            {
+              "t": "DNA + histonas",
+              "n": "Material genético."
+            },
+            {
+              "t": "Eucromatina",
+              "n": "Ativa."
+            },
+            {
+              "t": "Heterocromatina",
+              "n": "Condensada."
+            }
+          ]
+        },
+        {
+          "t": "Nucléolo",
+          "img": "nucleo/nucleolo.svg",
+          "filhos": [
+            {
+              "t": "RNAr",
+              "n": "Ribossomos."
+            }
+          ]
+        },
+        {
+          "t": "Cromossomos",
+          "img": "nucleo/cromossomo.svg",
+          "filhos": [
+            {
+              "t": "Cromátides",
+              "n": "Unidas pelo centrômero."
+            },
+            {
+              "t": "Cariótipo",
+              "n": "46 na espécie humana."
+            },
+            {
+              "t": "2n e n",
+              "n": "Diploide e haploide."
+            }
+          ]
+        },
+        {
+          "t": "Síntese de proteínas",
+          "img": "nucleo/nucleo.svg",
+          "filhos": [
+            {
+              "t": "Transcrição",
+              "n": "DNA → RNAm."
+            },
+            {
+              "t": "Tradução",
+              "n": "RNAm → proteína."
+            },
+            {
+              "t": "RNAt",
+              "n": "Traz aminoácidos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-atp",
+      "titulo": "Energia e ATP",
+      "serie": "1ano",
+      "tema": "metabolismo-energetico",
+      "material": "1ano-atp-apostila",
+      "baralho": "1ano-atp",
+      "capa": "atp/ciclo.svg",
+      "descricao": "Metabolismo, ATP, transportadores de hidrogênio, autótrofos e heterótrofos.",
+      "ramos": [
+        {
+          "t": "Metabolismo",
+          "img": "atp/metabolismo.svg",
+          "filhos": [
+            {
+              "t": "Anabolismo",
+              "n": "Síntese; gasta energia."
+            },
+            {
+              "t": "Catabolismo",
+              "n": "Quebra; libera energia."
+            }
+          ]
+        },
+        {
+          "t": "ATP",
+          "img": "atp/atp.svg",
+          "filhos": [
+            {
+              "t": "Estrutura",
+              "n": "Adenina, ribose, 3 fosfatos."
+            },
+            {
+              "t": "Hidrólise",
+              "n": "ATP → ADP + Pi + energia."
+            },
+            {
+              "t": "Não é reserva",
+              "n": "Reciclado o tempo todo."
+            }
+          ]
+        },
+        {
+          "t": "Produção de ATP",
+          "img": "atp/fluxo.svg",
+          "filhos": [
+            {
+              "t": "Fotofosforilação",
+              "n": "Cloroplasto."
+            },
+            {
+              "t": "Oxidativa",
+              "n": "Mitocôndria."
+            },
+            {
+              "t": "Nível de substrato",
+              "n": "Citosol e matriz."
+            }
+          ]
+        },
+        {
+          "t": "Transportadores",
+          "img": "atp/ciclo.svg",
+          "filhos": [
+            {
+              "t": "NAD e FAD",
+              "n": "Respiração."
+            },
+            {
+              "t": "NADP",
+              "n": "Fotossíntese."
+            }
+          ]
+        },
+        {
+          "t": "Nutrição",
+          "img": "atp/autotrofo.svg",
+          "filhos": [
+            {
+              "t": "Autótrofos",
+              "n": "Foto e quimiossintetizantes."
+            },
+            {
+              "t": "Heterótrofos",
+              "n": "Matéria orgânica pronta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-fotossintese",
+      "titulo": "Fotossíntese e quimiossíntese",
+      "serie": "1ano",
+      "tema": "metabolismo-energetico",
+      "material": "1ano-fotossintese-apostila",
+      "baralho": "1ano-fotossintese",
+      "capa": "fotossintese/folha.svg",
+      "descricao": "Equação, pigmentos, fase clara, ciclo de Calvin, fatores limitantes e quimiossíntese.",
+      "ramos": [
+        {
+          "t": "Equação",
+          "img": "fotossintese/equacao.svg",
+          "filhos": [
+            {
+              "t": "Reagentes",
+              "n": "CO₂ e H₂O."
+            },
+            {
+              "t": "Produtos",
+              "n": "Glicose e O₂."
+            },
+            {
+              "t": "O₂ vem da água",
+              "n": "Ruben e Kamen."
+            }
+          ]
+        },
+        {
+          "t": "Cloroplasto",
+          "img": "fotossintese/folha.svg",
+          "filhos": [
+            {
+              "t": "Tilacoides",
+              "n": "Pigmentos; fase clara."
+            },
+            {
+              "t": "Estroma",
+              "n": "Ciclo de Calvin."
+            },
+            {
+              "t": "Pigmentos",
+              "n": "Clorofilas e carotenoides."
+            }
+          ]
+        },
+        {
+          "t": "Fase clara",
+          "img": "fotossintese/espectro.svg",
+          "filhos": [
+            {
+              "t": "Fotólise",
+              "n": "Libera O₂."
+            },
+            {
+              "t": "Fotofosforilação",
+              "n": "ATP."
+            },
+            {
+              "t": "NADP",
+              "n": "Vira NADPH."
+            }
+          ]
+        },
+        {
+          "t": "Ciclo de Calvin",
+          "img": "fotossintese/calvin.svg",
+          "filhos": [
+            {
+              "t": "Rubisco",
+              "n": "Fixa CO₂."
+            },
+            {
+              "t": "Gasta",
+              "n": "ATP e NADPH."
+            },
+            {
+              "t": "Produz",
+              "n": "Glicose."
+            }
+          ]
+        },
+        {
+          "t": "Fatores e compensação",
+          "img": "fotossintese/compensacao.svg",
+          "filhos": [
+            {
+              "t": "Limitantes",
+              "n": "Luz, CO₂, temperatura, água."
+            },
+            {
+              "t": "Ponto de compensação",
+              "n": "Fotossíntese = respiração."
+            }
+          ]
+        },
+        {
+          "t": "Quimiossíntese",
+          "img": "fotossintese/quimio.svg",
+          "filhos": [
+            {
+              "t": "Sem luz",
+              "n": "Oxidação inorgânica."
+            },
+            {
+              "t": "Nitrificantes",
+              "n": "Amônia → nitrato."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ano-respiracao",
+      "titulo": "Respiração celular e fermentação",
+      "serie": "1ano",
+      "tema": "metabolismo-energetico",
+      "material": "1ano-respiracao-apostila",
+      "baralho": "1ano-respiracao",
+      "capa": "respiracao/mitocondria.svg",
+      "descricao": "Glicólise, ciclo de Krebs, cadeia respiratória, saldo de ATP e fermentações.",
+      "ramos": [
+        {
+          "t": "Glicólise",
+          "img": "respiracao/glicolise.svg",
+          "filhos": [
+            {
+              "t": "Citosol",
+              "n": "Sem O₂."
+            },
+            {
+              "t": "Produtos",
+              "n": "2 piruvatos, 2 ATP, 2 NADH."
+            }
+          ]
+        },
+        {
+          "t": "Ciclo de Krebs",
+          "img": "respiracao/krebs.svg",
+          "filhos": [
+            {
+              "t": "Matriz",
+              "n": "Acetil-CoA entra."
+            },
+            {
+              "t": "Libera",
+              "n": "CO₂, NADH, FADH₂."
+            }
+          ]
+        },
+        {
+          "t": "Cadeia respiratória",
+          "img": "respiracao/cadeia.svg",
+          "filhos": [
+            {
+              "t": "Cristas",
+              "n": "ATP sintase."
+            },
+            {
+              "t": "O₂",
+              "n": "Aceptor final; forma água."
+            },
+            {
+              "t": "Saldo",
+              "n": "~30–32 ATP."
+            }
+          ]
+        },
+        {
+          "t": "Fermentação",
+          "img": "respiracao/levedura.svg",
+          "filhos": [
+            {
+              "t": "Alcoólica",
+              "n": "Etanol + CO₂; leveduras."
+            },
+            {
+              "t": "Lática",
+              "n": "Ácido lático; músculo."
+            },
+            {
+              "t": "Rendimento",
+              "n": "2 ATP."
+            }
+          ]
+        },
+        {
+          "t": "Oxigênio",
+          "img": "respiracao/musculo.svg",
+          "filhos": [
+            {
+              "t": "Aeróbios",
+              "n": "Dependem de O₂."
+            },
+            {
+              "t": "Anaeróbios estritos",
+              "n": "Clostridium."
+            },
+            {
+              "t": "Facultativos",
+              "n": "Leveduras."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

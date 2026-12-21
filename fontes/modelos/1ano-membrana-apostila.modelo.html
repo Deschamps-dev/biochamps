@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Membrana plasmática · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:mosaico}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:38pt">Membrana<br>plasmática</h1>
+    <div class="barra">Citologia · estrutura e transportes</div>
+    <p class="sub">A fronteira da célula: quem entra, quem sai e quanto isso custa em energia.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Estrutura: o mosaico fluido</li>
+    <li>Glicocálix e especializações</li>
+    <li>Permeabilidade seletiva</li>
+    <li>Transporte passivo: difusão</li>
+    <li>Osmose</li>
+    <li>Transporte ativo</li>
+    <li>Endocitose e exocitose</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Lembre-se da apostila de <strong>Lipídios</strong>: os <strong>fosfolipídios</strong> têm cabeça hidrofílica e caudas hidrofóbicas e formam a bicamada. Agora você vai ver como essa bicamada funciona na célula viva. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Estrutura: o mosaico fluido</h2></div>
+  <p>A <strong>membrana plasmática</strong> (ou plasmalema) envolve todas as células. Ela separa o meio interno do meio externo e <strong>controla a entrada e a saída de substâncias</strong>. É muito fina, com cerca de <strong>7,5 nm</strong> de espessura, e por isso só pode ser vista ao microscópio eletrônico, no qual aparece como duas linhas escuras separadas por uma clara (estrutura <strong>trilaminar</strong>).</p>
+  <p>Sua composição é <strong>lipoproteica</strong>: formada principalmente por <strong>lipídios</strong> e <strong>proteínas</strong>, com uma pequena quantidade de <strong>carboidratos</strong> ligados a eles na face externa.</p>
+  <div class="fig">
+    <div class="arte">{{svg:mosaico}}</div>
+    <div class="leg"><strong>Modelo do mosaico fluido.</strong> Uma bicamada de fosfolipídios com proteínas mergulhadas nela. Algumas proteínas atravessam a membrana de lado a lado; muitas têm carboidratos presos na face externa.</div>
+  </div>
+  <p>O modelo aceito hoje é o <strong>mosaico fluido</strong>, proposto por <strong>Singer e Nicolson em 1972</strong>:</p>
+  <ul class="marcadores">
+    <li><strong>Bicamada de fosfolipídios</strong>: as cabeças hidrofílicas ficam voltadas para a água de fora e de dentro da célula; as caudas hidrofóbicas ficam no meio.</li>
+    <li><strong>Fluida</strong>: os fosfolipídios não ficam parados; deslizam lateralmente, sem perder o contato uns com os outros. A membrana tem consistência parecida com a de um óleo.</li>
+    <li><strong>Mosaico</strong>: as <strong>proteínas</strong> ficam mergulhadas na bicamada como peças de um mosaico e também podem se deslocar. As <strong>integrais</strong> (ou transmembrana) atravessam a membrana; as <strong>periféricas</strong> ficam presas a uma das faces.</li>
+    <li>Nas células animais, moléculas de <strong>colesterol</strong> entre os fosfolipídios ajudam a regular a fluidez.</li>
+  </ul>
+  <table>
+    <thead><tr><th style="width:30%">Proteínas da membrana</th><th>Função</th></tr></thead>
+    <tbody>
+      <tr><td>Transportadoras e canais</td><td>Deixam passar íons e moléculas que não atravessam a bicamada sozinhos</td></tr>
+      <tr><td>Receptores</td><td>Reconhecem hormônios e outros sinais químicos</td></tr>
+      <tr><td>Enzimas</td><td>Catalisam reações na superfície da membrana</td></tr>
+      <tr><td>Adesão</td><td>Prendem uma célula à outra ou ao meio extracelular</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Glicocálix e especializações</h2></div>
+  <p>Na face externa da membrana das células animais há uma camada de <strong>carboidratos</strong> presos a proteínas (glicoproteínas) e a lipídios (glicolipídios): é o <strong>glicocálix</strong> (ou glicocálice). Ele:</p>
+  <ul class="marcadores">
+    <li>Permite o <strong>reconhecimento</strong> entre células: é por ele que o sistema imune distingue células do próprio corpo de células estranhas. Os grupos sanguíneos ABO, por exemplo, dependem de carboidratos da membrana das hemácias.</li>
+    <li><strong>Protege</strong> a célula contra agressões físicas e químicas.</li>
+    <li>Retém <strong>nutrientes e enzimas</strong> perto da célula e ajuda na <strong>adesão</strong> entre células.</li>
+  </ul>
+  <h3>Especializações da membrana</h3>
+  <table>
+    <thead><tr><th style="width:28%">Especialização</th><th>Descrição e exemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Microvilosidades</td><td>Dobras em forma de dedos de luva que <strong>aumentam a superfície de absorção</strong>. Células do intestino delgado e dos túbulos renais</td></tr>
+      <tr><td>Desmossomos</td><td>Placas de <strong>forte adesão</strong> entre células vizinhas, ancoradas no citoesqueleto. Muito comuns na pele</td></tr>
+      <tr><td>Junções de oclusão</td><td>Vedam o espaço entre células vizinhas, impedindo que substâncias passem entre elas. Epitélio do intestino</td></tr>
+      <tr><td>Junções comunicantes</td><td>Canais que ligam o citoplasma de células vizinhas e deixam passar íons e pequenas moléculas. Músculo do coração</td></tr>
+      <tr><td>Interdigitações</td><td>Saliências e reentrâncias que se encaixam entre células vizinhas, aumentando o contato</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Permeabilidade seletiva</h2></div>
+  <p>A membrana não deixa passar tudo, nem impede tudo: ela tem <strong>permeabilidade seletiva</strong>. Isso permite que a célula mantenha o seu meio interno diferente do meio externo, o que é essencial para a vida.</p>
+  <ul class="marcadores">
+    <li>Passam com facilidade pela bicamada: moléculas <strong>pequenas e apolares</strong>, como <strong>O₂ e CO₂</strong>, e substâncias solúveis em lipídios. A água passa em pequena quantidade pela bicamada e em grande quantidade por canais chamados <strong>aquaporinas</strong>.</li>
+    <li>Precisam de <strong>proteínas</strong> para passar: <strong>íons</strong> (Na⁺, K⁺, Cl⁻) e moléculas polares maiores, como a <strong>glicose</strong> e os aminoácidos.</li>
+    <li>Partículas grandes, como bactérias e macromoléculas, só entram englobadas pela membrana (endocitose).</li>
+  </ul>
+  <p>Os transportes pela membrana se dividem em dois grandes grupos, de acordo com o <strong>gasto de energia</strong>:</p>
+  <div class="ciclos">
+    <div class="ciclo">
+      <h4>Transporte passivo</h4>
+      <ol>
+        <li><strong>Sem gasto de energia</strong> (sem ATP).</li>
+        <li><strong>A favor do gradiente</strong>: do meio mais concentrado para o menos concentrado.</li>
+        <li>Difusão simples, difusão facilitada e osmose.</li>
+      </ol>
+    </div>
+    <div class="ciclo g">
+      <h4>Transporte ativo</h4>
+      <ol>
+        <li><strong>Com gasto de energia</strong> (ATP).</li>
+        <li><strong>Contra o gradiente</strong>: do meio menos concentrado para o mais concentrado.</li>
+        <li>Exemplo clássico: a <strong>bomba de sódio e potássio</strong>.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Transporte passivo: difusão</h2></div>
+  <p>As moléculas de um líquido ou gás estão sempre em movimento. Por isso, tendem a se espalhar de onde estão mais concentradas para onde estão menos concentradas, até a concentração ficar igual. Esse espalhamento é a <strong>difusão</strong>. É o que acontece quando uma gota de corante se espalha num copo d'água.</p>
+  <div class="fig">
+    <div class="arte">{{svg:difusao}}</div>
+    <div class="leg"><strong>Difusão.</strong> As partículas passam do lado mais concentrado para o menos concentrado até haver equilíbrio. Depois disso continuam passando, mas na mesma quantidade nos dois sentidos.</div>
+  </div>
+  <h3>Difusão simples</h3>
+  <p>A substância atravessa diretamente a bicamada de lipídios, sem ajuda de proteínas. É assim que o <strong>O₂</strong> entra e o <strong>CO₂</strong> sai das células, por exemplo nos alvéolos pulmonares.</p>
+  <h3>Difusão facilitada</h3>
+  <p>A substância passa a favor do gradiente, sem gasto de energia, mas com a ajuda de <strong>proteínas da membrana</strong>: <strong>canais</strong> (para íons) ou <strong>proteínas transportadoras</strong>, também chamadas de <strong>permeases</strong> (para glicose, aminoácidos e algumas vitaminas). Por isso é mais rápida que a difusão simples para essas substâncias.</p>
+  <p>Como o número de transportadoras é limitado, a difusão facilitada tem uma velocidade máxima: quando todas estão ocupadas, aumentar a concentração não aumenta mais a velocidade. Dizemos que o sistema ficou <strong>saturado</strong>.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Difusão facilitada <strong>não gasta energia</strong>. O que a diferencia da difusão simples é a <strong>participação de proteínas</strong>. Não confunda "facilitada" com "ativa".</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Osmose</h2></div>
+  <p>A <strong>osmose</strong> é a passagem de <strong>água</strong> através de uma membrana <strong>semipermeável</strong> (que deixa passar a água, mas não o soluto) do meio <strong>menos concentrado</strong> em soluto para o meio <strong>mais concentrado</strong>. Em outras palavras, a água vai para onde há mais soluto, como se tentasse diluí-lo.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:osmose}}</div>
+    <div class="leg"><strong>Osmose.</strong> Água pura de um lado e solução de açúcar do outro, separadas por uma membrana semipermeável. A água passa para o lado do açúcar e o nível desse lado sobe.</div>
+  </div>
+  <p>Para comparar duas soluções, usamos três termos:</p>
+  <table>
+    <thead><tr><th style="width:24%">Solução</th><th>Em relação à outra</th></tr></thead>
+    <tbody>
+      <tr><td>Hipertônica</td><td><strong>Mais concentrada</strong> em soluto; atrai água</td></tr>
+      <tr><td>Hipotônica</td><td><strong>Menos concentrada</strong> em soluto; perde água</td></tr>
+      <tr><td>Isotônica</td><td><strong>Mesma concentração</strong>; a água passa igualmente nos dois sentidos</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Na osmose, a água vai do meio <strong>hipotônico</strong> para o <strong>hipertônico</strong>. A pressão que precisaria ser aplicada para impedir essa passagem é a <strong>pressão osmótica</strong>: quanto mais concentrada a solução, maior a sua pressão osmótica.</p>
+  </div>
+  <h3>Osmose na célula animal</h3>
+  <div class="fig">
+    <div class="arte laranja">{{svg:hemacia}}</div>
+    <div class="leg"><strong>Hemácias em três soluções.</strong> Em meio hipertônico, perdem água e murcham; em meio isotônico, ficam normais; em meio hipotônico, ganham água, incham e podem estourar (hemólise).</div>
+  </div>
+  <p>A célula animal não tem parede. Em meio <strong>hipotônico</strong>, ela ganha água, incha e pode <strong>estourar</strong> (nas hemácias, isso se chama <strong>hemólise</strong>). Em meio <strong>hipertônico</strong>, perde água e <strong>murcha</strong>. Por isso o soro fisiológico usado nas veias é <strong>isotônico</strong> em relação ao sangue (cloreto de sódio a 0,9%).</p>
+  <h3>Osmose na célula vegetal</h3>
+  <ul class="marcadores">
+    <li>Em meio <strong>hipotônico</strong> (como a água da chuva), a célula ganha água e fica <strong>túrgida</strong>. A parede de celulose <strong>impede que ela estoure</strong>. A turgência mantém folhas e caules não lenhosos firmes.</li>
+    <li>Em meio <strong>hipertônico</strong>, a célula perde água; o vacúolo e o citoplasma encolhem e a membrana se descola da parede: é a <strong>plasmólise</strong>. A planta murcha.</li>
+    <li>Se a célula plasmolisada volta para um meio hipotônico, recupera a água: é a <strong>deplasmólise</strong>.</li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Salgar a carne ou adoçar muito uma fruta (como no doce em calda) conserva o alimento porque o meio fica <strong>hipertônico</strong>: as bactérias e fungos perdem água por osmose e não conseguem se multiplicar. Pelo mesmo motivo, salgar a terra mata as plantas: as raízes não conseguem mais absorver água.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Transporte ativo</h2></div>
+  <p>No <strong>transporte ativo</strong>, proteínas da membrana levam substâncias <strong>contra o gradiente de concentração</strong>, do meio menos concentrado para o mais concentrado. Como vai "contra a correnteza", esse transporte <strong>gasta energia</strong>, fornecida pelo <strong>ATP</strong>.</p>
+  <div class="fig">
+    <div class="arte">{{svg:bomba}}</div>
+    <div class="leg"><strong>Bomba de sódio e potássio.</strong> A cada ATP gasto, a proteína joga 3 íons Na⁺ para fora e traz 2 íons K⁺ para dentro da célula.</div>
+  </div>
+  <p>O exemplo mais estudado é a <strong>bomba de sódio e potássio</strong> (Na⁺/K⁺-ATPase):</p>
+  <ul class="etapas">
+    <li>A bomba se liga a <strong>3 íons de sódio (Na⁺)</strong> na face interna da membrana.</li>
+    <li>A quebra de <strong>1 ATP</strong> muda a forma da proteína, que libera os 3 Na⁺ do lado de fora.</li>
+    <li>Do lado de fora, a bomba se liga a <strong>2 íons de potássio (K⁺)</strong> e os libera do lado de dentro, voltando à forma inicial.</li>
+  </ul>
+  <p>Resultado: a concentração de <strong>Na⁺ fica maior fora</strong> da célula e a de <strong>K⁺ fica maior dentro</strong>. Como saem mais cargas positivas do que entram, a face interna da membrana fica <strong>negativa</strong> em relação à externa. Essa diferença é fundamental para a <strong>transmissão dos impulsos nervosos</strong> e para a contração muscular, e também ajuda a controlar o volume da célula.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Estima-se que uma parte importante de toda a energia gasta por uma pessoa em repouso seja usada pelas bombas de sódio e potássio, principalmente nos neurônios.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Endocitose e exocitose</h2></div>
+  <p>Partículas grandes e macromoléculas não atravessam a membrana. Elas entram ou saem da célula <strong>envolvidas por pedaços da própria membrana</strong>, formando bolsas (vesículas). Esses processos também <strong>gastam energia</strong>.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:endocitose}}</div>
+    <div class="leg"><strong>Endocitose.</strong> A membrana se dobra para dentro, envolve a partícula e se fecha, formando uma vesícula no citoplasma.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:26%">Processo</th><th>Como acontece</th><th style="width:30%">Exemplos</th></tr></thead>
+    <tbody>
+      <tr><td>Fagocitose</td><td>Englobamento de <strong>partículas sólidas</strong> por expansões do citoplasma, os <strong>pseudópodes</strong>. Forma o <strong>fagossomo</strong></td><td>Amebas se alimentando; macrófagos e neutrófilos destruindo bactérias</td></tr>
+      <tr><td>Pinocitose</td><td>Englobamento de <strong>gotículas de líquido</strong> com substâncias dissolvidas, por pequenas dobras da membrana</td><td>Células do intestino e de muitos tecidos</td></tr>
+      <tr><td>Endocitose mediada por receptor</td><td>A substância se liga a <strong>receptores</strong> da membrana antes de ser englobada</td><td>Entrada do colesterol (LDL) nas células</td></tr>
+      <tr><td>Exocitose</td><td>Vesículas do citoplasma se <strong>fundem com a membrana</strong> e liberam o conteúdo para fora</td><td>Secreção de enzimas digestivas e hormônios; eliminação de restos da digestão celular (clasmocitose)</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Fagocitose = "célula comendo" (sólidos, pseudópodes). Pinocitose = "célula bebendo" (líquidos). Depois de englobado, o material é digerido pelos <strong>lisossomos</strong>, que você vai estudar na apostila de <strong>Citoplasma e organelas</strong>.</p>
+  </div>
+  <table>
+    <thead><tr><th style="width:26%">Tipo</th><th>Gradiente</th><th>Energia</th><th>Exemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Difusão simples</td><td>A favor</td><td>Não gasta</td><td>O₂ e CO₂</td></tr>
+      <tr><td>Difusão facilitada</td><td>A favor</td><td>Não gasta</td><td>Glicose, por permeases</td></tr>
+      <tr><td>Osmose</td><td>Água vai ao meio hipertônico</td><td>Não gasta</td><td>Água</td></tr>
+      <tr><td>Transporte ativo</td><td>Contra</td><td><strong>Gasta ATP</strong></td><td>Bomba de Na⁺/K⁺</td></tr>
+      <tr><td>Endo/exocitose</td><td>Não depende</td><td><strong>Gasta ATP</strong></td><td>Fagocitose, secreção</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Membrana <strong>lipoproteica</strong>; modelo do <strong>mosaico fluido</strong> (Singer e Nicolson, 1972): bicamada de fosfolipídios com proteínas que se movem.</li>
+      <li><strong>Glicocálix</strong>: carboidratos na face externa; reconhecimento celular, proteção e adesão.</li>
+      <li>Especializações: <strong>microvilosidades</strong> (absorção), <strong>desmossomos</strong> (adesão), junções de oclusão e comunicantes.</li>
+      <li><strong>Permeabilidade seletiva</strong>: O₂ e CO₂ passam fácil; íons e glicose precisam de proteínas.</li>
+      <li><strong>Passivo</strong> (a favor do gradiente, sem ATP): difusão simples, difusão facilitada (com proteínas, satura) e <strong>osmose</strong>.</li>
+      <li>Osmose: água do meio <strong>hipotônico</strong> para o <strong>hipertônico</strong>. Hemácia em meio hipotônico: <strong>hemólise</strong>; célula vegetal: fica <strong>túrgida</strong>. Em meio hipertônico: hemácia murcha; célula vegetal sofre <strong>plasmólise</strong>.</li>
+      <li><strong>Ativo</strong> (contra o gradiente, com ATP): <strong>bomba de Na⁺/K⁺</strong> leva <strong>3 Na⁺ para fora e 2 K⁺ para dentro</strong>.</li>
+      <li><strong>Endocitose</strong>: fagocitose (sólidos, pseudópodes), pinocitose (líquidos). <strong>Exocitose</strong>: secreção.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span><span class="fonte">(UECE 2014)</span> Sobre o modelo mosaico fluido das membranas celulares, é correto afirmar-se que</p>
+    <ol class="longas">
+      <li>a) os componentes mais abundantes da membrana são fosfolipídios, proteínas e aminoácidos livres.</li>
+      <li>b) a membrana tem constituição glicoproteica.</li>
+      <li>c) lipídios formam uma camada única e contínua, no meio da qual se encaixam moléculas de proteína.</li>
+      <li>d) a dupla camada de fosfolipídios é fluida, possui consistência oleosa, e as proteínas mudam de posição continuamente, como se fossem peças de um mosaico.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span><span class="fonte">(UERN 2012)</span> Quando uma célula é colocada em um meio em que a concentração de substâncias dissolvidas é muito maior que a de seu citoplasma, a água tende a sair da célula. O texto refere-se ao fenômeno fisiológico denominado</p>
+    <ol>
+      <li>a) osmose.</li>
+      <li>b) difusão facilitada.</li>
+      <li>c) difusão simples.</li>
+      <li>d) homeostase.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span>A entrada de glicose nas hemácias acontece a favor do gradiente de concentração, sem gasto de ATP, mas com a participação de proteínas transportadoras da membrana. Esse transporte é a</p>
+    <ol>
+      <li>a) difusão simples.</li>
+      <li>b) difusão facilitada.</li>
+      <li>c) osmose.</li>
+      <li>d) bomba de sódio e potássio.</li>
+      <li>e) fagocitose.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span>Hemácias colocadas em água destilada incham e se rompem. Isso acontece porque a água destilada é</p>
+    <ol class="longas">
+      <li>a) hipertônica em relação às hemácias, que perdem água.</li>
+      <li>b) hipotônica em relação às hemácias, que ganham água por osmose.</li>
+      <li>c) isotônica em relação às hemácias.</li>
+      <li>d) rica em sais, que entram por transporte ativo.</li>
+      <li>e) capaz de dissolver a parede celular das hemácias.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span><span class="fonte">(UEMG 2014, adaptada)</span> Nos autos de condenação de revoltosos do Brasil Colônia, como Tiradentes, constava que suas terras seriam salgadas, para que nada mais ali nascesse. Salgar a terra mata as plantas porque o excesso de sal</p>
+    <ol class="longas">
+      <li>a) dificulta a absorção de íons minerais pelas raízes, por transporte ativo.</li>
+      <li>b) impede a ação das proteínas transportadoras das células da raiz.</li>
+      <li>c) estimula maior absorção de água pelas raízes, causando turgência e lise.</li>
+      <li>d) impede a absorção de água por osmose pelas células da raiz, tornando o solo hipertônico.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span>Na bomba de sódio e potássio, a cada ATP consumido</p>
+    <ol class="longas">
+      <li>a) entram 3 Na⁺ e saem 2 K⁺, a favor do gradiente.</li>
+      <li>b) saem 3 Na⁺ e entram 2 K⁺, contra o gradiente.</li>
+      <li>c) saem 2 Na⁺ e entram 3 K⁺, sem gasto de energia.</li>
+      <li>d) entram água e glicose por difusão.</li>
+      <li>e) sódio e potássio se igualam nos dois lados da membrana.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>Um macrófago engloba uma bactéria emitindo pseudópodes. Esse processo é chamado de</p>
+    <ol>
+      <li>a) pinocitose.</li>
+      <li>b) exocitose.</li>
+      <li>c) fagocitose.</li>
+      <li>d) osmose.</li>
+      <li>e) difusão facilitada.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span><span class="fonte">(IFSP 2014, adaptada)</span> Um girino, que vive em água doce, foi colocado em um pote com água do mar. O mais provável é que o girino</p>
+    <ol class="longas">
+      <li>a) morra, devido à entrada excessiva de água em seu corpo.</li>
+      <li>b) morra, devido à perda excessiva de água pela pele.</li>
+      <li>c) sobreviva, pois sua pele é grossa e impermeável.</li>
+      <li>d) sobreviva, mesmo com a entrada excessiva de água.</li>
+      <li>e) sobreviva, pois tem glândulas que o tornam imune à perda de água.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Folhas de alface temperadas com sal e vinagre murcham depois de algum tempo. Explique o fenômeno usando os termos osmose, meio hipertônico e plasmólise.</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Por que, em hospitais, o soro aplicado nas veias deve ser isotônico em relação ao sangue? O que aconteceria com as hemácias se fosse aplicada água pura?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. D.</strong> No mosaico fluido, a bicamada de fosfolipídios é fluida e as proteínas se deslocam nela. A membrana é lipoproteica (não glicoproteica) e a camada de lipídios é dupla.</div>
+  <div class="item"><strong>2. A.</strong> A saída de água da célula para o meio mais concentrado (hipertônico) é osmose.</div>
+  <div class="item"><strong>3. B.</strong> A favor do gradiente, sem ATP e com proteínas transportadoras: difusão facilitada.</div>
+  <div class="item"><strong>4. B.</strong> A água destilada é hipotônica; a água entra nas hemácias por osmose até romper a membrana (hemólise).</div>
+  <div class="item"><strong>5. D.</strong> O sal deixa o solo hipertônico em relação às células da raiz, que não conseguem absorver água por osmose (e podem até perdê-la).</div>
+  <div class="item"><strong>6. B.</strong> A bomba retira 3 Na⁺ e coloca 2 K⁺ na célula, contra o gradiente, gastando 1 ATP.</div>
+  <div class="item"><strong>7. C.</strong> Englobar partículas sólidas com pseudópodes é fagocitose.</div>
+  <div class="item"><strong>8. B.</strong> A água do mar é hipertônica em relação ao corpo do girino, que perde água pela pele fina e permeável.</div>
+  <div class="item"><strong>9.</strong> O tempero torna o meio hipertônico em relação às células da folha. As células perdem água por osmose, o vacúolo e o citoplasma encolhem e a membrana se descola da parede (plasmólise). A folha perde a turgência e murcha.</div>
+  <div class="item"><strong>10.</strong> No soro isotônico a água entra e sai das hemácias na mesma quantidade, e elas mantêm o volume. Com água pura (hipotônica), as hemácias ganhariam água por osmose, inchariam e se romperiam (hemólise).</div>
+  </div>
+</section>
+
+</body>
+</html>

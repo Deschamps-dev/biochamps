@@ -265,6 +265,118 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "microscopio",
+      "titulo": "O microscópio óptico",
+      "serie": "1ano",
+      "tema": "citologia",
+      "pagina": "ficha-microscopio.html",
+      "capa": "microscopia/microscopio.svg",
+      "descricao": "Explore as partes do microscópio, siga o caminho da luz, calcule o aumento e veja as células da cortiça que Hooke observou.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "celulas-comparadas",
+      "titulo": "Procariontes e eucariontes",
+      "serie": "1ano",
+      "tema": "citologia",
+      "pagina": "ficha-celulas-comparadas.html",
+      "capa": "tipos-celulares/eucariotica.svg",
+      "descricao": "Compare lado a lado uma bactéria, uma célula animal e uma célula vegetal e veja como a endossimbiose explica a origem das mitocôndrias.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "membrana",
+      "titulo": "Membrana e transportes",
+      "serie": "1ano",
+      "tema": "citologia",
+      "pagina": "ficha-membrana.html",
+      "capa": "membrana/mosaico.svg",
+      "descricao": "Veja o mosaico fluido em 3D e acompanhe a difusão, a osmose, a bomba de sódio e potássio e a exocitose.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "organelas",
+      "titulo": "A fábrica celular",
+      "serie": "1ano",
+      "tema": "citologia",
+      "pagina": "ficha-organelas.html",
+      "capa": "organelas/golgi.svg",
+      "descricao": "Acompanhe uma proteína do ribossomo ao retículo, ao complexo golgiense e à secreção, e veja lisossomos e mitocôndrias trabalhando.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "nucleo",
+      "titulo": "O núcleo e os cromossomos",
+      "serie": "1ano",
+      "tema": "citologia",
+      "pagina": "ficha-nucleo.html",
+      "capa": "nucleo/nucleo.svg",
+      "descricao": "Abra o núcleo, veja a carioteca com poros, a cromatina e o nucléolo, condense um cromossomo e acompanhe a síntese de uma proteína.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "atp",
+      "titulo": "ATP, a moeda de energia",
+      "serie": "1ano",
+      "tema": "metabolismo-energetico",
+      "pagina": "ficha-atp.html",
+      "capa": "atp/atp.svg",
+      "descricao": "Monte a molécula de ATP, quebre o último fosfato para liberar energia e recarregue o ADP no ciclo ATP–ADP.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "fotossintese",
+      "titulo": "Dentro do cloroplasto",
+      "serie": "1ano",
+      "tema": "metabolismo-energetico",
+      "pagina": "ficha-fotossintese.html",
+      "capa": "fotossintese/folha.svg",
+      "descricao": "Entre no cloroplasto, veja a luz quebrar a água nos tilacoides e o ciclo de Calvin fixar o CO₂ no estroma.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "respiracao",
+      "titulo": "Respiração celular passo a passo",
+      "serie": "1ano",
+      "tema": "metabolismo-energetico",
+      "pagina": "ficha-respiracao.html",
+      "capa": "respiracao/mitocondria.svg",
+      "descricao": "Siga a glicose da glicólise no citosol ao ciclo de Krebs e à cadeia respiratória na mitocôndria, e compare com a fermentação.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

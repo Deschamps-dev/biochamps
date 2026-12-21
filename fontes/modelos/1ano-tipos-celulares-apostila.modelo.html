@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Células procariótica e eucariótica · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:eucariotica}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:38pt">Tipos de<br>células</h1>
+    <div class="barra">Citologia · procariontes e eucariontes</div>
+    <p class="sub">Com ou sem núcleo, animal ou vegetal: o que todas as células têm em comum e o que as diferencia.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que toda célula tem</li>
+    <li>A célula procariótica</li>
+    <li>A célula eucariótica</li>
+    <li>Procarionte × eucarionte</li>
+    <li>Célula animal × célula vegetal</li>
+    <li>A parede celular</li>
+    <li>Como surgiu a célula eucariótica</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Na apostila de <strong>Microscopia</strong> você viu como as células foram descobertas. Agora vamos conhecer os dois grandes tipos de célula e comparar as células animal e vegetal. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que toda célula tem</h2></div>
+  <p>Existe uma enorme variedade de células: bactérias, amebas, neurônios, células de folhas, leveduras. Mesmo assim, <strong>toda célula</strong> tem quatro componentes básicos:</p>
+  <table>
+    <thead><tr><th style="width:30%">Componente</th><th>O que é</th></tr></thead>
+    <tbody>
+      <tr><td>Membrana plasmática</td><td>Envoltório fino de lipídios e proteínas que separa a célula do ambiente e controla o que entra e o que sai</td></tr>
+      <tr><td>Citoplasma</td><td>Tudo o que fica entre a membrana e o material genético: um líquido rico em água, íons e moléculas (o <strong>citosol</strong> ou hialoplasma) e as estruturas mergulhadas nele</td></tr>
+      <tr><td>Material genético (DNA)</td><td>Guarda as informações que comandam a célula e que passam para as células-filhas</td></tr>
+      <tr><td>Ribossomos</td><td>Pequenas estruturas de RNA e proteínas que fabricam as proteínas da célula</td></tr>
+    </tbody>
+  </table>
+  <p>A grande diferença entre os tipos de célula está na <strong>organização do material genético</strong>. Por esse critério, as células são classificadas em <strong>procarióticas</strong> e <strong>eucarióticas</strong>.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O nome vem do grego <em>karyon</em>, núcleo. <strong>Pro</strong>cariótica = "antes do núcleo" (sem núcleo organizado). <strong>Eu</strong>cariótica = "núcleo verdadeiro" (com núcleo delimitado por membrana).</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>A célula procariótica</h2></div>
+  <p>As células <strong>procarióticas</strong> <strong>não têm núcleo</strong>: o material genético fica no citoplasma, numa região chamada <strong>nucleoide</strong>, sem uma membrana em volta (sem <strong>carioteca</strong>). São procariontes as <strong>bactérias</strong> (incluindo as <strong>cianobactérias</strong>) e as <strong>arqueas</strong>.</p>
+  <div class="fig">
+    <div class="arte">{{svg:bacteria}}</div>
+    <div class="leg"><strong>Bactéria.</strong> Parede celular por fora da membrana, DNA circular no nucleoide, ribossomos espalhados no citoplasma e, em muitas, um flagelo para se locomover.</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Material genético</strong>: geralmente uma única molécula de <strong>DNA circular</strong>. Muitas bactérias têm também <strong>plasmídeos</strong>, pequenos DNAs circulares extras, que podem carregar genes de resistência a antibióticos.</li>
+    <li><strong>Sem organelas membranosas</strong>: não há mitocôndrias, cloroplastos, retículo endoplasmático, complexo de Golgi nem lisossomos.</li>
+    <li><strong>Ribossomos</strong>: presentes, menores que os das células eucarióticas.</li>
+    <li><strong>Parede celular</strong>: presente em quase todas; nas bactérias é formada de <strong>peptidoglicano</strong> (mureína).</li>
+    <li>Estruturas externas em algumas: <strong>cápsula</strong> (camada de proteção), <strong>flagelos</strong> (locomoção) e <strong>fímbrias</strong> ou pili (adesão a superfícies).</li>
+    <li><strong>Tamanho</strong>: pequenas, em geral de <strong>1 a 10 µm</strong>.</li>
+  </ul>
+  <p>Mesmo sem organelas membranosas, os procariontes fazem tudo o que uma célula precisa: as reações de obtenção de energia, por exemplo, acontecem no citosol e em proteínas da membrana plasmática. As cianobactérias fazem fotossíntese em membranas internas que têm clorofila.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Alguns livros mais antigos citam o <strong>mesossomo</strong>, uma dobra da membrana das bactérias. Estudos posteriores mostraram que ele é um <strong>artefato</strong>: uma deformação criada durante a preparação do material para o microscópio eletrônico.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>A célula eucariótica</h2></div>
+  <p>As células <strong>eucarióticas</strong> têm o material genético dentro de um <strong>núcleo</strong>, separado do citoplasma pela <strong>carioteca</strong> (envoltório nuclear). São eucariontes os <strong>protozoários, as algas, os fungos, as plantas e os animais</strong>.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:eucariotica}}</div>
+    <div class="leg"><strong>Célula eucariótica.</strong> Núcleo com nucléolo, citoplasma com organelas membranosas (como mitocôndrias) e ribossomos.</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Núcleo</strong> com carioteca e, dentro dele, o DNA associado a proteínas (<strong>histonas</strong>), formando a <strong>cromatina</strong>, distribuída em vários cromossomos lineares.</li>
+    <li><strong>Organelas membranosas</strong>: retículo endoplasmático, complexo de Golgi, lisossomos, peroxissomos, vacúolos, mitocôndrias e, nas plantas e algas, cloroplastos.</li>
+    <li><strong>Citoesqueleto</strong>: rede de filamentos de proteína que sustenta a célula, organiza as organelas e participa dos movimentos.</li>
+    <li><strong>Tamanho</strong>: em geral, de <strong>10 a 100 µm</strong>. Uma célula eucariótica costuma ter muitas vezes o volume de uma bactéria.</li>
+  </ul>
+  <p>O grande número de membranas internas divide a célula eucariótica em <strong>compartimentos</strong>. Cada compartimento tem suas enzimas e suas condições próprias, o que permite que muitas reações diferentes aconteçam ao mesmo tempo sem se atrapalhar. Você vai estudar cada organela na apostila de <strong>Citoplasma e organelas</strong>.</p>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Procarionte × eucarionte</h2></div>
+  <table>
+    <thead><tr><th style="width:26%"></th><th>Célula procariótica</th><th>Célula eucariótica</th></tr></thead>
+    <tbody>
+      <tr><td>Núcleo</td><td><strong>Ausente</strong>: DNA no nucleoide, sem carioteca</td><td><strong>Presente</strong>, delimitado pela carioteca</td></tr>
+      <tr><td>DNA</td><td>Geralmente <strong>circular</strong>, quase sem histonas; plasmídeos</td><td><strong>Linear</strong>, associado a histonas, em vários cromossomos</td></tr>
+      <tr><td>Organelas membranosas</td><td><strong>Ausentes</strong></td><td><strong>Presentes</strong></td></tr>
+      <tr><td>Ribossomos</td><td>Presentes, <strong>menores</strong></td><td>Presentes, maiores (e também dentro de mitocôndrias e cloroplastos, do tipo menor)</td></tr>
+      <tr><td>Citoesqueleto</td><td>Proteínas parecidas, bem mais simples</td><td>Desenvolvido</td></tr>
+      <tr><td>Tamanho</td><td>Em geral 1 a 10 µm</td><td>Em geral 10 a 100 µm</td></tr>
+      <tr><td>Exemplos</td><td>Bactérias, cianobactérias, arqueas</td><td>Protozoários, algas, fungos, plantas, animais</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Estruturas presentes em <strong>todas</strong> as células, procarióticas ou eucarióticas: <strong>membrana plasmática, citoplasma (citosol), DNA e ribossomos</strong>. Uma questão que pergunta "o que uma bactéria e uma célula humana têm em comum?" quer essa resposta.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Alguns antibióticos, como a tetraciclina e a estreptomicina, atacam os <strong>ribossomos das bactérias</strong>, que são diferentes dos nossos. Outros, como a penicilina, impedem a formação da <strong>parede de peptidoglicano</strong>, que nossas células não têm. É por isso que esses remédios prejudicam as bactérias muito mais do que as células humanas.</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Célula animal × célula vegetal</h2></div>
+  <p>As células animais e vegetais são eucarióticas e têm muito em comum: membrana plasmática, núcleo, mitocôndrias, retículo endoplasmático, complexo de Golgi, ribossomos, citoesqueleto. Mas há diferenças importantes.</p>
+  <div class="figs3">
+    <div><div class="arte">{{svg:animal}}</div><strong>Célula animal</strong>Forma variável, sem parede; centríolos; reserva de glicogênio.</div>
+    <div><div class="arte">{{svg:vegetal}}</div><strong>Célula vegetal</strong>Parede de celulose, cloroplastos e grande vacúolo central.</div>
+    <div><div class="arte">{{svg:bacteria}}</div><strong>Bactéria</strong>Procariótica: sem núcleo e sem organelas membranosas.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:26%">Estrutura</th><th>Célula animal</th><th>Célula vegetal</th></tr></thead>
+    <tbody>
+      <tr><td>Parede celular</td><td><strong>Ausente</strong> (há o glicocálix, na face externa da membrana)</td><td><strong>Presente</strong>, de <strong>celulose</strong></td></tr>
+      <tr><td>Plastos (cloroplastos)</td><td>Ausentes</td><td><strong>Presentes</strong>: fazem fotossíntese</td></tr>
+      <tr><td>Vacúolo</td><td>Pequenos e temporários</td><td>Geralmente um <strong>grande vacúolo central</strong>, que pode ocupar a maior parte da célula</td></tr>
+      <tr><td>Centríolos</td><td><strong>Presentes</strong></td><td><strong>Ausentes</strong> na maioria das plantas (angiospermas)</td></tr>
+      <tr><td>Reserva de energia</td><td><strong>Glicogênio</strong></td><td><strong>Amido</strong></td></tr>
+      <tr><td>Nutrição</td><td>Heterotrófica</td><td>Autotrófica (fotossíntese)</td></tr>
+      <tr><td>Comunicação entre células vizinhas</td><td>Junções na membrana</td><td><strong>Plasmodesmos</strong>: pontes de citoplasma que atravessam as paredes</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>As células vegetais <strong>também têm mitocôndrias</strong> e fazem <strong>respiração celular</strong>, de dia e de noite. Cloroplastos <strong>não substituem</strong> as mitocôndrias. Outro erro comum: dizer que só a célula vegetal tem parede. <strong>Fungos</strong> (parede de <strong>quitina</strong>) e <strong>bactérias</strong> (parede de <strong>peptidoglicano</strong>) também têm.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>A célula dos <strong>fungos</strong> mistura características: é eucariótica, tem parede (de quitina, como o esqueleto dos insetos), não tem cloroplastos e guarda energia na forma de <strong>glicogênio</strong>, como os animais.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>A parede celular</h2></div>
+  <p>A <strong>parede celular</strong> é um envoltório <strong>externo à membrana plasmática</strong>, mais espesso e resistente. Ela dá <strong>forma e sustentação</strong> à célula e a <strong>protege</strong>. A parede é <strong>totalmente permeável</strong>: quem controla a passagem de substâncias é a membrana plasmática, que fica por dentro dela.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:parede}}</div>
+    <div class="leg"><strong>Paredes de células vegetais.</strong> As paredes de celulose de células vizinhas ficam unidas pela lamela média, rica em pectina, como os tijolos de um muro unidos pela argamassa.</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Lamela média</strong>: camada que une as paredes de células vizinhas, formada principalmente por <strong>pectina</strong>.</li>
+    <li><strong>Parede primária</strong>: fina e flexível, formada por fibras de <strong>celulose</strong>; permite que a célula jovem cresça.</li>
+    <li><strong>Parede secundária</strong>: depositada por dentro da primária quando a célula para de crescer; é mais grossa e pode receber <strong>lignina</strong>, que a torna muito rígida, como na madeira.</li>
+  </ul>
+  <p>A parede também <strong>impede que a célula vegetal estoure</strong> quando ganha muita água por osmose: ela fica túrgida (inchada e firme), e é essa pressão que mantém as folhas e os caules não lenhosos eretos. Você vai estudar isso na apostila de <strong>Membrana plasmática</strong>.</p>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Como surgiu a célula eucariótica</h2></div>
+  <p>Os fósseis indicam que as primeiras células eram <strong>procarióticas</strong> e que as eucarióticas surgiram bem depois. A hipótese mais aceita para a origem da célula eucariótica tem duas partes:</p>
+  <ul class="etapas">
+    <li><strong>Dobras da membrana</strong>: invaginações da membrana plasmática de um procarionte ancestral teriam originado o sistema de membranas internas, como o retículo endoplasmático e a <strong>carioteca</strong> em volta do DNA.</li>
+    <li><strong>Endossimbiose</strong>: essa célula teria englobado bactérias que <strong>não foram digeridas</strong> e passaram a viver dentro dela, numa relação vantajosa para as duas. Bactérias que faziam <strong>respiração aeróbica</strong> teriam originado as <strong>mitocôndrias</strong>; bactérias <strong>fotossintetizantes</strong> (parecidas com as cianobactérias), os <strong>cloroplastos</strong>.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte">{{svg:endossimbiose}}</div>
+    <div class="leg"><strong>Teoria endossimbiótica.</strong> Uma bactéria englobada passa a viver dentro de uma célula maior e, ao longo de muitas gerações, se transforma numa organela.</div>
+  </div>
+  <p>A teoria endossimbiótica foi defendida pela bióloga norte-americana <strong>Lynn Margulis</strong> a partir da década de 1960. As principais evidências são:</p>
+  <ul class="marcadores">
+    <li>Mitocôndrias e cloroplastos têm <strong>DNA próprio, circular</strong>, parecido com o das bactérias.</li>
+    <li>Têm <strong>ribossomos próprios</strong>, semelhantes aos das bactérias.</li>
+    <li>São envolvidos por <strong>duas membranas</strong>: a interna seria a da bactéria e a externa, a da bolsa que a englobou.</li>
+    <li><strong>Se dividem por conta própria</strong> dentro da célula, num processo parecido com a divisão das bactérias.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O ENEM já perguntou qual característica da mitocôndria sustenta a teoria endossimbiótica. A resposta: a <strong>capacidade de se duplicar, comandada por um DNA circular próprio semelhante ao das bactérias</strong>.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Toda célula tem <strong>membrana plasmática, citoplasma, DNA e ribossomos</strong>.</li>
+      <li><strong>Procariótica</strong>: sem núcleo (DNA no <strong>nucleoide</strong>), sem organelas membranosas; DNA circular e plasmídeos. Bactérias e arqueas.</li>
+      <li><strong>Eucariótica</strong>: núcleo com <strong>carioteca</strong>, organelas membranosas e citoesqueleto. Protozoários, algas, fungos, plantas e animais.</li>
+      <li>Parede celular: <strong>celulose</strong> (plantas), <strong>quitina</strong> (fungos), <strong>peptidoglicano</strong> (bactérias). É totalmente permeável e dá sustentação.</li>
+      <li>Célula <strong>vegetal</strong>: parede de celulose, <strong>cloroplastos</strong>, grande <strong>vacúolo central</strong>, plasmodesmos, reserva de <strong>amido</strong>; geralmente sem centríolos.</li>
+      <li>Célula <strong>animal</strong>: sem parede, com <strong>centríolos</strong> e glicocálix; reserva de <strong>glicogênio</strong>.</li>
+      <li>Células vegetais também têm <strong>mitocôndrias</strong>.</li>
+      <li><strong>Endossimbiose</strong> (Lynn Margulis): mitocôndrias e cloroplastos vieram de bactérias englobadas; têm DNA circular, ribossomos próprios e duas membranas.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>A principal diferença entre uma célula procariótica e uma eucariótica é que a procariótica</p>
+    <ol class="longas">
+      <li>a) não tem material genético.</li>
+      <li>b) não tem membrana plasmática.</li>
+      <li>c) não tem ribossomos.</li>
+      <li>d) não tem carioteca envolvendo o material genético.</li>
+      <li>e) não tem citoplasma.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span>São estruturas encontradas tanto em bactérias quanto em células humanas:</p>
+    <ol class="longas">
+      <li>a) mitocôndrias e ribossomos.</li>
+      <li>b) membrana plasmática e ribossomos.</li>
+      <li>c) núcleo e membrana plasmática.</li>
+      <li>d) complexo de Golgi e DNA.</li>
+      <li>e) lisossomos e parede de peptidoglicano.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span>Uma estrutura presente na célula vegetal e ausente na célula animal é</p>
+    <ol>
+      <li>a) a mitocôndria.</li>
+      <li>b) o ribossomo.</li>
+      <li>c) a parede de celulose.</li>
+      <li>d) o núcleo.</li>
+      <li>e) a membrana plasmática.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span><span class="fonte">(UFV, adaptada)</span> Estudantes discutiam a que organismo pertencia uma única célula observada ao microscópio: I) é de uma alga, pois há cloroplastos; II) é de uma bactéria, pois é unicelular; III) é de um protozoário, pois tem movimento ativo; IV) é de um vegetal, pois tem mitocôndrias; V) é de animal, pois não tem parede celulósica. Se todas as observações (cloroplastos, unicelular, movimento ativo, mitocôndrias e ausência de parede de celulose) estiverem corretas, a célula pode ser de um(a)</p>
+    <ol>
+      <li>a) espermatozoide.</li>
+      <li>b) célula de raiz.</li>
+      <li>c) levedura.</li>
+      <li>d) bactéria.</li>
+      <li>e) euglena.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span>Penicilina impede a formação da parede de peptidoglicano. Por isso, ela prejudica</p>
+    <ol class="longas">
+      <li>a) as bactérias, sem afetar a parede das células humanas, que não existe.</li>
+      <li>b) as células vegetais, que têm parede de peptidoglicano.</li>
+      <li>c) os vírus, que têm parede de peptidoglicano.</li>
+      <li>d) os fungos, cuja parede é de peptidoglicano.</li>
+      <li>e) as células humanas, que dependem dessa parede.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span><span class="fonte">(ENEM 2014)</span> Segundo a teoria evolutiva mais aceita hoje, as mitocôndrias, organelas celulares responsáveis pela produção de ATP em células eucariotas, assim como os cloroplastos, teriam sido originados de procariontes ancestrais que foram incorporados por células mais complexas. Uma característica da mitocôndria que sustenta essa teoria é a</p>
+    <ol class="longas">
+      <li>a) capacidade de produzir moléculas de ATP.</li>
+      <li>b) presença de parede celular semelhante à de procariontes.</li>
+      <li>c) presença de membranas envolvendo e separando a matriz mitocondrial do citoplasma.</li>
+      <li>d) capacidade de autoduplicação dada por DNA circular próprio semelhante ao bacteriano.</li>
+      <li>e) presença de um sistema enzimático eficiente às reações químicas do metabolismo aeróbio.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>A reserva de energia típica de células animais, de células vegetais e de fungos é, respectivamente,</p>
+    <ol class="longas">
+      <li>a) amido, glicogênio e amido.</li>
+      <li>b) glicogênio, amido e glicogênio.</li>
+      <li>c) glicogênio, celulose e quitina.</li>
+      <li>d) celulose, amido e quitina.</li>
+      <li>e) amido, amido e glicogênio.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>Sobre as células vegetais, é correto afirmar que</p>
+    <ol class="longas">
+      <li>a) não fazem respiração celular, pois têm cloroplastos.</li>
+      <li>b) têm mitocôndrias e cloroplastos.</li>
+      <li>c) não têm membrana plasmática, apenas parede.</li>
+      <li>d) não têm núcleo.</li>
+      <li>e) têm parede de quitina.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Cite duas características das células procarióticas que as diferenciam das eucarióticas e dê dois exemplos de seres procariontes.</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) A parede celular é totalmente permeável. Então, qual estrutura controla a entrada e a saída de substâncias numa célula vegetal? Qual é a importância da parede quando a célula ganha muita água?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. D.</strong> Procariontes têm DNA, membrana, citoplasma e ribossomos, mas o DNA não fica dentro de um núcleo delimitado pela carioteca.</div>
+  <div class="item"><strong>2. B.</strong> Membrana plasmática, citoplasma, DNA e ribossomos estão em todas as células. Bactérias não têm mitocôndrias, núcleo, Golgi nem lisossomos.</div>
+  <div class="item"><strong>3. C.</strong> A parede de celulose é exclusiva dos vegetais (e de algumas algas). Mitocôndrias existem nas duas células.</div>
+  <div class="item"><strong>4. E.</strong> A euglena é um ser unicelular eucarionte, com cloroplastos, mitocôndrias, flagelo e sem parede de celulose. Bactérias não têm cloroplastos nem mitocôndrias.</div>
+  <div class="item"><strong>5. A.</strong> O peptidoglicano é exclusivo da parede bacteriana. Células humanas não têm parede; plantas têm celulose e fungos, quitina.</div>
+  <div class="item"><strong>6. D.</strong> O DNA circular próprio, semelhante ao das bactérias, e a capacidade de se duplicar são evidências da origem endossimbiótica.</div>
+  <div class="item"><strong>7. B.</strong> Animais e fungos guardam glicogênio; plantas guardam amido. Celulose e quitina são estruturais.</div>
+  <div class="item"><strong>8. B.</strong> As células vegetais têm mitocôndrias (respiração) e cloroplastos (fotossíntese).</div>
+  <div class="item"><strong>9.</strong> Por exemplo: ausência de carioteca (DNA no nucleoide) e ausência de organelas membranosas; DNA circular; tamanho menor. Exemplos: bactérias, cianobactérias, arqueas.</div>
+  <div class="item"><strong>10.</strong> Quem controla a passagem é a membrana plasmática, que fica por dentro da parede. Quando a célula ganha muita água, a parede resiste à pressão e impede que a célula estoure; ela fica túrgida.</div>
+  </div>
+</section>
+
+</body>
+</html>

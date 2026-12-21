@@ -1573,6 +1573,694 @@
           "img": "acidos-nucleicos/nucleotideo.svg"
         }
       ]
+    },
+    {
+      "id": "1ano-microscopia",
+      "titulo": "Microscopia e teoria celular",
+      "serie": "1ano",
+      "tema": "citologia",
+      "material": "1ano-microscopia-apostila",
+      "capa": "microscopia/microscopio.svg",
+      "descricao": "Microscópio óptico e eletrônico, aumento e resolução, unidades de medida e teoria celular.",
+      "cartoes": [
+        {
+          "f": "Quem usou o termo \"célula\" pela primeira vez?",
+          "v": "Robert Hooke, em 1665, ao observar cortes de cortiça.",
+          "img": "microscopia/hooke.svg"
+        },
+        {
+          "f": "Qual a contribuição de Leeuwenhoek?",
+          "v": "Com microscópios simples de uma lente, foi o primeiro a observar e descrever microrganismos vivos.",
+          "img": "microscopia/lente.svg"
+        },
+        {
+          "f": "Como se calcula o aumento total do microscópio óptico?",
+          "v": "Aumento da ocular × aumento da objetiva. Ex.: 10× × 40× = 400×.",
+          "img": "microscopia/microscopio.svg"
+        },
+        {
+          "f": "Aumento x resolução?",
+          "v": "Aumento: quantas vezes a imagem fica maior. Resolução: capacidade de distinguir dois pontos próximos como separados.",
+          "img": "microscopia/lente.svg"
+        },
+        {
+          "f": "Qual a parte do microscópio que fica perto do olho?",
+          "v": "A ocular. As objetivas ficam perto da lâmina.",
+          "img": "microscopia/microscopio.svg"
+        },
+        {
+          "f": "Para que servem os parafusos macrométrico e micrométrico?",
+          "v": "Ajustam o foco: o macrométrico faz ajustes grossos; o micrométrico, ajustes finos.",
+          "img": "microscopia/microscopio.svg"
+        },
+        {
+          "f": "Por que o microscópio eletrônico tem maior resolução?",
+          "v": "Usa feixes de elétrons, de comprimento de onda muito menor que o da luz.",
+          "img": "microscopia/eletronico.svg"
+        },
+        {
+          "f": "MET x MEV?",
+          "v": "Transmissão (MET): elétrons atravessam cortes finos e mostram o interior. Varredura (MEV): mostra a superfície em relevo.",
+          "img": "microscopia/eletronico.svg"
+        },
+        {
+          "f": "O microscópio eletrônico permite ver células vivas?",
+          "v": "Não. O material precisa ser preparado e fica no vácuo; as células estão mortas.",
+          "img": "microscopia/eletronico.svg"
+        },
+        {
+          "f": "Quanto vale 1 micrômetro (µm)?",
+          "v": "A milésima parte do milímetro: 1 µm = 0,001 mm. 1 nanômetro = 0,001 µm.",
+          "img": "microscopia/escala.svg"
+        },
+        {
+          "f": "Qual o limite de resolução do olho humano?",
+          "v": "Cerca de 0,1 mm (100 µm).",
+          "img": "microscopia/escala.svg"
+        },
+        {
+          "f": "Quem propôs a teoria celular?",
+          "v": "Schleiden (plantas, 1838) e Schwann (animais, 1839).",
+          "img": "microscopia/teoria.svg"
+        },
+        {
+          "f": "O que Virchow acrescentou à teoria celular?",
+          "v": "Toda célula se origina de outra célula preexistente (1858).",
+          "img": "microscopia/teoria.svg"
+        },
+        {
+          "f": "Quais são os postulados da teoria celular?",
+          "v": "Todos os seres vivos são formados por células; a célula é a unidade básica da vida; toda célula vem de outra célula.",
+          "img": "microscopia/teoria.svg"
+        },
+        {
+          "f": "Os vírus são formados por células?",
+          "v": "Não. Vírus são acelulares e só se reproduzem dentro de células.",
+          "img": "microscopia/teoria.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-tipos-celulares",
+      "titulo": "Tipos celulares",
+      "serie": "1ano",
+      "tema": "citologia",
+      "material": "1ano-tipos-celulares-apostila",
+      "capa": "tipos-celulares/eucariotica.svg",
+      "descricao": "Células procariótica e eucariótica, célula animal e vegetal e endossimbiose.",
+      "cartoes": [
+        {
+          "f": "O que todas as células têm em comum?",
+          "v": "Membrana plasmática, citoplasma (citosol), ribossomos e material genético (DNA).",
+          "img": "tipos-celulares/eucariotica.svg"
+        },
+        {
+          "f": "O que caracteriza a célula procariótica?",
+          "v": "Não tem núcleo organizado (carioteca) nem organelas membranosas. O DNA fica no nucleoide.",
+          "img": "tipos-celulares/bacteria.svg"
+        },
+        {
+          "f": "Quais seres são procariontes?",
+          "v": "Bactérias (incluindo cianobactérias) e arqueias.",
+          "img": "tipos-celulares/bacteria.svg"
+        },
+        {
+          "f": "O que são plasmídeos?",
+          "v": "Pequenas moléculas circulares de DNA extras, comuns em bactérias; podem carregar genes de resistência a antibióticos.",
+          "img": "tipos-celulares/bacteria.svg"
+        },
+        {
+          "f": "O que caracteriza a célula eucariótica?",
+          "v": "Tem núcleo delimitado pela carioteca e organelas membranosas no citoplasma.",
+          "img": "tipos-celulares/eucariotica.svg"
+        },
+        {
+          "f": "Quais seres são eucariontes?",
+          "v": "Protozoários, algas, fungos, plantas e animais.",
+          "img": "tipos-celulares/eucariotica.svg"
+        },
+        {
+          "f": "Que estruturas a célula vegetal tem e a animal não?",
+          "v": "Parede celular de celulose, cloroplastos e um grande vacúolo central.",
+          "img": "tipos-celulares/vegetal.svg"
+        },
+        {
+          "f": "Que estruturas a célula animal tem e a vegetal geralmente não?",
+          "v": "Centríolos (na maioria das plantas) e lisossomos típicos; armazena glicogênio em vez de amido.",
+          "img": "tipos-celulares/animal.svg"
+        },
+        {
+          "f": "Função da parede celular?",
+          "v": "Dar forma, sustentação e proteção, impedindo que a célula se rompa ao absorver água.",
+          "img": "tipos-celulares/parede.svg"
+        },
+        {
+          "f": "Do que é feita a parede celular?",
+          "v": "Plantas: celulose. Fungos: quitina. Bactérias: peptidoglicano.",
+          "img": "tipos-celulares/parede.svg"
+        },
+        {
+          "f": "Qual a reserva de energia na célula vegetal e na animal?",
+          "v": "Vegetal: amido. Animal: glicogênio.",
+          "img": "tipos-celulares/vegetal.svg"
+        },
+        {
+          "f": "O que diz a teoria da endossimbiose?",
+          "v": "Mitocôndrias e cloroplastos se originaram de procariontes que passaram a viver dentro de outra célula.",
+          "img": "tipos-celulares/endossimbiose.svg"
+        },
+        {
+          "f": "Evidências da endossimbiose?",
+          "v": "Mitocôndrias e cloroplastos têm DNA circular próprio, ribossomos parecidos com os bacterianos, dupla membrana e se dividem sozinhos.",
+          "img": "tipos-celulares/endossimbiose.svg"
+        },
+        {
+          "f": "Procariontes têm ribossomos?",
+          "v": "Sim. Ribossomos estão presentes em todas as células.",
+          "img": "tipos-celulares/bacteria.svg"
+        },
+        {
+          "f": "Os vírus são procariontes?",
+          "v": "Não. Vírus não são células; não são procariontes nem eucariontes.",
+          "img": "tipos-celulares/bacteria.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-membrana",
+      "titulo": "Membrana plasmática",
+      "serie": "1ano",
+      "tema": "citologia",
+      "material": "1ano-membrana-apostila",
+      "capa": "membrana/mosaico.svg",
+      "descricao": "Mosaico fluido, difusão, osmose, transporte ativo, endocitose e exocitose.",
+      "cartoes": [
+        {
+          "f": "Qual o modelo atual da membrana plasmática?",
+          "v": "Mosaico fluido (Singer e Nicolson, 1972): bicamada de fosfolipídios com proteínas que se movimentam.",
+          "img": "membrana/mosaico.svg"
+        },
+        {
+          "f": "Como os fosfolipídios se organizam na membrana?",
+          "v": "Em bicamada: cabeças hidrofílicas voltadas para a água e caudas hidrofóbicas voltadas para dentro.",
+          "img": "membrana/mosaico.svg"
+        },
+        {
+          "f": "O que é o glicocálix?",
+          "v": "Camada de carboidratos ligados a proteínas e lipídios na face externa da membrana; atua no reconhecimento celular.",
+          "img": "membrana/mosaico.svg"
+        },
+        {
+          "f": "O que é permeabilidade seletiva?",
+          "v": "A membrana controla o que entra e o que sai da célula.",
+          "img": "membrana/mosaico.svg"
+        },
+        {
+          "f": "O que é difusão simples?",
+          "v": "Passagem de soluto do meio mais concentrado para o menos concentrado, sem gasto de energia. Ex.: O₂ e CO₂.",
+          "img": "membrana/difusao.svg"
+        },
+        {
+          "f": "O que é difusão facilitada?",
+          "v": "Difusão a favor do gradiente com ajuda de proteínas transportadoras ou canais, sem gasto de ATP. Ex.: glicose.",
+          "img": "membrana/difusao.svg"
+        },
+        {
+          "f": "O que é osmose?",
+          "v": "Passagem de água através de membrana semipermeável, do meio hipotônico para o hipertônico.",
+          "img": "membrana/osmose.svg"
+        },
+        {
+          "f": "O que acontece com uma hemácia em meio hipotônico?",
+          "v": "Absorve água, incha e pode se romper (hemólise).",
+          "img": "membrana/hemacia.svg"
+        },
+        {
+          "f": "E em meio hipertônico?",
+          "v": "Perde água e murcha (crenação).",
+          "img": "membrana/hemacia.svg"
+        },
+        {
+          "f": "O que é plasmólise?",
+          "v": "Célula vegetal em meio hipertônico perde água e a membrana se afasta da parede celular.",
+          "img": "membrana/osmose.svg"
+        },
+        {
+          "f": "Por que a célula vegetal não estoura em meio hipotônico?",
+          "v": "A parede celular resiste à entrada de água; a célula fica túrgida.",
+          "img": "membrana/osmose.svg"
+        },
+        {
+          "f": "O que é transporte ativo?",
+          "v": "Transporte contra o gradiente de concentração, com gasto de ATP, feito por proteínas.",
+          "img": "membrana/bomba.svg"
+        },
+        {
+          "f": "Como funciona a bomba de sódio e potássio?",
+          "v": "A cada ATP, lança 3 Na⁺ para fora e traz 2 K⁺ para dentro.",
+          "img": "membrana/bomba.svg"
+        },
+        {
+          "f": "Fagocitose x pinocitose?",
+          "v": "Fagocitose: englobamento de partículas sólidas por pseudópodes. Pinocitose: englobamento de gotículas de líquido.",
+          "img": "membrana/endocitose.svg"
+        },
+        {
+          "f": "O que é exocitose?",
+          "v": "Eliminação de substâncias pela fusão de vesículas com a membrana plasmática.",
+          "img": "membrana/endocitose.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-organelas",
+      "titulo": "Citoplasma e organelas",
+      "serie": "1ano",
+      "tema": "citologia",
+      "material": "1ano-organelas-apostila",
+      "capa": "organelas/golgi.svg",
+      "descricao": "Ribossomos, retículos, Golgi, lisossomos, mitocôndrias, cloroplastos e citoesqueleto.",
+      "cartoes": [
+        {
+          "f": "O que é o citosol?",
+          "v": "A parte fluida do citoplasma, rica em água, íons e proteínas, onde ficam as organelas.",
+          "img": "organelas/citoesqueleto.svg"
+        },
+        {
+          "f": "Função dos ribossomos?",
+          "v": "Síntese de proteínas. São formados por RNA ribossômico e proteínas, sem membrana.",
+          "img": "organelas/reticulo.svg"
+        },
+        {
+          "f": "Função do retículo endoplasmático rugoso?",
+          "v": "Tem ribossomos aderidos e produz proteínas que serão exportadas ou irão para membranas e lisossomos.",
+          "img": "organelas/reticulo.svg"
+        },
+        {
+          "f": "Função do retículo endoplasmático liso?",
+          "v": "Síntese de lipídios (incluindo hormônios esteroides) e desintoxicação, como no fígado.",
+          "img": "organelas/reticulo.svg"
+        },
+        {
+          "f": "Função do complexo golgiense?",
+          "v": "Modifica, empacota e endereça substâncias; forma vesículas de secreção, lisossomos e o acrossomo.",
+          "img": "organelas/golgi.svg"
+        },
+        {
+          "f": "Qual o caminho de uma proteína de secreção?",
+          "v": "RER → complexo golgiense → vesícula de secreção → exocitose.",
+          "img": "organelas/golgi.svg"
+        },
+        {
+          "f": "Função dos lisossomos?",
+          "v": "Digestão intracelular com enzimas hidrolíticas: heterofagia e autofagia.",
+          "img": "organelas/lisossomo.svg"
+        },
+        {
+          "f": "O que é autofagia?",
+          "v": "Digestão de partes da própria célula, como organelas desgastadas, pelos lisossomos.",
+          "img": "organelas/lisossomo.svg"
+        },
+        {
+          "f": "Função dos peroxissomos?",
+          "v": "Oxidam substâncias e decompõem a água oxigenada (H₂O₂) com a enzima catalase.",
+          "img": "organelas/lisossomo.svg"
+        },
+        {
+          "f": "Função das mitocôndrias?",
+          "v": "Respiração celular aeróbia: produção da maior parte do ATP.",
+          "img": "organelas/mitocondria.svg"
+        },
+        {
+          "f": "Função dos cloroplastos?",
+          "v": "Fotossíntese. Têm clorofila, tilacoides e estroma.",
+          "img": "organelas/cloroplasto.svg"
+        },
+        {
+          "f": "O que mitocôndrias e cloroplastos têm de especial?",
+          "v": "DNA e ribossomos próprios, dupla membrana e capacidade de se dividir.",
+          "img": "organelas/mitocondria.svg"
+        },
+        {
+          "f": "Funções do citoesqueleto?",
+          "v": "Dar forma à célula, permitir movimentos e transportar organelas. Formado por microtúbulos, microfilamentos e filamentos intermediários.",
+          "img": "organelas/citoesqueleto.svg"
+        },
+        {
+          "f": "Função dos centríolos?",
+          "v": "Formados por microtúbulos, originam cílios e flagelos (corpúsculos basais).",
+          "img": "organelas/citoesqueleto.svg"
+        },
+        {
+          "f": "Cílios x flagelos?",
+          "v": "Cílios: curtos e numerosos. Flagelos: longos e poucos. Ambos são feitos de microtúbulos.",
+          "img": "organelas/citoesqueleto.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-nucleo",
+      "titulo": "Núcleo celular",
+      "serie": "1ano",
+      "tema": "citologia",
+      "material": "1ano-nucleo-apostila",
+      "capa": "nucleo/nucleo.svg",
+      "descricao": "Carioteca, cromatina, nucléolo, cromossomos, cariótipo e síntese de proteínas.",
+      "cartoes": [
+        {
+          "f": "O que é a carioteca?",
+          "v": "O envoltório nuclear: duas membranas com poros que controlam a troca entre núcleo e citoplasma.",
+          "img": "nucleo/poro.svg"
+        },
+        {
+          "f": "Para que servem os poros da carioteca?",
+          "v": "Permitem a passagem de RNA para o citoplasma e de proteínas para o núcleo.",
+          "img": "nucleo/poro.svg"
+        },
+        {
+          "f": "O que é cromatina?",
+          "v": "DNA associado a proteínas (histonas), no núcleo da célula que não está em divisão.",
+          "img": "nucleo/cromatina.svg"
+        },
+        {
+          "f": "Eucromatina x heterocromatina?",
+          "v": "Eucromatina: menos condensada, genes ativos. Heterocromatina: mais condensada, pouco ativa.",
+          "img": "nucleo/cromatina.svg"
+        },
+        {
+          "f": "Função do nucléolo?",
+          "v": "Produzir RNA ribossômico e montar as subunidades dos ribossomos.",
+          "img": "nucleo/nucleolo.svg"
+        },
+        {
+          "f": "O que é um cromossomo?",
+          "v": "Uma longa molécula de DNA com proteínas; fica bem visível quando se condensa na divisão celular.",
+          "img": "nucleo/cromossomo.svg"
+        },
+        {
+          "f": "O que são cromátides-irmãs?",
+          "v": "As duas cópias idênticas de um cromossomo duplicado, unidas pelo centrômero.",
+          "img": "nucleo/cromossomo.svg"
+        },
+        {
+          "f": "O que é o centrômero?",
+          "v": "A região que une as cromátides-irmãs; sua posição classifica os cromossomos.",
+          "img": "nucleo/cromossomo.svg"
+        },
+        {
+          "f": "Quantos cromossomos tem a célula somática humana?",
+          "v": "46 (23 pares): 22 pares de autossomos e 1 par de cromossomos sexuais.",
+          "img": "nucleo/cariotipo.svg"
+        },
+        {
+          "f": "O que é cariótipo?",
+          "v": "O conjunto de cromossomos de uma espécie, organizado por pares, tamanho e forma.",
+          "img": "nucleo/cariotipo.svg"
+        },
+        {
+          "f": "Diploide x haploide?",
+          "v": "Diploide (2n): pares de homólogos, como as células somáticas. Haploide (n): um de cada, como os gametas.",
+          "img": "nucleo/cariotipo.svg"
+        },
+        {
+          "f": "O que são cromossomos homólogos?",
+          "v": "Pares com os mesmos genes nas mesmas posições, um de origem materna e outro paterna.",
+          "img": "nucleo/cariotipo.svg"
+        },
+        {
+          "f": "O que é transcrição?",
+          "v": "Produção de RNA a partir de um trecho do DNA; ocorre no núcleo.",
+          "img": "nucleo/nucleo.svg"
+        },
+        {
+          "f": "O que é tradução?",
+          "v": "Síntese de proteína nos ribossomos, a partir da sequência de códons do RNAm.",
+          "img": "nucleo/nucleo.svg"
+        },
+        {
+          "f": "Quem traz os aminoácidos ao ribossomo?",
+          "v": "O RNA transportador (RNAt), que reconhece o códon pelo anticódon.",
+          "img": "nucleo/nucleo.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-atp",
+      "titulo": "Energia e ATP",
+      "serie": "1ano",
+      "tema": "metabolismo-energetico",
+      "material": "1ano-atp-apostila",
+      "capa": "atp/ciclo.svg",
+      "descricao": "Metabolismo, ATP, transportadores de hidrogênio, autótrofos e heterótrofos.",
+      "cartoes": [
+        {
+          "f": "Anabolismo x catabolismo?",
+          "v": "Anabolismo: síntese, consome energia. Catabolismo: degradação, libera energia.",
+          "img": "atp/metabolismo.svg"
+        },
+        {
+          "f": "Do que é formado o ATP?",
+          "v": "Adenina + ribose (adenosina) + três grupos fosfato.",
+          "img": "atp/atp.svg"
+        },
+        {
+          "f": "O que acontece na hidrólise do ATP?",
+          "v": "ATP + H₂O → ADP + Pi + energia.",
+          "img": "atp/ciclo.svg"
+        },
+        {
+          "f": "O que é fosforilação?",
+          "v": "A ligação de um fosfato ao ADP, formando ATP, com uso de energia.",
+          "img": "atp/ciclo.svg"
+        },
+        {
+          "f": "Por que o ATP é a \"moeda energética\"?",
+          "v": "Guarda energia por pouco tempo e a libera facilmente para quase todos os processos celulares.",
+          "img": "atp/atp.svg"
+        },
+        {
+          "f": "O ATP é reserva de energia?",
+          "v": "Não. As reservas são glicogênio, amido e gorduras; o ATP é reciclado o tempo todo.",
+          "img": "atp/ciclo.svg"
+        },
+        {
+          "f": "Onde ocorre a fotofosforilação?",
+          "v": "Nos tilacoides dos cloroplastos, usando energia luminosa.",
+          "img": "atp/fluxo.svg"
+        },
+        {
+          "f": "Onde ocorre a fosforilação oxidativa?",
+          "v": "Nas cristas das mitocôndrias, na cadeia respiratória.",
+          "img": "atp/fluxo.svg"
+        },
+        {
+          "f": "Quais são os transportadores de hidrogênio?",
+          "v": "NAD e FAD (respiração e fermentação) e NADP (fotossíntese).",
+          "img": "atp/metabolismo.svg"
+        },
+        {
+          "f": "O que é um ser autótrofo?",
+          "v": "Produz sua própria matéria orgânica a partir de substâncias inorgânicas.",
+          "img": "atp/autotrofo.svg"
+        },
+        {
+          "f": "Fotossintetizante x quimiossintetizante?",
+          "v": "Fotossintetizante usa luz; quimiossintetizante usa energia da oxidação de substâncias inorgânicas.",
+          "img": "atp/autotrofo.svg"
+        },
+        {
+          "f": "O que é um ser heterótrofo?",
+          "v": "Obtém matéria orgânica pronta de outros seres. Ex.: animais e fungos.",
+          "img": "atp/heterotrofo.svg"
+        },
+        {
+          "f": "As plantas respiram?",
+          "v": "Sim, dia e noite. A fotossíntese só ocorre com luz.",
+          "img": "atp/autotrofo.svg"
+        },
+        {
+          "f": "O que é um anaeróbio facultativo?",
+          "v": "Respira quando há O₂ e fermenta quando ele falta. Ex.: leveduras.",
+          "img": "atp/heterotrofo.svg"
+        },
+        {
+          "f": "Quais processos produzem ATP a partir de moléculas orgânicas?",
+          "v": "Respiração celular (aeróbia ou anaeróbia) e fermentação.",
+          "img": "atp/fluxo.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-fotossintese",
+      "titulo": "Fotossíntese e quimiossíntese",
+      "serie": "1ano",
+      "tema": "metabolismo-energetico",
+      "material": "1ano-fotossintese-apostila",
+      "capa": "fotossintese/folha.svg",
+      "descricao": "Equação, pigmentos, fase clara, ciclo de Calvin, fatores limitantes e quimiossíntese.",
+      "cartoes": [
+        {
+          "f": "Qual a equação simplificada da fotossíntese?",
+          "v": "6 CO₂ + 6 H₂O + luz → C₆H₁₂O₆ + 6 O₂.",
+          "img": "fotossintese/equacao.svg"
+        },
+        {
+          "f": "De onde vem o O₂ liberado na fotossíntese?",
+          "v": "Da água, quebrada na fotólise. Foi confirmado com oxigênio-18 (Ruben e Kamen, 1941).",
+          "img": "fotossintese/equacao.svg"
+        },
+        {
+          "f": "Onde ocorre a fase clara?",
+          "v": "Nas membranas dos tilacoides do cloroplasto.",
+          "img": "fotossintese/folha.svg"
+        },
+        {
+          "f": "Onde ocorre o ciclo de Calvin?",
+          "v": "No estroma do cloroplasto.",
+          "img": "fotossintese/calvin.svg"
+        },
+        {
+          "f": "O que é a fotólise da água?",
+          "v": "A quebra da água com energia da luz: libera O₂, H⁺ e elétrons.",
+          "img": "fotossintese/equacao.svg"
+        },
+        {
+          "f": "Quais os produtos da fase clara?",
+          "v": "O₂ (liberado), ATP e NADPH (usados no ciclo de Calvin).",
+          "img": "fotossintese/equacao.svg"
+        },
+        {
+          "f": "O que faz a enzima rubisco?",
+          "v": "Fixa o CO₂ na ribulose-bifosfato, no início do ciclo de Calvin.",
+          "img": "fotossintese/calvin.svg"
+        },
+        {
+          "f": "A \"fase escura\" acontece à noite?",
+          "v": "Não necessariamente. Ela não usa luz diretamente, mas depende do ATP e do NADPH da fase clara.",
+          "img": "fotossintese/calvin.svg"
+        },
+        {
+          "f": "Que cores de luz a clorofila absorve mais?",
+          "v": "Azul-violeta e vermelho. O verde é pouco absorvido e é refletido.",
+          "img": "fotossintese/espectro.svg"
+        },
+        {
+          "f": "Fotofosforilação cíclica x acíclica?",
+          "v": "Acíclica: ATP, NADPH e O₂. Cíclica: só ATP.",
+          "img": "fotossintese/espectro.svg"
+        },
+        {
+          "f": "Quais os fatores limitantes da fotossíntese?",
+          "v": "Intensidade luminosa, concentração de CO₂, temperatura e água.",
+          "img": "fotossintese/compensacao.svg"
+        },
+        {
+          "f": "O que é o ponto de compensação fótico?",
+          "v": "A intensidade de luz em que a fotossíntese é igual à respiração.",
+          "img": "fotossintese/compensacao.svg"
+        },
+        {
+          "f": "Heliófita x umbrófila?",
+          "v": "Heliófita (de sol): ponto de compensação alto. Umbrófila (de sombra): ponto de compensação baixo.",
+          "img": "fotossintese/compensacao.svg"
+        },
+        {
+          "f": "O que é quimiossíntese?",
+          "v": "Produção de matéria orgânica com energia da oxidação de substâncias inorgânicas, sem luz.",
+          "img": "fotossintese/quimio.svg"
+        },
+        {
+          "f": "O que fazem Nitrosomonas e Nitrobacter?",
+          "v": "Nitrosomonas: amônia → nitrito. Nitrobacter: nitrito → nitrato. São quimiossintetizantes.",
+          "img": "fotossintese/quimio.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-respiracao",
+      "titulo": "Respiração celular e fermentação",
+      "serie": "1ano",
+      "tema": "metabolismo-energetico",
+      "material": "1ano-respiracao-apostila",
+      "capa": "respiracao/mitocondria.svg",
+      "descricao": "Glicólise, ciclo de Krebs, cadeia respiratória, saldo de ATP e fermentações.",
+      "cartoes": [
+        {
+          "f": "Qual a equação da respiração aeróbia?",
+          "v": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energia.",
+          "img": "respiracao/mitocondria.svg"
+        },
+        {
+          "f": "Onde ocorre a glicólise?",
+          "v": "No citosol, sem uso de oxigênio.",
+          "img": "respiracao/glicolise.svg"
+        },
+        {
+          "f": "O que a glicólise produz?",
+          "v": "2 ácidos pirúvicos, saldo de 2 ATP e 2 NADH por glicose.",
+          "img": "respiracao/glicolise.svg"
+        },
+        {
+          "f": "O que acontece com o piruvato na mitocôndria?",
+          "v": "Perde CO₂ e hidrogênios e forma acetil-CoA, que entra no ciclo de Krebs.",
+          "img": "respiracao/krebs.svg"
+        },
+        {
+          "f": "Onde ocorre o ciclo de Krebs?",
+          "v": "Na matriz mitocondrial.",
+          "img": "respiracao/krebs.svg"
+        },
+        {
+          "f": "O que o ciclo de Krebs libera?",
+          "v": "CO₂, NADH, FADH₂ e um pouco de ATP.",
+          "img": "respiracao/krebs.svg"
+        },
+        {
+          "f": "Onde fica a cadeia respiratória?",
+          "v": "Nas cristas (membrana interna) da mitocôndria.",
+          "img": "respiracao/cadeia.svg"
+        },
+        {
+          "f": "Qual o aceptor final de elétrons da cadeia respiratória?",
+          "v": "O oxigênio, que se une a H⁺ e forma água.",
+          "img": "respiracao/cadeia.svg"
+        },
+        {
+          "f": "Qual etapa produz mais ATP?",
+          "v": "A cadeia respiratória (fosforilação oxidativa), pela ATP sintase.",
+          "img": "respiracao/cadeia.svg"
+        },
+        {
+          "f": "Quantos ATP rende uma glicose na respiração aeróbia?",
+          "v": "Cerca de 30 a 32 (36 a 38 nos livros clássicos).",
+          "img": "respiracao/mitocondria.svg"
+        },
+        {
+          "f": "Quantos ATP rende a fermentação?",
+          "v": "2 ATP por glicose (da glicólise).",
+          "img": "respiracao/levedura.svg"
+        },
+        {
+          "f": "Fermentação alcoólica: produtos e exemplo?",
+          "v": "Etanol e CO₂; leveduras (pão, cerveja, vinho).",
+          "img": "respiracao/levedura.svg"
+        },
+        {
+          "f": "Fermentação lática: produtos e exemplo?",
+          "v": "Ácido lático, sem CO₂; lactobacilos (iogurte), músculo em esforço e hemácias.",
+          "img": "respiracao/musculo.svg"
+        },
+        {
+          "f": "O que é um anaeróbio estrito?",
+          "v": "Organismo que não usa O₂ e pode ser prejudicado por ele. Ex.: Clostridium tetani.",
+          "img": "respiracao/levedura.svg"
+        },
+        {
+          "f": "Respiração x fermentação?",
+          "v": "Respiração: usa O₂, quebra completa, ~30 ATP. Fermentação: sem O₂, quebra parcial, 2 ATP.",
+          "img": "respiracao/musculo.svg"
+        }
+      ]
     }
   ]
 }

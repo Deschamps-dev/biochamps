@@ -1,0 +1,179 @@
+{
+ "nome": "1ano-tipos-celulares-slides",
+ "titulo": "Tipos celulares",
+ "serie": "1º ano",
+ "tema": "tipos-celulares",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Tipos de células",
+   "sub": "Procariontes, eucariontes, animais e vegetais",
+   "svg": "eucariotica",
+   "notas": "Planejamento 2027, 2º trimestre (Microscopia e citologia). Fonte: Biologia Total (Jubilut), 07 A célula; Partes das células; IESDE Pré-vestibular, Biologia (Características gerais da célula).",
+   "tam": 96
+  },
+  {
+   "tipo": "grade",
+   "rot": "Base comum",
+   "titulo": "O que toda célula tem",
+   "minis": [
+    [
+     "Membrana plasmática",
+     "Separa e controla as trocas"
+    ],
+    [
+     "Citoplasma",
+     "Citosol + estruturas"
+    ],
+    [
+     "Ribossomos",
+     "Fazem proteínas"
+    ],
+    [
+     "DNA",
+     "Material genético"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 07 A célula."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Procariontes",
+   "titulo": "A célula procariótica",
+   "svg": "bacteria",
+   "legenda": "Bactéria",
+   "itens": [
+    "**Sem carioteca**: DNA no **nucleoide**",
+    "**Sem organelas membranosas**",
+    "Ribossomos, parede de **peptidoglicano**, às vezes flagelo",
+    "Plasmídeos: DNA extra circular",
+    "Bactérias e **arqueias**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 07 A célula; IESDE Pré-vestibular, Biologia. O mesossomo citado em livros antigos é considerado artefato de preparação."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Eucariontes",
+   "titulo": "A célula eucariótica",
+   "svg": "eucariotica",
+   "legenda": "Núcleo e organelas",
+   "itens": [
+    "**Núcleo** delimitado pela carioteca",
+    "**Organelas membranosas**: retículo, Golgi, mitocôndrias...",
+    "**Citoesqueleto**",
+    "Protistas, fungos, plantas e animais"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 07 A célula.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparação",
+   "titulo": "Procariótica × eucariótica",
+   "cab": [
+    "",
+    "Procariótica",
+    "Eucariótica"
+   ],
+   "linhas": [
+    [
+     "Núcleo",
+     "**Não** (nucleoide)",
+     "**Sim** (carioteca)"
+    ],
+    [
+     "Organelas membranosas",
+     "Não",
+     "Sim"
+    ],
+    [
+     "Ribossomos",
+     "Sim",
+     "Sim"
+    ],
+    [
+     "DNA",
+     "Circular",
+     "Linear, com histonas"
+    ],
+    [
+     "Exemplos",
+     "Bactérias, arqueias",
+     "Protistas, fungos, plantas, animais"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 07 A célula; IESDE Pré-vestibular, Biologia."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Animal × vegetal",
+   "titulo": "O que muda",
+   "cards": [
+    {
+     "t": "Célula animal",
+     "svg": "animal",
+     "itens": [
+      "**Centríolos**",
+      "Reserva de **glicogênio**",
+      "Sem parede celular"
+     ]
+    },
+    {
+     "t": "Célula vegetal",
+     "dest": true,
+     "svg": "vegetal",
+     "itens": [
+      "**Parede de celulose**",
+      "**Cloroplastos**",
+      "**Vacúolo** central grande",
+      "Reserva de **amido**"
+     ]
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Partes das células. Centríolos ausentes na maioria das plantas com flores."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Parede celular",
+   "titulo": "Parede celular",
+   "svg": "parede",
+   "legenda": "Envoltório rígido",
+   "itens": [
+    "Fica **por fora** da membrana",
+    "Dá **forma e sustentação**",
+    "Impede que a célula **estoure** ao absorver água",
+    "Plantas: **celulose**; fungos: **quitina**; bactérias: **peptidoglicano**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Partes das células."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Origem",
+   "titulo": "Endossimbiose",
+   "svg": "endossimbiose",
+   "legenda": "Bactéria englobada",
+   "itens": [
+    "Mitocôndrias vieram de **bactérias aeróbias** englobadas",
+    "Cloroplastos, de **cianobactérias**",
+    "Evidências: **DNA circular**, ribossomos próprios, **dupla membrana**, divisão própria"
+   ],
+   "notas": "Teoria de Lynn Margulis (1967). Fonte: Biologia Total (Jubilut), Citoplasma (mapa).",
+   "cor": "verde"
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Ribossomos existem em **todas** as células",
+    "Procarionte **não tem núcleo**, mas tem DNA",
+    "Vegetal: parede, cloroplasto, vacúolo",
+    "Animal: centríolo, glicogênio",
+    "Vírus não é procarionte nem eucarionte"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D Procariontes e eucariontes."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

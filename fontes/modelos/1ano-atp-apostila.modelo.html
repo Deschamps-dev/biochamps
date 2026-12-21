@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Metabolismo energético e ATP · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:ciclo}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:42pt">Energia<br>e ATP</h1>
+    <div class="barra">Metabolismo energético · ATP, autótrofos e heterótrofos</div>
+    <p class="sub">De onde vem a energia que mantém a célula viva e como ela é guardada e gasta.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Metabolismo: construir e quebrar</li>
+    <li>O ATP, a moeda de energia</li>
+    <li>Como a célula produz ATP</li>
+    <li>Transportadores de hidrogênio</li>
+    <li>Autótrofos e heterótrofos</li>
+    <li>Os processos energéticos</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta apostila abre o tema <strong>Metabolismo energético</strong> e prepara as apostilas de <strong>Fotossíntese</strong> e de <strong>Respiração celular</strong>. Lembre-se da apostila de <strong>Ácidos nucleicos</strong>: o ATP é um nucleotídeo. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Metabolismo: construir e quebrar</h2></div>
+  <p>Toda célula viva realiza, a cada instante, milhares de reações químicas. O conjunto dessas reações é o <strong>metabolismo</strong>. Ele tem dois lados complementares:</p>
+  <div class="ciclos">
+    <div class="ciclo">
+      <h4>Anabolismo</h4>
+      <ol>
+        <li>Reações de <strong>síntese</strong>: moléculas simples se unem e formam moléculas maiores.</li>
+        <li><strong>Consomem energia</strong> (reações endergônicas).</li>
+        <li>Exemplos: fotossíntese, síntese de proteínas, de glicogênio e de DNA.</li>
+      </ol>
+    </div>
+    <div class="ciclo g">
+      <h4>Catabolismo</h4>
+      <ol>
+        <li>Reações de <strong>degradação</strong>: moléculas grandes são quebradas em menores.</li>
+        <li><strong>Liberam energia</strong> (reações exergônicas).</li>
+        <li>Exemplos: respiração celular, fermentação, digestão.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="fig">
+    <div class="arte">{{svg:metabolismo}}</div>
+    <div class="leg"><strong>Anabolismo e catabolismo.</strong> Unir pequenas moléculas em uma grande exige energia; quebrar uma molécula grande libera energia.</div>
+  </div>
+  <p>A energia liberada no catabolismo não é usada diretamente nas reações de síntese. Ela é primeiro guardada numa molécula intermediária, que a transporta para onde for necessária: o <strong>ATP</strong>.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A <strong>energia não é criada</strong> pela célula: ela é <strong>transformada</strong>. Na fotossíntese, a energia da luz vira energia química; na respiração, a energia química da glicose passa para o ATP; no músculo, a energia do ATP vira movimento e calor.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>O ATP, a moeda de energia</h2></div>
+  <p>O <strong>ATP</strong> (adenosina trifosfato) é um <strong>nucleotídeo</strong> formado por:</p>
+  <ul class="marcadores">
+    <li>uma base nitrogenada, a <strong>adenina</strong>;</li>
+    <li>um açúcar de cinco carbonos, a <strong>ribose</strong> (adenina + ribose = <strong>adenosina</strong>);</li>
+    <li><strong>três grupos fosfato</strong> em sequência.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte">{{svg:atp}}</div>
+    <div class="leg"><strong>Molécula de ATP.</strong> Adenina e ribose (adenosina) ligadas a três fosfatos. As ligações entre os fosfatos guardam energia que é liberada facilmente.</div>
+  </div>
+  <p>Quando a célula precisa de energia, ela quebra a ligação do último fosfato por <strong>hidrólise</strong> (reação com água):</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>ATP + H₂O → ADP + Pi + energia</strong> (cerca de 7,3 kcal por mol, em condições padrão). ADP é a adenosina <strong>difosfato</strong> e Pi é o fosfato inorgânico. O caminho inverso, <strong>ADP + Pi + energia → ATP</strong>, é a <strong>fosforilação</strong>, que "recarrega" o ATP.</p>
+  </div>
+  <div class="fig">
+    <div class="arte verde">{{svg:ciclo}}</div>
+    <div class="leg"><strong>Ciclo ATP–ADP.</strong> Como uma bateria recarregável: o ATP libera energia e vira ADP; a respiração (ou a fotossíntese) usa energia para transformar o ADP em ATP de novo.</div>
+  </div>
+  <p>O ATP é chamado de <strong>moeda energética</strong> da célula porque é aceito em praticamente todos os processos que gastam energia:</p>
+  <ul class="marcadores">
+    <li><strong>Trabalho mecânico</strong>: contração muscular, batimento de cílios e flagelos, movimentação dos cromossomos.</li>
+    <li><strong>Transporte ativo</strong>: como a bomba de sódio e potássio.</li>
+    <li><strong>Síntese</strong> de moléculas: proteínas, ácidos nucleicos, polissacarídeos.</li>
+    <li><strong>Outros</strong>: impulso nervoso, produção de calor e até a luz dos vaga-lumes (bioluminescência).</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O ATP <strong>não é uma reserva de energia de longo prazo</strong>. A célula tem pouco ATP de cada vez e o recicla o tempo todo. As reservas verdadeiras são o <strong>glicogênio</strong>, o <strong>amido</strong> e as <strong>gorduras</strong>. No músculo há também a <strong>fosfocreatina</strong>, que recarrega o ATP rapidamente nos primeiros segundos de um esforço.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Como a célula produz ATP</h2></div>
+  <p>Produzir ATP é <strong>fosforilar</strong> o ADP, isto é, ligar a ele um fosfato usando energia. Isso pode acontecer de três maneiras:</p>
+  <table>
+    <thead><tr><th style="width:28%">Processo</th><th style="width:22%">Fonte de energia</th><th>Onde ocorre</th></tr></thead>
+    <tbody>
+      <tr><td>Fotofosforilação</td><td><strong>Luz</strong></td><td>Tilacoides dos <strong>cloroplastos</strong> (fase clara da fotossíntese)</td></tr>
+      <tr><td>Fosforilação oxidativa</td><td>Oxidação de moléculas orgânicas, com O₂</td><td>Cristas das <strong>mitocôndrias</strong> (cadeia respiratória)</td></tr>
+      <tr><td>Fosforilação em nível de substrato</td><td>Reações químicas que transferem fosfato direto ao ADP</td><td><strong>Citosol</strong> (glicólise) e matriz mitocondrial (ciclo de Krebs)</td></tr>
+    </tbody>
+  </table>
+  <p>A <strong>fosforilação oxidativa</strong> é a que produz mais ATP nas células da maioria dos seres vivos. Por isso as mitocôndrias são chamadas de "usinas de energia" da célula.</p>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Transportadores de hidrogênio</h2></div>
+  <p>Nas reações de oxidação, as moléculas orgânicas <strong>perdem hidrogênios</strong> (e com eles elétrons). Esses hidrogênios são recolhidos por moléculas transportadoras, que os levam até outras reações:</p>
+  <table>
+    <thead><tr><th style="width:22%">Transportador</th><th style="width:30%">Forma carregada</th><th>Onde atua</th></tr></thead>
+    <tbody>
+      <tr><td>NAD</td><td>NADH (escrito NADH₂ em muitos livros)</td><td>Glicólise, ciclo de Krebs e fermentações; entrega hidrogênios à cadeia respiratória</td></tr>
+      <tr><td>FAD</td><td>FADH₂</td><td>Ciclo de Krebs; entrega hidrogênios à cadeia respiratória</td></tr>
+      <tr><td>NADP</td><td>NADPH (ou NADPH₂)</td><td>Fotossíntese: leva hidrogênios da fase clara para o ciclo de Calvin</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Oxidação</strong> = perda de elétrons (ou de hidrogênios). <strong>Redução</strong> = ganho de elétrons (ou de hidrogênios). Na respiração a glicose é <strong>oxidada</strong> e o O₂ é <strong>reduzido</strong> a água. Na fotossíntese o CO₂ é <strong>reduzido</strong> a glicose.</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Autótrofos e heterótrofos</h2></div>
+  <p>Todo ser vivo precisa de matéria orgânica, como fonte de energia e como matéria-prima para construir o próprio corpo. A forma de obtê-la divide os seres vivos em dois grupos:</p>
+  <div class="figs3">
+    <div><div class="arte">{{svg:autotrofo}}</div><strong>Autótrofos</strong>Produzem a própria matéria orgânica a partir de substâncias inorgânicas.</div>
+    <div><div class="arte">{{svg:heterotrofo}}</div><strong>Heterótrofos</strong>Obtêm matéria orgânica pronta, alimentando-se de outros seres.</div>
+    <div><div class="arte">{{svg:fluxo}}</div><strong>Fluxo de energia</strong>A energia passa do Sol aos autótrofos e destes aos heterótrofos.</div>
+  </div>
+  <h3>Autótrofos</h3>
+  <p>Os seres <strong>autótrofos</strong> ("que se alimentam por si mesmos") produzem matéria orgânica a partir de <strong>CO₂ e água</strong> (e outras substâncias inorgânicas), usando uma fonte de energia externa:</p>
+  <ul class="marcadores">
+    <li><strong>Fotossintetizantes</strong>: usam a energia da <strong>luz</strong>. Plantas, algas, cianobactérias e algumas outras bactérias.</li>
+    <li><strong>Quimiossintetizantes</strong>: usam a energia liberada na <strong>oxidação de substâncias inorgânicas</strong> (como amônia, ferro ou gás sulfídrico). Apenas algumas bactérias e arqueas.</li>
+  </ul>
+  <h3>Heterótrofos</h3>
+  <p>Os <strong>heterótrofos</strong> ("que se alimentam de outros") não conseguem produzir matéria orgânica a partir de substâncias inorgânicas. Obtêm-na pronta, ingerindo ou absorvendo outros seres ou seus restos. São heterótrofos todos os <strong>animais</strong> e <strong>fungos</strong>, os <strong>protozoários</strong> e a maioria das <strong>bactérias</strong>.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Autótrofos <strong>também respiram</strong>. Uma planta produz glicose na fotossíntese e depois a quebra na respiração celular, nas mitocôndrias, para obter ATP. Ser autótrofo é sobre <strong>produzir</strong> o alimento, não sobre deixar de usá-lo.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Quase toda a energia que circula nos ecossistemas vem do Sol, captada pela fotossíntese. Por isso dizemos que a energia tem um <strong>fluxo</strong> (entra como luz e sai como calor), enquanto a <strong>matéria circula</strong> em ciclos (o carbono da glicose volta ao ar como CO₂ na respiração).</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Os processos energéticos</h2></div>
+  <p>Os seres vivos usam quatro grandes processos para obter energia ou produzir alimento. Você vai estudá-los em detalhe nas próximas apostilas.</p>
+  <table>
+    <thead><tr><th style="width:20%">Processo</th><th style="width:30%">Em resumo</th><th>Quem faz</th><th style="width:16%">Onde</th></tr></thead>
+    <tbody>
+      <tr><td>Fotossíntese</td><td>CO₂ + H₂O + <strong>luz</strong> → glicose + O₂</td><td>Plantas, algas, cianobactérias</td><td>Cloroplastos (ou membranas das cianobactérias)</td></tr>
+      <tr><td>Quimiossíntese</td><td>Energia da oxidação de substâncias inorgânicas usada para produzir matéria orgânica</td><td>Algumas bactérias e arqueas</td><td>Citoplasma e membrana</td></tr>
+      <tr><td>Respiração aeróbica</td><td>Glicose + O₂ → CO₂ + H₂O + <strong>muito ATP</strong></td><td>A maioria dos seres vivos</td><td>Citosol e <strong>mitocôndrias</strong></td></tr>
+      <tr><td>Fermentação</td><td>Glicose → etanol + CO₂ ou ácido lático + <strong>pouco ATP</strong>, sem O₂</td><td>Leveduras, bactérias, células musculares</td><td><strong>Citosol</strong></td></tr>
+    </tbody>
+  </table>
+  <p>Quanto à relação com o oxigênio, os seres podem ser:</p>
+  <ul class="marcadores">
+    <li><strong>Aeróbios</strong>: precisam de O₂ para obter energia (respiração aeróbica). Ex.: seres humanos.</li>
+    <li><strong>Anaeróbios estritos</strong>: não usam O₂, que pode até ser tóxico para eles. Ex.: as bactérias do tétano e do botulismo.</li>
+    <li><strong>Anaeróbios facultativos</strong>: fazem respiração aeróbica quando há O₂ e fermentação quando não há. Ex.: o fermento de pão (levedura).</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Fotossíntese e respiração são processos <strong>complementares</strong>: os produtos de um (glicose e O₂) são os reagentes do outro, e vice-versa (CO₂ e H₂O).</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Metabolismo</strong> = anabolismo (síntese, consome energia) + catabolismo (degradação, libera energia).</li>
+      <li><strong>ATP</strong> = adenina + ribose + <strong>3 fosfatos</strong>; nucleotídeo; moeda de energia.</li>
+      <li><strong>ATP + H₂O → ADP + Pi + energia</strong>. Fosforilação: ADP + Pi + energia → ATP.</li>
+      <li>ATP não é reserva: reservas são glicogênio, amido e gorduras.</li>
+      <li>Produção de ATP: <strong>fotofosforilação</strong> (cloroplasto), <strong>fosforilação oxidativa</strong> (mitocôndria), fosforilação em nível de substrato (citosol e matriz).</li>
+      <li>Transportadores de hidrogênio: <strong>NAD</strong> e <strong>FAD</strong> (respiração), <strong>NADP</strong> (fotossíntese).</li>
+      <li><strong>Autótrofos</strong>: produzem matéria orgânica (fotossintetizantes e quimiossintetizantes). <strong>Heterótrofos</strong>: obtêm pronta.</li>
+      <li>Autótrofos também <strong>respiram</strong>.</li>
+      <li>Aeróbios, anaeróbios estritos e anaeróbios facultativos.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>A molécula de ATP é formada por</p>
+    <ol class="longas">
+      <li>a) adenina, desoxirribose e três fosfatos.</li>
+      <li>b) adenina, ribose e três fosfatos.</li>
+      <li>c) adenina, glicose e dois fosfatos.</li>
+      <li>d) timina, ribose e três fosfatos.</li>
+      <li>e) três aminoácidos e um fosfato.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span>A síntese de proteínas nos ribossomos e a quebra da glicose na respiração celular são exemplos, respectivamente, de</p>
+    <ol class="longas">
+      <li>a) catabolismo e anabolismo.</li>
+      <li>b) anabolismo e catabolismo.</li>
+      <li>c) anabolismo e anabolismo.</li>
+      <li>d) catabolismo e catabolismo.</li>
+      <li>e) fotossíntese e quimiossíntese.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span><span class="fonte">(UEL 2014, adaptada)</span> Comparando a célula a uma cidade, as mitocôndrias seriam a companhia elétrica, a usina de força da cidade, e o ATP seria a moeda circulante. A alternativa que justifica corretamente essa analogia para as mitocôndrias é:</p>
+    <ol class="longas">
+      <li>a) absorção de energia luminosa utilizada na produção de ATP.</li>
+      <li>b) armazenamento de ATP produzido da energia de substâncias inorgânicas.</li>
+      <li>c) armazenamento de ATP produzido na digestão dos alimentos.</li>
+      <li>d) produção de ATP a partir da oxidação de substâncias orgânicas.</li>
+      <li>e) produção de ATP a partir da síntese de amido e glicogênio.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span>A transformação de ADP + Pi em ATP nos tilacoides dos cloroplastos, usando a energia da luz, é chamada de</p>
+    <ol class="longas">
+      <li>a) fosforilação oxidativa.</li>
+      <li>b) fotofosforilação.</li>
+      <li>c) hidrólise.</li>
+      <li>d) fermentação.</li>
+      <li>e) quimiossíntese.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span>São exemplos de seres autótrofos:</p>
+    <ol class="longas">
+      <li>a) cogumelos e leveduras.</li>
+      <li>b) cianobactérias e bactérias nitrificantes.</li>
+      <li>c) amebas e paramécios.</li>
+      <li>d) bactérias do tétano e lactobacilos.</li>
+      <li>e) esponjas e corais.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span>Sobre as plantas, é correto afirmar que</p>
+    <ol class="longas">
+      <li>a) fazem fotossíntese durante o dia e respiração apenas à noite.</li>
+      <li>b) não respiram, pois produzem o próprio alimento.</li>
+      <li>c) respiram de dia e de noite, e fazem fotossíntese apenas quando há luz.</li>
+      <li>d) usam a luz diretamente na contração de suas células.</li>
+      <li>e) não precisam de ATP.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>Um organismo que faz respiração aeróbica quando há oxigênio e fermentação quando o oxigênio falta é classificado como</p>
+    <ol class="longas">
+      <li>a) aeróbio estrito.</li>
+      <li>b) anaeróbio estrito.</li>
+      <li>c) anaeróbio facultativo.</li>
+      <li>d) autótrofo quimiossintetizante.</li>
+      <li>e) fotossintetizante.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>O ATP é considerado a "moeda energética" da célula porque</p>
+    <ol class="longas">
+      <li>a) é a principal reserva de energia de longo prazo dos animais.</li>
+      <li>b) armazena temporariamente energia e a libera facilmente para diversos processos celulares.</li>
+      <li>c) só é produzido nos cloroplastos.</li>
+      <li>d) é formado por aminoácidos.</li>
+      <li>e) não pode ser reciclado.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Escreva a reação de hidrólise do ATP e cite três atividades celulares que usam a energia liberada nela.</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Diferencie seres autótrofos fotossintetizantes de autótrofos quimiossintetizantes quanto à fonte de energia, dando um exemplo de cada.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. B.</strong> ATP = adenina + ribose (adenosina) + três fosfatos. A desoxirribose é do DNA.</div>
+  <div class="item"><strong>2. B.</strong> Síntese de proteínas é anabolismo (constrói e gasta energia); a respiração é catabolismo (quebra e libera energia).</div>
+  <div class="item"><strong>3. D.</strong> As mitocôndrias fazem a respiração celular: oxidam moléculas orgânicas e usam a energia liberada para produzir ATP.</div>
+  <div class="item"><strong>4. B.</strong> Fosforilação com energia luminosa é a fotofosforilação, na fase clara da fotossíntese.</div>
+  <div class="item"><strong>5. B.</strong> Cianobactérias fazem fotossíntese; bactérias nitrificantes fazem quimiossíntese. Os outros exemplos são heterótrofos.</div>
+  <div class="item"><strong>6. C.</strong> A respiração ocorre o tempo todo; a fotossíntese depende de luz.</div>
+  <div class="item"><strong>7. C.</strong> Anaeróbio facultativo, como a levedura do fermento de pão.</div>
+  <div class="item"><strong>8. B.</strong> O ATP guarda energia por pouco tempo e a libera com facilidade; as reservas de longo prazo são glicogênio, amido e gorduras.</div>
+  <div class="item"><strong>9.</strong> ATP + H₂O → ADP + Pi + energia. Exemplos: contração muscular, transporte ativo (bomba de sódio e potássio), síntese de proteínas, batimento de flagelos, impulso nervoso.</div>
+  <div class="item"><strong>10.</strong> Fotossintetizantes usam a energia da luz (ex.: plantas, algas, cianobactérias). Quimiossintetizantes usam a energia liberada na oxidação de substâncias inorgânicas (ex.: bactérias nitrificantes, como Nitrosomonas e Nitrobacter).</div>
+  </div>
+</section>
+
+</body>
+</html>

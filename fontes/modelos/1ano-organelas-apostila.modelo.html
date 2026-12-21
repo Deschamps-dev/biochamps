@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Citoplasma e organelas · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:golgi}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:32pt">Citoplasma<br>e organelas</h1>
+    <div class="barra">Citologia · a fábrica celular</div>
+    <p class="sub">Ribossomos, retículos, Golgi, lisossomos, mitocôndrias e cloroplastos: cada organela tem seu trabalho.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O citoplasma</li>
+    <li>Ribossomos</li>
+    <li>Retículo endoplasmático</li>
+    <li>Complexo de Golgi</li>
+    <li>Lisossomos e peroxissomos</li>
+    <li>Vacúolos</li>
+    <li>Citoesqueleto e centríolos</li>
+    <li>Mitocôndrias e plastos</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Uma boa forma de estudar as organelas é imaginar a célula como uma <strong>fábrica</strong>: cada setor tem uma função e todos trabalham juntos. Use a tabela do resumo para revisar. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O citoplasma</h2></div>
+  <p>O <strong>citoplasma</strong> é a região da célula entre a membrana plasmática e o núcleo. Nas células eucarióticas ele é formado por:</p>
+  <ul class="marcadores">
+    <li><strong>Citosol</strong> (ou <strong>hialoplasma</strong>): a parte fluida, rica em <strong>água</strong>, íons, açúcares, aminoácidos, enzimas e outras proteínas. Muitas reações acontecem nele, como a <strong>glicólise</strong>, primeira etapa da quebra da glicose.</li>
+    <li><strong>Organelas</strong> (ou organoides): estruturas com funções específicas, a maioria delimitada por membrana.</li>
+    <li><strong>Citoesqueleto</strong>: rede de filamentos de proteína.</li>
+    <li><strong>Inclusões</strong>: depósitos de substâncias, como gotas de gordura e grãos de glicogênio.</li>
+  </ul>
+  <p>O citosol não é parado: nas células vegetais é comum ver o citoplasma "circular" em volta do vacúolo, arrastando os cloroplastos. Esse movimento é a <strong>ciclose</strong>, produzida pelo citoesqueleto.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>As organelas <strong>membranosas</strong> (retículo, Golgi, lisossomos, peroxissomos, vacúolos, mitocôndrias e cloroplastos) só existem em <strong>eucariontes</strong>. O <strong>ribossomo</strong> não tem membrana e existe em <strong>todas</strong> as células.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Ribossomos</h2></div>
+  <p>Os <strong>ribossomos</strong> são pequenas estruturas <strong>sem membrana</strong>, formadas por <strong>RNA ribossômico (RNAr) e proteínas</strong>, organizados em <strong>duas subunidades</strong> de tamanhos diferentes. Eles são o local da <strong>síntese de proteínas</strong>: leem a mensagem do RNA mensageiro e unem os aminoácidos na ordem certa.</p>
+  <ul class="marcadores">
+    <li><strong>Ribossomos livres</strong> no citosol fabricam proteínas que serão usadas dentro da própria célula (no citosol, no núcleo, nas mitocôndrias).</li>
+    <li><strong>Ribossomos presos ao retículo endoplasmático</strong> fabricam proteínas que serão <strong>exportadas</strong> (secretadas), que vão para a membrana plasmática ou para os lisossomos.</li>
+    <li>Vários ribossomos lendo o mesmo RNA mensageiro formam um <strong>polissomo</strong> (polirribossomo), que produz muitas cópias da mesma proteína ao mesmo tempo.</li>
+  </ul>
+  <p>As subunidades dos ribossomos são montadas no <strong>nucléolo</strong>, dentro do núcleo, e saem para o citoplasma pelos poros da carioteca.</p>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Retículo endoplasmático</h2></div>
+  <p>O <strong>retículo endoplasmático</strong> é uma rede de <strong>canais, tubos e bolsas achatadas</strong> delimitados por membrana, que se espalha pelo citoplasma e se comunica com a carioteca. Ele <strong>transporta e armazena</strong> substâncias dentro da célula. Há dois tipos:</p>
+  <div class="fig">
+    <div class="arte">{{svg:reticulo}}</div>
+    <div class="leg"><strong>Retículo endoplasmático rugoso.</strong> Bolsas achatadas com ribossomos aderidos à face externa, o que dá o aspecto "granuloso".</div>
+  </div>
+  <div class="ciclos">
+    <div class="ciclo">
+      <h4>Rugoso (granuloso)</h4>
+      <ol>
+        <li>Tem <strong>ribossomos</strong> aderidos; também é chamado de <strong>ergastoplasma</strong>.</li>
+        <li><strong>Produz proteínas</strong> de exportação, da membrana e dos lisossomos.</li>
+        <li>Abundante em células que secretam proteínas: células do pâncreas (enzimas digestivas), glândulas salivares, plasmócitos (anticorpos).</li>
+      </ol>
+    </div>
+    <div class="ciclo g">
+      <h4>Liso (agranuloso)</h4>
+      <ol>
+        <li><strong>Sem ribossomos</strong>; formado por tubos.</li>
+        <li><strong>Produz lipídios</strong>, como fosfolipídios e <strong>hormônios esteroides</strong> (testículos, ovários, suprarrenais).</li>
+        <li><strong>Desintoxica</strong> o organismo de álcool, medicamentos e outras drogas, principalmente no <strong>fígado</strong>.</li>
+        <li>No músculo, armazena <strong>cálcio</strong>, necessário à contração.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Em quem consome álcool ou certos remédios com frequência, o <strong>retículo liso</strong> das células do fígado se desenvolve mais e passa a eliminar essas substâncias mais depressa. É uma das razões da <strong>tolerância</strong>: são necessárias doses cada vez maiores para o mesmo efeito, e alguns medicamentos ficam menos eficazes.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Complexo de Golgi</h2></div>
+  <p>O <strong>complexo de Golgi</strong> (ou complexo golgiense), descrito pelo italiano <strong>Camillo Golgi</strong> em 1898, é formado por pilhas de <strong>bolsas achatadas</strong> (cisternas) e pequenas vesículas. Cada pilha é um <strong>dictiossomo</strong>.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:golgi}}</div>
+    <div class="leg"><strong>Complexo de Golgi.</strong> As vesículas que chegam do retículo se fundem de um lado; do outro lado brotam vesículas com o material pronto.</div>
+  </div>
+  <p>Ele funciona como o <strong>setor de acabamento e expedição</strong> da célula:</p>
+  <ul class="marcadores">
+    <li><strong>Recebe</strong> as proteínas fabricadas no retículo rugoso, <strong>modifica</strong> muitas delas (por exemplo, unindo carboidratos e formando glicoproteínas), <strong>concentra, empacota</strong> em vesículas e as envia ao destino.</li>
+    <li><strong>Secreção celular</strong>: as vesículas de secreção se fundem com a membrana e liberam o conteúdo (exocitose). É o caso das enzimas digestivas do pâncreas e do muco das células caliciformes do intestino.</li>
+    <li><strong>Forma os lisossomos</strong>.</li>
+    <li>Forma o <strong>acrossomo</strong> do espermatozoide, uma bolsa de enzimas que ajuda a perfurar os envoltórios do ovócito na fecundação.</li>
+    <li>Nas células vegetais, produz polissacarídeos da <strong>parede celular</strong> e da lamela média.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O caminho de uma proteína de secreção cai muito em prova: <strong>ribossomo → retículo endoplasmático rugoso → complexo de Golgi → vesícula de secreção → membrana plasmática</strong> (exocitose).</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Lisossomos e peroxissomos</h2></div>
+  <h3>Lisossomos: a digestão dentro da célula</h3>
+  <p>Os <strong>lisossomos</strong> ("corpos que quebram") são vesículas cheias de <strong>enzimas digestivas</strong> (hidrolases), produzidas no retículo rugoso e empacotadas pelo complexo de Golgi. Eles fazem a <strong>digestão intracelular</strong>.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:lisossomo}}</div>
+    <div class="leg"><strong>Lisossomo.</strong> Uma bolsa de membrana com enzimas capazes de digerir proteínas, lipídios, carboidratos e ácidos nucleicos.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:24%">Tipo</th><th>O que é digerido</th></tr></thead>
+    <tbody>
+      <tr><td>Heterofagia</td><td>Material <strong>de fora</strong> da célula, englobado por fagocitose ou pinocitose. O lisossomo se funde ao fagossomo e forma o <strong>vacúolo digestivo</strong>. O que não é digerido fica no <strong>corpo residual</strong> e pode ser eliminado por exocitose (clasmocitose)</td></tr>
+      <tr><td>Autofagia</td><td>Partes <strong>da própria célula</strong>, como organelas velhas ou danificadas, que são recicladas. Aumenta em situações de falta de alimento</td></tr>
+      <tr><td>Autólise</td><td><strong>Destruição da própria célula</strong> pela liberação das enzimas lisossômicas, como na regressão da cauda do girino durante a metamorfose e no desaparecimento das membranas entre os dedos do embrião</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Na <strong>silicose</strong>, doença de trabalhadores de minas e pedreiras, partículas de sílica inaladas são fagocitadas pelos macrófagos do pulmão e rompem os lisossomos. As enzimas liberadas destroem as células e o pulmão vai ficando fibroso. Há também doenças genéticas, como a <strong>doença de Tay-Sachs</strong>, em que falta uma enzima lisossômica e substâncias não digeridas se acumulam nos neurônios.</p>
+  </div>
+  <h3>Peroxissomos</h3>
+  <p>Os <strong>peroxissomos</strong> são vesículas parecidas com os lisossomos, mas com <strong>enzimas oxidativas</strong>. Muitas reações que acontecem neles produzem <strong>peróxido de hidrogênio</strong> (H₂O₂, a água oxigenada), que é tóxico. A enzima <strong>catalase</strong>, também do peroxissomo, decompõe o H₂O₂: <strong>2 H₂O₂ → 2 H₂O + O₂</strong>.</p>
+  <p>Os peroxissomos são abundantes nas células do <strong>fígado</strong> e dos <strong>rins</strong>, onde participam da <strong>desintoxicação</strong> (incluindo parte da degradação do álcool) e da quebra de ácidos graxos. Nas sementes em germinação, peroxissomos especiais (<strong>glioxissomos</strong>) transformam lipídios de reserva em açúcares.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A "espuma" que aparece ao colocar água oxigenada num ferimento é o <strong>gás oxigênio</strong> liberado pela <strong>catalase</strong> das células e do sangue. Não confunda: <strong>lisossomo</strong> = digestão; <strong>peroxissomo</strong> = oxidação e catalase.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Vacúolos</h2></div>
+  <p><strong>Vacúolos</strong> são bolsas delimitadas por membrana, com conteúdo variado. Os principais tipos são:</p>
+  <ul class="marcadores">
+    <li><strong>Vacúolo central das células vegetais</strong>: geralmente um só, grande, delimitado por uma membrana chamada <strong>tonoplasto</strong> e cheio de <strong>suco celular</strong> (água, sais, açúcares, pigmentos e resíduos). Armazena substâncias, mantém a <strong>turgência</strong> da célula e pode guardar pigmentos, como as <strong>antocianinas</strong> que dão cor roxa a flores e frutos.</li>
+    <li><strong>Vacúolo contrátil (pulsátil)</strong>: em protozoários de <strong>água doce</strong>, como o paramécio. Como o meio é hipotônico, entra água o tempo todo por osmose; o vacúolo contrátil junta o excesso e o <strong>expulsa</strong>, evitando que a célula estoure.</li>
+    <li><strong>Vacúolo digestivo</strong>: formado pela fusão de um lisossomo com o material englobado.</li>
+  </ul>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Citoesqueleto e centríolos</h2></div>
+  <p>O <strong>citoesqueleto</strong> é uma rede de <strong>filamentos de proteína</strong> que se espalha pelo citoplasma das células eucarióticas. Ele dá <strong>forma e sustentação</strong> à célula, prende e movimenta as organelas e participa da divisão celular e dos movimentos da célula.</p>
+  <div class="fig">
+    <div class="arte">{{svg:citoesqueleto}}</div>
+    <div class="leg"><strong>Citoesqueleto.</strong> Microtúbulos partindo do centrossomo, perto do núcleo, em direção à periferia, e microfilamentos formando uma rede.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:26%">Filamento</th><th style="width:22%">Proteína</th><th>Funções</th></tr></thead>
+    <tbody>
+      <tr><td>Microtúbulos</td><td>Tubulina</td><td>Formam o <strong>fuso</strong> da divisão celular, os <strong>centríolos</strong>, os <strong>cílios</strong> e os <strong>flagelos</strong>; servem de "trilhos" para o transporte de vesículas</td></tr>
+      <tr><td>Microfilamentos</td><td>Actina</td><td><strong>Contração muscular</strong> (com a miosina), formação de <strong>pseudópodes</strong>, <strong>ciclose</strong>, sustentação das microvilosidades</td></tr>
+      <tr><td>Filamentos intermediários</td><td>Várias (como a queratina)</td><td>Resistência mecânica; muito abundantes nas células da pele</td></tr>
+    </tbody>
+  </table>
+  <h3>Centríolos, cílios e flagelos</h3>
+  <p>Os <strong>centríolos</strong> são cilindros formados por <strong>nove trincas de microtúbulos</strong>. Nas células animais, há um par deles perto do núcleo, dentro do <strong>centrossomo</strong>, região que organiza os microtúbulos. A maioria das plantas não tem centríolos.</p>
+  <p>Os <strong>cílios</strong> (curtos e numerosos) e os <strong>flagelos</strong> (longos e poucos) são expansões móveis da célula, sustentadas por microtúbulos e originadas de estruturas iguais aos centríolos, os <strong>corpúsculos basais</strong>. Exemplos: o flagelo do espermatozoide e os cílios da traqueia, que varrem o muco com poeira e microrganismos.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>A fumaça do cigarro paralisa e destrói os cílios da traqueia e dos brônquios. Sem eles, o muco se acumula e precisa ser expulso pela tosse, a "tosse do fumante".</p>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>Mitocôndrias e plastos</h2></div>
+  <h3>Mitocôndrias</h3>
+  <p>As <strong>mitocôndrias</strong> são as organelas da <strong>respiração celular</strong>: nelas, moléculas orgânicas (como a glicose) são oxidadas com o uso de <strong>gás oxigênio</strong>, e a energia liberada é guardada no <strong>ATP</strong>. Existem em praticamente todas as células eucarióticas, de animais, plantas, fungos e protistas.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:mitocondria}}</div>
+    <div class="leg"><strong>Mitocôndria.</strong> Membrana externa lisa e membrana interna dobrada em cristas, que aumentam a superfície onde acontece a cadeia respiratória. O interior é a matriz.</div>
+  </div>
+  <ul class="marcadores">
+    <li>Têm <strong>duas membranas</strong>: a externa, lisa, e a interna, com dobras chamadas <strong>cristas mitocondriais</strong>.</li>
+    <li>O espaço interno é a <strong>matriz mitocondrial</strong>, que contém enzimas, <strong>DNA próprio</strong> e ribossomos.</li>
+    <li>São mais numerosas em células com grande gasto de energia, como as <strong>musculares</strong>, os neurônios e a peça intermediária do espermatozoide.</li>
+    <li>No ser humano, as mitocôndrias do zigoto vêm do <strong>ovócito</strong>: a herança mitocondrial é <strong>materna</strong>.</li>
+  </ul>
+  <h3>Plastos</h3>
+  <p>Os <strong>plastos</strong> (ou plastídios) existem nas células de <strong>plantas e algas</strong>. Originam-se de estruturas simples, os <strong>proplastos</strong>, e podem ser de três tipos:</p>
+  <table>
+    <thead><tr><th style="width:26%">Plasto</th><th>Característica</th></tr></thead>
+    <tbody>
+      <tr><td>Cloroplastos</td><td>Verdes, com <strong>clorofila</strong>; fazem a <strong>fotossíntese</strong></td></tr>
+      <tr><td>Cromoplastos</td><td>Com pigmentos <strong>carotenoides</strong> (amarelos, laranja, vermelhos); dão cor a frutos, flores e raízes, como na cenoura e no tomate maduro</td></tr>
+      <tr><td>Leucoplastos</td><td>Incolores, armazenam substâncias. Os <strong>amiloplastos</strong> guardam <strong>amido</strong>, como na batata</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte">{{svg:cloroplasto}}</div>
+    <div class="leg"><strong>Cloroplasto.</strong> Duas membranas envolvem o estroma, onde ficam pilhas de bolsas achatadas, os tilacoides. Cada pilha é um granum. A clorofila fica nas membranas dos tilacoides.</div>
+  </div>
+  <p>Os <strong>cloroplastos</strong> também têm <strong>duas membranas</strong>, <strong>DNA</strong> e <strong>ribossomos próprios</strong>. Por dentro, há um líquido, o <strong>estroma</strong>, e um sistema de bolsas achatadas, os <strong>tilacoides</strong>, empilhados em <strong>grana</strong>. Você vai ver em detalhes como eles funcionam na apostila de <strong>Fotossíntese</strong>.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Mitocôndrias e cloroplastos têm <strong>duas membranas, DNA circular e ribossomos próprios</strong> e se dividem sozinhos: são as evidências da <strong>teoria endossimbiótica</strong>.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Citosol</strong>: parte fluida do citoplasma; ali ocorre a glicólise.</li>
+      <li><strong>Ribossomos</strong> (sem membrana, em todas as células): síntese de proteínas.</li>
+      <li><strong>RE rugoso</strong>: proteínas de exportação. <strong>RE liso</strong>: lipídios, hormônios esteroides, desintoxicação, cálcio no músculo.</li>
+      <li><strong>Golgi</strong>: modifica, empacota e secreta; forma lisossomos e o acrossomo.</li>
+      <li><strong>Lisossomos</strong>: digestão intracelular (heterofagia, autofagia, autólise).</li>
+      <li><strong>Peroxissomos</strong>: oxidações; <strong>catalase</strong> quebra H₂O₂ em água e O₂.</li>
+      <li><strong>Vacúolos</strong>: central (vegetal, turgência), contrátil (protozoários de água doce), digestivo.</li>
+      <li><strong>Citoesqueleto</strong>: microtúbulos, microfilamentos e filamentos intermediários. <strong>Centríolos</strong>: 9 trincas de microtúbulos; originam cílios e flagelos.</li>
+      <li><strong>Mitocôndrias</strong>: respiração celular e ATP; cristas e matriz; herança materna.</li>
+      <li><strong>Plastos</strong>: cloroplastos (fotossíntese), cromoplastos (pigmentos), leucoplastos (amido).</li>
+    </ul>
+  </div>
+  <table>
+    <thead><tr><th style="width:30%">Organela</th><th>Na fábrica celular, seria...</th></tr></thead>
+    <tbody>
+      <tr><td>Ribossomo</td><td>A linha de montagem de proteínas</td></tr>
+      <tr><td>Retículo endoplasmático</td><td>Os corredores e as esteiras de transporte</td></tr>
+      <tr><td>Complexo de Golgi</td><td>O setor de embalagem e expedição</td></tr>
+      <tr><td>Lisossomo</td><td>O setor de reciclagem e de coleta de lixo</td></tr>
+      <tr><td>Mitocôndria</td><td>A usina de energia</td></tr>
+      <tr><td>Cloroplasto</td><td>O painel solar que também fabrica açúcar</td></tr>
+      <tr><td>Citoesqueleto</td><td>A estrutura do prédio e os trilhos internos</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span><span class="fonte">(IFCE 2014, adaptada)</span> Associe as organelas aos processos: 1 – Ribossomo; 2 – Retículo endoplasmático liso; 3 – Lisossomo; 4 – Mitocôndria; 5 – Cloroplasto. A – Respiração celular; B – Síntese de lipídios; C – Síntese de proteínas; D – Digestão de material englobado por fagocitose e pinocitose; E – Fotossíntese.</p>
+    <ol>
+      <li>a) 1A, 2B, 3D, 4C, 5E</li>
+      <li>b) 1B, 2D, 3E, 4A, 5C</li>
+      <li>c) 1C, 2B, 3D, 4A, 5E</li>
+      <li>d) 1C, 2B, 3A, 4D, 5E</li>
+      <li>e) 1D, 2A, 3C, 4B, 5E</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span><span class="fonte">(MACKENZIE 2010)</span> As células produtoras de saliva retiram, do sangue, as substâncias necessárias para a síntese dessa secreção. Essas substâncias são, inicialmente, transferidas para __I__, em que ocorre a __II__. Em seguida, são encaminhadas para __III__, de onde são secretadas. Preenchem corretamente as lacunas:</p>
+    <ol class="longas">
+      <li>a) as mitocôndrias; produção de ATP; o retículo endoplasmático liso.</li>
+      <li>b) o retículo endoplasmático liso; produção de proteínas; o centríolo.</li>
+      <li>c) o complexo de Golgi; produção de carboidratos; as mitocôndrias.</li>
+      <li>d) o retículo endoplasmático granular; produção de enzimas; o complexo de Golgi.</li>
+      <li>e) os centríolos; produção de carboidratos; o complexo de Golgi.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span><span class="fonte">(UERJ 2015)</span> Em embriões de alguns vertebrados pode-se observar a presença de uma membrana interdigital que não estará presente nos filhotes por ocasião do nascimento. As células dessa membrana liberam em seu citoplasma enzimas que digerem a si próprias. A principal organela participante desse processo é o</p>
+    <ol>
+      <li>a) lisossomo.</li>
+      <li>b) peroxissomo.</li>
+      <li>c) complexo de Golgi.</li>
+      <li>d) retículo endoplasmático rugoso.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span><span class="fonte">(UNEB 2014, adaptada)</span> A "espuma" formada em um ferimento após a aplicação de água oxigenada (H₂O₂) é resultado da ação da enzima</p>
+    <ol class="longas">
+      <li>a) catalase, que decompõe o peróxido de hidrogênio em água e gás oxigênio.</li>
+      <li>b) amilase, que digere o amido das células.</li>
+      <li>c) lipase dos lisossomos, que libera gás carbônico.</li>
+      <li>d) DNA polimerase do núcleo.</li>
+      <li>e) ATP sintase das mitocôndrias.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span><span class="fonte">(FGV 2010, adaptada)</span> O uso constante de álcool pode fazer com que o usuário desenvolva tolerância à droga. Nesses casos, nas células do fígado,</p>
+    <ol class="longas">
+      <li>a) o retículo endoplasmático liso fica pouco desenvolvido.</li>
+      <li>b) o retículo endoplasmático liso fica bastante desenvolvido, o que pode diminuir a eficácia de alguns medicamentos.</li>
+      <li>c) o retículo rugoso fica pouco desenvolvido.</li>
+      <li>d) o complexo de Golgi desaparece.</li>
+      <li>e) as mitocôndrias deixam de existir.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span>Paramécios de água doce têm vacúolos contráteis, ausentes em protozoários marinhos. A função dessa organela é</p>
+    <ol class="longas">
+      <li>a) digerir alimentos englobados.</li>
+      <li>b) eliminar o excesso de água que entra na célula por osmose.</li>
+      <li>c) produzir ATP.</li>
+      <li>d) armazenar amido.</li>
+      <li>e) fazer fotossíntese.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span><span class="fonte">(UFPR 2014, adaptada)</span> Duas células foram analisadas. A célula A tem muitos filamentos de actina, retículo liso e mitocôndrias abundantes, e pouco retículo rugoso e Golgi. A célula B tem muito retículo rugoso, complexo de Golgi e mitocôndrias. As funções das células A e B são, respectivamente,</p>
+    <ol class="longas">
+      <li>a) contração e secreção.</li>
+      <li>b) síntese de lipídios e contração.</li>
+      <li>c) geração de calor e síntese de lipídios.</li>
+      <li>d) síntese de proteínas e geração de calor.</li>
+      <li>e) transmissão de impulso nervoso e digestão.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>A cor alaranjada da cenoura e a reserva de amido da batata estão relacionadas, respectivamente, a</p>
+    <ol class="longas">
+      <li>a) cloroplastos e cromoplastos.</li>
+      <li>b) cromoplastos e amiloplastos (leucoplastos).</li>
+      <li>c) vacúolos e mitocôndrias.</li>
+      <li>d) leucoplastos e cloroplastos.</li>
+      <li>e) lisossomos e peroxissomos.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Descreva o caminho percorrido por uma enzima digestiva desde a sua produção até ser liberada por uma célula do pâncreas, citando as organelas envolvidas.</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) As células musculares e os espermatozoides têm muitas mitocôndrias. Explique a relação entre essa característica e a função dessas células.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. C.</strong> Ribossomo: proteínas; RE liso: lipídios; lisossomo: digestão do material englobado; mitocôndria: respiração; cloroplasto: fotossíntese.</div>
+  <div class="item"><strong>2. D.</strong> Enzimas salivares (como a amilase) são proteínas feitas no RE granular (rugoso) e secretadas pelo complexo de Golgi.</div>
+  <div class="item"><strong>3. A.</strong> As enzimas lisossômicas participam da autólise, a destruição programada dessas células.</div>
+  <div class="item"><strong>4. A.</strong> A catalase decompõe o H₂O₂: 2 H₂O₂ → 2 H₂O + O₂. O gás oxigênio forma a espuma.</div>
+  <div class="item"><strong>5. B.</strong> O RE liso do fígado desintoxica o organismo; com o uso frequente, ele se desenvolve mais e passa a eliminar mais depressa o álcool e alguns medicamentos.</div>
+  <div class="item"><strong>6. B.</strong> A água doce é hipotônica; a água que entra por osmose é expulsa pelo vacúolo contrátil.</div>
+  <div class="item"><strong>7. A.</strong> Muita actina e mitocôndrias: célula muscular (contração). Muito RE rugoso e Golgi: célula secretora de proteínas.</div>
+  <div class="item"><strong>8. B.</strong> Os carotenoides da cenoura ficam nos cromoplastos; o amido da batata, nos amiloplastos, um tipo de leucoplasto.</div>
+  <div class="item"><strong>9.</strong> A enzima é produzida pelos ribossomos do retículo endoplasmático rugoso, passa pelos canais do retículo e segue em vesículas para o complexo de Golgi, que a concentra e empacota em vesículas de secreção. Essas vesículas se fundem com a membrana plasmática e liberam a enzima (exocitose).</div>
+  <div class="item"><strong>10.</strong> As mitocôndrias fazem a respiração celular, que produz ATP. Células musculares (contração) e espermatozoides (movimento do flagelo) gastam muita energia e por isso precisam de muitas mitocôndrias.</div>
+  </div>
+</section>
+
+</body>
+</html>

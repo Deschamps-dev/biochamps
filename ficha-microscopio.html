@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>O microscópio óptico · Fichas interativas · Biochamps | Deschamps Biologia</title>
+  <meta name="description" content="Materiais de Biologia para o ensino médio: apostilas, flashcards, mapas mentais e fichas interativas, de graça. Deschamps Biologia.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#3815E8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=202612181345">
+</head>
+<body data-pagina="ficha" data-secao="fichas.html">
+  <main>
+    <section class="secao ficha">
+      <div class="container">
+        <a href="fichas.html" class="voltar">‹ Fichas</a>
+        <div class="ficha-topo">
+          <span class="deck-chip ficha-chip">1º ano · Microscopia e citologia</span>
+          <h1>O microscópio óptico</h1>
+          <p>Explore as partes do microscópio, siga o caminho da luz, calcule o aumento e veja as células da cortiça que Hooke observou.</p>
+        </div>
+
+        <div class="f3d">
+          <div class="f3d-palco" id="f3d-palco">
+            <p class="f3d-carregando" id="f3d-carregando">Carregando o modelo 3D...</p>
+            <div class="f3d-info" id="f3d-info" hidden><strong></strong><span></span><button aria-label="Fechar">×</button></div>
+            <span class="f3d-dica">☝ arraste para girar · dois dedos para zoom</span>
+          </div>
+          <div class="f3d-partes" id="f3d-partes" aria-label="Partes do modelo"></div>
+          <div class="f3d-passos">
+            <div class="f3d-pontos" id="f3d-pontos"></div>
+            <h2 id="f3d-passo-titulo"></h2>
+            <p id="f3d-passo-texto"></p>
+            <div class="f3d-nav">
+              <button class="botao secundario" id="f3d-ant">‹ Voltar</button>
+              <button class="botao" id="f3d-prox">Próximo ›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ficha-bloco">
+          <h2><span class="faixa">Pratique</span></h2>
+          <div id="atividades-area"></div>
+        </div>
+
+        <div class="botoes ficha-links">
+          <a class="botao" href="flashcards.html?b=1ano-microscopia">Flashcards: Microscopia e teoria celular</a>
+          <a class="botao secundario" href="mapas.html?m=1ano-microscopia">Mapa mental: Microscopia e teoria celular</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="application/json" id="atividades">
+  {
+    "ordenar": {
+      "titulo": "Preparando a observação",
+      "instrucao": "Ordene os passos para observar uma lâmina ao microscópio.",
+      "etapas": [
+        "Acender a luz e colocar a lâmina na platina",
+        "Escolher a objetiva de menor aumento",
+        "Focalizar com o parafuso macrométrico",
+        "Ajustar a nitidez com o micrométrico",
+        "Trocar para uma objetiva de maior aumento e refocalizar"
+      ]
+    },
+    "perguntas": [
+      {
+        "p": "Com ocular de 10× e objetiva de 100×, o aumento total é",
+        "opcoes": [
+          "1.000×",
+          "110×",
+          "100×",
+          "10×"
+        ],
+        "certa": 0,
+        "explica": "Multiplicam-se os aumentos: 10 × 100 = 1.000 vezes."
+      },
+      {
+        "p": "A capacidade de distinguir dois pontos próximos como separados é a",
+        "opcoes": [
+          "Resolução",
+          "Ampliação",
+          "Iluminação",
+          "Refração"
+        ],
+        "certa": 0,
+        "explica": "Aumentar a imagem sem resolução só produz uma imagem maior e borrada."
+      },
+      {
+        "p": "O microscópio eletrônico tem maior resolução porque usa",
+        "opcoes": [
+          "Feixes de elétrons",
+          "Luz mais forte",
+          "Mais lentes de vidro",
+          "Corantes especiais"
+        ],
+        "certa": 0,
+        "explica": "O comprimento de onda dos elétrons é muito menor que o da luz visível."
+      },
+      {
+        "p": "Toda célula se origina de outra célula preexistente. Essa ideia foi proposta por",
+        "opcoes": [
+          "Virchow",
+          "Hooke",
+          "Leeuwenhoek",
+          "Schleiden"
+        ],
+        "certa": 0,
+        "explica": "Rudolf Virchow, em 1858, completou a teoria celular de Schleiden e Schwann."
+      }
+    ]
+  }
+  </script>
+  <script type="importmap">
+  { "imports": { "three": "./assets/vendor/three/three.module.min.js", "three/addons/": "./assets/vendor/three/" } }
+  </script>
+  <script src="assets/js/site.js?v=202612181345"></script>
+  <script src="assets/js/fichas/atividades.js?v=202612181345"></script>
+  <script type="module" src="assets/js/fichas/microscopio.js?v=202612181345"></script>
+</body>
+</html>

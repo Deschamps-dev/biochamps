@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Fotossíntese e quimiossíntese · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:folha}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:30pt">Fotossíntese</h1>
+    <div class="barra">Metabolismo energético · fotossíntese e quimiossíntese</div>
+    <p class="sub">Como a luz do Sol vira matéria orgânica e oxigênio, e como algumas bactérias fazem o mesmo sem luz.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que é a fotossíntese</li>
+    <li>A descoberta da fotossíntese</li>
+    <li>Cloroplastos e pigmentos</li>
+    <li>Fase clara: a luz vira ATP e NADPH</li>
+    <li>Fase química: o ciclo de Calvin</li>
+    <li>Fatores limitantes</li>
+    <li>Ponto de compensação fótico</li>
+    <li>Quimiossíntese</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Antes de começar, revise a apostila <strong>Energia e ATP</strong> (fosforilação e transportadores de hidrogênio) e o capítulo sobre <strong>cloroplastos</strong> da apostila de <strong>Organelas citoplasmáticas</strong>. Depois desta, estude a apostila de <strong>Respiração celular</strong>, que faz o caminho inverso. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que é a fotossíntese</h2></div>
+  <p><strong>Fotossíntese</strong> é o processo em que seres clorofilados usam a <strong>energia da luz</strong> para produzir <strong>matéria orgânica</strong> (glicose) a partir de substâncias inorgânicas simples: o <strong>gás carbônico</strong> (CO₂) e a <strong>água</strong> (H₂O). Como subproduto, liberam <strong>gás oxigênio</strong> (O₂).</p>
+  <div class="fig">
+    <div class="arte">{{svg:equacao}}</div>
+    <div class="leg"><strong>Equação geral simplificada.</strong> Seis moléculas de CO₂ e seis de água, com energia luminosa e clorofila, formam uma glicose e seis moléculas de O₂.</div>
+  </div>
+  <p>Ela é realizada por <strong>plantas</strong>, <strong>algas</strong> e <strong>cianobactérias</strong>, e também, de forma um pouco diferente, por algumas outras bactérias. Nos eucariontes, acontece dentro dos <strong>cloroplastos</strong>.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A equação mais completa mostra que a água aparece dos dois lados: <strong>6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 O₂ + 6 H₂O</strong>. Essa forma deixa claro que <strong>todo o O₂ liberado vem da água</strong> consumida, e não do CO₂.</p>
+  </div>
+  <p>A fotossíntese é a principal porta de entrada de energia nos ecossistemas. A glicose produzida alimenta a própria planta e, através das cadeias alimentares, quase todos os outros seres vivos. Além disso, ela é a fonte de quase todo o oxigênio da atmosfera.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Plantas <strong>também respiram</strong>, dia e noite. Parte da glicose que fabricam é quebrada na respiração celular para produzir ATP. A fotossíntese só acontece quando há luz.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>A descoberta da fotossíntese</h2></div>
+  <p>A compreensão da fotossíntese foi construída aos poucos, por vários cientistas:</p>
+  <ul class="etapas">
+    <li><strong>Joseph Priestley</strong> (1771): uma vela acesa ou um camundongo, dentro de uma campânula fechada, logo "estragavam" o ar (a vela se apagava, o animal morria). Com um ramo de hortelã junto, o ar era "renovado". As plantas devolviam algo ao ar, que hoje sabemos ser o oxigênio.</li>
+    <li><strong>Jan Ingenhousz</strong> (1779): mostrou que a planta só renova o ar quando está <strong>iluminada</strong>, e que isso depende das partes verdes.</li>
+    <li><strong>Theodor Engelmann</strong> (1882): iluminou uma alga filamentosa com luz decomposta por um prisma e observou que bactérias que precisam de oxigênio se juntavam nas regiões iluminadas com luz <strong>vermelha</strong> e <strong>azul-violeta</strong>. Essas são as cores que mais estimulam a fotossíntese.</li>
+    <li><strong>Cornelis van Niel</strong> (década de 1930): estudando bactérias que fazem fotossíntese usando <strong>gás sulfídrico</strong> (H₂S) em vez de água e liberam <strong>enxofre</strong>, propôs que nas plantas o O₂ viria da <strong>água</strong>.</li>
+    <li><strong>Samuel Ruben e Martin Kamen</strong> (1941): usaram água marcada com o isótopo <strong>oxigênio-18</strong> e confirmaram que o O₂ liberado tinha o mesmo oxigênio da água, e não o do CO₂.</li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Um <strong>isótopo</strong> é uma versão de um átomo com número diferente de nêutrons. O oxigênio-18 se comporta quimicamente como o oxigênio comum, mas pode ser identificado em aparelhos. É como colocar uma "etiqueta" nos átomos para seguir o caminho deles na reação.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Cloroplastos e pigmentos</h2></div>
+  <p>Nas plantas, a fotossíntese acontece principalmente nas células do <strong>mesofilo</strong> das folhas, ricas em cloroplastos. O CO₂ entra pelos <strong>estômatos</strong> e a água chega pelos vasos do <strong>xilema</strong>.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:folha}}</div>
+    <div class="leg"><strong>A folha, órgão da fotossíntese.</strong> A luz chega à superfície, o CO₂ entra pelos estômatos e a água vem das raízes.</div>
+  </div>
+  <p>O <strong>cloroplasto</strong> tem duas membranas. No seu interior há:</p>
+  <ul class="marcadores">
+    <li><strong>Tilacoides</strong>: bolsas achatadas de membrana, empilhadas como moedas. Cada pilha é um <strong>granum</strong> (plural: <strong>grana</strong>). Nas membranas dos tilacoides ficam os pigmentos e ocorre a <strong>fase clara</strong>.</li>
+    <li><strong>Estroma</strong>: o fluido que preenche o cloroplasto, com enzimas, DNA e ribossomos próprios. Nele ocorre a <strong>fase química</strong> (ciclo de Calvin).</li>
+  </ul>
+  <p>Os <strong>pigmentos</strong> captam a luz. O principal é a <strong>clorofila a</strong>. A <strong>clorofila b</strong> e os <strong>carotenoides</strong> (amarelos e alaranjados) são pigmentos acessórios: ampliam as cores aproveitadas e passam a energia para a clorofila a.</p>
+  <div class="fig">
+    <div class="arte">{{svg:espectro}}</div>
+    <div class="leg"><strong>Absorção de luz pela clorofila.</strong> Absorção alta no azul-violeta e no vermelho; baixa no verde, que é refletido. Por isso as folhas parecem verdes.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A luz <strong>verde</strong> é a <strong>menos aproveitada</strong> na fotossíntese. Uma planta iluminada apenas com luz verde faz pouquíssima fotossíntese, mesmo sendo verde.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Fase clara: a luz vira ATP e NADPH</h2></div>
+  <p>A fotossíntese tem duas etapas encadeadas. A primeira é a <strong>fase clara</strong>, também chamada de fase luminosa ou fotoquímica. Ela depende diretamente da luz e ocorre nas <strong>membranas dos tilacoides</strong>.</p>
+  <p>Os pigmentos ficam organizados em conjuntos chamados <strong>fotossistemas</strong>: o <strong>fotossistema II</strong> (centro de reação P680) e o <strong>fotossistema I</strong> (centro de reação P700). O que acontece na fase clara:</p>
+  <ul class="etapas">
+    <li><strong>Excitação da clorofila</strong>: a luz energiza elétrons da clorofila, que saltam para uma cadeia de transportadores na membrana.</li>
+    <li><strong>Fotólise da água</strong>: para repor os elétrons perdidos, a água é quebrada: <strong>H₂O → 2 H⁺ + 2 elétrons + ½ O₂</strong>. É aqui que se forma o <strong>oxigênio</strong> liberado.</li>
+    <li><strong>Fotofosforilação</strong>: a energia dos elétrons na cadeia de transporte é usada para produzir <strong>ATP</strong> a partir de ADP + Pi.</li>
+    <li><strong>Redução do NADP</strong>: no final, elétrons e hidrogênios são entregues ao <strong>NADP⁺</strong>, que vira <strong>NADPH</strong> (NADPH₂ em muitos livros).</li>
+  </ul>
+  <table>
+    <thead><tr><th style="width:26%">Fotofosforilação</th><th style="width:34%">Caminho dos elétrons</th><th>Produtos</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Acíclica</strong></td><td>Água → fotossistema II → fotossistema I → NADP</td><td><strong>ATP, NADPH e O₂</strong></td></tr>
+      <tr><td><strong>Cíclica</strong></td><td>Elétrons saem do fotossistema I e voltam a ele</td><td>Apenas <strong>ATP</strong> (sem NADPH e sem O₂)</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Resumo da fase clara: <strong>entram</strong> luz, água, ADP + Pi e NADP; <strong>saem</strong> O₂ (para o ambiente), ATP e NADPH (que seguem para o estroma).</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Fase química: o ciclo de Calvin</h2></div>
+  <p>A segunda etapa é a <strong>fase química</strong>, também chamada de fase escura. Ela ocorre no <strong>estroma</strong> e corresponde ao <strong>ciclo de Calvin</strong> (ou ciclo de Calvin-Benson). Nela, o CO₂ é transformado em açúcar usando o ATP e o NADPH da fase clara.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:calvin}}</div>
+    <div class="leg"><strong>Ciclo de Calvin.</strong> O CO₂ entra no ciclo, é incorporado a um açúcar já existente e, com gasto de ATP e NADPH, forma açúcares que darão origem à glicose.</div>
+  </div>
+  <ul class="etapas">
+    <li><strong>Fixação do carbono</strong>: a enzima <strong>rubisco</strong> liga o CO₂ a um açúcar de cinco carbonos, a <strong>ribulose-bifosfato</strong> (RuBP).</li>
+    <li><strong>Redução</strong>: com energia do <strong>ATP</strong> e hidrogênios do <strong>NADPH</strong>, os compostos formados viram um açúcar de três carbonos (gliceraldeído-3-fosfato), que dá origem à <strong>glicose</strong>.</li>
+    <li><strong>Regeneração</strong>: parte desses açúcares é usada para refazer a RuBP, e o ciclo continua.</li>
+  </ul>
+  <p>Para formar <strong>uma glicose</strong>, o ciclo fixa <strong>6 CO₂</strong> e gasta <strong>18 ATP</strong> e <strong>12 NADPH</strong>. ADP, Pi e NADP⁺ voltam para os tilacoides e são recarregados na fase clara.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>"Fase escura" <strong>não</strong> quer dizer que ela acontece à noite. Ela não usa luz diretamente, mas depende do ATP e do NADPH da fase clara. No escuro, esses produtos acabam rapidamente e o ciclo de Calvin para. Por isso as duas fases são <strong>dependentes</strong> uma da outra.</p>
+  </div>
+  <p>A glicose produzida pode ser usada na respiração, transformada em <strong>sacarose</strong> (transportada pelo floema para o resto da planta), guardada como <strong>amido</strong> ou usada para fabricar celulose, lipídios e, com nitrogênio do solo, aminoácidos.</p>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Fatores limitantes</h2></div>
+  <p>A velocidade da fotossíntese depende de condições do ambiente. Os principais <strong>fatores limitantes</strong> são:</p>
+  <table>
+    <thead><tr><th style="width:24%">Fator</th><th>Efeito</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Intensidade luminosa</strong></td><td>Mais luz, mais fotossíntese, até um ponto de <strong>saturação</strong>: a partir dele, aumentar a luz não aumenta mais a taxa.</td></tr>
+      <tr><td><strong>Concentração de CO₂</strong></td><td>Mais CO₂, mais fotossíntese, também até uma saturação. Por isso algumas estufas enriquecem o ar com CO₂.</td></tr>
+      <tr><td><strong>Temperatura</strong></td><td>Afeta as enzimas do ciclo de Calvin. A taxa aumenta até uma <strong>temperatura ótima</strong> e depois cai, porque as enzimas se desnaturam.</td></tr>
+      <tr><td><strong>Água</strong></td><td>Com falta de água, a planta fecha os estômatos para não perder água, e a entrada de CO₂ diminui.</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Lei do fator limitante</strong>: a velocidade da fotossíntese é determinada pelo fator que está em <strong>menor disponibilidade</strong>. Não adianta dar mais luz a uma planta se o que falta é CO₂.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Ponto de compensação fótico</h2></div>
+  <p>A respiração de uma planta acontece o tempo todo, com intensidade praticamente constante. Já a fotossíntese varia com a luz. Comparando as duas:</p>
+  <div class="fig">
+    <div class="arte">{{svg:compensacao}}</div>
+    <div class="leg"><strong>Fotossíntese e respiração conforme a luz.</strong> A fotossíntese cresce com a intensidade luminosa e cruza a linha da respiração no ponto de compensação.</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Pouca luz</strong>: respiração maior que fotossíntese. A planta consome mais O₂ e glicose do que produz; libera CO₂.</li>
+    <li><strong>Ponto de compensação fótico</strong>: intensidade de luz em que <strong>fotossíntese = respiração</strong>. Todo O₂ produzido é consumido e todo CO₂ liberado é reaproveitado. As trocas gasosas com o ambiente se anulam e a planta não acumula matéria orgânica.</li>
+    <li><strong>Muita luz</strong>: fotossíntese maior que respiração. A planta absorve CO₂, libera O₂, acumula matéria orgânica e <strong>cresce</strong>.</li>
+  </ul>
+  <p>Para sobreviver, a planta precisa passar boa parte do dia <strong>acima</strong> do ponto de compensação, produzindo uma reserva que sustenta a respiração durante a noite.</p>
+  <table>
+    <thead><tr><th style="width:26%">Plantas</th><th style="width:30%">Ponto de compensação</th><th>Onde vivem</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Heliófitas</strong> (de sol)</td><td><strong>Alto</strong>: precisam de muita luz</td><td>Locais abertos e ensolarados</td></tr>
+      <tr><td><strong>Umbrófilas</strong> (de sombra)</td><td><strong>Baixo</strong>: compensam com pouca luz</td><td>Sub-bosque de florestas e ambientes sombreados</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>Quimiossíntese</h2></div>
+  <p>Algumas bactérias e arqueias são autótrofas, mas <strong>não usam luz</strong>. Elas obtêm energia da <strong>oxidação de substâncias inorgânicas</strong> do ambiente. Esse processo é a <strong>quimiossíntese</strong>, e acontece em duas etapas:</p>
+  <ul class="etapas">
+    <li><strong>Oxidação</strong>: uma substância inorgânica é oxidada e libera <strong>energia química</strong>.</li>
+    <li><strong>Síntese</strong>: essa energia é usada para produzir matéria orgânica a partir de <strong>CO₂ e H₂O</strong>, de forma parecida com a fase química da fotossíntese.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte verde">{{svg:quimio}}</div>
+    <div class="leg"><strong>Quimiossíntese das bactérias nitrificantes.</strong> A oxidação da amônia a nitrito libera energia, usada para produzir matéria orgânica.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:30%">Bactérias</th><th>Substância oxidada</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Nitrificantes</strong>: <em>Nitrosomonas</em></td><td>Amônia → <strong>nitrito</strong> (NH₃ → NO₂⁻)</td></tr>
+      <tr><td><strong>Nitrificantes</strong>: <em>Nitrobacter</em></td><td>Nitrito → <strong>nitrato</strong> (NO₂⁻ → NO₃⁻)</td></tr>
+      <tr><td><strong>Ferrobactérias</strong></td><td>Compostos de ferro (Fe²⁺ → Fe³⁺)</td></tr>
+      <tr><td><strong>Sulfobactérias</strong></td><td>Compostos de enxofre, como o gás sulfídrico (H₂S), que é oxidado a <strong>enxofre</strong></td></tr>
+    </tbody>
+  </table>
+  <p>As <strong>bactérias nitrificantes</strong>, que vivem no solo, são importantes no ciclo do nitrogênio: transformam a amônia em <strong>nitrato</strong>, a forma de nitrogênio mais absorvida pelas raízes das plantas.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Não confunda as bactérias <strong>nitrificantes</strong> (quimiossintetizantes, que transformam amônia em nitrato) com as bactérias <strong>fixadoras de nitrogênio</strong>, como o <em>Rhizobium</em> das raízes de leguminosas, que transformam o N₂ do ar em amônia.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Nas <strong>fontes hidrotermais</strong> do fundo do oceano, onde a luz do Sol não chega, sulfobactérias quimiossintetizantes são a base de comunidades inteiras, com vermes tubulares, moluscos e crustáceos.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Fotossíntese</strong>: 6 CO₂ + 12 H₂O + luz → C₆H₁₂O₆ + 6 O₂ + 6 H₂O (simplificada: 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂).</li>
+      <li>O <strong>O₂ liberado vem da água</strong> (van Niel; Ruben e Kamen, com oxigênio-18).</li>
+      <li>Cloroplasto: <strong>tilacoides</strong> (grana) com pigmentos e <strong>estroma</strong> com enzimas.</li>
+      <li>Clorofila absorve <strong>azul-violeta e vermelho</strong>; reflete o <strong>verde</strong>.</li>
+      <li><strong>Fase clara</strong> (tilacoides): fotólise da água, liberação de O₂, produção de <strong>ATP</strong> e <strong>NADPH</strong>.</li>
+      <li><strong>Fase química</strong> (estroma): <strong>ciclo de Calvin</strong>; rubisco fixa CO₂ na RuBP; gasta ATP e NADPH; produz glicose.</li>
+      <li>Fatores limitantes: luz, CO₂, temperatura e água. Vale o fator em menor disponibilidade.</li>
+      <li><strong>Ponto de compensação fótico</strong>: fotossíntese = respiração. Heliófitas têm ponto alto; umbrófilas, baixo.</li>
+      <li><strong>Quimiossíntese</strong>: energia da oxidação de substâncias inorgânicas (nitrificantes, ferrobactérias, sulfobactérias).</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span><span class="fonte">(IFCE 2014)</span> As células vegetais possuem características muito peculiares, com alguns tipos de organelas que não estão presentes em células animais, por exemplo, as organelas fotossintetizantes. Refere-se a uma organela fotossintetizante:</p>
+    <ol class="longas">
+      <li>a) mitocôndria.</li>
+      <li>b) cloroplasto.</li>
+      <li>c) vacúolo.</li>
+      <li>d) complexo de Golgi.</li>
+      <li>e) ribossomo.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span><span class="fonte">(CFTMG 2014, adaptada)</span> As reações da fase luminosa e da fase química da fotossíntese ocorrem em uma mesma célula. Sobre essas reações, é INCORRETO afirmar que o(a)</p>
+    <ol class="longas">
+      <li>a) oxigênio origina-se da molécula de água.</li>
+      <li>b) fase luminosa é independente da fase química.</li>
+      <li>c) carboidrato produzido gera outras substâncias.</li>
+      <li>d) luz é fundamental para a excitação dos elétrons.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span><span class="fonte">(Colégio Naval 2014)</span> Analise as afirmativas a seguir sobre o processo da fotossíntese.</p>
+    <p>I. Na fotossíntese, o gás carbônico e a água são reagentes. A glicose e o gás oxigênio, entretanto, são produtos.<br>
+    II. As plantas terrestres obtêm o gás utilizado como reagente na fotossíntese, normalmente, do ar atmosférico. Esse gás penetra nas folhas, principalmente, através do pecíolo e também é utilizado na respiração.<br>
+    III. Nas folhas dos vegetais, existem células portadoras de clorofila, um pigmento esverdeado que é capaz de absorver a energia solar. O processo denominado fotossíntese ocorre nessas células.<br>
+    IV. Parte das substâncias produzidas por uma planta durante a fotossíntese é utilizada pelas próprias células onde ocorreu o processo e parte é exportada para as demais regiões da planta por meio dos vasos lenhosos.<br>
+    V. Parte do gás produzido no processo da fotossíntese é utilizado pela própria planta em outro processo denominado respiração celular.</p>
+    <p>Assinale a opção correta.</p>
+    <ol class="longas">
+      <li>a) Apenas as afirmativas I, III e V são verdadeiras.</li>
+      <li>b) Apenas as afirmativas II e IV são verdadeiras.</li>
+      <li>c) Apenas as afirmativas I e III são verdadeiras.</li>
+      <li>d) Apenas as afirmativas II, III e IV são verdadeiras.</li>
+      <li>e) Apenas as afirmativas II, IV e V são verdadeiras.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span><span class="fonte">(CFTMG 2013, adaptada)</span> Joseph Priestley colocou um camundongo dentro de uma campânula de vidro fechada, e o animal morreu pouco depois. Repetindo o experimento com um ramo de hortelã junto ao camundongo, o animal sobreviveu. A partir desse experimento, o cientista chegou à conclusão de que</p>
+    <ol class="longas">
+      <li>a) as plantas foram capazes de renovar o ar.</li>
+      <li>b) o vidro impediu a passagem de raios luminosos.</li>
+      <li>c) o rato morreu por causa da ausência de alimentos.</li>
+      <li>d) a movimentação do ar apagou a vela com a colocação do vidro.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span><span class="fonte">(UFSJ 2013)</span> Analise as afirmativas abaixo, sobre bioenergética:</p>
+    <p>I. Diferentes dos animais, que utilizam carboidratos como principal fonte de energia para as atividades metabólicas, as plantas, seres autotróficos, não dependem de carboidratos, pois são capazes de utilizar a energia luminosa do sol para essas atividades.<br>
+    II. Os animais, assim como as plantas, são dependentes, mesmo que indiretamente, da energia oriunda da fotossíntese, uma vez que a maioria das cadeias tróficas dependem principalmente da energia solar.<br>
+    III. Nos animais, a respiração celular ocorre exclusivamente nas mitocôndrias.<br>
+    IV. Além da disponibilidade de luz, a escassez de água pode ser considerada um fator limitante para a fotossíntese.</p>
+    <p>Com base nessa análise, estão CORRETAS apenas as afirmativas</p>
+    <ol class="longas">
+      <li>a) I e II.</li>
+      <li>b) II e IV.</li>
+      <li>c) III e IV.</li>
+      <li>d) I e III.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span>Três plantas iguais foram iluminadas, cada uma, com luz de uma única cor, de mesma intensidade: azul, verde e vermelha. Espera-se que a menor taxa de fotossíntese ocorra na planta iluminada com luz</p>
+    <ol class="longas">
+      <li>a) azul, porque a clorofila não absorve essa cor.</li>
+      <li>b) verde, porque essa cor é pouco absorvida e é refletida pela clorofila.</li>
+      <li>c) vermelha, porque essa cor é refletida pelas folhas.</li>
+      <li>d) azul e vermelha, igualmente.</li>
+      <li>e) de qualquer cor, pois a fotossíntese não depende da cor da luz.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>Sobre as etapas da fotossíntese, assinale a alternativa correta.</p>
+    <ol class="longas">
+      <li>a) A fotólise da água ocorre no estroma, durante o ciclo de Calvin.</li>
+      <li>b) O ciclo de Calvin ocorre apenas à noite, por isso é chamado de fase escura.</li>
+      <li>c) A fase clara produz ATP e NADPH, que são usados na fixação do CO₂ no estroma.</li>
+      <li>d) O O₂ liberado é produzido a partir do CO₂ no ciclo de Calvin.</li>
+      <li>e) A fotofosforilação cíclica produz ATP, NADPH e O₂.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>Uma planta de sub-bosque (umbrófila) e uma planta de campo aberto (heliófila) foram mantidas sob a mesma luminosidade fraca. Depois de algumas semanas, a umbrófila cresceu e a heliófila não. A explicação mais provável é que</p>
+    <ol class="longas">
+      <li>a) a heliófila não respira sob pouca luz.</li>
+      <li>b) a umbrófila tem ponto de compensação fótico mais baixo e, nessa luz, sua fotossíntese supera a respiração.</li>
+      <li>c) a umbrófila não precisa de luz para fazer fotossíntese.</li>
+      <li>d) a heliófila tem ponto de compensação mais baixo e por isso consome toda a glicose.</li>
+      <li>e) as duas plantas estavam no ponto de compensação e, por isso, cresceram igualmente.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>As bactérias <em>Nitrosomonas</em> e <em>Nitrobacter</em> são autótrofas porque</p>
+    <ol class="longas">
+      <li>a) fazem fotossíntese usando clorofila.</li>
+      <li>b) fixam o N₂ do ar em nódulos das raízes de leguminosas.</li>
+      <li>c) produzem matéria orgânica usando a energia da oxidação de compostos nitrogenados inorgânicos.</li>
+      <li>d) obtêm matéria orgânica pronta decompondo cadáveres.</li>
+      <li>e) realizam fermentação alcoólica.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Em um experimento, plantas receberam água com oxigênio marcado (oxigênio-18) e CO₂ comum. Em qual substância liberada pela planta o oxigênio-18 foi encontrado? Que etapa da fotossíntese explica esse resultado?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. B.</strong> O cloroplasto é a organela da fotossíntese. A mitocôndria faz a respiração celular.</div>
+  <div class="item"><strong>2. B.</strong> A afirmação incorreta é a B: a fase luminosa depende da fase química, que devolve ADP, Pi e NADP⁺ para serem recarregados. As outras estão corretas.</div>
+  <div class="item"><strong>3. A.</strong> II é falsa: o CO₂ entra principalmente pelos estômatos das folhas. IV é falsa: os açúcares são transportados pelo floema (líber), e não pelos vasos lenhosos (xilema).</div>
+  <div class="item"><strong>4. A.</strong> A planta renovou o ar: hoje sabemos que, com luz, ela libera O₂ pela fotossíntese, que o animal usa na respiração.</div>
+  <div class="item"><strong>5. B.</strong> I é falsa: as plantas também quebram carboidratos na respiração para obter ATP. III é falsa: a glicólise e a fermentação ocorrem no citosol.</div>
+  <div class="item"><strong>6. B.</strong> A clorofila absorve muito o azul e o vermelho e pouco o verde, que é refletido.</div>
+  <div class="item"><strong>7. C.</strong> A fotólise ocorre nos tilacoides; o ciclo de Calvin depende dos produtos da fase clara e não é exclusivo da noite; o O₂ vem da água; a fotofosforilação cíclica produz apenas ATP.</div>
+  <div class="item"><strong>8. B.</strong> Plantas de sombra compensam com pouca luz. Na mesma luz fraca, a heliófila fica abaixo do seu ponto de compensação e gasta mais do que produz.</div>
+  <div class="item"><strong>9. C.</strong> São bactérias nitrificantes quimiossintetizantes. A fixação de N₂ em nódulos é feita por outras bactérias, como o <em>Rhizobium</em>.</div>
+  <div class="item"><strong>10.</strong> O oxigênio-18 aparece no <strong>gás oxigênio (O₂)</strong> liberado. Isso acontece porque, na <strong>fase clara</strong>, a água é quebrada pela fotólise e seu oxigênio é liberado como O₂.</div>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,208 @@
+{
+ "nome": "1ano-microscopia-slides",
+ "titulo": "Microscopia e teoria celular",
+ "serie": "1º ano",
+ "tema": "microscopia",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Microscopia",
+   "sub": "Como descobrimos que a vida é feita de células",
+   "svg": "microscopio",
+   "notas": "Planejamento 2027, 2º trimestre (Microscopia e citologia). Abrir perguntando: qual é a menor coisa que você já viu? Fonte: Biologia Total (Jubilut), Microscopia I; IESDE Pré-vestibular, Biologia (Características gerais da célula).",
+   "tam": 110
+  },
+  {
+   "tipo": "l1",
+   "rot": "História",
+   "titulo": "Das lentes às células",
+   "svg": "hooke",
+   "legenda": "Cortiça observada por Hooke",
+   "itens": [
+    "**Robert Hooke** (1665): viu cavidades na cortiça e criou o termo **célula**",
+    "**Leeuwenhoek**: microscópio simples, primeiro a ver **microrganismos vivos**",
+    "O que Hooke viu eram **paredes de células mortas**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Microscopia I."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Microscópio óptico",
+   "titulo": "As partes",
+   "svg": "microscopio",
+   "legenda": "Usa luz visível e lentes",
+   "itens": [
+    "**Ocular** (perto do olho) e **objetivas** (perto da lâmina)",
+    "**Platina**, **condensador** e **fonte de luz**",
+    "**Parafusos** macrométrico e micrométrico: foco",
+    "Material **fino e transparente**; células **vivas**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Microscopia I. Mostrar a ficha 3D do microscópio."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Aumento",
+   "titulo": "Aumento total",
+   "tag": "Conta de prova",
+   "paragrafos": [
+    "**Aumento total = ocular × objetiva**.",
+    "Ex.: ocular 10× e objetiva 40× → **400×**. Com a objetiva de imersão (100×) → **1.000×**."
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Microscopia I."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Qualidade da imagem",
+   "titulo": "Aumento × resolução",
+   "cards": [
+    {
+     "t": "Aumento",
+     "txt": "Quantas vezes a imagem fica maior que o objeto"
+    },
+    {
+     "t": "Resolução",
+     "dest": true,
+     "svg": "lente",
+     "txt": "Capacidade de distinguir dois pontos próximos como separados"
+    }
+   ],
+   "notas": "Aumentar sem resolução só produz imagem maior e borrada. Olho humano: cerca de 0,1 mm; óptico: cerca de 0,2 µm. Fonte: Biologia Total (Jubilut), Microscopia I."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Microscópio eletrônico",
+   "titulo": "MET e MEV",
+   "cards": [
+    {
+     "t": "Transmissão (MET)",
+     "svg": "eletronico",
+     "itens": [
+      "Elétrons **atravessam** cortes finíssimos",
+      "Mostra o **interior** da célula"
+     ]
+    },
+    {
+     "t": "Varredura (MEV)",
+     "dest": true,
+     "itens": [
+      "Elétrons **varrem** a superfície",
+      "Imagens **tridimensionais** da superfície"
+     ]
+    }
+   ],
+   "notas": "Material morto, no vácuo; resolução muito maior que a do óptico. Fonte: Biologia Total (Jubilut), Microscopia I; IESDE Pré-vestibular, Biologia."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparação",
+   "titulo": "Óptico × eletrônico",
+   "cab": [
+    "",
+    "Óptico",
+    "Eletrônico"
+   ],
+   "linhas": [
+    [
+     "Feixe",
+     "**Luz**",
+     "**Elétrons**"
+    ],
+    [
+     "Resolução",
+     "Cerca de 0,2 µm",
+     "Até cerca de 1 nm ou menos"
+    ],
+    [
+     "Material vivo",
+     "**Sim**",
+     "**Não**"
+    ],
+    [
+     "Cores",
+     "Corantes",
+     "Imagens em preto e branco (cores são artificiais)"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Microscopia I. Valores de resolução são aproximados."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Unidades",
+   "titulo": "Medindo o muito pequeno",
+   "svg": "escala",
+   "legenda": "Do milímetro ao nanômetro",
+   "itens": [
+    "1 **µm** (micrômetro) = 0,001 mm",
+    "1 **nm** (nanômetro) = 0,001 µm",
+    "Bactérias: cerca de **1 a 10 µm**",
+    "Vírus: dezenas a centenas de **nm**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Microscopia I; IESDE Pré-vestibular, Biologia.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Teoria celular",
+   "titulo": "Como ela se formou",
+   "passos": [
+    [
+     "Hooke, 1665",
+     "Termo \"célula\""
+    ],
+    [
+     "Schleiden, 1838",
+     "Plantas são feitas de células"
+    ],
+    [
+     "Schwann, 1839",
+     "Animais também"
+    ],
+    [
+     "Virchow, 1858",
+     "Toda célula vem de outra"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 07 A célula; IESDE Pré-vestibular, Biologia. Datas conferidas em mais de uma fonte."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Teoria celular",
+   "titulo": "Os postulados",
+   "minis": [
+    [
+     "Todo ser vivo",
+     "É formado por células"
+    ],
+    [
+     "Unidade",
+     "A célula é a unidade estrutural e funcional"
+    ],
+    [
+     "Origem",
+     "Toda célula vem de outra preexistente"
+    ],
+    [
+     "Exceção",
+     "Vírus: acelulares"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 07 A célula."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Aumento total = **ocular × objetiva**",
+    "Resolução ≠ aumento",
+    "Eletrônico: **não** vê células vivas",
+    "Hooke viu células **mortas** (cortiça)",
+    "Virchow: **toda célula vem de outra**",
+    "Vírus **não** são células"
+   ],
+   "notas": "Indicar flashcards, mapa mental e a ficha 3D do microscópio no Biochamps."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

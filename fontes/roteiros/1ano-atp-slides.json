@@ -1,0 +1,174 @@
+{
+ "nome": "1ano-atp-slides",
+ "titulo": "Energia e ATP",
+ "serie": "1º ano",
+ "tema": "atp",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Energia e ATP",
+   "sub": "Como a célula guarda e gasta energia",
+   "svg": "ciclo",
+   "notas": "Planejamento 2027, 2º trimestre (Metabolismo energético). Fonte: Biologia Total (Jubilut), 13 Mitocôndria e ATP.",
+   "tam": 110
+  },
+  {
+   "tipo": "cards",
+   "rot": "Metabolismo",
+   "titulo": "Construir e quebrar",
+   "cards": [
+    {
+     "t": "Anabolismo",
+     "svg": "metabolismo",
+     "itens": [
+      "**Síntese**",
+      "**Consome** energia",
+      "Fotossíntese, síntese de proteínas"
+     ]
+    },
+    {
+     "t": "Catabolismo",
+     "dest": true,
+     "itens": [
+      "**Degradação**",
+      "**Libera** energia",
+      "Respiração, fermentação"
+     ]
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 13 Mitocôndria e ATP."
+  },
+  {
+   "tipo": "l1",
+   "rot": "ATP",
+   "titulo": "A moeda de energia",
+   "svg": "atp",
+   "legenda": "Adenosina trifosfato",
+   "itens": [
+    "**Adenina + ribose** = adenosina",
+    "**Três fosfatos**",
+    "É um **nucleotídeo**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 13 Mitocôndria e ATP."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Hidrólise",
+   "titulo": "Liberando energia",
+   "tag": "Reação-chave",
+   "paragrafos": [
+    "**ATP + H₂O → ADP + Pi + energia**",
+    "O caminho inverso, **ADP + Pi + energia → ATP**, é a **fosforilação**."
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 13 Mitocôndria e ATP. Cerca de 7,3 kcal/mol em condições padrão."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Usos",
+   "titulo": "Onde o ATP é gasto",
+   "minis": [
+    [
+     "Movimento",
+     "Contração muscular, cílios, flagelos"
+    ],
+    [
+     "Transporte ativo",
+     "Bomba de sódio e potássio"
+    ],
+    [
+     "Síntese",
+     "Proteínas, DNA, polissacarídeos"
+    ],
+    [
+     "Outros",
+     "Impulso nervoso, bioluminescência"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 13 Mitocôndria e ATP."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Produção de ATP",
+   "titulo": "Três formas de fosforilar",
+   "cab": [
+    "Processo",
+    "Energia",
+    "Onde"
+   ],
+   "linhas": [
+    [
+     "Fotofosforilação",
+     "Luz",
+     "Tilacoides do cloroplasto"
+    ],
+    [
+     "Fosforilação oxidativa",
+     "Elétrons de NADH e FADH₂",
+     "Cristas da mitocôndria"
+    ],
+    [
+     "Nível de substrato",
+     "Reações químicas",
+     "Citosol e matriz"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 13 Mitocôndria e ATP."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Transportadores",
+   "titulo": "Levando hidrogênios",
+   "cards": [
+    {
+     "t": "NAD e FAD",
+     "txt": "Respiração e fermentação (NADH, FADH₂)"
+    },
+    {
+     "t": "NADP",
+     "dest": true,
+     "txt": "Fotossíntese (NADPH)"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 13 Mitocôndria e ATP."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Nutrição",
+   "titulo": "Autótrofos × heterótrofos",
+   "cards": [
+    {
+     "t": "Autótrofos",
+     "svg": "autotrofo",
+     "itens": [
+      "Produzem matéria orgânica",
+      "**Fotossintetizantes** e **quimiossintetizantes**"
+     ]
+    },
+    {
+     "t": "Heterótrofos",
+     "dest": true,
+     "svg": "heterotrofo",
+     "itens": [
+      "Obtêm matéria orgânica pronta",
+      "Animais, fungos, muitos protistas e bactérias"
+     ]
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 13 Mitocôndria e ATP; 14 Fermentação e Quimiossíntese."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "ATP **não é reserva**: glicogênio, amido e gordura são",
+    "Plantas **também respiram**",
+    "Fosforilação = **forma** ATP; hidrólise = **gasta**",
+    "NADP só na **fotossíntese**"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D ATP, a moeda de energia."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}
