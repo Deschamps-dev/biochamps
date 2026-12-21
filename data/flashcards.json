@@ -2347,6 +2347,92 @@
           "img": "bacterias/antibiotico.svg"
         }
       ]
+    },
+    {
+      "id": "2ano-protistas",
+      "titulo": "Protistas e protozooses",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "material": "2ano-protistas-apostila",
+      "capa": "protistas/paramecio.svg",
+      "descricao": "Protozoários, algas e protozooses: agentes, transmissão e prevenção.",
+      "cartoes": [
+        {
+          "f": "O que são protistas?",
+          "v": "Eucariontes uni ou multicelulares simples, sem tecidos verdadeiros: protozoários e algas.",
+          "img": "protistas/paramecio.svg"
+        },
+        {
+          "f": "Protozoário × alga?",
+          "v": "Protozoário: unicelular heterótrofo. Alga: fotossintetizante, uni ou multicelular.",
+          "img": "protistas/alga.svg"
+        },
+        {
+          "f": "Para que serve o vacúolo contrátil?",
+          "v": "Elimina o excesso de água que entra por osmose nos protozoários de água doce.",
+          "img": "protistas/paramecio.svg"
+        },
+        {
+          "f": "Como a ameba se alimenta?",
+          "v": "Por fagocitose: envolve o alimento com pseudópodes e o digere num vacúolo digestivo.",
+          "img": "protistas/ameba.svg"
+        },
+        {
+          "f": "Quatro grupos de protozoários?",
+          "v": "Rizópodes (pseudópodes), flagelados, ciliados e esporozoários (sem locomoção).",
+          "img": "protistas/flagelado.svg"
+        },
+        {
+          "f": "Macronúcleo e micronúcleo?",
+          "v": "No paramécio: o macronúcleo comanda a célula; o micronúcleo atua na reprodução e na conjugação.",
+          "img": "protistas/paramecio.svg"
+        },
+        {
+          "f": "Agente e vetor da doença de Chagas?",
+          "v": "Trypanosoma cruzi; barbeiro (triatomíneo).",
+          "img": "protistas/flagelado.svg"
+        },
+        {
+          "f": "Como o barbeiro transmite Chagas?",
+          "v": "Pelas fezes deixadas perto da picada, não pela saliva. Também há transmissão oral (açaí, caldo de cana).",
+          "img": "protistas/flagelado.svg"
+        },
+        {
+          "f": "Agente e vetor da malária?",
+          "v": "Plasmodium; fêmea do mosquito Anopheles (mosquito-prego).",
+          "img": "protistas/mosquito.svg"
+        },
+        {
+          "f": "Por que a febre da malária é cíclica?",
+          "v": "As hemácias infectadas se rompem ao mesmo tempo, a cada 48 h (vivax) ou 72 h (malariae).",
+          "img": "protistas/mosquito.svg"
+        },
+        {
+          "f": "Leishmaniose: vetor e formas?",
+          "v": "Mosquito-palha. Tegumentar (feridas na pele) e visceral (calazar, cão como reservatório).",
+          "img": "protistas/mosquito.svg"
+        },
+        {
+          "f": "Como se pega amebíase e giardíase?",
+          "v": "Ingerindo cistos em água ou alimentos contaminados por fezes.",
+          "img": "protistas/agua.svg"
+        },
+        {
+          "f": "Como prevenir amebíase e giardíase?",
+          "v": "Saneamento básico, água filtrada ou fervida, lavar mãos e alimentos.",
+          "img": "protistas/agua.svg"
+        },
+        {
+          "f": "Toxoplasmose: como se pega?",
+          "v": "Carne crua ou malpassada, ou água, terra e verduras com fezes de gato. Grave na gestação.",
+          "img": "protistas/agua.svg"
+        },
+        {
+          "f": "O que é a maré vermelha?",
+          "v": "Proliferação de dinoflagelados; toxinas matam peixes e contaminam mariscos.",
+          "img": "protistas/alga.svg"
+        }
+      ]
     }
   ]
 }

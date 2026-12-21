@@ -650,6 +650,18 @@
       "capa": "materiais/capas/2ano-bacterias-apostila.jpg",
       "paginas": 14,
       "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-protistas-apostila",
+      "titulo": "Apostila: Protistas e protozooses",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "descricao": "Reino Protista, características dos protozoários (vacúolo contrátil, cistos, reprodução), rizópodes, flagelados, ciliados e esporozoários, protozooses (Chagas, malária, leishmanioses, amebíase, giardíase, toxoplasmose e tricomoníase) com transmissão e prevenção, grupos de algas e sua importância, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-protistas-apostila.pdf",
+      "capa": "materiais/capas/2ano-protistas-apostila.jpg",
+      "paginas": 13,
+      "data": "2026-12-21"
     }
   ]
 }

@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Protistas e protozooses · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:paramecio}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:33pt">Protistas e<br>protozooses</h1>
+    <div class="barra">Reinos biológicos · Protozoários, algas e doenças</div>
+    <p class="sub">Eucariontes simples que vivem na água, no solo e dentro de outros seres vivos.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O Reino Protista</li>
+    <li>Protozoários: características gerais</li>
+    <li>Os grupos de protozoários</li>
+    <li>Protozooses transmitidas por insetos: Chagas, malária e leishmanioses</li>
+    <li>Protozooses ligadas à água e aos alimentos: amebíase, giardíase e toxoplasmose</li>
+    <li>As algas</li>
+    <li>A importância das algas</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta apostila continua o 2º trimestre (<strong>Reinos biológicos e processos infectocontagiosos</strong>), logo depois de <strong>Bactérias e arqueas</strong>. Nas protozooses, preste atenção em três perguntas: <strong>quem causa</strong>, <strong>como se transmite</strong> e <strong>como se previne</strong>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O Reino Protista</h2></div>
+  <p>O <strong>Reino Protista</strong> (ou Protoctista) reúne os <strong>eucariontes</strong> que não são fungos, plantas nem animais. São seres <strong>unicelulares</strong> ou <strong>multicelulares simples</strong>, sem tecidos verdadeiros. A maioria vive na água ou em ambientes úmidos, e muitos vivem dentro de outros organismos.</p>
+  <p>Costumamos dividir os protistas em dois grandes conjuntos:</p>
+  <div class="ciclos">
+    <div class="ciclo">
+      <h4>Protozoários</h4>
+      <ol>
+        <li>Unicelulares e <strong>heterótrofos</strong>.</li>
+        <li>Muitos se movem com pseudópodes, flagelos ou cílios.</li>
+        <li>Exemplos: amebas, paramécios, tripanossomos, plasmódios.</li>
+      </ol>
+    </div>
+    <div class="ciclo g">
+      <h4>Algas</h4>
+      <ol>
+        <li>Unicelulares ou multicelulares, <strong>autótrofas</strong> (fazem fotossíntese).</li>
+        <li>Têm cloroplastos e clorofila.</li>
+        <li>Exemplos: diatomáceas, dinoflagelados, algas verdes, pardas e vermelhas.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O Reino Protista <strong>não é um grupo natural</strong>: ele junta seres que não têm um ancestral comum exclusivo. Algumas algas verdes, por exemplo, são mais aparentadas das plantas do que de outros protistas. Mesmo assim, a divisão ainda é muito usada no ensino médio e nos vestibulares.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Cianobactérias não são algas.</strong> Elas fazem fotossíntese, mas são <strong>procariontes</strong> (domínio Bacteria). Algas são eucariontes, com núcleo e cloroplastos.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Protozoários: características gerais</h2></div>
+  <p>Os protozoários (do grego <em>protos</em>, primeiro, e <em>zoon</em>, animal) são <strong>unicelulares eucariontes heterótrofos</strong>. Uma única célula faz tudo: obtém alimento, digere, elimina resíduos, se move e se reproduz.</p>
+  <div class="fig">
+    <div class="arte">{{svg:ameba}}</div>
+    <div class="leg"><strong>Ameba.</strong> Emite <strong>pseudópodes</strong> (projeções do citoplasma) para se mover e para envolver o alimento. A partícula englobada fica num <strong>vacúolo digestivo</strong>, onde é digerida por enzimas dos lisossomos. Esse processo é a <strong>fagocitose</strong>.</div>
+  </div>
+  <h3>Vida livre ou parasita</h3>
+  <p>Muitos protozoários são de <strong>vida livre</strong>: vivem em rios, lagos, mares e no solo úmido, onde comem bactérias, algas e outros protozoários. Outros são <strong>mutualísticos</strong>, como os que vivem no intestino dos cupins e digerem a celulose da madeira. E alguns são <strong>parasitas</strong> e causam as <strong>protozooses</strong>.</p>
+  <h3>O vacúolo contrátil</h3>
+  <p>Na água doce, a água entra o tempo todo na célula por osmose, porque o citoplasma é mais concentrado (hipertônico) que o meio. Os protozoários de água doce têm <strong>vacúolos contráteis</strong> (ou pulsáteis), que bombeiam o excesso de água para fora e evitam que a célula estoure. Protozoários marinhos e parasitas geralmente não têm essa estrutura, pois vivem em meios com concentração parecida com a do citoplasma.</p>
+  <h3>Reprodução</h3>
+  <ul class="marcadores">
+    <li><strong>Divisão binária</strong> (bipartição): a forma mais comum. A célula divide o núcleo por mitose e depois o citoplasma.</li>
+    <li><strong>Divisão múltipla</strong> (esquizogonia): o núcleo se divide várias vezes e depois o citoplasma se separa em muitas células. Ocorre no plasmódio da malária.</li>
+    <li><strong>Conjugação</strong>: nos ciliados, dois indivíduos se unem e trocam micronúcleos. Não forma novos indivíduos na hora, mas aumenta a variabilidade genética.</li>
+  </ul>
+  <h3>Cistos</h3>
+  <p>Em condições desfavoráveis, muitos protozoários formam <strong>cistos</strong>: a célula fica inativa, envolta por uma parede resistente. É na forma de cisto que a ameba e a giárdia passam de uma pessoa para outra pela água e pelos alimentos.</p>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Os grupos de protozoários</h2></div>
+  <p>A classificação tradicional, cobrada nos vestibulares, separa os protozoários pela <strong>forma de locomoção</strong>:</p>
+  <table>
+    <thead><tr><th style="width:22%">Grupo</th><th style="width:30%">Locomoção</th><th>Exemplos</th></tr></thead>
+    <tbody>
+      <tr><td>Rizópodes (sarcodinos)</td><td><strong>Pseudópodes</strong></td><td>Amebas de vida livre; <em>Entamoeba histolytica</em> (amebíase); foraminíferos e radiolários, com carapaça</td></tr>
+      <tr><td>Flagelados (mastigóforos)</td><td><strong>Flagelos</strong></td><td><em>Trypanosoma cruzi</em> (doença de Chagas), <em>Leishmania</em> (leishmanioses), <em>Giardia lamblia</em> (giardíase), <em>Trichomonas vaginalis</em> (tricomoníase)</td></tr>
+      <tr><td>Ciliados</td><td><strong>Cílios</strong></td><td><em>Paramecium</em>; <em>Balantidium coli</em> (balantidíase)</td></tr>
+      <tr><td>Esporozoários (apicomplexos)</td><td><strong>Sem estrutura</strong> de locomoção</td><td><em>Plasmodium</em> (malária), <em>Toxoplasma gondii</em> (toxoplasmose). Todos são parasitas.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte verde">{{svg:paramecio}}</div>
+    <div class="leg"><strong>Paramécio.</strong> Coberto de <strong>cílios</strong>, que o movem e levam alimento ao <strong>citóstoma</strong> (a "boca" da célula). Tem dois tipos de núcleo: o <strong>macronúcleo</strong>, que comanda o dia a dia da célula, e o <strong>micronúcleo</strong>, ligado à reprodução. Os vacúolos contráteis ficam nas pontas.</div>
+  </div>
+  <div class="figs3">
+    <div><div class="arte">{{svg:ameba}}</div><strong>Rizópode</strong>Pseudópodes: movimento e fagocitose.</div>
+    <div><div class="arte">{{svg:flagelado}}</div><strong>Flagelado</strong>Tripanossomo, com flagelo e membrana ondulante.</div>
+    <div><div class="arte">{{svg:paramecio}}</div><strong>Ciliado</strong>Paramécio, com milhares de cílios.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Questões costumam pedir a relação <strong>grupo → locomoção → doença</strong>. Memorize: <strong>flagelados</strong> causam Chagas, leishmanioses, giardíase e tricomoníase; <strong>esporozoários</strong> causam malária e toxoplasmose; o <strong>rizópode</strong> <em>Entamoeba</em> causa a amebíase.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Protozooses transmitidas por insetos</h2></div>
+  <p>Nessas doenças, um inseto atua como <strong>vetor</strong>: ele leva o protozoário de um hospedeiro para outro.</p>
+  <h3>Doença de Chagas</h3>
+  <p>Causada pelo flagelado <strong><em>Trypanosoma cruzi</em></strong>, descrita em 1909 pelo médico brasileiro <strong>Carlos Chagas</strong>. O vetor é o <strong>barbeiro</strong> (triatomíneo), um inseto que se alimenta de sangue e se esconde em frestas de casas de <strong>pau a pique</strong> (taipa), em galinheiros e em ninhos.</p>
+  <ul class="marcadores">
+    <li><strong>Transmissão vetorial</strong>: o barbeiro pica, geralmente à noite, e <strong>defeca perto da picada</strong>. O tripanossomo está nas <strong>fezes</strong> e entra quando a pessoa coça o local ou pelas mucosas, como a dos olhos. A picada em si não transmite o parasita.</li>
+    <li><strong>Transmissão oral</strong>: ingestão de alimentos contaminados com o barbeiro ou suas fezes, como <strong>caldo de cana</strong> e <strong>açaí</strong> mal processados. Hoje é a forma mais comum de novos casos no Brasil, com surtos principalmente na Amazônia.</li>
+    <li>Outras formas: <strong>transfusão de sangue</strong> e transplante de órgãos, da <strong>mãe para o bebê</strong> (congênita) e acidentes de laboratório.</li>
+  </ul>
+  <p>Na fase crônica, que pode surgir anos depois, o parasita lesa o coração e o tubo digestório: <strong>aumento do coração</strong> (cardiomegalia), insuficiência cardíaca, <strong>megaesôfago</strong> e <strong>megacólon</strong>.</p>
+  <p><strong>Prevenção</strong>: casas de alvenaria com paredes rebocadas, controle do barbeiro com inseticidas, boas práticas de higiene no preparo do açaí e do caldo de cana e triagem do sangue doado.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Na doença de Chagas, o parasita está nas <strong>fezes</strong> do barbeiro, e não na saliva. Também <strong>não existe vacina</strong> contra a doença de Chagas.</p>
+  </div>
+  <h3>Malária</h3>
+  <p>Causada por esporozoários do gênero <strong><em>Plasmodium</em></strong>. No Brasil predominam <em>P. vivax</em> e <em>P. falciparum</em> (a forma mais grave); há também <em>P. malariae</em>. O vetor é a <strong>fêmea do mosquito <em>Anopheles</em></strong> (mosquito-prego). Quase todos os casos brasileiros ocorrem na <strong>Amazônia</strong>.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:mosquito}}</div>
+    <div class="leg"><strong>O ciclo no ser humano.</strong> O mosquito injeta o plasmódio na picada. O parasita vai primeiro para o <strong>fígado</strong>, multiplica-se e depois invade as <strong>hemácias</strong>. Dentro delas, divide-se de novo, e as hemácias se rompem ao mesmo tempo, liberando novos parasitas e substâncias que causam <strong>febre alta e calafrios</strong>.</div>
+  </div>
+  <p>Como as hemácias se rompem de forma sincronizada, as crises de febre se repetem em intervalos: a cada <strong>48 horas</strong> no <em>P. vivax</em> (febre terçã) e a cada <strong>72 horas</strong> no <em>P. malariae</em> (febre quartã). No <em>P. falciparum</em> as febres podem ser irregulares. A destruição das hemácias causa <strong>anemia</strong>.</p>
+  <p>O ser humano é o <strong>hospedeiro intermediário</strong> (onde o parasita se reproduz de forma assexuada), e o mosquito é o <strong>hospedeiro definitivo</strong> (onde ocorre a reprodução sexuada).</p>
+  <p><strong>Prevenção</strong>: mosquiteiros e telas, repelentes, roupas compridas ao entardecer, controle de criadouros e <strong>diagnóstico e tratamento rápidos</strong> dos doentes, que deixam de ser fonte de infecção para os mosquitos.</p>
+  <h3>Leishmanioses</h3>
+  <p>Causadas por flagelados do gênero <strong><em>Leishmania</em></strong> e transmitidas pela picada da fêmea do <strong>mosquito-palha</strong> (flebotomíneo, também chamado de birigui ou tatuquira), que se cria em locais com <strong>matéria orgânica</strong> úmida, como folhas e restos de frutas no quintal.</p>
+  <table>
+    <thead><tr><th style="width:26%">Forma</th><th>O que causa</th></tr></thead>
+    <tbody>
+      <tr><td>Tegumentar (cutânea)</td><td><strong>Feridas na pele</strong> que demoram a cicatrizar ("úlcera de Bauru") e, às vezes, lesões no nariz e na boca.</td></tr>
+      <tr><td>Visceral (calazar)</td><td>Atinge <strong>fígado, baço</strong> e medula óssea: febre prolongada, emagrecimento, barriga aumentada. Pode matar sem tratamento. O <strong>cão</strong> é o principal reservatório nas cidades.</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Prevenção</strong>: repelentes, telas de malha fina, limpeza de quintais (retirar folhas e restos orgânicos) e coleiras repelentes nos cães.</p>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Protozooses ligadas à água e aos alimentos</h2></div>
+  <p>Nessas doenças não há vetor. A pessoa se contamina ao <strong>ingerir cistos</strong> presentes em água ou alimentos contaminados com <strong>fezes</strong> (transmissão fecal-oral).</p>
+  <table>
+    <thead><tr><th style="width:18%">Doença</th><th style="width:22%">Agente</th><th>Como pega e o que causa</th></tr></thead>
+    <tbody>
+      <tr><td>Amebíase</td><td><em>Entamoeba histolytica</em> (rizópode)</td><td>Ingestão de cistos. Lesa o intestino grosso: <strong>disenteria</strong> (diarreia com muco e sangue) e cólicas. Pode chegar ao fígado e formar abscessos.</td></tr>
+      <tr><td>Giardíase</td><td><em>Giardia lamblia</em> (flagelado)</td><td>Ingestão de cistos. O parasita se prende à parede do intestino delgado: diarreia, gases, dor abdominal e <strong>má absorção</strong> de nutrientes. Muito comum em crianças.</td></tr>
+      <tr><td>Toxoplasmose</td><td><em>Toxoplasma gondii</em> (esporozoário)</td><td>Ingestão de <strong>carne crua ou malpassada</strong> com cistos, ou de água, verduras e terra contaminadas com fezes de <strong>gatos</strong> (hospedeiros definitivos). Grave na <strong>gestação</strong>: pode passar ao feto e causar lesões nos olhos e no cérebro.</td></tr>
+      <tr><td>Tricomoníase</td><td><em>Trichomonas vaginalis</em> (flagelado)</td><td>Infecção sexualmente transmissível (IST). Corrimento e irritação genital; muitos homens não têm sintomas. Prevenção: preservativo.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte">{{svg:agua}}</div>
+    <div class="leg"><strong>Prevenção de amebíase e giardíase.</strong> <strong>Saneamento básico</strong> (água tratada e esgoto coletado), beber água <strong>filtrada ou fervida</strong>, lavar bem as mãos e higienizar frutas e verduras consumidas cruas.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Gestantes fazem exame de sangue para toxoplasmose no pré-natal. Quem nunca teve contato com o parasita deve evitar carne crua ou malpassada, lavar bem verduras e, se tiver gato, pedir a outra pessoa que limpe a caixa de areia.</p>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Separe as doenças pelo modo de prevenção. <strong>Vetor</strong> (Chagas, malária, leishmanioses): combater o inseto e se proteger das picadas. <strong>Fecal-oral</strong> (amebíase, giardíase): saneamento e higiene. Questões do ENEM frequentemente pedem a medida de prevenção correta para cada doença.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>As algas</h2></div>
+  <p>As algas são protistas <strong>autótrofos fotossintetizantes</strong>. Têm clorofila <em>a</em> e outros pigmentos, que dão a cor de cada grupo. Podem ser unicelulares, coloniais ou multicelulares, mas nunca formam tecidos verdadeiros, raízes, caules ou folhas: o corpo de uma alga multicelular é chamado de <strong>talo</strong>.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:alga}}</div>
+    <div class="leg"><strong>Duas algas bem diferentes.</strong> À esquerda, uma <strong>diatomácea</strong>, unicelular, com carapaça de sílica formada por duas metades que se encaixam. À direita, uma <strong>alga parda</strong> multicelular, com talo que pode passar de dezenas de metros nas grandes algas marinhas (<em>kelps</em>).</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:22%">Grupo</th><th style="width:22%">Organização</th><th>Características</th></tr></thead>
+    <tbody>
+      <tr><td>Euglenas</td><td>Unicelulares</td><td>Flagelo e mancha ocelar (sensível à luz). Fazem fotossíntese, mas no escuro podem viver como heterótrofas.</td></tr>
+      <tr><td>Diatomáceas</td><td>Unicelulares</td><td>Carapaça de <strong>sílica</strong>. Grande parte do fitoplâncton. Seus restos formam o diatomito, usado em filtros e abrasivos.</td></tr>
+      <tr><td>Dinoflagelados</td><td>Unicelulares</td><td>Dois flagelos. Algumas espécies causam a <strong>maré vermelha</strong>; outras são bioluminescentes ou vivem nos corais.</td></tr>
+      <tr><td>Algas verdes (clorofíceas)</td><td>Uni ou multicelulares</td><td>Clorofilas <em>a</em> e <em>b</em>, reserva de <strong>amido</strong>, parede de <strong>celulose</strong>: as mesmas características das plantas, que surgiram de um grupo de algas verdes. Ex.: alface-do-mar (<em>Ulva</em>).</td></tr>
+      <tr><td>Algas pardas (feofíceas)</td><td>Multicelulares</td><td>Pigmento marrom (fucoxantina). Quase todas marinhas. Fornecem os <strong>alginatos</strong>, usados como espessantes.</td></tr>
+      <tr><td>Algas vermelhas (rodofíceas)</td><td>Multicelulares (a maioria)</td><td>Pigmentos vermelhos (ficoeritrina) que captam luz em águas mais fundas. Fornecem <strong>ágar</strong> e <strong>carragenana</strong>.</td></tr>
+    </tbody>
+  </table>
+  <h3>Reprodução</h3>
+  <p>As algas unicelulares se reproduzem principalmente por divisão binária. Muitas algas multicelulares alternam uma geração que produz esporos com outra que produz gametas: é a <strong>alternância de gerações</strong> (metagênese), que você vai rever nas plantas.</p>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>A importância das algas</h2></div>
+  <ul class="marcadores">
+    <li><strong>Base das cadeias alimentares aquáticas</strong>: as algas microscópicas do <strong>fitoplâncton</strong> são os principais produtores de mares, rios e lagos.</li>
+    <li><strong>Oxigênio</strong>: o fitoplâncton marinho (algas e cianobactérias) faz uma grande parte da fotossíntese do planeta. A maior parte do oxigênio que respiramos não vem das florestas, e sim dos oceanos.</li>
+    <li><strong>Alimentos e indústria</strong>: algas como a nori são consumidas na culinária japonesa. Ágar (meio de cultura de bactérias, gelatinas), carragenana e alginatos (sorvetes, cremes, pasta de dente).</li>
+    <li><strong>Pesquisa</strong>: algas são estudadas para produzir biocombustíveis.</li>
+  </ul>
+  <h3>Maré vermelha</h3>
+  <p>Quando a água fica rica em nutrientes e quente, alguns <strong>dinoflagelados</strong> se multiplicam muito e podem deixar a água avermelhada. Várias espécies produzem <strong>toxinas</strong>, que matam peixes e se acumulam em <strong>mariscos, ostras e mexilhões</strong>. Quem come esses frutos do mar contaminados pode ter intoxicações graves.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Os recifes de coral dependem de dinoflagelados que vivem dentro das células dos corais e fazem fotossíntese. Quando a água esquenta demais, os corais expulsam essas algas e ficam brancos: é o <strong>branqueamento</strong> dos corais, ligado ao aquecimento global.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>As algas fazem fotossíntese, mas também <strong>respiram</strong>, como todos os eucariontes. E não confunda a maré vermelha (proliferação de algas) com a <strong>eutrofização</strong> em geral, que pode envolver cianobactérias e algas e reduz o oxigênio da água.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Protistas: <strong>eucariontes</strong> uni ou multicelulares simples, sem tecidos. Grupo <strong>artificial</strong>, que reúne protozoários e algas.</li>
+      <li>Protozoários: unicelulares <strong>heterótrofos</strong>. Vacúolo contrátil nos de água doce. Cistos de resistência.</li>
+      <li>Grupos: <strong>rizópodes</strong> (pseudópodes), <strong>flagelados</strong>, <strong>ciliados</strong> (paramécio: macro e micronúcleo) e <strong>esporozoários</strong> (sem locomoção, parasitas).</li>
+      <li><strong>Chagas</strong>: <em>T. cruzi</em>; fezes do <strong>barbeiro</strong> ou alimentos contaminados (açaí, caldo de cana); lesa coração e tubo digestório.</li>
+      <li><strong>Malária</strong>: <em>Plasmodium</em>; fêmea do <strong><em>Anopheles</em></strong>; fígado e hemácias; febre em ciclos; Amazônia.</li>
+      <li><strong>Leishmanioses</strong>: <em>Leishmania</em>; <strong>mosquito-palha</strong>; tegumentar (feridas) e visceral (calazar; cão reservatório).</li>
+      <li><strong>Amebíase e giardíase</strong>: ingestão de cistos; prevenção com <strong>saneamento</strong>, água filtrada ou fervida e higiene.</li>
+      <li><strong>Toxoplasmose</strong>: carne malpassada e fezes de gato; perigosa na gestação. <strong>Tricomoníase</strong>: IST.</li>
+      <li>Algas: fotossintetizantes, corpo em <strong>talo</strong>. Diatomáceas, dinoflagelados (maré vermelha), euglenas, verdes, pardas e vermelhas.</li>
+      <li>Fitoplâncton: base das cadeias aquáticas e grande produtor de <strong>O₂</strong>. Algas verdes deram origem às plantas.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Os protozoários e as algas unicelulares, reunidos no Reino Protista, têm em comum o fato de serem</p>
+    <ol class="longas">
+      <li>a) procariontes e autótrofos.</li>
+      <li>b) eucariontes, sem tecidos verdadeiros.</li>
+      <li>c) procariontes e heterótrofos.</li>
+      <li>d) eucariontes com parede de quitina.</li>
+      <li>e) seres sem membrana plasmática.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span>Um paramécio de água doce foi colocado numa solução mais concentrada que seu citoplasma. É esperado que seus vacúolos contráteis</p>
+    <ol class="longas">
+      <li>a) aumentem a frequência de pulsação.</li>
+      <li>b) diminuam a frequência de pulsação.</li>
+      <li>c) passem a fazer fagocitose.</li>
+      <li>d) se transformem em cílios.</li>
+      <li>e) passem a produzir gametas.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span>Associe corretamente o protozoário à sua estrutura de locomoção:</p>
+    <ol class="longas">
+      <li>a) <em>Plasmodium</em>: flagelos.</li>
+      <li>b) <em>Paramecium</em>: pseudópodes.</li>
+      <li>c) <em>Trypanosoma cruzi</em>: flagelo.</li>
+      <li>d) <em>Entamoeba histolytica</em>: cílios.</li>
+      <li>e) <em>Giardia lamblia</em>: nenhuma estrutura.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span>Em 2005, um surto de doença de Chagas atingiu pessoas que tomaram caldo de cana num quiosque de Santa Catarina. Nesse caso, a transmissão ocorreu</p>
+    <ol class="longas">
+      <li>a) pela saliva do barbeiro, no momento da picada.</li>
+      <li>b) pela ingestão do parasita junto com o alimento contaminado.</li>
+      <li>c) pela picada do mosquito <em>Anopheles</em>.</li>
+      <li>d) pela ingestão de cistos de ameba.</li>
+      <li>e) por transfusão de sangue.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span>Na malária, as crises de febre e calafrios que se repetem em intervalos regulares coincidem com</p>
+    <ol class="longas">
+      <li>a) a picada de novos mosquitos.</li>
+      <li>b) a multiplicação do parasita no fígado.</li>
+      <li>c) o rompimento simultâneo das hemácias infectadas.</li>
+      <li>d) a formação de cistos no intestino.</li>
+      <li>e) a reprodução sexuada do parasita no sangue humano.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span>Uma prefeitura quer reduzir os casos de leishmaniose visceral num bairro. A medida mais adequada é</p>
+    <ol class="longas">
+      <li>a) clorar a água das caixas-d'água.</li>
+      <li>b) vacinar a população contra o calazar com a BCG.</li>
+      <li>c) limpar quintais, retirando folhas e restos orgânicos, e proteger os cães com coleiras repelentes.</li>
+      <li>d) substituir casas de taipa por alvenaria para eliminar o barbeiro.</li>
+      <li>e) distribuir antibióticos para toda a população.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>Amebíase e giardíase têm em comum</p>
+    <ol class="longas">
+      <li>a) a transmissão por insetos vetores.</li>
+      <li>b) a transmissão pela ingestão de cistos em água ou alimentos contaminados.</li>
+      <li>c) o fato de serem causadas por bactérias.</li>
+      <li>d) a prevenção por meio de vacinas.</li>
+      <li>e) o fato de o cão ser o principal reservatório.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>As algas verdes são consideradas o grupo do qual se originaram as plantas porque, como elas, apresentam</p>
+    <ol class="longas">
+      <li>a) carapaça de sílica e fucoxantina.</li>
+      <li>b) clorofilas <em>a</em> e <em>b</em>, reserva de amido e parede de celulose.</li>
+      <li>c) raízes, caules e folhas verdadeiros.</li>
+      <li>d) nutrição heterotrófica por fagocitose.</li>
+      <li>e) células procarióticas.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Explique o que é a maré vermelha e por que ela pode ser perigosa para quem consome frutos do mar.</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Cite duas formas de transmissão da doença de Chagas e uma medida de prevenção para cada uma.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. B.</strong> Todos os protistas são eucariontes e não formam tecidos verdadeiros. Protozoários são heterótrofos e algas são autótrofas; quitina é característica dos fungos.</div>
+  <div class="item"><strong>2. B.</strong> Num meio hipertônico, o paramécio perde água em vez de ganhar. O vacúolo contrátil, que elimina o excesso de água, passa a trabalhar menos.</div>
+  <div class="item"><strong>3. C.</strong> O tripanossomo é flagelado. O plasmódio não tem estrutura de locomoção, o paramécio tem cílios, a ameba tem pseudópodes e a giárdia tem flagelos.</div>
+  <div class="item"><strong>4. B.</strong> É a transmissão oral: barbeiros ou suas fezes foram moídos com a cana. O parasita nunca está na saliva do barbeiro; na transmissão vetorial, ele está nas fezes.</div>
+  <div class="item"><strong>5. C.</strong> Os parasitas se multiplicam dentro das hemácias, que se rompem ao mesmo tempo, liberando parasitas e substâncias que provocam a febre. A reprodução sexuada ocorre no mosquito.</div>
+  <div class="item"><strong>6. C.</strong> O mosquito-palha se cria em matéria orgânica úmida, e o cão é o principal reservatório urbano. Barbeiro e casas de taipa se relacionam à doença de Chagas; BCG é a vacina da tuberculose.</div>
+  <div class="item"><strong>7. B.</strong> As duas são protozooses de transmissão fecal-oral, prevenidas com saneamento, água tratada e higiene.</div>
+  <div class="item"><strong>8. B.</strong> Clorofilas <em>a</em> e <em>b</em>, amido e celulose aparecem nas algas verdes e nas plantas. Algas não têm raiz, caule e folha verdadeiros.</div>
+  <div class="item"><strong>9.</strong> É a proliferação intensa de dinoflagelados, favorecida por água quente e rica em nutrientes, que pode avermelhar a água. Muitas espécies produzem toxinas, que se acumulam em mariscos, ostras e mexilhões filtradores; quem os come pode sofrer intoxicação grave.</div>
+  <div class="item"><strong>10.</strong> Exemplos: vetorial (fezes do barbeiro na pele ou mucosas): casas de alvenaria e inseticidas; oral (açaí ou caldo de cana contaminados): higiene e boas práticas no preparo dos alimentos; transfusão: triagem do sangue doado; congênita: diagnóstico no pré-natal.</div>
+  </div>
+</section>
+
+</body>
+</html>

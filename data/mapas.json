@@ -3514,6 +3514,126 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2ano-protistas",
+      "titulo": "Protistas e protozooses",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "material": "2ano-protistas-apostila",
+      "baralho": "2ano-protistas",
+      "capa": "protistas/paramecio.svg",
+      "descricao": "Protozoários, algas e protozooses: agentes, transmissão e prevenção.",
+      "ramos": [
+        {
+          "t": "Protistas",
+          "img": "protistas/paramecio.svg",
+          "filhos": [
+            {
+              "t": "Eucariontes",
+              "n": "Sem tecidos verdadeiros."
+            },
+            {
+              "t": "Grupo artificial",
+              "n": "Protozoários + algas."
+            }
+          ]
+        },
+        {
+          "t": "Protozoários",
+          "img": "protistas/ameba.svg",
+          "filhos": [
+            {
+              "t": "Heterótrofos",
+              "n": "Fagocitose, vacúolo digestivo."
+            },
+            {
+              "t": "Vacúolo contrátil",
+              "n": "Água doce: elimina água."
+            },
+            {
+              "t": "Cistos",
+              "n": "Resistência e transmissão."
+            }
+          ]
+        },
+        {
+          "t": "Grupos",
+          "img": "protistas/flagelado.svg",
+          "filhos": [
+            {
+              "t": "Rizópodes",
+              "n": "Pseudópodes: ameba."
+            },
+            {
+              "t": "Flagelados",
+              "n": "Tripanossomo, giárdia."
+            },
+            {
+              "t": "Ciliados",
+              "n": "Paramécio."
+            },
+            {
+              "t": "Esporozoários",
+              "n": "Plasmódio, toxoplasma."
+            }
+          ]
+        },
+        {
+          "t": "Por vetor",
+          "img": "protistas/mosquito.svg",
+          "filhos": [
+            {
+              "t": "Chagas",
+              "n": "Barbeiro; fezes; açaí."
+            },
+            {
+              "t": "Malária",
+              "n": "Anopheles; hemácias."
+            },
+            {
+              "t": "Leishmanioses",
+              "n": "Mosquito-palha; cão."
+            }
+          ]
+        },
+        {
+          "t": "Fecal-oral",
+          "img": "protistas/agua.svg",
+          "filhos": [
+            {
+              "t": "Amebíase",
+              "n": "Disenteria."
+            },
+            {
+              "t": "Giardíase",
+              "n": "Má absorção."
+            },
+            {
+              "t": "Prevenção",
+              "n": "Saneamento e higiene."
+            }
+          ]
+        },
+        {
+          "t": "Algas",
+          "img": "protistas/alga.svg",
+          "filhos": [
+            {
+              "t": "Unicelulares",
+              "n": "Diatomáceas, dinoflagelados, euglenas."
+            },
+            {
+              "t": "Multicelulares",
+              "n": "Verdes, pardas, vermelhas."
+            },
+            {
+              "t": "Importância",
+              "n": "Fitoplâncton, O₂, ágar."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

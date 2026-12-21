@@ -391,6 +391,20 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "protozoarios",
+      "titulo": "Protozoários em ação",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "pagina": "ficha-protozoarios.html",
+      "capa": "protistas/paramecio.svg",
+      "descricao": "Veja a ameba fazer fagocitose, o paramécio nadar com cílios, o tripanossomo bater o flagelo e o plasmódio invadir as hemácias.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }
