@@ -638,6 +638,18 @@
       "capa": "materiais/capas/1ano-respiracao-apostila.jpg",
       "paginas": 11,
       "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-bacterias-apostila",
+      "titulo": "Apostila: Bactérias e arqueas",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "descricao": "Procariontes e domínios Bacteria e Archaea, a célula bacteriana (parede, Gram, plasmídios, endósporos), formas e arranjos, nutrição e respiração, divisão binária e recombinação (transformação, transdução e conjugação), cianobactérias e arqueas, importância ecológica e econômica, principais bacterioses e antibióticos e resistência, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-bacterias-apostila.pdf",
+      "capa": "materiais/capas/2ano-bacterias-apostila.jpg",
+      "paginas": 14,
+      "data": "2026-12-21"
     }
   ]
 }

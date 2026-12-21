@@ -2261,6 +2261,92 @@
           "img": "respiracao/musculo.svg"
         }
       ]
+    },
+    {
+      "id": "2ano-bacterias",
+      "titulo": "Bactérias e arqueas",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "material": "2ano-bacterias-apostila",
+      "capa": "bacterias/bacteria.svg",
+      "descricao": "Célula bacteriana, formas, nutrição, reprodução, bacterioses e antibióticos.",
+      "cartoes": [
+        {
+          "f": "O que é um procarionte?",
+          "v": "Ser unicelular sem núcleo delimitado por membrana (carioteca) e sem organelas membranosas: bactérias e arqueas.",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "Onde fica o DNA da bactéria?",
+          "v": "No nucleoide: um cromossomo circular solto no citoplasma. Pode haver também plasmídios.",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "O que são plasmídios?",
+          "v": "Pequenos DNAs circulares extras, não essenciais, que muitas vezes carregam genes de resistência a antibióticos.",
+          "img": "bacterias/conjugacao.svg"
+        },
+        {
+          "f": "Gram-positiva × Gram-negativa?",
+          "v": "Positiva: parede espessa de peptidoglicano, fica roxa. Negativa: parede fina + membrana externa, fica avermelhada.",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "Para que serve o endósporo?",
+          "v": "É uma forma de resistência (não de reprodução): suporta calor, seca e químicos. Por isso se usa autoclave.",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "Cocos, bacilos, espirilos e vibriões?",
+          "v": "Esférica, bastonete, espiral rígida e vírgula.",
+          "img": "bacterias/formas.svg"
+        },
+        {
+          "f": "Diplococo, estreptococo, estafilococo?",
+          "v": "Cocos em pares, em fileira (colar) e em cacho (uva).",
+          "img": "bacterias/formas.svg"
+        },
+        {
+          "f": "Como a bactéria se reproduz?",
+          "v": "Por divisão binária (bipartição): o cromossomo se duplica e a célula se divide em duas iguais. Não é mitose.",
+          "img": "bacterias/divisao.svg"
+        },
+        {
+          "f": "Transformação, transdução e conjugação?",
+          "v": "Absorção de DNA do meio, DNA levado por vírus (bacteriófago) e troca por contato (pelo sexual).",
+          "img": "bacterias/conjugacao.svg"
+        },
+        {
+          "f": "O que são anaeróbios obrigatórios?",
+          "v": "Bactérias para as quais o O₂ é tóxico, como as do tétano e do botulismo.",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "O que são cianobactérias?",
+          "v": "Bactérias fotossintetizantes que liberam O₂; algumas fixam nitrogênio nos heterocistos.",
+          "img": "bacterias/ciano.svg"
+        },
+        {
+          "f": "Onde vivem muitas arqueas?",
+          "v": "Em ambientes extremos: fontes termais, lagos salgados e ambientes sem oxigênio (metanogênicas).",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "Cite bacterioses.",
+          "v": "Tuberculose, hanseníase, cólera, leptospirose, tétano, botulismo, meningite bacteriana, coqueluche, sífilis e gonorreia.",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "Antibiótico serve contra vírus?",
+          "v": "Não. Antibióticos atacam estruturas bacterianas (parede, ribossomo 70S) que os vírus não têm.",
+          "img": "bacterias/antibiotico.svg"
+        },
+        {
+          "f": "Como surge a resistência?",
+          "v": "O antibiótico seleciona bactérias que já tinham genes de resistência; elas sobrevivem e se multiplicam.",
+          "img": "bacterias/antibiotico.svg"
+        }
+      ]
     }
   ]
 }

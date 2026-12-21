@@ -377,6 +377,20 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "bacteria",
+      "titulo": "Por dentro da bactéria",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "pagina": "ficha-bacteria.html",
+      "capa": "bacterias/bacteria.svg",
+      "descricao": "Explore a célula bacteriana, veja a divisão binária, a conjugação passando um plasmídio e o antibiótico selecionando as resistentes.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

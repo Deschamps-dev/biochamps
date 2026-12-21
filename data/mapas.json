@@ -3380,6 +3380,140 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2ano-bacterias",
+      "titulo": "Bactérias e arqueas",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "material": "2ano-bacterias-apostila",
+      "baralho": "2ano-bacterias",
+      "capa": "bacterias/bacteria.svg",
+      "descricao": "Célula bacteriana, formas, nutrição, reprodução, bacterioses e antibióticos.",
+      "ramos": [
+        {
+          "t": "Procariontes",
+          "img": "bacterias/bacteria.svg",
+          "filhos": [
+            {
+              "t": "Sem núcleo",
+              "n": "DNA no nucleoide."
+            },
+            {
+              "t": "Domínios",
+              "n": "Bacteria e Archaea."
+            },
+            {
+              "t": "Ribossomos",
+              "n": "70S, menores."
+            }
+          ]
+        },
+        {
+          "t": "Célula",
+          "img": "bacterias/bacteria.svg",
+          "filhos": [
+            {
+              "t": "Parede",
+              "n": "Peptidoglicano; Gram + e −."
+            },
+            {
+              "t": "Plasmídios",
+              "n": "Genes extras, resistência."
+            },
+            {
+              "t": "Endósporo",
+              "n": "Resistência, não reprodução."
+            }
+          ]
+        },
+        {
+          "t": "Formas",
+          "img": "bacterias/formas.svg",
+          "filhos": [
+            {
+              "t": "Cocos",
+              "n": "Esféricas; diplo, estrepto, estafilo."
+            },
+            {
+              "t": "Bacilos",
+              "n": "Bastonetes."
+            },
+            {
+              "t": "Espirilos e vibriões",
+              "n": "Espiral e vírgula."
+            }
+          ]
+        },
+        {
+          "t": "Nutrição",
+          "img": "bacterias/ciano.svg",
+          "filhos": [
+            {
+              "t": "Heterótrofas",
+              "n": "Decompositoras, parasitas, mutualistas."
+            },
+            {
+              "t": "Autótrofas",
+              "n": "Fotossíntese e quimiossíntese."
+            },
+            {
+              "t": "Oxigênio",
+              "n": "Aeróbias, anaeróbias, facultativas."
+            }
+          ]
+        },
+        {
+          "t": "Reprodução",
+          "img": "bacterias/divisao.svg",
+          "filhos": [
+            {
+              "t": "Divisão binária",
+              "n": "Assexuada, rápida, clones."
+            },
+            {
+              "t": "Recombinação",
+              "n": "Transformação, transdução, conjugação."
+            }
+          ]
+        },
+        {
+          "t": "Bacterioses",
+          "img": "bacterias/antibiotico.svg",
+          "filhos": [
+            {
+              "t": "Ar",
+              "n": "Tuberculose, meningite, coqueluche."
+            },
+            {
+              "t": "Água e alimento",
+              "n": "Cólera, botulismo, leptospirose."
+            },
+            {
+              "t": "Sexual",
+              "n": "Sífilis, gonorreia."
+            }
+          ]
+        },
+        {
+          "t": "Antibióticos",
+          "img": "bacterias/antibiotico.svg",
+          "filhos": [
+            {
+              "t": "Fleming",
+              "n": "Penicilina, 1928."
+            },
+            {
+              "t": "Só bactérias",
+              "n": "Não agem em vírus."
+            },
+            {
+              "t": "Resistência",
+              "n": "Seleção natural de mutantes."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
