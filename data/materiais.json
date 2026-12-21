@@ -746,6 +746,30 @@
       "capa": "materiais/capas/3ano-engenharia-genetica-apostila.jpg",
       "paginas": 14,
       "data": "2026-12-21"
+    },
+    {
+      "id": "3ano-clonagem-celulas-tronco-apostila",
+      "titulo": "Apostila: Clonagem, células-tronco e testes de DNA",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "descricao": "Clonagem gênica, reprodutiva e terapêutica, a ovelha Dolly passo a passo, células-tronco embrionárias, adultas e iPS, o que a lei brasileira permite, fecundação in vitro e ICSI, testes de paternidade e perícia com DNA, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-clonagem-celulas-tronco-apostila.pdf",
+      "capa": "materiais/capas/3ano-clonagem-celulas-tronco-apostila.jpg",
+      "paginas": 13,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "3ano-bioetica-apostila",
+      "titulo": "Apostila: Genoma, nanotecnologia e bioética",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "descricao": "Genoma humano e Projeto Genoma, dados genéticos e privacidade, nanotecnologia e lipossomos, princípios da bioética, eutanásia, distanásia e ortotanásia, crescimento populacional, Malthus e recursos naturais, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-bioetica-apostila.pdf",
+      "capa": "materiais/capas/3ano-bioetica-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-21"
     }
   ]
 }

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Como nasceu a ovelha Dolly · Fichas interativas · Biochamps | Deschamps Biologia</title>
+  <meta name="description" content="Materiais de Biologia para o ensino médio: apostilas, flashcards, mapas mentais e fichas interativas, de graça. Deschamps Biologia.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#3815E8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=202612181345">
+</head>
+<body data-pagina="ficha" data-secao="fichas.html">
+  <main>
+    <section class="secao ficha">
+      <div class="container">
+        <a href="fichas.html" class="voltar">‹ Fichas</a>
+        <div class="ficha-topo">
+          <span class="deck-chip ficha-chip">3º ano · Biotecnologia e bioética</span>
+          <h1>Como nasceu a ovelha Dolly</h1>
+          <p>Retire o núcleo do óvulo, junte com a célula mamária, veja o embrião crescer e descubra com qual das três ovelhas Dolly se parece.</p>
+        </div>
+
+        <div class="f3d">
+          <div class="f3d-palco" id="f3d-palco">
+            <p class="f3d-carregando" id="f3d-carregando">Carregando o modelo 3D...</p>
+            <div class="f3d-info" id="f3d-info" hidden><strong></strong><span></span><button aria-label="Fechar">×</button></div>
+            <span class="f3d-dica">☝ arraste para girar · dois dedos para zoom</span>
+          </div>
+          <div class="f3d-partes" id="f3d-partes" aria-label="Partes do modelo"></div>
+          <div class="f3d-passos">
+            <div class="f3d-pontos" id="f3d-pontos"></div>
+            <h2 id="f3d-passo-titulo"></h2>
+            <p id="f3d-passo-texto"></p>
+            <div class="f3d-nav">
+              <button class="botao secundario" id="f3d-ant">‹ Voltar</button>
+              <button class="botao" id="f3d-prox">Próximo ›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ficha-bloco">
+          <h2><span class="faixa">Pratique</span></h2>
+          <div id="atividades-area"></div>
+        </div>
+
+        <div class="botoes ficha-links">
+          <a class="botao" href="flashcards.html?b=3ano-clonagem-celulas-tronco">Flashcards: Clonagem, células-tronco e testes de DNA</a>
+          <a class="botao secundario" href="mapas.html?m=3ano-clonagem-celulas-tronco">Mapa mental: Clonagem, células-tronco e testes de DNA</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="application/json" id="atividades">
+  {
+    "ordenar": {
+      "titulo": "Da célula ao cordeiro",
+      "instrucao": "Ordene as etapas da clonagem de Dolly.",
+      "etapas": [
+        "Retirar uma célula mamária da ovelha doadora",
+        "Remover o núcleo do óvulo de outra ovelha",
+        "Unir as duas células com um pulso elétrico",
+        "Cultivar o embrião",
+        "Implantar na mãe de aluguel"
+      ]
+    },
+    "perguntas": [
+      {
+        "p": "Com qual ovelha Dolly se parecia?",
+        "opcoes": [
+          "Com a doadora da célula mamária",
+          "Com a doadora do óvulo",
+          "Com a mãe de aluguel",
+          "Com a mistura das três"
+        ],
+        "certa": 0,
+        "explica": "O núcleo da célula mamária tinha quase todos os genes."
+      },
+      {
+        "p": "De quem Dolly recebeu as mitocôndrias?",
+        "opcoes": [
+          "Da doadora do óvulo",
+          "Da doadora do núcleo, apenas",
+          "Da mãe de aluguel",
+          "De um macho"
+        ],
+        "certa": 0,
+        "explica": "O citoplasma do óvulo manteve suas mitocôndrias."
+      },
+      {
+        "p": "Quantos machos participaram?",
+        "opcoes": [
+          "Nenhum",
+          "Um",
+          "Dois",
+          "Três"
+        ],
+        "certa": 0,
+        "explica": "Não houve espermatozoide nem fecundação."
+      },
+      {
+        "p": "Dolly é transgênica?",
+        "opcoes": [
+          "Não, pois não recebeu gene de outra espécie",
+          "Sim, pois foi feita em laboratório",
+          "Sim, pois tem três mães",
+          "Não, pois não tem DNA"
+        ],
+        "certa": 0,
+        "explica": "Clonagem e transgenia são técnicas diferentes."
+      }
+    ]
+  }
+  </script>
+  <script type="importmap">
+  { "imports": { "three": "./assets/vendor/three/three.module.min.js", "three/addons/": "./assets/vendor/three/" } }
+  </script>
+  <script src="assets/js/site.js?v=202612181345"></script>
+  <script src="assets/js/fichas/atividades.js?v=202612181345"></script>
+  <script type="module" src="assets/js/fichas/clonagem.js?v=202612181345"></script>
+</body>
+</html>

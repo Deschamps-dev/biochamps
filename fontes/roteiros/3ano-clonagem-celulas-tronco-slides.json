@@ -1,0 +1,288 @@
+{
+ "nome": "3ano-clonagem-celulas-tronco-slides",
+ "titulo": "Clonagem, células-tronco e testes de DNA",
+ "serie": "3º ano",
+ "tema": "clonagem-celulas-tronco",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Clonagem e células-tronco",
+   "sub": "Dolly, FIV e testes de paternidade",
+   "svg": "ovelha",
+   "notas": "Abrir perguntando: gêmeos idênticos são clones? Planejamento 2027, 3º ano, semana 3 do 2º trimestre.",
+   "tam": 72
+  },
+  {
+   "tipo": "l1",
+   "rot": "Clonagem",
+   "titulo": "O que é um clone",
+   "svg": "gemeos",
+   "legenda": "Clones naturais",
+   "itens": [
+    "Indivíduos **geneticamente idênticos**",
+    "Na natureza: bactérias, mudas, **gêmeos idênticos**",
+    "Surgem por **mitose**, sem mistura de genes",
+    "Mesmo genótipo **não** é mesmo fenótipo"
+   ],
+   "notas": "Impressões digitais de gêmeos idênticos são diferentes."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Clonagem",
+   "titulo": "Três tipos",
+   "cab": [
+    "Tipo",
+    "O que copia",
+    "Para quê"
+   ],
+   "linhas": [
+    [
+     "Gênica",
+     "Trecho de DNA",
+     "Produzir genes e proteínas"
+    ],
+    [
+     "Reprodutiva",
+     "Organismo",
+     "Animal ou planta igual ao doador"
+    ],
+    [
+     "Terapêutica",
+     "Embrião inicial",
+     "Obter células-tronco"
+    ]
+   ],
+   "notas": "A clonagem humana é proibida no Brasil pela Lei 11.105/2005.",
+   "larg": [
+    0.25,
+    0.3,
+    0.45
+   ]
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Dolly",
+   "titulo": "Como ela foi feita",
+   "passos": [
+    [
+     "Núcleo",
+     "Célula mamária de ovelha branca"
+    ],
+    [
+     "Óvulo",
+     "Retira-se o núcleo"
+    ],
+    [
+     "Fusão",
+     "Pulso elétrico"
+    ],
+    [
+     "Embrião",
+     "Divisões por mitose"
+    ],
+    [
+     "Gestação",
+     "Mãe de aluguel"
+    ]
+   ],
+   "notas": "5 de julho de 1996, Instituto Roslin, Escócia. Único nascimento em 277 tentativas.",
+   "verde": false
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Dolly",
+   "titulo": "Duas pegadinhas",
+   "paragrafos": [
+    "Dolly **não é transgênica**: nenhum gene de outra espécie foi inserido.",
+    "Ela não é 100% igual à doadora: o **DNA mitocondrial** veio do óvulo."
+   ],
+   "notas": "Dolly teve seis filhotes e morreu em 2003, aos seis anos, por doença pulmonar sem ligação comprovada com a clonagem.",
+   "tag": "Atenção",
+   "roxo": false
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Células-tronco",
+   "titulo": "O que cada uma pode virar",
+   "cab": [
+    "Potência",
+    "Origina",
+    "Onde está"
+   ],
+   "linhas": [
+    [
+     "Totipotente",
+     "Tudo, inclusive a placenta",
+     "Zigoto"
+    ],
+    [
+     "Pluripotente",
+     "Todos os tecidos do corpo",
+     "Blastocisto (embrionárias)"
+    ],
+    [
+     "Multipotente",
+     "Alguns tipos",
+     "Medula óssea, cordão"
+    ]
+   ],
+   "notas": "Atenção: muitos materiais chamam as embrionárias de totipotentes. As usadas em pesquisa são pluripotentes.",
+   "larg": [
+    0.25,
+    0.4,
+    0.35
+   ]
+  },
+  {
+   "tipo": "cards",
+   "rot": "Células-tronco",
+   "titulo": "Embrionárias, adultas e iPS",
+   "cards": [
+    {
+     "t": "Embrionárias",
+     "svg": "blastocisto",
+     "itens": [
+      "Formam **todo** o corpo",
+      "Debate ético e rejeição"
+     ]
+    },
+    {
+     "t": "Adultas",
+     "svg": "celulatronco",
+     "itens": [
+      "Do **próprio paciente**",
+      "Poucos tipos"
+     ]
+    },
+    {
+     "t": "iPS",
+     "svg": "nucleo",
+     "itens": [
+      "Adultas **reprogramadas**",
+      "Sem usar embriões"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Yamanaka, 2006; Nobel de 2012 com John Gurdon.",
+   "cols": 3
+  },
+  {
+   "tipo": "grade",
+   "rot": "Uso e lei",
+   "titulo": "O que vale no Brasil",
+   "minis": [
+    [
+     "Já é tratamento",
+     "Transplante de medula óssea"
+    ],
+    [
+     "Pesquisa",
+     "Diabetes, Parkinson, lesões"
+    ],
+    [
+     "Embriões",
+     "Inviáveis ou congelados há 3 anos ou mais, com autorização"
+    ],
+    [
+     "Proibido",
+     "Clonagem humana e venda de embriões"
+    ]
+   ],
+   "notas": "STF manteve a lei em 2008. Medula óssea não é medula espinal. Falar do REDOME."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Fecundação in vitro",
+   "titulo": "Do óvulo ao útero",
+   "passos": [
+    [
+     "Estimulação",
+     "Hormônios"
+    ],
+    [
+     "Coleta",
+     "Óvulos e espermatozoides"
+    ],
+    [
+     "Fecundação",
+     "Na placa ou ICSI"
+    ],
+    [
+     "Cultivo",
+     "Alguns dias"
+    ],
+    [
+     "Transferência",
+     "Para o útero"
+    ]
+   ],
+   "notas": "Louise Brown, 1978. No Brasil, Anna Paula Caldeira, 1984.",
+   "verde": true
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparando",
+   "titulo": "FIV não é clonagem",
+   "cab": [
+    "Técnica",
+    "Fecundação",
+    "DNA"
+   ],
+   "linhas": [
+    [
+     "Inseminação artificial",
+     "Dentro do corpo",
+     "Metade de cada genitor"
+    ],
+    [
+     "FIV",
+     "Fora do corpo",
+     "Metade de cada genitor"
+    ],
+    [
+     "Clonagem",
+     "Não há",
+     "Quase todo de um doador"
+    ]
+   ],
+   "notas": "CFM 2.320/2022: até 2 embriões até 37 anos, até 3 acima.",
+   "larg": [
+    0.36,
+    0.28,
+    0.36
+   ]
+  },
+  {
+   "tipo": "l1",
+   "rot": "Testes de DNA",
+   "titulo": "Quem é o pai?",
+   "svg": "paternidade",
+   "legenda": "Faixas do DNA",
+   "itens": [
+    "Compara trechos que **variam** entre pessoas (STR)",
+    "Metade das faixas do filho vem da **mãe**",
+    "As que sobram **têm de estar** no pai",
+    "PCR + eletroforese"
+   ],
+   "notas": "Resolver um exemplo no quadro: mãe 12/15, filho 12/17, pai deve ter o 17.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Dolly parece com a doadora do **núcleo**",
+    "Mitocôndrias vêm do **óvulo**",
+    "Dolly **não** é transgênica",
+    "Embrionárias: **pluripotentes**",
+    "Bebê de FIV **não** é clone",
+    "Hemácia madura **não** tem DNA"
+   ],
+   "notas": "Revisão rápida: peça aos alunos que expliquem cada item com as próprias palavras."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

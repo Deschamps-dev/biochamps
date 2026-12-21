@@ -3050,6 +3050,188 @@
           "img": "engenharia-genetica/tesoura.svg"
         }
       ]
+    },
+    {
+      "id": "3ano-clonagem-celulas-tronco",
+      "titulo": "Clonagem, células-tronco e testes de DNA",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "material": "3ano-clonagem-celulas-tronco-apostila",
+      "capa": "clonagem-celulas-tronco/ovelha.svg",
+      "descricao": "Clones, Dolly, células-tronco, fecundação in vitro e testes de paternidade.",
+      "cartoes": [
+        {
+          "f": "O que são clones?",
+          "v": "Indivíduos, células ou moléculas de DNA geneticamente idênticos.",
+          "img": "clonagem-celulas-tronco/gemeos.svg"
+        },
+        {
+          "f": "Gêmeos idênticos são clones?",
+          "v": "Sim, naturais: vêm de um só zigoto.",
+          "img": "clonagem-celulas-tronco/gemeos.svg"
+        },
+        {
+          "f": "O que foi a Dolly?",
+          "v": "O primeiro mamífero clonado de uma célula adulta, em 1996.",
+          "img": "clonagem-celulas-tronco/ovelha.svg"
+        },
+        {
+          "f": "De onde veio o núcleo da Dolly?",
+          "v": "De uma célula da glândula mamária de uma ovelha adulta.",
+          "img": "clonagem-celulas-tronco/nucleo.svg"
+        },
+        {
+          "f": "De onde vieram as mitocôndrias da Dolly?",
+          "v": "Do óvulo sem núcleo, de outra ovelha.",
+          "img": "clonagem-celulas-tronco/nucleo.svg"
+        },
+        {
+          "f": "Dolly era transgênica?",
+          "v": "Não. Nenhum gene de outra espécie foi inserido.",
+          "img": "clonagem-celulas-tronco/ovelha.svg"
+        },
+        {
+          "f": "Clonagem reprodutiva ou terapêutica?",
+          "v": "A reprodutiva gera um organismo; a terapêutica gera células-tronco.",
+          "img": "clonagem-celulas-tronco/celulatronco.svg"
+        },
+        {
+          "f": "O que é uma célula-tronco?",
+          "v": "Célula que se autorrenova e se diferencia em outros tipos.",
+          "img": "clonagem-celulas-tronco/celulatronco.svg"
+        },
+        {
+          "f": "O que é totipotente?",
+          "v": "Origina todos os tecidos e os anexos embrionários, como o zigoto.",
+          "img": "clonagem-celulas-tronco/blastocisto.svg"
+        },
+        {
+          "f": "O que é pluripotente?",
+          "v": "Origina todos os tecidos do corpo, como as embrionárias do blastocisto.",
+          "img": "clonagem-celulas-tronco/blastocisto.svg"
+        },
+        {
+          "f": "Que células-tronco há no cordão umbilical?",
+          "v": "Multipotentes, que formam as células do sangue.",
+          "img": "clonagem-celulas-tronco/celulatronco.svg"
+        },
+        {
+          "f": "O que são células iPS?",
+          "v": "Células adultas reprogramadas que voltam a ser pluripotentes.",
+          "img": "clonagem-celulas-tronco/celulatronco.svg"
+        },
+        {
+          "f": "O que é FIV?",
+          "v": "Fecundação fora do corpo, seguida de transferência do embrião ao útero.",
+          "img": "clonagem-celulas-tronco/fiv.svg"
+        },
+        {
+          "f": "O que é ICSI?",
+          "v": "Injeção de um único espermatozoide dentro do óvulo.",
+          "img": "clonagem-celulas-tronco/fiv.svg"
+        },
+        {
+          "f": "Como se resolve um teste de paternidade?",
+          "v": "As faixas do filho que não estão na mãe têm de estar no pai.",
+          "img": "clonagem-celulas-tronco/paternidade.svg"
+        },
+        {
+          "f": "O que o DNA mitocondrial revela?",
+          "v": "A linhagem materna.",
+          "img": "clonagem-celulas-tronco/paternidade.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-bioetica",
+      "titulo": "Genoma, nanotecnologia e bioética",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "material": "3ano-bioetica-apostila",
+      "capa": "bioetica/balanca.svg",
+      "descricao": "Genoma humano, nanotecnologia, princípios da bioética, fim da vida, população e recursos naturais.",
+      "cartoes": [
+        {
+          "f": "O que é genoma?",
+          "v": "O conjunto completo do DNA de um organismo.",
+          "img": "bioetica/genoma.svg"
+        },
+        {
+          "f": "Genoma ou código genético?",
+          "v": "O código é a regra dos códons, quase universal; o genoma é a sequência de cada organismo.",
+          "img": "bioetica/genoma.svg"
+        },
+        {
+          "f": "Quando ocorreu o Projeto Genoma Humano?",
+          "v": "De 1990 a 2003. A sequência completa saiu em 2022.",
+          "img": "bioetica/genoma.svg"
+        },
+        {
+          "f": "Quantos genes codificadores temos?",
+          "v": "Cerca de 20 mil.",
+          "img": "bioetica/genoma.svg"
+        },
+        {
+          "f": "Ter um alelo de risco é ter a doença?",
+          "v": "Não. Indica maior probabilidade; o ambiente também conta.",
+          "img": "bioetica/sigilo.svg"
+        },
+        {
+          "f": "Quanto é 1 nanômetro?",
+          "v": "Um bilionésimo de metro (10⁻⁹ m).",
+          "img": "bioetica/nano.svg"
+        },
+        {
+          "f": "O que é um lipossomo?",
+          "v": "Vesícula com bicamada de fosfolipídios, usada para levar remédios.",
+          "img": "bioetica/nano.svg"
+        },
+        {
+          "f": "Onde há nanopartículas de lipídios em vacinas?",
+          "v": "Nas vacinas de RNA mensageiro contra a covid-19.",
+          "img": "bioetica/nano.svg"
+        },
+        {
+          "f": "O que é bioética?",
+          "v": "Estudo das questões éticas ligadas à vida, à saúde e às pesquisas.",
+          "img": "bioetica/balanca.svg"
+        },
+        {
+          "f": "Quais são os quatro princípios da bioética?",
+          "v": "Autonomia, beneficência, não maleficência e justiça.",
+          "img": "bioetica/balanca.svg"
+        },
+        {
+          "f": "O que é eutanásia?",
+          "v": "Provocar a morte de um paciente incurável para encerrar o sofrimento. É crime no Brasil.",
+          "img": "bioetica/hospital.svg"
+        },
+        {
+          "f": "O que é distanásia?",
+          "v": "Prolongar o processo de morte com tratamentos inúteis.",
+          "img": "bioetica/hospital.svg"
+        },
+        {
+          "f": "O que é ortotanásia?",
+          "v": "Não prolongar artificialmente a morte, mantendo o cuidado e o alívio da dor.",
+          "img": "bioetica/hospital.svg"
+        },
+        {
+          "f": "Por que a população mundial cresceu tanto?",
+          "v": "Porque a mortalidade caiu: saneamento, vacinas, remédios e alimento.",
+          "img": "bioetica/populacao.svg"
+        },
+        {
+          "f": "O que dizia Malthus?",
+          "v": "A população cresce em progressão geométrica e os alimentos, em aritmética.",
+          "img": "bioetica/populacao.svg"
+        },
+        {
+          "f": "O que é pegada ecológica?",
+          "v": "Estimativa da área necessária para sustentar o consumo de uma pessoa ou país.",
+          "img": "bioetica/recursos.svg"
+        }
+      ]
     }
   ]
 }

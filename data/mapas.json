@@ -4542,6 +4542,282 @@
           ]
         }
       ]
+    },
+    {
+      "id": "3ano-clonagem-celulas-tronco",
+      "titulo": "Clonagem, células-tronco e testes de DNA",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "material": "3ano-clonagem-celulas-tronco-apostila",
+      "baralho": "3ano-clonagem-celulas-tronco",
+      "capa": "clonagem-celulas-tronco/ovelha.svg",
+      "descricao": "Clonagem e Dolly, células-tronco, fecundação in vitro e testes de DNA.",
+      "ramos": [
+        {
+          "t": "Clones",
+          "img": "clonagem-celulas-tronco/gemeos.svg",
+          "filhos": [
+            {
+              "t": "Naturais",
+              "n": "Bactérias, mudas, gêmeos idênticos."
+            },
+            {
+              "t": "Mitose",
+              "n": "Sem mistura de genes."
+            },
+            {
+              "t": "Ambiente",
+              "n": "Muda o fenótipo."
+            }
+          ]
+        },
+        {
+          "t": "Dolly",
+          "img": "clonagem-celulas-tronco/ovelha.svg",
+          "filhos": [
+            {
+              "t": "Núcleo",
+              "n": "Célula mamária adulta."
+            },
+            {
+              "t": "Óvulo",
+              "n": "Dá citoplasma e mitocôndrias."
+            },
+            {
+              "t": "Não transgênica",
+              "n": "Sem gene de outra espécie."
+            }
+          ]
+        },
+        {
+          "t": "Células-tronco",
+          "img": "clonagem-celulas-tronco/blastocisto.svg",
+          "filhos": [
+            {
+              "t": "Totipotentes",
+              "n": "Zigoto."
+            },
+            {
+              "t": "Pluripotentes",
+              "n": "Embrionárias."
+            },
+            {
+              "t": "Multipotentes",
+              "n": "Medula e cordão."
+            }
+          ]
+        },
+        {
+          "t": "Usos e iPS",
+          "img": "clonagem-celulas-tronco/celulatronco.svg",
+          "filhos": [
+            {
+              "t": "Medula óssea",
+              "n": "Transplante já usado."
+            },
+            {
+              "t": "iPS",
+              "n": "Adultas reprogramadas."
+            },
+            {
+              "t": "Próprio paciente",
+              "n": "Sem rejeição."
+            }
+          ]
+        },
+        {
+          "t": "Lei",
+          "img": "clonagem-celulas-tronco/nucleo.svg",
+          "filhos": [
+            {
+              "t": "Embriões",
+              "n": "Inviáveis ou congelados há 3 anos."
+            },
+            {
+              "t": "Autorização",
+              "n": "Dos genitores."
+            },
+            {
+              "t": "Clonagem humana",
+              "n": "Proibida."
+            }
+          ]
+        },
+        {
+          "t": "Fecundação in vitro",
+          "img": "clonagem-celulas-tronco/fiv.svg",
+          "filhos": [
+            {
+              "t": "Fora do corpo",
+              "n": "Encontro dos gametas."
+            },
+            {
+              "t": "ICSI",
+              "n": "Injeta o espermatozoide."
+            },
+            {
+              "t": "Não é clone",
+              "n": "Metade de cada genitor."
+            }
+          ]
+        },
+        {
+          "t": "Testes de DNA",
+          "img": "clonagem-celulas-tronco/paternidade.svg",
+          "filhos": [
+            {
+              "t": "STR",
+              "n": "Repetições que variam."
+            },
+            {
+              "t": "Paternidade",
+              "n": "Metade da mãe, metade do pai."
+            },
+            {
+              "t": "Mitocondrial",
+              "n": "Linhagem materna."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-bioetica",
+      "titulo": "Genoma, nanotecnologia e bioética",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "material": "3ano-bioetica-apostila",
+      "baralho": "3ano-bioetica",
+      "capa": "bioetica/balanca.svg",
+      "descricao": "Genoma, nanotecnologia, princípios da bioética, eutanásia e crescimento populacional.",
+      "ramos": [
+        {
+          "t": "Genoma humano",
+          "img": "bioetica/genoma.svg",
+          "filhos": [
+            {
+              "t": "Tamanho",
+              "n": "3 bilhões de pares de bases."
+            },
+            {
+              "t": "Genes",
+              "n": "Cerca de 20 mil."
+            },
+            {
+              "t": "Datas",
+              "n": "1990 a 2003; completo em 2022."
+            }
+          ]
+        },
+        {
+          "t": "Dados genéticos",
+          "img": "bioetica/sigilo.svg",
+          "filhos": [
+            {
+              "t": "Risco",
+              "n": "Probabilidade, não destino."
+            },
+            {
+              "t": "Aconselhamento",
+              "n": "Apoia a decisão do casal."
+            },
+            {
+              "t": "Privacidade",
+              "n": "Dado sensível."
+            }
+          ]
+        },
+        {
+          "t": "Nanotecnologia",
+          "img": "bioetica/nano.svg",
+          "filhos": [
+            {
+              "t": "Escala",
+              "n": "1 a 100 nm."
+            },
+            {
+              "t": "Lipossomo",
+              "n": "Leva o remédio."
+            },
+            {
+              "t": "Vacinas de RNA",
+              "n": "Nanopartículas de lipídios."
+            }
+          ]
+        },
+        {
+          "t": "Princípios",
+          "img": "bioetica/balanca.svg",
+          "filhos": [
+            {
+              "t": "Autonomia",
+              "n": "Decisão da pessoa."
+            },
+            {
+              "t": "Beneficência",
+              "n": "Fazer o bem e não causar dano."
+            },
+            {
+              "t": "Justiça",
+              "n": "Dividir riscos e benefícios."
+            }
+          ]
+        },
+        {
+          "t": "Fim da vida",
+          "img": "bioetica/hospital.svg",
+          "filhos": [
+            {
+              "t": "Eutanásia",
+              "n": "Provoca a morte."
+            },
+            {
+              "t": "Distanásia",
+              "n": "Prolonga o sofrimento."
+            },
+            {
+              "t": "Ortotanásia",
+              "n": "Cuida sem prolongar."
+            }
+          ]
+        },
+        {
+          "t": "População",
+          "img": "bioetica/populacao.svg",
+          "filhos": [
+            {
+              "t": "8 bilhões",
+              "n": "Em 2022."
+            },
+            {
+              "t": "Mortalidade",
+              "n": "Caiu e a população cresceu."
+            },
+            {
+              "t": "Malthus",
+              "n": "Geométrica × aritmética."
+            }
+          ]
+        },
+        {
+          "t": "Recursos",
+          "img": "bioetica/recursos.svg",
+          "filhos": [
+            {
+              "t": "Renováveis",
+              "n": "Precisam de tempo."
+            },
+            {
+              "t": "Pegada ecológica",
+              "n": "Consumo desigual."
+            },
+            {
+              "t": "Sustentável",
+              "n": "Pensa no futuro."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

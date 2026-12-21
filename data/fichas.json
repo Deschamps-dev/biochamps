@@ -503,6 +503,34 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "clonagem",
+      "titulo": "Como nasceu a ovelha Dolly",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "pagina": "ficha-clonagem.html",
+      "capa": "clonagem-celulas-tronco/ovelha.svg",
+      "descricao": "Retire o núcleo do óvulo, junte com a célula mamária, veja o embrião crescer e descubra com qual das três ovelhas Dolly se parece.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "nanotecnologia",
+      "titulo": "Remédio em um nanocarregador",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "pagina": "ficha-nanotecnologia.html",
+      "capa": "bioetica/nano.svg",
+      "descricao": "Abra um lipossomo, acompanhe a viagem pelo sangue e veja a célula-alvo absorver a partícula e liberar o remédio.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }
