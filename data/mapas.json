@@ -4026,6 +4026,144 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2ano-poriferos-vermes",
+      "titulo": "Poríferos, cnidários e vermes",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "material": "2ano-poriferos-vermes-apostila",
+      "baralho": "2ano-poriferos-vermes",
+      "capa": "vermes/aguaviva.svg",
+      "descricao": "Esponjas, cnidários, platelmintos, nematódeos e as verminoses com seus ciclos.",
+      "ramos": [
+        {
+          "t": "Critérios",
+          "img": "vermes/esponja.svg",
+          "filhos": [
+            {
+              "t": "Simetria",
+              "n": "Radial ou bilateral."
+            },
+            {
+              "t": "Folhetos",
+              "n": "Di ou triblásticos."
+            },
+            {
+              "t": "Celoma",
+              "n": "Aceloma, pseudo, verdadeiro."
+            }
+          ]
+        },
+        {
+          "t": "Poríferos",
+          "img": "vermes/esponja.svg",
+          "filhos": [
+            {
+              "t": "Sem tecidos",
+              "n": "Sésseis, filtradores."
+            },
+            {
+              "t": "Coanócitos",
+              "n": "Corrente e alimento."
+            },
+            {
+              "t": "Ósculo",
+              "n": "Saída da água."
+            }
+          ]
+        },
+        {
+          "t": "Cnidários",
+          "img": "vermes/aguaviva.svg",
+          "filhos": [
+            {
+              "t": "Cnidócitos",
+              "n": "Nematocistos."
+            },
+            {
+              "t": "Pólipo e medusa",
+              "n": "Metagênese."
+            },
+            {
+              "t": "Corais",
+              "n": "Recifes, branqueamento."
+            }
+          ]
+        },
+        {
+          "t": "Platelmintos",
+          "img": "vermes/planaria.svg",
+          "filhos": [
+            {
+              "t": "Achatados",
+              "n": "Acelomados."
+            },
+            {
+              "t": "Cefalização",
+              "n": "Ocelos, gânglios."
+            },
+            {
+              "t": "Tubo incompleto",
+              "n": "Tênia sem tubo."
+            }
+          ]
+        },
+        {
+          "t": "Esquistossomose",
+          "img": "vermes/caramujo.svg",
+          "filhos": [
+            {
+              "t": "Biomphalaria",
+              "n": "Hospedeiro intermediário."
+            },
+            {
+              "t": "Cercária",
+              "n": "Entra pela pele."
+            },
+            {
+              "t": "Prevenção",
+              "n": "Saneamento."
+            }
+          ]
+        },
+        {
+          "t": "Tênias",
+          "img": "vermes/tenia.svg",
+          "filhos": [
+            {
+              "t": "Teníase",
+              "n": "Carne malpassada."
+            },
+            {
+              "t": "Cisticercose",
+              "n": "Ovos; cérebro."
+            }
+          ]
+        },
+        {
+          "t": "Nematódeos",
+          "img": "vermes/lombriga.svg",
+          "filhos": [
+            {
+              "t": "Tubo completo",
+              "n": "Boca e ânus."
+            },
+            {
+              "t": "Ascaridíase",
+              "n": "Ovos; pulmões."
+            },
+            {
+              "t": "Amarelão",
+              "n": "Pele; anemia."
+            },
+            {
+              "t": "Filariose",
+              "n": "Culex; linfa."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

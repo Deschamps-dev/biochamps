@@ -2696,6 +2696,92 @@
           "img": "morfologia/fruto.svg"
         }
       ]
+    },
+    {
+      "id": "2ano-poriferos-vermes",
+      "titulo": "Poríferos, cnidários e vermes",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "material": "2ano-poriferos-vermes-apostila",
+      "capa": "vermes/aguaviva.svg",
+      "descricao": "Esponjas, cnidários, platelmintos, nematódeos e as verminoses com seus ciclos.",
+      "cartoes": [
+        {
+          "f": "Poríferos têm tecidos?",
+          "v": "Não. São os únicos animais sem tecidos verdadeiros.",
+          "img": "vermes/esponja.svg"
+        },
+        {
+          "f": "Caminho da água na esponja?",
+          "v": "Entra pelos poros (óstios), passa pelo átrio e sai pelo ósculo.",
+          "img": "vermes/esponja.svg"
+        },
+        {
+          "f": "O que fazem os coanócitos?",
+          "v": "Com flagelo e colarinho, criam a corrente de água e capturam alimento.",
+          "img": "vermes/esponja.svg"
+        },
+        {
+          "f": "O que são cnidócitos?",
+          "v": "Células urticantes dos cnidários com nematocisto, que injeta veneno.",
+          "img": "vermes/aguaviva.svg"
+        },
+        {
+          "f": "Pólipo × medusa?",
+          "v": "Pólipo: fixo, boca para cima (hidra, coral). Medusa: livre-natante (água-viva).",
+          "img": "vermes/aguaviva.svg"
+        },
+        {
+          "f": "Cavidade gastrovascular?",
+          "v": "Cavidade digestiva dos cnidários com uma abertura (boca e ânus).",
+          "img": "vermes/aguaviva.svg"
+        },
+        {
+          "f": "Características dos platelmintos?",
+          "v": "Achatados, triblásticos, acelomados, simetria bilateral, cefalização, tubo incompleto.",
+          "img": "vermes/planaria.svg"
+        },
+        {
+          "f": "Esquistossomose: hospedeiros?",
+          "v": "Intermediário: caramujo Biomphalaria. Definitivo: ser humano.",
+          "img": "vermes/caramujo.svg"
+        },
+        {
+          "f": "Como se pega esquistossomose?",
+          "v": "Cercárias penetram a pele em água doce contaminada.",
+          "img": "vermes/caramujo.svg"
+        },
+        {
+          "f": "Onde vive o esquistossomo adulto?",
+          "v": "Nas veias do sistema porta-hepático; ovos lesam o fígado (barriga-d'água).",
+          "img": "vermes/caramujo.svg"
+        },
+        {
+          "f": "Teníase × cisticercose?",
+          "v": "Teníase: comer cisticerco na carne malpassada. Cisticercose: ingerir ovos de T. solium.",
+          "img": "vermes/tenia.svg"
+        },
+        {
+          "f": "Novidade dos nematódeos?",
+          "v": "Tubo digestório completo, com boca e ânus. São pseudocelomados.",
+          "img": "vermes/lombriga.svg"
+        },
+        {
+          "f": "Ascaridíase: contágio?",
+          "v": "Ingestão de ovos; larvas passam pelos pulmões antes do intestino.",
+          "img": "vermes/lombriga.svg"
+        },
+        {
+          "f": "Por que o amarelão causa anemia?",
+          "v": "O ancilóstomo se fixa no intestino e suga sangue. Larvas entram pela pele.",
+          "img": "vermes/lombriga.svg"
+        },
+        {
+          "f": "Filariose: vetor e local?",
+          "v": "Mosquito Culex; vermes nos vasos linfáticos (elefantíase).",
+          "img": "vermes/lombriga.svg"
+        }
+      ]
     }
   ]
 }

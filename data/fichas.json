@@ -447,6 +447,20 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "vermes",
+      "titulo": "Esponja, hidra e vermes",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "pagina": "ficha-vermes.html",
+      "capa": "vermes/esponja.svg",
+      "descricao": "Veja a água atravessar a esponja, a hidra disparar seus cnidócitos, compare os tubos digestórios da planária e da lombriga e acompanhe as cercárias da esquistossomose.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

@@ -698,6 +698,18 @@
       "capa": "materiais/capas/2ano-morfologia-vegetal-apostila.jpg",
       "paginas": 12,
       "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-poriferos-vermes-apostila",
+      "titulo": "Apostila: Poríferos, cnidários e vermes",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "descricao": "Critérios de classificação dos animais (tecidos, simetria, folhetos, celoma, tubo digestório), poríferos, cnidários (cnidócitos, pólipo e medusa, corais), platelmintos e nematelmintos, e as verminoses: esquistossomose, teníase e cisticercose, ascaridíase, ancilostomose, enterobiose e filariose, com ciclos e prevenção, resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-poriferos-vermes-apostila.pdf",
+      "capa": "materiais/capas/2ano-poriferos-vermes-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-21"
     }
   ]
 }
