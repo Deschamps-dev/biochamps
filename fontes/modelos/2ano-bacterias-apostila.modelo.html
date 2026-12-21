@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Bactérias e arqueas · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:bacteria}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:40pt">Bactérias<br>e arqueas</h1>
+    <div class="barra">Reinos biológicos · Procariontes, bacterioses e antibióticos</div>
+    <p class="sub">Os menores seres vivos com célula, os mais antigos e os mais numerosos do planeta.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Os procariontes: bactérias e arqueas</li>
+    <li>A célula bacteriana</li>
+    <li>Formas e arranjos</li>
+    <li>Nutrição e respiração</li>
+    <li>Reprodução e variabilidade genética</li>
+    <li>Cianobactérias e arqueas</li>
+    <li>A importância das bactérias</li>
+    <li>Bacterioses: doenças causadas por bactérias</li>
+    <li>Antibióticos e resistência bacteriana</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta apostila abre o 2º trimestre (<strong>Reinos biológicos e processos infectocontagiosos</strong>). Ela retoma a apostila de <strong>Domínios e reinos</strong> e a de <strong>Vírus</strong>: compare sempre vírus e bactérias. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Os procariontes: bactérias e arqueas</h2></div>
+  <p>As <strong>bactérias</strong> e as <strong>arqueas</strong> são seres <strong>unicelulares</strong> e <strong>procariontes</strong>: sua célula não tem núcleo delimitado por membrana (carioteca) nem organelas membranosas, como mitocôndrias e cloroplastos. O material genético fica solto no citoplasma, numa região chamada <strong>nucleoide</strong>.</p>
+  <p>Durante muito tempo os dois grupos foram reunidos no <strong>Reino Monera</strong>. Nos anos 1970 e 1990, os estudos de Carl Woese com o RNA dos ribossomos mostraram que bactérias e arqueas são muito diferentes entre si. Hoje elas formam dois <strong>domínios</strong> separados: <strong>Bacteria</strong> e <strong>Archaea</strong>. O terceiro domínio, <strong>Eukarya</strong>, reúne todos os eucariontes (protistas, fungos, plantas e animais).</p>
+  <div class="fig">
+    <div class="arte">{{svg:formas}}</div>
+    <div class="leg"><strong>Procariontes.</strong> Medem, em geral, de 1 a 10 micrômetros (milésimos de milímetro): só podem ser vistos ao microscópio. Apesar do tamanho, estão em praticamente todos os ambientes da Terra: solo, água, ar, fontes termais, gelo e dentro do corpo de outros seres vivos.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Vírus não são bactérias.</strong> Vírus não têm célula, não têm metabolismo próprio e só se reproduzem dentro de uma célula hospedeira. Bactérias são células completas, com ribossomos e metabolismo próprios. Por isso <strong>antibióticos não funcionam contra vírus</strong>.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>A célula bacteriana</h2></div>
+  <p>Uma bactéria típica tem as seguintes estruturas:</p>
+  <div class="fig">
+    <div class="arte">{{svg:bacteria}}</div>
+    <div class="leg"><strong>Bacilo.</strong> Por fora, cápsula (em algumas espécies), parede celular e membrana plasmática. Por dentro, citoplasma com ribossomos, o cromossomo circular no nucleoide e plasmídios. Flagelos e fímbrias saem da superfície.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:24%">Estrutura</th><th>Características e função</th></tr></thead>
+    <tbody>
+      <tr><td>Membrana plasmática</td><td>Bicamada de fosfolipídios e proteínas, com permeabilidade seletiva. Nela ficam as enzimas da respiração celular (as bactérias não têm mitocôndrias).</td></tr>
+      <tr><td>Parede celular</td><td>Envoltório rígido de <strong>peptidoglicano</strong> (açúcares ligados a pequenas cadeias de aminoácidos). Dá forma e impede que a célula estoure por entrada de água.</td></tr>
+      <tr><td>Cápsula</td><td>Camada viscosa, geralmente de polissacarídeos, presente em algumas espécies. Protege contra a defesa do hospedeiro e aumenta a capacidade de causar doença.</td></tr>
+      <tr><td>Cromossomo</td><td>Uma molécula de <strong>DNA circular</strong>, sem envoltório, na região do <strong>nucleoide</strong>.</td></tr>
+      <tr><td>Plasmídios</td><td>Pequenas moléculas de DNA circular extras. Não são essenciais, mas podem levar genes úteis, como os de <strong>resistência a antibióticos</strong>.</td></tr>
+      <tr><td>Ribossomos</td><td>Fazem a síntese de proteínas. São menores que os dos eucariontes (ribossomos 70S).</td></tr>
+      <tr><td>Flagelos e fímbrias</td><td>Flagelos movem a bactéria. Fímbrias (pelos) prendem a bactéria a superfícies; o <strong>pelo sexual</strong> participa da conjugação.</td></tr>
+    </tbody>
+  </table>
+  <h3>Gram-positivas e Gram-negativas</h3>
+  <p>Em 1884, o médico dinamarquês Hans Christian Gram criou um método de coloração ainda usado nos laboratórios. As bactérias <strong>Gram-positivas</strong> têm parede espessa de peptidoglicano e ficam roxas. As <strong>Gram-negativas</strong> têm parede fina, coberta por uma <strong>membrana externa</strong>, e ficam avermelhadas. Essa diferença ajuda o médico a escolher o antibiótico.</p>
+  <h3>Endósporos: formas de resistência</h3>
+  <p>Algumas bactérias, como as dos gêneros <em>Clostridium</em> e <em>Bacillus</em>, formam <strong>endósporos</strong> quando o ambiente fica desfavorável. A célula se desidrata e se envolve por uma capa resistente ao calor, à seca e a produtos químicos. Quando as condições melhoram, o endósporo volta a ser uma bactéria ativa.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O endósporo bacteriano é uma <strong>forma de resistência</strong>, não de reprodução: uma bactéria forma um único endósporo, que depois origina uma única bactéria. É por causa dos endósporos que materiais hospitalares são esterilizados em <strong>autoclave</strong> (vapor sob pressão, a cerca de 121 °C).</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Formas e arranjos</h2></div>
+  <p>A forma da célula é um critério importante para identificar bactérias:</p>
+  <div class="figs3">
+    <div><div class="arte">{{svg:formas}}</div><strong>Quatro formas</strong>Cocos, bacilos, espirilos e vibriões.</div>
+    <div><div class="arte">{{svg:divisao}}</div><strong>Arranjos</strong>Após a divisão, as células podem ficar unidas.</div>
+    <div><div class="arte">{{svg:ciano}}</div><strong>Filamentos</strong>Comuns nas cianobactérias.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:20%">Forma</th><th style="width:34%">Descrição</th><th>Exemplos</th></tr></thead>
+    <tbody>
+      <tr><td>Coco</td><td>Esférica</td><td><em>Streptococcus pneumoniae</em> (pneumonia), <em>Neisseria meningitidis</em> (meningite)</td></tr>
+      <tr><td>Bacilo</td><td>Bastonete</td><td><em>Mycobacterium tuberculosis</em> (tuberculose), <em>Clostridium tetani</em> (tétano), <em>Escherichia coli</em></td></tr>
+      <tr><td>Espirilo</td><td>Espiral rígida</td><td><em>Spirillum</em>; as <strong>espiroquetas</strong> são espirais flexíveis, como <em>Treponema pallidum</em> (sífilis) e <em>Leptospira</em> (leptospirose)</td></tr>
+      <tr><td>Vibrião</td><td>Bastonete curvo, em forma de vírgula</td><td><em>Vibrio cholerae</em> (cólera)</td></tr>
+    </tbody>
+  </table>
+  <p>Os cocos podem formar <strong>arranjos</strong>: <strong>diplococos</strong> (pares), <strong>estreptococos</strong> (fileiras, como um colar), <strong>estafilococos</strong> (cachos, como uva), <strong>tétrades</strong> (grupos de quatro) e <strong>sarcinas</strong> (cubos de oito). Nesses arranjos cada célula continua independente: se separada, sobrevive sozinha.</p>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Nutrição e respiração</h2></div>
+  <p>As bactérias têm a maior variedade de tipos de nutrição entre os seres vivos.</p>
+  <div class="ciclos">
+    <div class="ciclo">
+      <h4>Heterótrofas (a maioria)</h4>
+      <ol>
+        <li><strong>Decompositoras</strong> (saprofágicas): digerem matéria orgânica morta e devolvem os nutrientes ao ambiente.</li>
+        <li><strong>Parasitas</strong>: retiram alimento de um hospedeiro vivo e podem causar doenças.</li>
+        <li><strong>Mutualísticas</strong>: vivem associadas a outro ser, com benefício para os dois, como as que digerem celulose no estômago dos bois.</li>
+      </ol>
+    </div>
+    <div class="ciclo g">
+      <h4>Autótrofas</h4>
+      <ol>
+        <li><strong>Fotossintetizantes</strong>: usam energia da luz. As cianobactérias liberam O₂; as sulfobactérias usam gás sulfídrico (H₂S) no lugar da água e não liberam O₂.</li>
+        <li><strong>Quimiossintetizantes</strong>: usam a energia da oxidação de substâncias inorgânicas, como as <strong>nitrificantes</strong> (<em>Nitrosomonas</em> e <em>Nitrobacter</em>).</li>
+      </ol>
+    </div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Fotossíntese das plantas e cianobactérias: <strong>6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 O₂ + 6 H₂O</strong> (o O₂ vem da água). Fotossíntese das sulfobactérias: <strong>6 CO₂ + 12 H₂S → C₆H₁₂O₆ + 12 S + 6 H₂O</strong> (libera enxofre, e não oxigênio).</p>
+  </div>
+  <h3>Relação com o oxigênio</h3>
+  <ul class="marcadores">
+    <li><strong>Aeróbias obrigatórias</strong>: só vivem com O₂, como o bacilo da tuberculose.</li>
+    <li><strong>Anaeróbias facultativas</strong>: respiram quando há O₂ e fermentam quando ele falta, como a <em>Escherichia coli</em> do intestino.</li>
+    <li><strong>Anaeróbias obrigatórias</strong> (estritas): o O₂ é tóxico para elas, como as bactérias do tétano e do botulismo. Por isso o tétano se instala em <strong>ferimentos profundos</strong>, pouco oxigenados.</li>
+  </ul>
+  <p>Os <strong>lactobacilos</strong> fazem <strong>fermentação lática</strong>: transformam a lactose do leite em ácido lático, que coalha o leite e dá origem ao iogurte e à coalhada.</p>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Reprodução e variabilidade genética</h2></div>
+  <p>As bactérias se reproduzem de forma <strong>assexuada</strong>, por <strong>divisão binária</strong> (cissiparidade ou bipartição): o cromossomo se duplica, cada cópia vai para um lado e a célula se divide em duas, geneticamente iguais (clones).</p>
+  <div class="fig">
+    <div class="arte">{{svg:divisao}}</div>
+    <div class="leg"><strong>Divisão binária.</strong> Em condições ideais, algumas bactérias, como a <em>E. coli</em>, dividem-se a cada 20 minutos. Em poucas horas, uma única célula pode originar milhões de descendentes.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A divisão binária <strong>não é mitose</strong>. A mitose é a divisão do núcleo das células eucarióticas, com fuso e cromossomos condensados. Bactérias não têm núcleo nem fuso.</p>
+  </div>
+  <p>Mesmo sem reprodução sexuada, as bactérias têm muita variabilidade genética, por causa de <strong>mutações</strong> e de três processos de <strong>transferência de genes</strong> (recombinação gênica):</p>
+  <table>
+    <thead><tr><th style="width:20%">Processo</th><th>Como ocorre</th></tr></thead>
+    <tbody>
+      <tr><td>Transformação</td><td>A bactéria absorve fragmentos de DNA livres no ambiente (por exemplo, de bactérias mortas) e os incorpora ao seu cromossomo.</td></tr>
+      <tr><td>Transdução</td><td>Um <strong>bacteriófago</strong> (vírus de bactéria) leva por engano um pedaço do DNA de uma bactéria para outra.</td></tr>
+      <tr><td>Conjugação</td><td>Duas bactérias se ligam pelo <strong>pelo sexual</strong>, e a doadora transfere DNA, geralmente um <strong>plasmídio</strong>, para a receptora.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte verde">{{svg:conjugacao}}</div>
+    <div class="leg"><strong>Conjugação.</strong> A bactéria doadora passa uma cópia do plasmídio para a receptora. Se o plasmídio tiver um gene de resistência a antibiótico, a receptora também passa a ser resistente.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Alguns livros chamam esses processos de "reprodução sexuada" das bactérias. Repare que neles <strong>não há gametas nem aumento no número de indivíduos</strong>: há apenas troca de material genético, que aumenta a variabilidade.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Cianobactérias e arqueas</h2></div>
+  <h3>Cianobactérias</h3>
+  <p>As <strong>cianobactérias</strong> (antes chamadas de "algas azuis") são bactérias <strong>fotossintetizantes</strong> que têm <strong>clorofila a</strong> e liberam <strong>oxigênio</strong>, como as plantas. Vivem isoladas, em colônias ou em <strong>filamentos</strong>, na água doce, no mar e em solos úmidos.</p>
+  <div class="fig">
+    <div class="arte">{{svg:ciano}}</div>
+    <div class="leg"><strong>Cianobactéria filamentosa.</strong> Em gêneros como <em>Anabaena</em> e <em>Nostoc</em>, células especiais de parede espessa, os <strong>heterocistos</strong>, fixam o nitrogênio do ar (N₂).</div>
+  </div>
+  <ul class="marcadores">
+    <li>Foram as responsáveis pelo acúmulo de <strong>oxigênio</strong> na atmosfera primitiva, há mais de 2 bilhões de anos.</li>
+    <li>Segundo a teoria da <strong>endossimbiose</strong>, os cloroplastos das plantas e algas surgiram de cianobactérias englobadas por uma célula eucariótica.</li>
+    <li>Muitas são <strong>pioneiras</strong>: colonizam ambientes sem solo, como rochas nuas.</li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Rios e reservatórios com excesso de esgoto (ricos em nutrientes) favorecem a <strong>floração</strong> de cianobactérias, e algumas espécies produzem toxinas. Em 1996, em <strong>Caruaru (PE)</strong>, pacientes de uma clínica de hemodiálise receberam água contaminada com toxinas de cianobactérias (microcistinas), e pelo menos 60 pessoas morreram. O caso mudou as regras de controle da água no Brasil.</p>
+  </div>
+  <h3>Arqueas</h3>
+  <p>As <strong>arqueas</strong> se parecem com as bactérias ao microscópio, mas têm diferenças químicas importantes: a parede <strong>não tem peptidoglicano</strong> e os lipídios da membrana são diferentes. Em alguns aspectos, como a forma de copiar e ler o DNA, são mais próximas dos eucariontes. Muitas vivem em ambientes extremos:</p>
+  <table>
+    <thead><tr><th style="width:24%">Grupo</th><th>Onde vivem</th></tr></thead>
+    <tbody>
+      <tr><td>Halófilas</td><td>Águas muito salgadas, como salinas e o Mar Morto</td></tr>
+      <tr><td>Termoacidófilas</td><td>Fontes termais quentes e ácidas</td></tr>
+      <tr><td>Metanogênicas</td><td>Ambientes sem oxigênio (pântanos, fundo de lagos, intestino de ruminantes, biodigestores); produzem <strong>gás metano</strong></td></tr>
+    </tbody>
+  </table>
+  <p>Hoje sabemos que as arqueas também são comuns em ambientes comuns, como o oceano e o solo. Não se conhece nenhuma arquea que cause doença em seres humanos.</p>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>A importância das bactérias</h2></div>
+  <p>Só uma pequena parte das bactérias causa doenças. A maioria é essencial para a vida na Terra e muito útil para o ser humano.</p>
+  <ul class="marcadores">
+    <li><strong>Decomposição</strong>: junto com os fungos, reciclam a matéria orgânica de restos e cadáveres.</li>
+    <li><strong>Ciclo do nitrogênio</strong>: as <strong>fixadoras</strong> transformam o N₂ do ar em compostos que as plantas usam. As do gênero <em>Rhizobium</em> vivem em <strong>nódulos nas raízes de leguminosas</strong> (feijão, soja). As nitrificantes produzem nitrato e as desnitrificantes devolvem N₂ ao ar.</li>
+    <li><strong>Alimentos</strong>: iogurte, coalhada e queijos (lactobacilos), vinagre (bactérias acéticas, como <em>Acetobacter</em>).</li>
+    <li><strong>Microbiota</strong>: no nosso intestino, bactérias ajudam na digestão, produzem vitamina K e competem com microrganismos causadores de doenças.</li>
+    <li><strong>Biotecnologia</strong>: bactérias transgênicas produzem <strong>insulina humana</strong> e outros medicamentos; algumas são usadas para limpar derramamentos de petróleo (biorremediação).</li>
+    <li><strong>Ruminantes e cupins</strong>: dependem de microrganismos para digerir a celulose.</li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O corpo humano abriga trilhões de bactérias, número parecido com o de células humanas. O uso desnecessário de antibióticos também mata parte dessas bactérias benéficas, e por isso pode causar diarreia.</p>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>Bacterioses: doenças causadas por bactérias</h2></div>
+  <p>Bactérias patogênicas causam doença ao invadir e destruir tecidos ou ao produzir <strong>toxinas</strong>. Veja as principais bacterioses cobradas nas provas:</p>
+  <table>
+    <thead><tr><th style="width:16%">Doença</th><th style="width:22%">Agente</th><th style="width:30%">Transmissão</th><th>Prevenção e observações</th></tr></thead>
+    <tbody>
+      <tr><td>Tuberculose</td><td><em>Mycobacterium tuberculosis</em> (bacilo de Koch)</td><td>Ar: gotículas de tosse e fala de pessoa doente</td><td>Vacina <strong>BCG</strong> (protege contra formas graves); tratamento gratuito no SUS por pelo menos 6 meses. Tosse por 3 semanas ou mais é sinal de alerta.</td></tr>
+      <tr><td>Hanseníase</td><td><em>Mycobacterium leprae</em></td><td>Vias aéreas, em convívio próximo e prolongado com doente sem tratamento</td><td>Manchas na pele com perda de sensibilidade. Tem cura e o tratamento é gratuito.</td></tr>
+      <tr><td>Cólera</td><td><em>Vibrio cholerae</em></td><td>Água e alimentos contaminados por fezes</td><td>Diarreia intensa e desidratação. Saneamento, água tratada, higiene dos alimentos; soro de reidratação oral.</td></tr>
+      <tr><td>Leptospirose</td><td><em>Leptospira interrogans</em></td><td>Contato da pele ou mucosas com água ou lama contaminadas por <strong>urina de ratos</strong>, comum em enchentes</td><td>Evitar contato com água de alagamentos, usar botas, controlar ratos e o lixo.</td></tr>
+      <tr><td>Tétano</td><td><em>Clostridium tetani</em></td><td>Endósporos do solo entram por ferimentos, principalmente profundos</td><td>Toxina causa contrações musculares fortes. <strong>Vacina</strong> (reforço a cada 10 anos) e limpeza dos ferimentos.</td></tr>
+      <tr><td>Botulismo</td><td><em>Clostridium botulinum</em></td><td>Ingestão de toxina em conservas mal preparadas</td><td>Toxina causa paralisia. Descartar latas estufadas; cuidado com conservas caseiras.</td></tr>
+      <tr><td>Meningite meningocócica</td><td><em>Neisseria meningitidis</em></td><td>Gotículas de secreção respiratória</td><td>Inflamação das meninges. Vacinas meningocócicas do calendário.</td></tr>
+      <tr><td>Coqueluche</td><td><em>Bordetella pertussis</em></td><td>Gotículas respiratórias</td><td>Tosse forte em crises. Vacina (DTP, pentavalente; dTpa nas gestantes).</td></tr>
+      <tr><td>Sífilis</td><td><em>Treponema pallidum</em></td><td>Relação sexual sem preservativo e da mãe para o bebê (congênita)</td><td>Ferida indolor no início. Preservativo, teste no pré-natal; tratada com penicilina.</td></tr>
+      <tr><td>Gonorreia</td><td><em>Neisseria gonorrhoeae</em></td><td>Relação sexual sem preservativo</td><td>Corrimento e ardor ao urinar. Preservativo.</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Questões sobre <strong>enchentes</strong> costumam cobrar <strong>leptospirose</strong> (bactéria, urina de rato), além de doenças transmitidas por água contaminada por fezes, como <strong>cólera</strong>, <strong>febre tifoide</strong> e hepatite A (esta é uma virose). Em Pernambuco, a leptospirose aumenta nos meses de chuva.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Não confunda <strong>vacina</strong> com <strong>soro</strong>. A vacina (como a antitetânica) estimula o corpo a produzir os próprios anticorpos e serve para prevenir. O soro antitetânico já traz anticorpos prontos e é usado quando há risco imediato.</p>
+  </div>
+</section>
+
+<!-- ============ 09 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">09</span><h2>Antibióticos e resistência bacteriana</h2></div>
+  <p><strong>Antibióticos</strong> são substâncias que matam bactérias ou impedem sua multiplicação. O primeiro foi a <strong>penicilina</strong>, descoberta em 1928 pelo escocês <strong>Alexander Fleming</strong>, que percebeu que um fungo do gênero <em>Penicillium</em> impedia o crescimento de bactérias numa placa de cultura. A produção em grande escala começou na década de 1940.</p>
+  <p>Os antibióticos atuam em estruturas que só as bactérias têm ou que são diferentes nas células humanas:</p>
+  <table>
+    <thead><tr><th style="width:34%">Alvo na bactéria</th><th>Exemplos de antibióticos</th></tr></thead>
+    <tbody>
+      <tr><td>Síntese da parede de peptidoglicano</td><td>Penicilinas (como a amoxicilina) e cefalosporinas</td></tr>
+      <tr><td>Ribossomos 70S (síntese de proteínas)</td><td>Tetraciclinas, cloranfenicol, eritromicina</td></tr>
+      <tr><td>Duplicação do DNA</td><td>Quinolonas (como o ciprofloxacino)</td></tr>
+      <tr><td>Membrana plasmática</td><td>Polimixinas</td></tr>
+    </tbody>
+  </table>
+  <h3>Como surge a resistência</h3>
+  <p>Numa população de bactérias, algumas podem já ter, por <strong>mutação</strong> ou por um plasmídio recebido, genes que as tornam resistentes. Quando usamos um antibiótico, as sensíveis morrem e as resistentes <strong>sobrevivem e se multiplicam</strong>. É um exemplo de <strong>seleção natural</strong>.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:antibiotico}}</div>
+    <div class="leg"><strong>Seleção de resistentes.</strong> O antibiótico elimina as bactérias sensíveis. As poucas resistentes que restam originam uma nova população em que quase todas são resistentes. Por conjugação, o gene de resistência ainda pode passar para outras bactérias.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O antibiótico <strong>não provoca</strong> a mutação de resistência: ele apenas <strong>seleciona</strong> as bactérias que já eram resistentes. Escrever que "a bactéria se adaptou ao remédio porque precisava" é um erro de raciocínio (lamarckista).</p>
+  </div>
+  <p>Atitudes que aceleram o surgimento das chamadas <strong>superbactérias</strong>:</p>
+  <ul class="marcadores">
+    <li><strong>Automedicação</strong> e uso de antibiótico para gripe e resfriado, que são viroses;</li>
+    <li><strong>Interromper o tratamento</strong> antes do prazo, quando os sintomas melhoram;</li>
+    <li>Uso exagerado de antibióticos na criação de animais.</li>
+  </ul>
+  <p>Por isso, no Brasil, os antibióticos só podem ser vendidos com <strong>receita médica</strong>, que fica retida na farmácia.</p>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Bactérias e arqueas: <strong>unicelulares procariontes</strong>, domínios Bacteria e Archaea (antigo Reino Monera).</li>
+      <li>Célula: parede de <strong>peptidoglicano</strong>, membrana, ribossomos 70S, <strong>DNA circular</strong> no nucleoide, plasmídios; às vezes cápsula, flagelos e fímbrias.</li>
+      <li>Formas: <strong>cocos, bacilos, espirilos e vibriões</strong>; arranjos como estreptococos e estafilococos.</li>
+      <li>Nutrição: heterótrofas (decompositoras, parasitas, mutualísticas) e autótrofas (<strong>fotossintetizantes</strong> e <strong>quimiossintetizantes</strong>).</li>
+      <li>Aeróbias, anaeróbias facultativas e <strong>anaeróbias estritas</strong> (tétano, botulismo).</li>
+      <li>Reprodução: <strong>divisão binária</strong>. Variabilidade: mutação, <strong>transformação, transdução e conjugação</strong>.</li>
+      <li><strong>Endósporo</strong> = forma de resistência, não de reprodução.</li>
+      <li>Cianobactérias: fotossíntese com liberação de O₂; muitas fixam N₂. Arqueas: halófilas, termoacidófilas, metanogênicas.</li>
+      <li>Bacterioses: tuberculose, hanseníase, cólera, <strong>leptospirose</strong>, tétano, botulismo, meningite, coqueluche, sífilis, gonorreia.</li>
+      <li>Antibióticos não atuam em vírus. <strong>Resistência = seleção natural</strong> de bactérias que já eram resistentes.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Uma célula bacteriana se diferencia de uma célula animal por apresentar</p>
+    <ol class="longas">
+      <li>a) núcleo delimitado por carioteca e mitocôndrias.</li>
+      <li>b) parede celular de peptidoglicano e DNA circular livre no citoplasma.</li>
+      <li>c) parede celular de celulose e cloroplastos.</li>
+      <li>d) ribossomos e membrana plasmática, ausentes na célula animal.</li>
+      <li>e) retículo endoplasmático e complexo golgiense.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span><span class="fonte">(Mackenzie, adaptada)</span> As chuvas abundantes de verão causam inundações em várias cidades. Com as enchentes, os moradores correm o risco de contrair várias doenças bacterianas, entre elas</p>
+    <ol class="longas">
+      <li>a) febre amarela, dengue, tuberculose e poliomielite.</li>
+      <li>b) pneumonia, botulismo, candidíase e cólera.</li>
+      <li>c) raiva, sarampo, hepatite B e varíola.</li>
+      <li>d) tétano, febre tifoide, leptospirose e cólera.</li>
+      <li>e) hepatite A, disenteria, coqueluche e caxumba.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span><span class="fonte">(UFSM 2014, adaptada)</span> Pesquisadores adicionaram ao concreto esporos de uma bactéria de solos alcalinos. Se surgirem rachaduras, a água entra e "ressuscita" os bacilos, que produzem carbonato de cálcio e fecham as fendas. Nesse contexto, o esporo bacteriano é</p>
+    <ol class="longas">
+      <li>a) uma forma inativa de resistência da bactéria.</li>
+      <li>b) um tipo de reprodução assexuada que forma muitas células.</li>
+      <li>c) um gameta bacteriano.</li>
+      <li>d) uma colônia de bactérias.</li>
+      <li>e) uma célula eucariótica encontrada nas bactérias.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span>O processo em que uma bactéria transfere um plasmídio para outra por meio de um pelo sexual é chamado de</p>
+    <ol class="longas">
+      <li>a) transformação.</li>
+      <li>b) transdução.</li>
+      <li>c) conjugação.</li>
+      <li>d) divisão binária.</li>
+      <li>e) esporulação.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span>A bactéria causadora do tétano é anaeróbia estrita. Isso ajuda a explicar por que a doença está associada a</p>
+    <ol class="longas">
+      <li>a) ferimentos superficiais, bem expostos ao ar.</li>
+      <li>b) ferimentos profundos, pouco oxigenados.</li>
+      <li>c) ingestão de água contaminada por fezes.</li>
+      <li>d) picadas de mosquitos.</li>
+      <li>e) inalação de gotículas de tosse.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span><span class="fonte">(Mackenzie, adaptada)</span> Em épocas de estiagem, um reservatório que recebe esgoto apresenta proliferação de cianobactérias, que dão gosto ruim à água. Algas e cianobactérias são grupos diferentes, mas têm em comum</p>
+    <ol class="longas">
+      <li>a) a presença de clorofila e a capacidade de realizar fotossíntese.</li>
+      <li>b) a presença de cloroplastos.</li>
+      <li>c) parede celular de celulose.</li>
+      <li>d) organização pluricelular com tecidos.</li>
+      <li>e) núcleo delimitado por carioteca.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>Sobre o uso de antibióticos, é correto afirmar:</p>
+    <ol class="longas">
+      <li>a) São eficazes no tratamento da gripe, pois matam o vírus influenza.</li>
+      <li>b) Provocam mutações que tornam as bactérias resistentes.</li>
+      <li>c) Selecionam bactérias resistentes que já existiam na população.</li>
+      <li>d) Podem ser interrompidos assim que os sintomas desaparecem, sem prejuízo.</li>
+      <li>e) Atuam igualmente sobre células humanas e bacterianas.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>Bactérias do gênero <em>Rhizobium</em>, que vivem em nódulos nas raízes do feijão e da soja, são importantes porque</p>
+    <ol class="longas">
+      <li>a) fazem fotossíntese para a planta.</li>
+      <li>b) fixam o nitrogênio do ar, transformando-o em compostos usados pela planta.</li>
+      <li>c) produzem gás metano.</li>
+      <li>d) decompõem as raízes mortas.</li>
+      <li>e) protegem a planta contra vírus.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Explique por que o uso de antibióticos sem receita e a interrupção do tratamento antes do prazo contribuem para o surgimento de "superbactérias".</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Cite a forma de transmissão e uma medida de prevenção para a leptospirose e para a tuberculose.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. B.</strong> Bactérias são procariontes: sem carioteca e sem organelas membranosas, com DNA circular no nucleoide e parede de peptidoglicano. Ribossomos e membrana existem nos dois tipos de célula.</div>
+  <div class="item"><strong>2. D.</strong> Tétano, febre tifoide, leptospirose e cólera são bacterioses. Febre amarela, dengue, poliomielite, hepatites, sarampo, raiva e caxumba são viroses; candidíase é micose.</div>
+  <div class="item"><strong>3. A.</strong> O endósporo é uma forma de resistência a condições desfavoráveis; não é reprodução, pois uma célula forma um único esporo.</div>
+  <div class="item"><strong>4. C.</strong> Na conjugação há contato entre duas bactérias pelo pelo sexual. Na transformação o DNA vem do meio; na transdução, de um bacteriófago.</div>
+  <div class="item"><strong>5. B.</strong> O O₂ é tóxico para o <em>Clostridium tetani</em>; ferimentos profundos têm pouco oxigênio, o que favorece a germinação dos endósporos.</div>
+  <div class="item"><strong>6. A.</strong> Ambas têm clorofila e fazem fotossíntese. As cianobactérias são procariontes, sem cloroplastos e sem núcleo; algas são eucariontes.</div>
+  <div class="item"><strong>7. C.</strong> O antibiótico seleciona bactérias já resistentes. Ele não age sobre vírus e não causa as mutações.</div>
+  <div class="item"><strong>8. B.</strong> <em>Rhizobium</em> faz fixação biológica do nitrogênio em mutualismo com leguminosas.</div>
+  <div class="item"><strong>9.</strong> Numa população há bactérias sensíveis e algumas resistentes (por mutação ou plasmídios). O uso desnecessário e a interrupção precoce eliminam as sensíveis e deixam as resistentes, que se multiplicam e podem passar os genes de resistência a outras bactérias por conjugação. É seleção natural.</div>
+  <div class="item"><strong>10.</strong> Leptospirose: contato da pele ou mucosas com água ou lama contaminadas por urina de rato; evitar água de enchentes, usar botas, controlar ratos. Tuberculose: gotículas eliminadas no ar pela tosse de doentes; vacina BCG, ambientes ventilados e tratamento completo dos doentes.</div>
+  </div>
+</section>
+
+</body>
+</html>

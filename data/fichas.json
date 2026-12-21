@@ -377,6 +377,118 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "bacteria",
+      "titulo": "Por dentro da bactéria",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "pagina": "ficha-bacteria.html",
+      "capa": "bacterias/bacteria.svg",
+      "descricao": "Explore a célula bacteriana, veja a divisão binária, a conjugação passando um plasmídio e o antibiótico selecionando as resistentes.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "protozoarios",
+      "titulo": "Protozoários em ação",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "pagina": "ficha-protozoarios.html",
+      "capa": "protistas/paramecio.svg",
+      "descricao": "Veja a ameba fazer fagocitose, o paramécio nadar com cílios, o tripanossomo bater o flagelo e o plasmódio invadir as hemácias.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "cogumelo",
+      "titulo": "Do esporo ao cogumelo",
+      "serie": "2ano",
+      "tema": "fungos",
+      "pagina": "ficha-cogumelo.html",
+      "capa": "fungos/cogumelo.svg",
+      "descricao": "Veja o micélio crescer no solo e digerir uma folha, o cogumelo surgir e soltar esporos, a micorriza abraçar a raiz e a levedura brotar.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "plantas",
+      "titulo": "A conquista da terra",
+      "serie": "2ano",
+      "tema": "botanica",
+      "pagina": "ficha-plantas.html",
+      "capa": "plantas/samambaia.svg",
+      "descricao": "Compare musgo, samambaia, pinheiro e planta com flor: veja os anterozoides nadando, os vasos condutores, o pólen ao vento e a flor virando fruto.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "planta-orgaos",
+      "titulo": "Por dentro da planta",
+      "serie": "2ano",
+      "tema": "botanica",
+      "pagina": "ficha-planta-orgaos.html",
+      "capa": "morfologia/planta.svg",
+      "descricao": "Acompanhe a água subindo pelo xilema, os estômatos abrindo e fechando, a seiva elaborada no floema, a flor virando fruto e o caule curvando para a luz.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "vermes",
+      "titulo": "Esponja, hidra e vermes",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "pagina": "ficha-vermes.html",
+      "capa": "vermes/esponja.svg",
+      "descricao": "Veja a água atravessar a esponja, a hidra disparar seus cnidócitos, compare os tubos digestórios da planária e da lombriga e acompanhe as cercárias da esquistossomose.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "invertebrados",
+      "titulo": "Invertebrados em movimento",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "pagina": "ficha-invertebrados.html",
+      "capa": "invertebrados/inseto.svg",
+      "descricao": "Veja a minhoca se mover pelos anéis, o caramujo deslizar sobre o pé, a borboleta passar pela metamorfose completa e a estrela-do-mar andar com os pés ambulacrais.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "cordados",
+      "titulo": "Cordados por dentro",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "pagina": "ficha-cordados.html",
+      "capa": "cordados/coracao.svg",
+      "descricao": "Veja o plano básico de um cordado, a notocorda dar lugar às vértebras, os corações de 2, 3 e 4 cavidades lado a lado e o embrião dentro do ovo amniótico.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

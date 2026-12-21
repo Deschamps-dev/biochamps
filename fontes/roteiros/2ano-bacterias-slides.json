@@ -1,0 +1,258 @@
+{
+ "nome": "2ano-bacterias-slides",
+ "titulo": "Bactérias e arqueas",
+ "serie": "2º ano",
+ "tema": "bacterias",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Bactérias e arqueas",
+   "sub": "Os menores seres vivos com célula",
+   "svg": "bacteria",
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 1–2). Fonte: Biologia Total (Jubilut), Bactérias.",
+   "tam": 110
+  },
+  {
+   "tipo": "cards",
+   "rot": "Procariontes",
+   "titulo": "Dois domínios sem núcleo",
+   "cards": [
+    {
+     "t": "Bacteria",
+     "svg": "bacteria",
+     "itens": [
+      "Parede com **peptidoglicano**",
+      "A maioria das espécies conhecidas"
+     ]
+    },
+    {
+     "t": "Archaea",
+     "dest": true,
+     "itens": [
+      "Sem peptidoglicano",
+      "Muitas em **ambientes extremos**"
+     ]
+    }
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 1–2). Fonte: Biologia Total (Jubilut), Bactérias. Woese, anos 1970–1990, rRNA."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Célula bacteriana",
+   "titulo": "Por dentro de um bacilo",
+   "svg": "bacteria",
+   "legenda": "Célula procariótica",
+   "itens": [
+    "**Nucleoide**: DNA circular",
+    "**Plasmídios** e ribossomos 70S",
+    "**Parede**, cápsula, flagelo, fímbrias"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 1–2). Fonte: Biologia Total (Jubilut), Bactérias."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Coloração de Gram",
+   "titulo": "Roxas ou avermelhadas",
+   "cards": [
+    {
+     "t": "Gram-positivas",
+     "itens": [
+      "Parede **espessa** de peptidoglicano",
+      "Ficam **roxas**"
+     ]
+    },
+    {
+     "t": "Gram-negativas",
+     "dest": true,
+     "itens": [
+      "Parede fina + **membrana externa**",
+      "Ficam **avermelhadas**"
+     ]
+    }
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 1–2). Fonte: Biologia Total (Jubilut), Bactérias."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Endósporo",
+   "titulo": "Resistir, não reproduzir",
+   "tag": "Atenção",
+   "paragrafos": [
+    "O endósporo é uma **forma de resistência**: uma bactéria forma um único endósporo.",
+    "Por isso materiais hospitalares vão à **autoclave** (vapor sob pressão, cerca de 121 °C)."
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 1–2). Fonte: Biologia Total (Jubilut), Bactérias. Clostridium e Bacillus."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Formas",
+   "titulo": "Cocos, bacilos e espirais",
+   "svg": "formas",
+   "itens": [
+    "**Cocos**: esféricos",
+    "**Bacilos**: bastonetes",
+    "**Espirilos** e **vibriões**",
+    "Arranjos: diplo, estrepto, estafilo"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 1–2). Fonte: Biologia Total (Jubilut), Bactérias."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Nutrição",
+   "titulo": "Como as bactérias se alimentam",
+   "cab": [
+    "Tipo",
+    "Como",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Decompositoras",
+     "Degradam matéria morta",
+     "Reciclagem de nutrientes"
+    ],
+    [
+     "Parasitas",
+     "Vivem à custa do hospedeiro",
+     "Bacilo da tuberculose"
+    ],
+    [
+     "Fotossintetizantes",
+     "Usam luz",
+     "Cianobactérias"
+    ],
+    [
+     "Quimiossintetizantes",
+     "Oxidam compostos inorgânicos",
+     "Nitrificantes"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 1–2). Fonte: Biologia Total (Jubilut), Bactérias."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Reprodução",
+   "titulo": "Divisão binária",
+   "svg": "divisao",
+   "itens": [
+    "Assexuada: gera **clones**",
+    "Rápida: até **20 min** em boas condições",
+    "**Não é mitose**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 1–2). Fonte: Biologia Total (Jubilut), Bactérias. E. coli em condições ideais."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Variabilidade",
+   "titulo": "Recombinação gênica",
+   "minis": [
+    [
+     "Transformação",
+     "Absorve DNA do ambiente"
+    ],
+    [
+     "Transdução",
+     "Vírus leva DNA de uma bactéria a outra"
+    ],
+    [
+     "Conjugação",
+     "Pelo sexual passa plasmídio"
+    ],
+    [
+     "Mutação",
+     "Fonte original de novidades"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 1–2). Fonte: Biologia Total (Jubilut), Bactérias."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Outros procariontes",
+   "titulo": "Cianobactérias e arqueas",
+   "cards": [
+    {
+     "t": "Cianobactérias",
+     "svg": "ciano",
+     "itens": [
+      "Fotossíntese com **liberação de O₂**",
+      "Heterocistos **fixam N₂**"
+     ]
+    },
+    {
+     "t": "Arqueas",
+     "dest": true,
+     "itens": [
+      "Halófilas, termófilas",
+      "**Metanogênicas** (sem O₂)"
+     ]
+    }
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 1–2). Fonte: Biologia Total (Jubilut), Bactérias. Caruaru 1996: toxinas de cianobactérias na água de hemodiálise."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Bacterioses",
+   "titulo": "Doenças causadas por bactérias",
+   "cab": [
+    "Doença",
+    "Transmissão",
+    "Prevenção"
+   ],
+   "linhas": [
+    [
+     "Tuberculose",
+     "Gotículas no ar",
+     "Vacina BCG, tratamento"
+    ],
+    [
+     "Cólera",
+     "Água e alimentos contaminados",
+     "Saneamento"
+    ],
+    [
+     "Leptospirose",
+     "Urina de rato em enchentes",
+     "Evitar água de enchente"
+    ],
+    [
+     "Tétano",
+     "Ferimentos com esporos",
+     "Vacina"
+    ],
+    [
+     "Sífilis",
+     "Sexual e congênita",
+     "Preservativo, pré-natal"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 1–2). Fonte: Biologia Total (Jubilut), Bactérias."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Antibióticos",
+   "titulo": "Remédios contra bactérias",
+   "svg": "antibiotico",
+   "itens": [
+    "**Fleming**, 1928: penicilina",
+    "Atacam parede, ribossomo 70S",
+    "**Não** agem contra vírus",
+    "Resistência = **seleção natural**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 1–2). Fonte: Biologia Total (Jubilut), Bactérias."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Divisão binária **não é mitose**",
+    "Endósporo **não é reprodução**",
+    "Antibiótico **não** cura gripe",
+    "O antibiótico **seleciona**, não cria resistência"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D Por dentro da bactéria."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

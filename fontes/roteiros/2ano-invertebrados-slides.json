@@ -1,0 +1,215 @@
+{
+ "nome": "2ano-invertebrados-slides",
+ "titulo": "Anelídeos, moluscos, artrópodes e equinodermos",
+ "serie": "2º ano",
+ "tema": "invertebrados",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Anelídeos, moluscos, artrópodes e equinodermos",
+   "sub": "Invertebrados celomados",
+   "svg": "caranguejo",
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 10). Fonte: Biologia Total (Jubilut), Annelida e Mollusca; Arthropoda e Echinodermata.",
+   "tam": 110
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Visão geral",
+   "titulo": "Quatro grupos celomados",
+   "cab": [
+    "Grupo",
+    "Circulação",
+    "Marca"
+   ],
+   "linhas": [
+    [
+     "Anelídeos",
+     "Fechada",
+     "Anéis"
+    ],
+    [
+     "Moluscos",
+     "Aberta (fechada nos cefalópodes)",
+     "Manto e concha"
+    ],
+    [
+     "Artrópodes",
+     "Aberta",
+     "Exoesqueleto, patas articuladas"
+    ],
+    [
+     "Equinodermos",
+     "Reduzida",
+     "Sistema ambulacral"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 10). Fonte: Biologia Total (Jubilut), Annelida e Mollusca; Arthropoda e Echinodermata."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Anelídeos",
+   "titulo": "Corpo em anéis",
+   "svg": "minhoca",
+   "itens": [
+    "**Metameria**",
+    "Circulação **fechada**",
+    "Minhoca respira pela **pele**",
+    "Clitelo; desenvolvimento **direto**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 10). Fonte: Biologia Total (Jubilut), Annelida e Mollusca; Arthropoda e Echinodermata."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Anelídeos",
+   "titulo": "Três grupos",
+   "minis": [
+    [
+     "Oligoquetos",
+     "Minhocas, poucas cerdas"
+    ],
+    [
+     "Poliquetos",
+     "Marinhos, parapódios"
+    ],
+    [
+     "Hirudíneos",
+     "Sanguessugas, ventosas"
+    ],
+    [
+     "Importância",
+     "Húmus e solo arejado"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 10). Fonte: Biologia Total (Jubilut), Annelida e Mollusca; Arthropoda e Echinodermata."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Moluscos",
+   "titulo": "Corpo mole, concha dura",
+   "cab": [
+    "Classe",
+    "Destaque",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Gastrópodes",
+     "Concha espiral, rádula",
+     "Caracol, lesma"
+    ],
+    [
+     "Bivalves",
+     "Duas valvas, filtradores",
+     "Ostra, sururu"
+    ],
+    [
+     "Cefalópodes",
+     "Braços, circulação fechada",
+     "Polvo, lula"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 10). Fonte: Biologia Total (Jubilut), Annelida e Mollusca; Arthropoda e Echinodermata."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Artrópodes",
+   "titulo": "O maior filo",
+   "svg": "inseto",
+   "itens": [
+    "Exoesqueleto de **quitina**",
+    "**Mudas** (ecdisona)",
+    "Patas **articuladas**",
+    "Circulação **aberta**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 10). Fonte: Biologia Total (Jubilut), Annelida e Mollusca; Arthropoda e Echinodermata."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Artrópodes",
+   "titulo": "Conte patas e antenas",
+   "cab": [
+    "Classe",
+    "Patas",
+    "Antenas",
+    "Respiração"
+   ],
+   "linhas": [
+    [
+     "Insetos",
+     "3 pares",
+     "1 par",
+     "Traqueias"
+    ],
+    [
+     "Aracnídeos",
+     "4 pares",
+     "0",
+     "Pulmões foliáceos"
+    ],
+    [
+     "Crustáceos",
+     "5+ pares",
+     "2 pares",
+     "Brânquias"
+    ],
+    [
+     "Quilópodes",
+     "1 par/segmento",
+     "1 par",
+     "Traqueias"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 10). Fonte: Biologia Total (Jubilut), Annelida e Mollusca; Arthropoda e Echinodermata."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Insetos",
+   "titulo": "Metamorfose",
+   "svg": "metamorfose",
+   "itens": [
+    "**Ametábolo**: traça",
+    "**Hemimetábolo**: ovo, ninfa, adulto",
+    "**Holometábolo**: ovo, larva, pupa, adulto"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 10). Fonte: Biologia Total (Jubilut), Annelida e Mollusca; Arthropoda e Echinodermata."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Saúde",
+   "titulo": "Combater o Aedes",
+   "tag": "ENEM",
+   "paragrafos": [
+    "As **larvas** vivem em **água parada**: eliminar criadouros é a medida mais eficiente.",
+    "Insetos também transmitem malária, Chagas, leishmanioses e filariose."
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 10). Fonte: Biologia Total (Jubilut), Annelida e Mollusca; Arthropoda e Echinodermata."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Equinodermos",
+   "titulo": "Estrelas e ouriços",
+   "svg": "estrela",
+   "itens": [
+    "Só **marinhos**",
+    "**Sistema ambulacral**",
+    "Endoesqueleto calcário",
+    "**Deuterostômios**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 10). Fonte: Biologia Total (Jubilut), Annelida e Mollusca; Arthropoda e Echinodermata."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Aranha **não** é inseto",
+    "Polvo tem circulação **fechada**",
+    "Olho composto **forma** imagem",
+    "Equinodermo é **deuterostômio**"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D Invertebrados em movimento."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

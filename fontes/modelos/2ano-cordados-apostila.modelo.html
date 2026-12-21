@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Cordados · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:peixe}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:38pt">Cordados</h1>
+    <div class="barra">Zoologia · Protocordados e vertebrados</div>
+    <p class="sub">Do anfioxo ao ser humano: peixes, anfíbios, répteis, aves e mamíferos.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que é um cordado</li>
+    <li>Protocordados e agnatos</li>
+    <li>Peixes</li>
+    <li>Anfíbios</li>
+    <li>Répteis e o ovo amniótico</li>
+    <li>Aves</li>
+    <li>Mamíferos</li>
+    <li>Comparando os vertebrados</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta apostila fecha a Zoologia. Para cada classe, compare sempre os mesmos pontos: <strong>coração, respiração, temperatura do corpo, excreção e reprodução</strong>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que é um cordado</h2></div>
+  <p>Os cordados são animais <strong>triblásticos</strong>, <strong>celomados</strong>, com <strong>simetria bilateral</strong> e <strong>deuterostômios</strong>, como os equinodermos. O que define o grupo são quatro características que aparecem, pelo menos, em alguma fase da vida, geralmente no embrião.</p>
+  <div class="fig">
+    <div class="arte">{{svg:plano}}</div>
+    <div class="leg"><strong>Plano básico de um cordado.</strong> O tubo nervoso fica nas costas (dorsal), logo acima da notocorda. As fendas ficam na faringe e a cauda continua depois do ânus.</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Notocorda</strong>: bastão flexível de sustentação, ao longo das costas. Nos vertebrados, ela aparece no embrião e é substituída pela <strong>coluna vertebral</strong>.</li>
+    <li><strong>Tubo nervoso dorsal</strong> e oco: origina o encéfalo e a medula espinal. Nos invertebrados, o cordão nervoso costuma ser <strong>ventral</strong> e maciço.</li>
+    <li><strong>Fendas faríngeas</strong>: aberturas na faringe. Nos peixes, viram as fendas das brânquias; nos vertebrados terrestres, aparecem só no embrião.</li>
+    <li><strong>Cauda pós-anal</strong>: prolongamento do corpo além do ânus. No ser humano, aparece no embrião e regride.</li>
+  </ul>
+  <table>
+    <thead><tr><th style="width:26%">Subfilo</th><th style="width:38%">Características</th><th>Exemplos</th></tr></thead>
+    <tbody>
+      <tr><td>Urocordados</td><td>Notocorda só na cauda da larva</td><td>Ascídias</td></tr>
+      <tr><td>Cefalocordados</td><td>Notocorda da cabeça à cauda, a vida toda</td><td>Anfioxo</td></tr>
+      <tr><td>Vertebrados</td><td>Crânio e coluna vertebral</td><td>Peixes, anfíbios, répteis, aves e mamíferos</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Urocordados e cefalocordados são chamados juntos de <strong>protocordados</strong>: cordados sem crânio e sem vértebras. Todo vertebrado é cordado, mas nem todo cordado é vertebrado.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Protocordados e agnatos</h2></div>
+  <p>As <strong>ascídias</strong> são animais marinhos que, adultos, vivem presos às rochas, filtrando a água. O corpo é envolvido por uma túnica, por isso também são chamadas de <strong>tunicados</strong>. A <strong>larva</strong> nada livremente e tem as quatro características dos cordados; ao se fixar, sofre metamorfose e perde a notocorda, a cauda e boa parte do tubo nervoso.</p>
+  <p>O <strong>anfioxo</strong> é um pequeno animal marinho que vive semienterrado na areia e filtra a água. Ele mantém as quatro características durante toda a vida e, por isso, é usado como modelo do plano básico dos cordados.</p>
+  <h3>Agnatos: vertebrados sem mandíbula</h3>
+  <p>As <strong>lampreias</strong> e as <strong>feiticeiras</strong> (peixes-bruxa) são os vertebrados atuais <strong>sem mandíbula</strong>. Têm corpo alongado, esqueleto cartilaginoso, pele sem escamas e não têm nadadeiras pares. A lampreia tem uma boca circular, em forma de ventosa, com dentes córneos; muitas espécies se prendem a peixes e se alimentam do sangue e dos tecidos deles.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A lampreia tem boca, mas não tem <strong>mandíbula</strong> (maxilas articuladas). O surgimento da mandíbula, nos peixes, permitiu morder e capturar presas maiores, abrindo novas formas de alimentação.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Peixes</h2></div>
+  <p>Os peixes são vertebrados <strong>aquáticos</strong>, com <strong>mandíbula</strong>, nadadeiras pares e respiração por <strong>brânquias</strong>. São <strong>ectotérmicos</strong>: a temperatura do corpo acompanha a do ambiente. A <strong>linha lateral</strong>, uma fileira de receptores nas laterais do corpo, percebe vibrações e movimentos da água.</p>
+  <div class="fig">
+    <div class="arte">{{svg:peixe}}</div>
+    <div class="leg"><strong>Peixe ósseo.</strong> O opérculo cobre e protege as brânquias. A água entra pela boca, passa pelas brânquias, onde ocorrem as trocas gasosas, e sai por baixo do opérculo.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:22%"></th><th style="width:39%">Cartilaginosos (condrictes)</th><th>Ósseos (osteíctes)</th></tr></thead>
+    <tbody>
+      <tr><td>Exemplos</td><td>Tubarões, raias e quimeras</td><td>Sardinha, tilápia, atum, cavalo-marinho</td></tr>
+      <tr><td>Esqueleto</td><td>Cartilagem</td><td>Osso</td></tr>
+      <tr><td>Brânquias</td><td>Fendas expostas, <strong>sem opérculo</strong></td><td>Cobertas pelo <strong>opérculo</strong></td></tr>
+      <tr><td>Flutuação</td><td><strong>Sem bexiga natatória</strong>; fígado rico em óleo ajuda a flutuar</td><td><strong>Bexiga natatória</strong>, bolsa de gás que regula a flutuação</td></tr>
+      <tr><td>Intestino</td><td><strong>Válvula espiral</strong>, que aumenta a área de absorção</td><td>Sem válvula espiral</td></tr>
+      <tr><td>Fecundação</td><td><strong>Interna</strong> (os machos têm clásperes)</td><td>Geralmente externa</td></tr>
+    </tbody>
+  </table>
+  <h3>Coração e circulação</h3>
+  <p>O coração dos peixes tem <strong>duas cavidades</strong>: um <strong>átrio</strong> e um <strong>ventrículo</strong>. A circulação é <strong>simples</strong>: o sangue passa uma única vez pelo coração a cada volta no corpo. Pelo coração passa apenas <strong>sangue venoso</strong>, que é bombeado para as brânquias, se oxigena e segue direto para o corpo.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Pernambuco tem um protocolo estadual de prevenção de incidentes com tubarões, por causa dos casos registrados no litoral da Região Metropolitana do Recife desde 1992. As orientações incluem não entrar no mar em áreas sinalizadas, sobretudo em mar aberto, na maré alta e em águas turvas.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Anfíbios</h2></div>
+  <p>Os anfíbios foram os primeiros vertebrados a ocupar o ambiente terrestre, mas continuam dependentes da água ou da umidade, principalmente para a reprodução. O nome vem do grego e significa "vida dupla": muitos têm uma fase larval aquática e uma fase adulta terrestre.</p>
+  <div class="fig">
+    <div class="arte">{{svg:sapo}}</div>
+    <div class="leg"><strong>Anuro.</strong> Sapos, rãs e pererecas têm pele <strong>fina, úmida e sem escamas</strong>, rica em glândulas de muco. A pele úmida permite a respiração cutânea, mas perde água com facilidade.</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Respiração</strong>: o girino respira por <strong>brânquias</strong>. O adulto respira por <strong>pulmões</strong> simples, pela <strong>pele</strong> (cutânea) e pela mucosa da boca.</li>
+    <li><strong>Coração com três cavidades</strong>: dois átrios e um ventrículo. A circulação é <strong>dupla e incompleta</strong>: o sangue passa duas vezes pelo coração e o arterial se mistura parcialmente com o venoso no ventrículo.</li>
+    <li>São <strong>ectotérmicos</strong>.</li>
+    <li><strong>Excreção</strong>: o girino elimina principalmente <strong>amônia</strong>; o adulto, principalmente <strong>ureia</strong>.</li>
+    <li><strong>Reprodução</strong>: nos anuros, a fecundação é geralmente <strong>externa</strong>, na água, e os ovos não têm casca. O girino passa por <strong>metamorfose</strong>: perde a cauda e as brânquias e desenvolve patas e pulmões.</li>
+  </ul>
+  <table>
+    <thead><tr><th style="width:26%">Grupo</th><th style="width:40%">Características</th><th>Exemplos</th></tr></thead>
+    <tbody>
+      <tr><td>Anuros</td><td>Sem cauda no adulto, patas traseiras longas</td><td>Sapos, rãs e pererecas</td></tr>
+      <tr><td>Urodelos</td><td>Corpo alongado, com cauda no adulto</td><td>Salamandras</td></tr>
+      <tr><td>Ápodes (gimnofionos)</td><td>Sem patas, vivem enterrados no solo</td><td>Cecílias (cobras-cegas)</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Não é verdade que todo anfíbio tem fecundação externa: em muitas salamandras e nas cecílias ela é <strong>interna</strong>. Outro mito: o sapo não "espirra" veneno. O veneno fica nas <strong>glândulas paratoides</strong>, atrás dos olhos, e só sai quando elas são apertadas, por exemplo pela boca de um cachorro.</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Répteis e o ovo amniótico</h2></div>
+  <p>Os répteis foram os primeiros vertebrados independentes da água para se reproduzir. Têm pele <strong>seca</strong>, coberta por <strong>escamas</strong> ou placas de <strong>queratina</strong>, que reduzem a perda de água. Respiram apenas por <strong>pulmões</strong>, são <strong>ectotérmicos</strong> e excretam principalmente <strong>ácido úrico</strong>, que é pouco tóxico e pode ser eliminado com pouca água.</p>
+  <div class="fig">
+    <div class="arte">{{svg:lagarto}}</div>
+    <div class="leg"><strong>Lagarto.</strong> Escamas de queratina e patas laterais. Para se aquecer, os répteis buscam o sol; para se resfriar, a sombra.</div>
+  </div>
+  <h3>O ovo amniótico</h3>
+  <p>A <strong>fecundação é interna</strong> e o embrião se desenvolve dentro de um ovo com <strong>casca</strong> e <strong>anexos embrionários</strong>, que o protegem e o mantêm vivo fora da água.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:ovo}}</div>
+    <div class="leg"><strong>Ovo amniótico.</strong> O embrião fica dentro da cavidade cheia de líquido do âmnio; o saco vitelínico guarda o alimento; a casca porosa deixa passar os gases.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:26%">Anexo</th><th>Função</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Âmnio</strong></td><td>Bolsa com líquido que envolve o embrião, evitando o ressecamento e amortecendo choques.</td></tr>
+      <tr><td><strong>Saco vitelínico</strong></td><td>Armazena o vitelo, a reserva de nutrientes.</td></tr>
+      <tr><td><strong>Alantoide</strong></td><td>Armazena as excretas (ácido úrico) e participa das trocas gasosas.</td></tr>
+      <tr><td><strong>Cório</strong></td><td>Membrana mais externa; junto com a alantoide, faz as trocas gasosas com o ar que atravessa a casca.</td></tr>
+    </tbody>
+  </table>
+  <h3>Circulação e grupos</h3>
+  <p>O coração tem <strong>três cavidades</strong>, mas o ventrículo é <strong>parcialmente dividido</strong> por um septo incompleto, o que diminui a mistura de sangue. Nos <strong>crocodilianos</strong>, o ventrículo é totalmente dividido (quatro cavidades), mas ainda há mistura fora do coração, por uma comunicação entre as artérias chamada <strong>forame de Panizza</strong>.</p>
+  <table>
+    <thead><tr><th style="width:26%">Grupo</th><th>Exemplos</th></tr></thead>
+    <tbody>
+      <tr><td>Quelônios</td><td>Tartarugas, cágados e jabutis, com carapaça</td></tr>
+      <tr><td>Crocodilianos</td><td>Jacarés e crocodilos</td></tr>
+      <tr><td>Escamados</td><td>Lagartos, serpentes e anfisbenas (cobras-de-duas-cabeças)</td></tr>
+    </tbody>
+  </table>
+  <h3>Serpentes peçonhentas</h3>
+  <p>No Brasil, os gêneros de importância médica são <strong>Bothrops</strong> (jararaca), responsável pela maioria dos acidentes, <strong>Crotalus</strong> (cascavel), <strong>Lachesis</strong> (surucucu-pico-de-jaca) e <strong>Micrurus</strong> (coral-verdadeira). As três primeiras têm <strong>fosseta loreal</strong>, um orifício entre o olho e a narina que detecta o calor das presas. A coral-verdadeira não tem fosseta loreal.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O tratamento do acidente ofídico é o <strong>soro antiofídico</strong>, que contém <strong>anticorpos prontos</strong> (imunização passiva) e é específico para o tipo de serpente. Em caso de picada: mantenha a pessoa calma e deitada e procure atendimento de saúde. <strong>Não</strong> faça torniquete, <strong>não</strong> corte nem chupe o local.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Aves</h2></div>
+  <p>As aves são os únicos animais atuais com <strong>penas</strong>, estruturas de queratina que formam a plumagem, isolam o corpo e permitem o voo. São <strong>endotérmicas</strong>: produzem calor e mantêm a temperatura do corpo constante, o que exige muita energia e alimentação frequente.</p>
+  <div class="fig">
+    <div class="arte">{{svg:ave}}</div>
+    <div class="leg"><strong>Ave.</strong> Os membros anteriores são asas e o bico é córneo, sem dentes. As patas costumam ter escamas, como nos répteis, seus parentes.</div>
+  </div>
+  <h3>Adaptações ao voo</h3>
+  <ul class="marcadores">
+    <li><strong>Ossos pneumáticos</strong>: ocos e cheios de ar, deixam o esqueleto leve.</li>
+    <li><strong>Sacos aéreos</strong>: bolsas ligadas aos pulmões que mantêm o ar fluindo pelos pulmões em um só sentido, deixando a respiração muito eficiente.</li>
+    <li><strong>Quilha</strong> (ou carena): saliência do osso esterno onde se prendem os músculos fortes do voo. Aves que não voam, como a ema, não têm quilha.</li>
+    <li>Ausência de dentes e de bexiga urinária na maioria das espécies, o que reduz o peso.</li>
+  </ul>
+  <h3>Digestão, circulação, excreção e reprodução</h3>
+  <ul class="marcadores">
+    <li>O <strong>papo</strong> armazena e amolece o alimento; a <strong>moela</strong>, um estômago muscular, tritura o alimento, muitas vezes com ajuda de pedrinhas engolidas.</li>
+    <li><strong>Coração com quatro cavidades</strong> e circulação <strong>dupla e completa</strong>: sangue arterial e venoso não se misturam.</li>
+    <li>Excretam <strong>ácido úrico</strong>, eliminado com as fezes pela <strong>cloaca</strong>.</li>
+    <li>Fecundação <strong>interna</strong> e ovo amniótico com <strong>casca calcária</strong>, chocado pelos pais.</li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>A "parte branca" das fezes das aves, como a dos pombos, é o <strong>ácido úrico</strong>. Como sai quase sem água, a ave não precisa carregar urina dentro do corpo durante o voo.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Mamíferos</h2></div>
+  <p>Os mamíferos recebem esse nome por causa das <strong>glândulas mamárias</strong>, que produzem o leite que alimenta os filhotes. Outras marcas do grupo são os <strong>pelos</strong>, as glândulas <strong>sudoríparas</strong> e <strong>sebáceas</strong> e o <strong>diafragma</strong>, músculo que separa o tórax do abdome e participa da ventilação pulmonar.</p>
+  <ul class="marcadores">
+    <li><strong>Endotérmicos</strong>, como as aves. Pelos e gordura sob a pele ajudam a reter calor; o suor ajuda a perdê-lo.</li>
+    <li><strong>Coração com quatro cavidades</strong> e circulação <strong>dupla e completa</strong>.</li>
+    <li>Respiração <strong>pulmonar</strong>, com pulmões formados por alvéolos, mesmo nos aquáticos, como baleias e golfinhos.</li>
+    <li><strong>Hemácias sem núcleo</strong> (anucleadas) quando maduras.</li>
+    <li>Dentes geralmente diferenciados em incisivos, caninos, pré-molares e molares.</li>
+    <li>Excretam principalmente <strong>ureia</strong>, eliminada na urina.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte laranja">{{svg:coracao}}</div>
+    <div class="leg"><strong>Coração de quatro cavidades</strong> (aves e mamíferos). O lado direito (AD e VD) recebe o sangue venoso e o envia aos pulmões; o lado esquerdo (AE e VE) recebe o sangue arterial e o envia ao corpo.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:24%">Grupo</th><th style="width:44%">Desenvolvimento</th><th>Exemplos</th></tr></thead>
+    <tbody>
+      <tr><td>Monotremados</td><td><strong>Põem ovos</strong>; os filhotes lambem o leite que escorre da pele, pois não há mamilos</td><td>Ornitorrinco e équidna (Oceania)</td></tr>
+      <tr><td>Marsupiais</td><td>Placenta muito simples; o filhote nasce pouco desenvolvido e termina de crescer preso às mamas, em geral dentro do <strong>marsúpio</strong></td><td>Gambá (timbu ou saruê), cuíca, canguru, coala</td></tr>
+      <tr><td>Placentários</td><td>O embrião se desenvolve no útero, nutrido pela <strong>placenta</strong>, e nasce mais desenvolvido</td><td>Ser humano, morcego, boto, onça, peixe-boi</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O timbu, comum nas cidades do Nordeste, é um <strong>marsupial</strong>, parente do canguru. Ele come restos de alimento, frutos e pequenos animais, inclusive escorpiões, e não deve ser maltratado.</p>
+  </div>
+</section>
+
+<!-- ============ 08 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>Comparando os vertebrados</h2></div>
+  <table>
+    <thead><tr><th style="width:15%">Classe</th><th style="width:21%">Coração</th><th style="width:17%">Temperatura</th><th style="width:19%">Respiração</th><th style="width:13%">Excreta</th><th>Fecundação</th></tr></thead>
+    <tbody>
+      <tr><td>Peixes</td><td>2 cavidades, simples</td><td>Ectotérmicos</td><td>Brânquias</td><td>Amônia (ósseos)</td><td>Externa ou interna</td></tr>
+      <tr><td>Anfíbios</td><td>3 cavidades, dupla incompleta</td><td>Ectotérmicos</td><td>Brânquias, pulmões e pele</td><td>Amônia e ureia</td><td>Geralmente externa</td></tr>
+      <tr><td>Répteis</td><td>3 cavidades, septo incompleto (4 nos crocodilianos)</td><td>Ectotérmicos</td><td>Pulmões</td><td>Ácido úrico</td><td>Interna</td></tr>
+      <tr><td>Aves</td><td>4 cavidades, dupla completa</td><td>Endotérmicas</td><td>Pulmões e sacos aéreos</td><td>Ácido úrico</td><td>Interna</td></tr>
+      <tr><td>Mamíferos</td><td>4 cavidades, dupla completa</td><td>Endotérmicos</td><td>Pulmões (alvéolos)</td><td>Ureia</td><td>Interna</td></tr>
+    </tbody>
+  </table>
+  <h3>A conquista do ambiente terrestre</h3>
+  <p>A vida fora da água traz dois problemas principais: a <strong>perda de água</strong> e a <strong>reprodução</strong> sem um meio líquido. Ao longo da evolução dos vertebrados, surgiram soluções para isso:</p>
+  <ul class="marcadores">
+    <li><strong>Pele queratinizada</strong> (escamas, penas, pelos), que reduz a desidratação.</li>
+    <li><strong>Pulmões</strong> mais eficientes, protegidos dentro do corpo.</li>
+    <li><strong>Fecundação interna</strong>, que dispensa a água para o encontro dos gametas.</li>
+    <li><strong>Ovo amniótico</strong> (répteis e aves) e <strong>placenta</strong> (mamíferos placentários), que protegem o embrião.</li>
+    <li>Excreção de <strong>ácido úrico</strong> ou <strong>ureia</strong>, que gastam menos água que a amônia.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Répteis, aves e mamíferos formam os <strong>amniotas</strong>: seus embriões têm âmnio. Peixes e anfíbios são <strong>anamniotas</strong> e por isso seus ovos, sem casca, precisam de água ou de umidade.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Prefira os termos <strong>ectotérmico</strong> e <strong>endotérmico</strong> a "sangue frio" e "sangue quente". Um lagarto ao sol pode ficar mais quente que um mamífero; o que muda é a fonte do calor: o ambiente ou o próprio metabolismo.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Cordados: <strong>notocorda</strong>, <strong>tubo nervoso dorsal</strong>, <strong>fendas faríngeas</strong> e <strong>cauda pós-anal</strong>, em alguma fase da vida.</li>
+      <li>Protocordados: <strong>ascídias</strong> (características só na larva) e <strong>anfioxo</strong> (a vida toda). Vertebrados: crânio e coluna vertebral.</li>
+      <li>Agnatos (lampreias e feiticeiras): sem mandíbula.</li>
+      <li>Peixes cartilaginosos: sem opérculo, sem bexiga natatória, válvula espiral, fecundação interna. Ósseos: opérculo e bexiga natatória. Coração com <strong>2 cavidades</strong>, circulação simples.</li>
+      <li>Anfíbios: pele úmida, respiração cutânea, girino com brânquias, <strong>metamorfose</strong>; coração com <strong>3 cavidades</strong>, circulação dupla e incompleta.</li>
+      <li>Répteis: escamas de queratina, <strong>ovo amniótico</strong> (âmnio, cório, alantoide, saco vitelínico), ácido úrico; ventrículo parcialmente dividido.</li>
+      <li>Aves: penas, ossos pneumáticos, sacos aéreos, quilha, moela, <strong>endotermia</strong>, coração com <strong>4 cavidades</strong>.</li>
+      <li>Mamíferos: pelos, glândulas mamárias, diafragma, hemácias sem núcleo, ureia. Monotremados, marsupiais e placentários.</li>
+      <li>Serpentes peçonhentas: jararaca, cascavel, surucucu (com fosseta loreal) e coral-verdadeira. Tratamento: <strong>soro</strong> específico.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Qual das características abaixo está presente em todos os cordados, pelo menos em alguma fase da vida?</p>
+    <ol class="longas">
+      <li>a) Coluna vertebral.</li>
+      <li>b) Notocorda.</li>
+      <li>c) Mandíbula.</li>
+      <li>d) Cordão nervoso ventral.</li>
+      <li>e) Pulmões.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">2</span>Um pescador capturou um peixe com esqueleto de cartilagem, fendas branquiais expostas e sem bexiga natatória. Esse peixe pode ser</p>
+    <ol class="longas">
+      <li>a) uma sardinha.</li>
+      <li>b) uma tilápia.</li>
+      <li>c) uma raia.</li>
+      <li>d) uma lampreia.</li>
+      <li>e) um cavalo-marinho.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">3</span>No coração dos peixes passa apenas sangue</p>
+    <ol class="longas">
+      <li>a) arterial, que vai para o corpo.</li>
+      <li>b) venoso, que é bombeado para as brânquias.</li>
+      <li>c) misturado, pois há três cavidades.</li>
+      <li>d) arterial, que vai para as brânquias.</li>
+      <li>e) venoso e arterial, separados por um septo.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">4</span>A pele dos anfíbios precisa se manter úmida porque</p>
+    <ol class="longas">
+      <li>a) é coberta por escamas de queratina.</li>
+      <li>b) participa da respiração, e as trocas gasosas exigem superfície úmida.</li>
+      <li>c) produz o ácido úrico eliminado pelo animal.</li>
+      <li>d) armazena o vitelo para o embrião.</li>
+      <li>e) é a única via de excreção da amônia.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">5</span>O anexo embrionário que forma uma bolsa com líquido ao redor do embrião, evitando seu ressecamento, é</p>
+    <ol class="longas">
+      <li>a) o saco vitelínico.</li>
+      <li>b) a alantoide.</li>
+      <li>c) o âmnio.</li>
+      <li>d) o cório.</li>
+      <li>e) a casca.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">6</span>São adaptações das aves relacionadas ao voo:</p>
+    <ol class="longas">
+      <li>a) ossos pneumáticos, sacos aéreos e quilha.</li>
+      <li>b) diafragma, pelos e glândulas mamárias.</li>
+      <li>c) pele úmida e respiração cutânea.</li>
+      <li>d) bexiga natatória e linha lateral.</li>
+      <li>e) dentes diferenciados e bexiga urinária.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">7</span>O ornitorrinco é um mamífero porque</p>
+    <ol class="longas">
+      <li>a) põe ovos com casca.</li>
+      <li>b) tem bico córneo.</li>
+      <li>c) tem pelos e glândulas mamárias.</li>
+      <li>d) desenvolve o filhote em um marsúpio.</li>
+      <li>e) tem placenta completa.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">8</span>Uma pessoa foi picada por uma serpente com fosseta loreal na zona rural de Pernambuco. A conduta correta é</p>
+    <ol class="longas">
+      <li>a) fazer um torniquete acima da picada.</li>
+      <li>b) cortar o local e chupar o veneno.</li>
+      <li>c) manter a pessoa calma e levá-la a um serviço de saúde, onde pode receber o soro específico.</li>
+      <li>d) aplicar uma vacina, que produz anticorpos na hora.</li>
+      <li>e) esperar os sintomas para decidir o que fazer.</li>
+    </ol>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">9</span>(Discursiva) Explique por que a excreção de ácido úrico é vantajosa para répteis e aves, comparando-a com a excreção de amônia.</p>
+    <div class="linhas"></div>
+  </div>
+
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Cite duas características que permitiram aos répteis se reproduzir longe da água, ao contrário da maioria dos anfíbios.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. B.</strong> A notocorda aparece em todos os cordados, ao menos no embrião ou na larva. A coluna vertebral e a mandíbula só existem em parte deles, e o cordão nervoso dos cordados é dorsal.</div>
+  <div class="item"><strong>2. C.</strong> A raia é um peixe cartilaginoso. Sardinha, tilápia e cavalo-marinho são ósseos, e a lampreia é um agnato.</div>
+  <div class="item"><strong>3. B.</strong> A circulação dos peixes é simples: o coração recebe o sangue venoso do corpo e o bombeia para as brânquias, de onde ele segue oxigenado para o corpo.</div>
+  <div class="item"><strong>4. B.</strong> A respiração cutânea depende da difusão de gases por uma superfície fina e úmida.</div>
+  <div class="item"><strong>5. C.</strong> O âmnio envolve o embrião em líquido. O saco vitelínico guarda o alimento, a alantoide guarda excretas e o cório participa das trocas gasosas.</div>
+  <div class="item"><strong>6. A.</strong> Ossos ocos deixam o corpo leve, os sacos aéreos tornam a respiração eficiente e a quilha sustenta os músculos do voo. A alternativa B traz características de mamíferos.</div>
+  <div class="item"><strong>7. C.</strong> Pelos e glândulas mamárias definem os mamíferos. O ornitorrinco põe ovos, mas isso não o tira do grupo: ele é um monotremado.</div>
+  <div class="item"><strong>8. C.</strong> Torniquete, cortes e sucção pioram o quadro. O soro contém anticorpos prontos e é aplicado no serviço de saúde; vacina não serve para tratar a picada.</div>
+  <div class="item"><strong>9.</strong> A amônia é muito tóxica e precisa ser eliminada diluída em muita água. O ácido úrico é pouco tóxico e pouco solúvel, e pode ser eliminado quase sem água, o que economiza água no ambiente terrestre e permite guardá-lo dentro do ovo (na alantoide) sem intoxicar o embrião.</div>
+  <div class="item"><strong>10.</strong> Fecundação interna, que dispensa a água para o encontro dos gametas, e ovo amniótico com casca e anexos embrionários (âmnio, alantoide, cório e saco vitelínico), que protegem o embrião do ressecamento. Também vale citar a pele com escamas de queratina.</div>
+  </div>
+</section>
+
+</body>
+</html>

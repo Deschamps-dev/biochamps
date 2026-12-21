@@ -638,6 +638,102 @@
       "capa": "materiais/capas/1ano-respiracao-apostila.jpg",
       "paginas": 11,
       "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-bacterias-apostila",
+      "titulo": "Apostila: Bactérias e arqueas",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "descricao": "Procariontes e domínios Bacteria e Archaea, a célula bacteriana (parede, Gram, plasmídios, endósporos), formas e arranjos, nutrição e respiração, divisão binária e recombinação (transformação, transdução e conjugação), cianobactérias e arqueas, importância ecológica e econômica, principais bacterioses e antibióticos e resistência, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-bacterias-apostila.pdf",
+      "capa": "materiais/capas/2ano-bacterias-apostila.jpg",
+      "paginas": 14,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-protistas-apostila",
+      "titulo": "Apostila: Protistas e protozooses",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "descricao": "Reino Protista, características dos protozoários (vacúolo contrátil, cistos, reprodução), rizópodes, flagelados, ciliados e esporozoários, protozooses (Chagas, malária, leishmanioses, amebíase, giardíase, toxoplasmose e tricomoníase) com transmissão e prevenção, grupos de algas e sua importância, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-protistas-apostila.pdf",
+      "capa": "materiais/capas/2ano-protistas-apostila.jpg",
+      "paginas": 13,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-fungos-apostila",
+      "titulo": "Apostila: Fungos e micoses",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "fungos",
+      "descricao": "Características do Reino Fungi (quitina, glicogênio, heterotrofia por absorção), hifas e micélio, reprodução por esporos e brotamento, quitrídios, zigomicetos, ascomicetos e basidiomicetos, decomposição, micorrizas e liquens, fermentação, alimentos, penicilina e micotoxinas, e as principais micoses com prevenção, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-fungos-apostila.pdf",
+      "capa": "materiais/capas/2ano-fungos-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-grupos-vegetais-apostila",
+      "titulo": "Apostila: Grupos vegetais",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "botanica",
+      "descricao": "Características do Reino Plantae e os desafios da vida na terra, alternância de gerações, briófitas, pteridófitas, gimnospermas e angiospermas (flor, polinização, dupla fecundação, frutos), monocotiledôneas e eudicotiledôneas e as novidades evolutivas de cada grupo, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-grupos-vegetais-apostila.pdf",
+      "capa": "materiais/capas/2ano-grupos-vegetais-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-morfologia-vegetal-apostila",
+      "titulo": "Apostila: Morfologia e fisiologia vegetal",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "botanica",
+      "descricao": "Órgãos e tecidos das angiospermas, raiz (regiões e tipos), caule (tipos e gemas), folha e estômatos, flor, fruto (pericarpo, tipos, pseudofrutos) e semente, transporte de seiva bruta (coesão-tensão) e elaborada (Münch), anel de Malpighi, transpiração, hormônios vegetais e tropismos, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-morfologia-vegetal-apostila.pdf",
+      "capa": "materiais/capas/2ano-morfologia-vegetal-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-poriferos-vermes-apostila",
+      "titulo": "Apostila: Poríferos, cnidários e vermes",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "descricao": "Critérios de classificação dos animais (tecidos, simetria, folhetos, celoma, tubo digestório), poríferos, cnidários (cnidócitos, pólipo e medusa, corais), platelmintos e nematelmintos, e as verminoses: esquistossomose, teníase e cisticercose, ascaridíase, ancilostomose, enterobiose e filariose, com ciclos e prevenção, resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-poriferos-vermes-apostila.pdf",
+      "capa": "materiais/capas/2ano-poriferos-vermes-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-invertebrados-apostila",
+      "titulo": "Apostila: Anelídeos, moluscos, artrópodes e equinodermos",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "descricao": "Invertebrados celomados: anelídeos (metameria, oligoquetos, poliquetos e hirudíneos), moluscos (gastrópodes, bivalves e cefalópodes), artrópodes (exoesqueleto, mudas, insetos, aracnídeos, crustáceos, quilópodes e diplópodes, tipos de metamorfose e importância) e equinodermos (sistema ambulacral), com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-invertebrados-apostila.pdf",
+      "capa": "materiais/capas/2ano-invertebrados-apostila.jpg",
+      "paginas": 10,
+      "data": "2026-12-21"
+    },
+    {
+      "id": "2ano-cordados-apostila",
+      "titulo": "Apostila: Cordados",
+      "tipo": "Apostila",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "descricao": "Cordados: as quatro características do filo, protocordados (ascídias e anfioxo), agnatos, peixes cartilaginosos e ósseos, anfíbios, répteis e o ovo amniótico, serpentes peçonhentas, aves e adaptações ao voo, mamíferos (monotremados, marsupiais e placentários), quadro comparativo e conquista do ambiente terrestre, com resumo e 10 exercícios com gabarito comentado.",
+      "arquivo": "materiais/2ano-cordados-apostila.pdf",
+      "capa": "materiais/capas/2ano-cordados-apostila.jpg",
+      "paginas": 13,
+      "data": "2026-12-21"
     }
   ]
 }

@@ -2261,6 +2261,704 @@
           "img": "respiracao/musculo.svg"
         }
       ]
+    },
+    {
+      "id": "2ano-bacterias",
+      "titulo": "Bactérias e arqueas",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "material": "2ano-bacterias-apostila",
+      "capa": "bacterias/bacteria.svg",
+      "descricao": "Célula bacteriana, formas, nutrição, reprodução, bacterioses e antibióticos.",
+      "cartoes": [
+        {
+          "f": "O que é um procarionte?",
+          "v": "Ser unicelular sem núcleo delimitado por membrana (carioteca) e sem organelas membranosas: bactérias e arqueas.",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "Onde fica o DNA da bactéria?",
+          "v": "No nucleoide: um cromossomo circular solto no citoplasma. Pode haver também plasmídios.",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "O que são plasmídios?",
+          "v": "Pequenos DNAs circulares extras, não essenciais, que muitas vezes carregam genes de resistência a antibióticos.",
+          "img": "bacterias/conjugacao.svg"
+        },
+        {
+          "f": "Gram-positiva × Gram-negativa?",
+          "v": "Positiva: parede espessa de peptidoglicano, fica roxa. Negativa: parede fina + membrana externa, fica avermelhada.",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "Para que serve o endósporo?",
+          "v": "É uma forma de resistência (não de reprodução): suporta calor, seca e químicos. Por isso se usa autoclave.",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "Cocos, bacilos, espirilos e vibriões?",
+          "v": "Esférica, bastonete, espiral rígida e vírgula.",
+          "img": "bacterias/formas.svg"
+        },
+        {
+          "f": "Diplococo, estreptococo, estafilococo?",
+          "v": "Cocos em pares, em fileira (colar) e em cacho (uva).",
+          "img": "bacterias/formas.svg"
+        },
+        {
+          "f": "Como a bactéria se reproduz?",
+          "v": "Por divisão binária (bipartição): o cromossomo se duplica e a célula se divide em duas iguais. Não é mitose.",
+          "img": "bacterias/divisao.svg"
+        },
+        {
+          "f": "Transformação, transdução e conjugação?",
+          "v": "Absorção de DNA do meio, DNA levado por vírus (bacteriófago) e troca por contato (pelo sexual).",
+          "img": "bacterias/conjugacao.svg"
+        },
+        {
+          "f": "O que são anaeróbios obrigatórios?",
+          "v": "Bactérias para as quais o O₂ é tóxico, como as do tétano e do botulismo.",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "O que são cianobactérias?",
+          "v": "Bactérias fotossintetizantes que liberam O₂; algumas fixam nitrogênio nos heterocistos.",
+          "img": "bacterias/ciano.svg"
+        },
+        {
+          "f": "Onde vivem muitas arqueas?",
+          "v": "Em ambientes extremos: fontes termais, lagos salgados e ambientes sem oxigênio (metanogênicas).",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "Cite bacterioses.",
+          "v": "Tuberculose, hanseníase, cólera, leptospirose, tétano, botulismo, meningite bacteriana, coqueluche, sífilis e gonorreia.",
+          "img": "bacterias/bacteria.svg"
+        },
+        {
+          "f": "Antibiótico serve contra vírus?",
+          "v": "Não. Antibióticos atacam estruturas bacterianas (parede, ribossomo 70S) que os vírus não têm.",
+          "img": "bacterias/antibiotico.svg"
+        },
+        {
+          "f": "Como surge a resistência?",
+          "v": "O antibiótico seleciona bactérias que já tinham genes de resistência; elas sobrevivem e se multiplicam.",
+          "img": "bacterias/antibiotico.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-protistas",
+      "titulo": "Protistas e protozooses",
+      "serie": "2ano",
+      "tema": "bacterias",
+      "material": "2ano-protistas-apostila",
+      "capa": "protistas/paramecio.svg",
+      "descricao": "Protozoários, algas e protozooses: agentes, transmissão e prevenção.",
+      "cartoes": [
+        {
+          "f": "O que são protistas?",
+          "v": "Eucariontes uni ou multicelulares simples, sem tecidos verdadeiros: protozoários e algas.",
+          "img": "protistas/paramecio.svg"
+        },
+        {
+          "f": "Protozoário × alga?",
+          "v": "Protozoário: unicelular heterótrofo. Alga: fotossintetizante, uni ou multicelular.",
+          "img": "protistas/alga.svg"
+        },
+        {
+          "f": "Para que serve o vacúolo contrátil?",
+          "v": "Elimina o excesso de água que entra por osmose nos protozoários de água doce.",
+          "img": "protistas/paramecio.svg"
+        },
+        {
+          "f": "Como a ameba se alimenta?",
+          "v": "Por fagocitose: envolve o alimento com pseudópodes e o digere num vacúolo digestivo.",
+          "img": "protistas/ameba.svg"
+        },
+        {
+          "f": "Quatro grupos de protozoários?",
+          "v": "Rizópodes (pseudópodes), flagelados, ciliados e esporozoários (sem locomoção).",
+          "img": "protistas/flagelado.svg"
+        },
+        {
+          "f": "Macronúcleo e micronúcleo?",
+          "v": "No paramécio: o macronúcleo comanda a célula; o micronúcleo atua na reprodução e na conjugação.",
+          "img": "protistas/paramecio.svg"
+        },
+        {
+          "f": "Agente e vetor da doença de Chagas?",
+          "v": "Trypanosoma cruzi; barbeiro (triatomíneo).",
+          "img": "protistas/flagelado.svg"
+        },
+        {
+          "f": "Como o barbeiro transmite Chagas?",
+          "v": "Pelas fezes deixadas perto da picada, não pela saliva. Também há transmissão oral (açaí, caldo de cana).",
+          "img": "protistas/flagelado.svg"
+        },
+        {
+          "f": "Agente e vetor da malária?",
+          "v": "Plasmodium; fêmea do mosquito Anopheles (mosquito-prego).",
+          "img": "protistas/mosquito.svg"
+        },
+        {
+          "f": "Por que a febre da malária é cíclica?",
+          "v": "As hemácias infectadas se rompem ao mesmo tempo, a cada 48 h (vivax) ou 72 h (malariae).",
+          "img": "protistas/mosquito.svg"
+        },
+        {
+          "f": "Leishmaniose: vetor e formas?",
+          "v": "Mosquito-palha. Tegumentar (feridas na pele) e visceral (calazar, cão como reservatório).",
+          "img": "protistas/mosquito.svg"
+        },
+        {
+          "f": "Como se pega amebíase e giardíase?",
+          "v": "Ingerindo cistos em água ou alimentos contaminados por fezes.",
+          "img": "protistas/agua.svg"
+        },
+        {
+          "f": "Como prevenir amebíase e giardíase?",
+          "v": "Saneamento básico, água filtrada ou fervida, lavar mãos e alimentos.",
+          "img": "protistas/agua.svg"
+        },
+        {
+          "f": "Toxoplasmose: como se pega?",
+          "v": "Carne crua ou malpassada, ou água, terra e verduras com fezes de gato. Grave na gestação.",
+          "img": "protistas/agua.svg"
+        },
+        {
+          "f": "O que é a maré vermelha?",
+          "v": "Proliferação de dinoflagelados; toxinas matam peixes e contaminam mariscos.",
+          "img": "protistas/alga.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-fungos",
+      "titulo": "Fungos e micoses",
+      "serie": "2ano",
+      "tema": "fungos",
+      "material": "2ano-fungos-apostila",
+      "capa": "fungos/cogumelo.svg",
+      "descricao": "Hifas e micélio, nutrição, reprodução, grupos, micorrizas, liquens e micoses.",
+      "cartoes": [
+        {
+          "f": "Fungos fazem fotossíntese?",
+          "v": "Não. São heterótrofos: absorvem nutrientes depois de digerir o alimento fora do corpo.",
+          "img": "fungos/cogumelo.svg"
+        },
+        {
+          "f": "Parede e reserva dos fungos?",
+          "v": "Parede de quitina; reserva de glicogênio, como nos animais.",
+          "img": "fungos/levedura.svg"
+        },
+        {
+          "f": "Hifa e micélio?",
+          "v": "Hifas são filamentos de células; o conjunto de hifas é o micélio.",
+          "img": "fungos/hifas.svg"
+        },
+        {
+          "f": "Hifas septadas × cenocíticas?",
+          "v": "Septadas têm paredes transversais; cenocíticas não têm septos e são multinucleadas.",
+          "img": "fungos/hifas.svg"
+        },
+        {
+          "f": "O que é o cogumelo?",
+          "v": "O corpo de frutificação: estrutura de hifas compactadas que produz esporos.",
+          "img": "fungos/cogumelo.svg"
+        },
+        {
+          "f": "Digestão extracorpórea?",
+          "v": "As hifas liberam enzimas no ambiente e depois absorvem as moléculas digeridas.",
+          "img": "fungos/hifas.svg"
+        },
+        {
+          "f": "Como as leveduras se reproduzem?",
+          "v": "Principalmente por brotamento: um broto cresce e se solta da célula-mãe.",
+          "img": "fungos/levedura.svg"
+        },
+        {
+          "f": "Para que servem os esporos?",
+          "v": "Reprodução e dispersão pelo vento, água ou animais.",
+          "img": "fungos/bolor.svg"
+        },
+        {
+          "f": "Ascomicetos × basidiomicetos?",
+          "v": "Ascomicetos: esporos em ascos (leveduras, Penicillium). Basidiomicetos: esporos em basídios (cogumelos).",
+          "img": "fungos/cogumelo.svg"
+        },
+        {
+          "f": "O que são micorrizas?",
+          "v": "Fungo + raiz: o fungo dá água e sais minerais; a planta dá matéria orgânica.",
+          "img": "fungos/hifas.svg"
+        },
+        {
+          "f": "O que é um líquen?",
+          "v": "Fungo + alga verde ou cianobactéria. Pioneiro e bioindicador de poluição do ar.",
+          "img": "fungos/liquen.svg"
+        },
+        {
+          "f": "Por que o pão cresce?",
+          "v": "A levedura faz fermentação alcoólica e libera CO₂, que forma bolhas na massa.",
+          "img": "fungos/levedura.svg"
+        },
+        {
+          "f": "Qual fungo deu origem à penicilina?",
+          "v": "Um fungo do gênero Penicillium, observado por Fleming em 1928.",
+          "img": "fungos/bolor.svg"
+        },
+        {
+          "f": "O que são aflatoxinas?",
+          "v": "Toxinas de Aspergillus em grãos úmidos; lesam o fígado e podem causar câncer.",
+          "img": "fungos/bolor.svg"
+        },
+        {
+          "f": "Como prevenir micoses de pele?",
+          "v": "Secar bem a pele, não compartilhar toalhas e calçados, chinelo em vestiários.",
+          "img": "fungos/micose.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-grupos-vegetais",
+      "titulo": "Grupos vegetais",
+      "serie": "2ano",
+      "tema": "botanica",
+      "material": "2ano-grupos-vegetais-apostila",
+      "capa": "plantas/samambaia.svg",
+      "descricao": "Briófitas, pteridófitas, gimnospermas, angiospermas e a evolução da reprodução.",
+      "cartoes": [
+        {
+          "f": "De que grupo vieram as plantas?",
+          "v": "Das algas verdes: clorofilas a e b, amido e parede de celulose.",
+          "img": "plantas/folhas.svg"
+        },
+        {
+          "f": "O que é alternância de gerações?",
+          "v": "Esporófito (2n) forma esporos por meiose; gametófito (n) forma gametas por mitose.",
+          "img": "plantas/ciclo.svg"
+        },
+        {
+          "f": "Fase dominante nas briófitas?",
+          "v": "O gametófito (n). O esporófito cresce sobre ele e depende dele.",
+          "img": "plantas/musgo.svg"
+        },
+        {
+          "f": "Por que musgos são pequenos?",
+          "v": "São avasculares: a água passa de célula a célula por difusão.",
+          "img": "plantas/musgo.svg"
+        },
+        {
+          "f": "Por que briófitas e pteridófitas precisam de água?",
+          "v": "Os anterozoides têm flagelos e nadam até a oosfera.",
+          "img": "plantas/musgo.svg"
+        },
+        {
+          "f": "Novidade das pteridófitas?",
+          "v": "Vasos condutores: xilema (água e sais) e floema (seiva com açúcares).",
+          "img": "plantas/samambaia.svg"
+        },
+        {
+          "f": "O que são os soros?",
+          "v": "Grupos de esporângios na face inferior das folhas das samambaias.",
+          "img": "plantas/samambaia.svg"
+        },
+        {
+          "f": "O que é o prótalo?",
+          "v": "O gametófito das pteridófitas: pequeno, verde, em forma de coração e independente.",
+          "img": "plantas/samambaia.svg"
+        },
+        {
+          "f": "Novidades das gimnospermas?",
+          "v": "Semente, grão de pólen e tubo polínico: fecundação sem água.",
+          "img": "plantas/pinheiro.svg"
+        },
+        {
+          "f": "O pinhão é fruto?",
+          "v": "Não. É semente nua; gimnospermas não têm flores nem frutos.",
+          "img": "plantas/pinheiro.svg"
+        },
+        {
+          "f": "Novidades das angiospermas?",
+          "v": "Flor e fruto. O ovário vira fruto e o óvulo vira semente.",
+          "img": "plantas/flor.svg"
+        },
+        {
+          "f": "O que é a dupla fecundação?",
+          "v": "Um núcleo espermático + oosfera = zigoto (2n); outro + 2 núcleos polares = endosperma (3n).",
+          "img": "plantas/flor.svg"
+        },
+        {
+          "f": "Monocotiledônea: como reconhecer?",
+          "v": "1 cotilédone, nervuras paralelas, raiz fasciculada, flores trímeras. Ex.: milho.",
+          "img": "plantas/folhas.svg"
+        },
+        {
+          "f": "Eudicotiledônea: como reconhecer?",
+          "v": "2 cotilédones, nervuras em rede, raiz pivotante. Ex.: feijão.",
+          "img": "plantas/folhas.svg"
+        },
+        {
+          "f": "Tomate é fruto?",
+          "v": "Sim: desenvolve-se do ovário e guarda as sementes.",
+          "img": "plantas/flor.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-morfologia-vegetal",
+      "titulo": "Morfologia e fisiologia vegetal",
+      "serie": "2ano",
+      "tema": "botanica",
+      "material": "2ano-morfologia-vegetal-apostila",
+      "capa": "morfologia/planta.svg",
+      "descricao": "Raiz, caule, folha, flor, fruto, semente, transporte de seivas, estômatos e hormônios.",
+      "cartoes": [
+        {
+          "f": "Meristema primário × secundário?",
+          "v": "Primário: crescimento em comprimento (pontas). Secundário (câmbio, felogênio): em espessura.",
+          "img": "morfologia/planta.svg"
+        },
+        {
+          "f": "Xilema × floema?",
+          "v": "Xilema: células mortas, seiva bruta (água e sais). Floema: células vivas, seiva elaborada (sacarose).",
+          "img": "morfologia/planta.svg"
+        },
+        {
+          "f": "Onde a raiz absorve água?",
+          "v": "Na zona pilífera, pelos pelos absorventes.",
+          "img": "morfologia/raiz.svg"
+        },
+        {
+          "f": "Para que serve a coifa?",
+          "v": "Protege o meristema da ponta da raiz enquanto ela avança no solo.",
+          "img": "morfologia/raiz.svg"
+        },
+        {
+          "f": "Batata-inglesa é raiz?",
+          "v": "Não: é tubérculo, um caule com gemas. Cenoura, mandioca e batata-doce são raízes.",
+          "img": "morfologia/planta.svg"
+        },
+        {
+          "f": "Pneumatóforos?",
+          "v": "Raízes respiratórias que saem do solo encharcado do mangue.",
+          "img": "morfologia/raiz.svg"
+        },
+        {
+          "f": "Partes de uma folha?",
+          "v": "Limbo, pecíolo e bainha; nervuras com xilema e floema.",
+          "img": "morfologia/planta.svg"
+        },
+        {
+          "f": "O que é o estômato?",
+          "v": "Duas células-guarda e o ostíolo: entrada de CO₂ e saída de vapor de água.",
+          "img": "morfologia/estomato.svg"
+        },
+        {
+          "f": "O que fecha os estômatos na seca?",
+          "v": "O ácido abscísico.",
+          "img": "morfologia/estomato.svg"
+        },
+        {
+          "f": "Partes da flor?",
+          "v": "Sépalas, pétalas, estames (antera com pólen) e pistilo (estigma, estilete, ovário).",
+          "img": "morfologia/florcorte.svg"
+        },
+        {
+          "f": "Pericarpo?",
+          "v": "Parede do fruto: epicarpo, mesocarpo e endocarpo.",
+          "img": "morfologia/fruto.svg"
+        },
+        {
+          "f": "O que é pseudofruto?",
+          "v": "Parte carnosa que não vem do ovário: caju (pedúnculo), maçã e morango (receptáculo).",
+          "img": "morfologia/fruto.svg"
+        },
+        {
+          "f": "Como a água sobe no xilema?",
+          "v": "Coesão-tensão: a transpiração puxa a coluna de água, mantida pela coesão.",
+          "img": "morfologia/planta.svg"
+        },
+        {
+          "f": "Por que o anel de Malpighi mata a planta?",
+          "v": "Remove o floema: as raízes ficam sem seiva elaborada e morrem.",
+          "img": "morfologia/planta.svg"
+        },
+        {
+          "f": "Fototropismo e auxina?",
+          "v": "A auxina vai para o lado sombreado, que cresce mais: o caule curva para a luz.",
+          "img": "morfologia/tropismo.svg"
+        },
+        {
+          "f": "Hormônio do amadurecimento?",
+          "v": "Etileno, um gás.",
+          "img": "morfologia/fruto.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-poriferos-vermes",
+      "titulo": "Poríferos, cnidários e vermes",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "material": "2ano-poriferos-vermes-apostila",
+      "capa": "vermes/aguaviva.svg",
+      "descricao": "Esponjas, cnidários, platelmintos, nematódeos e as verminoses com seus ciclos.",
+      "cartoes": [
+        {
+          "f": "Poríferos têm tecidos?",
+          "v": "Não. São os únicos animais sem tecidos verdadeiros.",
+          "img": "vermes/esponja.svg"
+        },
+        {
+          "f": "Caminho da água na esponja?",
+          "v": "Entra pelos poros (óstios), passa pelo átrio e sai pelo ósculo.",
+          "img": "vermes/esponja.svg"
+        },
+        {
+          "f": "O que fazem os coanócitos?",
+          "v": "Com flagelo e colarinho, criam a corrente de água e capturam alimento.",
+          "img": "vermes/esponja.svg"
+        },
+        {
+          "f": "O que são cnidócitos?",
+          "v": "Células urticantes dos cnidários com nematocisto, que injeta veneno.",
+          "img": "vermes/aguaviva.svg"
+        },
+        {
+          "f": "Pólipo × medusa?",
+          "v": "Pólipo: fixo, boca para cima (hidra, coral). Medusa: livre-natante (água-viva).",
+          "img": "vermes/aguaviva.svg"
+        },
+        {
+          "f": "Cavidade gastrovascular?",
+          "v": "Cavidade digestiva dos cnidários com uma abertura (boca e ânus).",
+          "img": "vermes/aguaviva.svg"
+        },
+        {
+          "f": "Características dos platelmintos?",
+          "v": "Achatados, triblásticos, acelomados, simetria bilateral, cefalização, tubo incompleto.",
+          "img": "vermes/planaria.svg"
+        },
+        {
+          "f": "Esquistossomose: hospedeiros?",
+          "v": "Intermediário: caramujo Biomphalaria. Definitivo: ser humano.",
+          "img": "vermes/caramujo.svg"
+        },
+        {
+          "f": "Como se pega esquistossomose?",
+          "v": "Cercárias penetram a pele em água doce contaminada.",
+          "img": "vermes/caramujo.svg"
+        },
+        {
+          "f": "Onde vive o esquistossomo adulto?",
+          "v": "Nas veias do sistema porta-hepático; ovos lesam o fígado (barriga-d'água).",
+          "img": "vermes/caramujo.svg"
+        },
+        {
+          "f": "Teníase × cisticercose?",
+          "v": "Teníase: comer cisticerco na carne malpassada. Cisticercose: ingerir ovos de T. solium.",
+          "img": "vermes/tenia.svg"
+        },
+        {
+          "f": "Novidade dos nematódeos?",
+          "v": "Tubo digestório completo, com boca e ânus. São pseudocelomados.",
+          "img": "vermes/lombriga.svg"
+        },
+        {
+          "f": "Ascaridíase: contágio?",
+          "v": "Ingestão de ovos; larvas passam pelos pulmões antes do intestino.",
+          "img": "vermes/lombriga.svg"
+        },
+        {
+          "f": "Por que o amarelão causa anemia?",
+          "v": "O ancilóstomo se fixa no intestino e suga sangue. Larvas entram pela pele.",
+          "img": "vermes/lombriga.svg"
+        },
+        {
+          "f": "Filariose: vetor e local?",
+          "v": "Mosquito Culex; vermes nos vasos linfáticos (elefantíase).",
+          "img": "vermes/lombriga.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-invertebrados",
+      "titulo": "Anelídeos, moluscos, artrópodes e equinodermos",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "material": "2ano-invertebrados-apostila",
+      "capa": "invertebrados/caranguejo.svg",
+      "descricao": "Anelídeos, moluscos, artrópodes, metamorfose dos insetos e equinodermos.",
+      "cartoes": [
+        {
+          "f": "Marca dos anelídeos?",
+          "v": "Corpo dividido em anéis (metameria) e circulação fechada.",
+          "img": "invertebrados/minhoca.svg"
+        },
+        {
+          "f": "Como a minhoca respira?",
+          "v": "Pela pele (cutânea), que precisa estar úmida.",
+          "img": "invertebrados/minhoca.svg"
+        },
+        {
+          "f": "Reprodução da minhoca?",
+          "v": "Hermafrodita, fecundação cruzada, clitelo forma o casulo; desenvolvimento direto.",
+          "img": "invertebrados/minhoca.svg"
+        },
+        {
+          "f": "Partes do corpo de um molusco?",
+          "v": "Cabeça, pé e massa visceral; o manto produz a concha.",
+          "img": "invertebrados/polvo.svg"
+        },
+        {
+          "f": "O que é a rádula?",
+          "v": "Estrutura raspadora com dentículos; ausente nos bivalves.",
+          "img": "invertebrados/polvo.svg"
+        },
+        {
+          "f": "Por que bivalves acumulam poluentes?",
+          "v": "São filtradores: retêm partículas e microrganismos da água.",
+          "img": "invertebrados/polvo.svg"
+        },
+        {
+          "f": "Moluscos com circulação fechada?",
+          "v": "Os cefalópodes: polvo, lula e náutilo.",
+          "img": "invertebrados/polvo.svg"
+        },
+        {
+          "f": "Do que é feito o exoesqueleto?",
+          "v": "De quitina. Não cresce: o animal faz mudas (ecdises), controladas pela ecdisona.",
+          "img": "invertebrados/caranguejo.svg"
+        },
+        {
+          "f": "Inseto: patas e antenas?",
+          "v": "3 pares de patas, 1 par de antenas; cabeça, tórax e abdome.",
+          "img": "invertebrados/inseto.svg"
+        },
+        {
+          "f": "Aracnídeo: patas e antenas?",
+          "v": "4 pares de patas e nenhuma antena; cefalotórax e abdome.",
+          "img": "invertebrados/aranha.svg"
+        },
+        {
+          "f": "Crustáceo: antenas e respiração?",
+          "v": "2 pares de antenas e brânquias.",
+          "img": "invertebrados/caranguejo.svg"
+        },
+        {
+          "f": "Respiração dos insetos?",
+          "v": "Traqueal: tubos levam o ar direto às células.",
+          "img": "invertebrados/inseto.svg"
+        },
+        {
+          "f": "Holometábolo × hemimetábolo?",
+          "v": "Holo: ovo, larva, pupa, adulto. Hemi: ovo, ninfa, adulto.",
+          "img": "invertebrados/metamorfose.svg"
+        },
+        {
+          "f": "O que é o sistema ambulacral?",
+          "v": "Canais com água do mar que movem os pés ambulacrais dos equinodermos.",
+          "img": "invertebrados/estrela.svg"
+        },
+        {
+          "f": "Por que equinodermos são próximos dos cordados?",
+          "v": "Ambos são deuterostômios: o blastóporo vira ânus.",
+          "img": "invertebrados/estrela.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-cordados",
+      "titulo": "Cordados",
+      "serie": "2ano",
+      "tema": "zoologia",
+      "material": "2ano-cordados-apostila",
+      "capa": "cordados/peixe.svg",
+      "descricao": "Protocordados, peixes, anfíbios, répteis, aves e mamíferos comparados.",
+      "cartoes": [
+        {
+          "f": "As 4 características dos cordados?",
+          "v": "Notocorda, tubo nervoso dorsal, fendas faríngeas e cauda pós-anal, em alguma fase da vida.",
+          "img": "cordados/plano.svg"
+        },
+        {
+          "f": "Ascídia × anfioxo?",
+          "v": "Ascídia: características só na larva. Anfioxo: a vida toda.",
+          "img": "cordados/plano.svg"
+        },
+        {
+          "f": "O que falta à lampreia?",
+          "v": "Mandíbula: é um agnato.",
+          "img": "cordados/peixe.svg"
+        },
+        {
+          "f": "Peixe cartilaginoso: 3 marcas?",
+          "v": "Sem opérculo, sem bexiga natatória, válvula espiral no intestino; fecundação interna.",
+          "img": "cordados/peixe.svg"
+        },
+        {
+          "f": "Para que serve a bexiga natatória?",
+          "v": "Regula a flutuação dos peixes ósseos.",
+          "img": "cordados/peixe.svg"
+        },
+        {
+          "f": "Coração dos peixes?",
+          "v": "2 cavidades (átrio e ventrículo); circulação simples, só sangue venoso passa por ele.",
+          "img": "cordados/coracao.svg"
+        },
+        {
+          "f": "Como o sapo adulto respira?",
+          "v": "Por pulmões, pela pele úmida e pela mucosa da boca.",
+          "img": "cordados/sapo.svg"
+        },
+        {
+          "f": "Coração dos anfíbios?",
+          "v": "3 cavidades (2 átrios, 1 ventrículo); circulação dupla e incompleta.",
+          "img": "cordados/coracao.svg"
+        },
+        {
+          "f": "Anexos do ovo amniótico?",
+          "v": "Âmnio, cório, alantoide e saco vitelínico.",
+          "img": "cordados/ovo.svg"
+        },
+        {
+          "f": "Função da alantoide?",
+          "v": "Guardar excretas e participar das trocas gasosas.",
+          "img": "cordados/ovo.svg"
+        },
+        {
+          "f": "Por que répteis e aves excretam ácido úrico?",
+          "v": "É pouco tóxico e sai quase sem água.",
+          "img": "cordados/lagarto.svg"
+        },
+        {
+          "f": "O que é a fosseta loreal?",
+          "v": "Órgão que detecta calor: jararaca, cascavel e surucucu. A coral não tem.",
+          "img": "cordados/lagarto.svg"
+        },
+        {
+          "f": "Adaptações das aves ao voo?",
+          "v": "Penas, ossos pneumáticos, sacos aéreos e quilha.",
+          "img": "cordados/ave.svg"
+        },
+        {
+          "f": "Marcas exclusivas dos mamíferos?",
+          "v": "Pelos e glândulas mamárias; também diafragma e hemácias sem núcleo.",
+          "img": "cordados/coracao.svg"
+        },
+        {
+          "f": "Monotremado, marsupial, placentário?",
+          "v": "Ornitorrinco põe ovos; gambá tem marsúpio; ser humano tem placenta.",
+          "img": "cordados/coracao.svg"
+        },
+        {
+          "f": "Quais vertebrados são endotérmicos?",
+          "v": "Aves e mamíferos.",
+          "img": "cordados/ave.svg"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,213 @@
+{
+ "nome": "2ano-protistas-slides",
+ "titulo": "Protistas e protozooses",
+ "serie": "2º ano",
+ "tema": "protistas",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Protistas e protozooses",
+   "sub": "Protozoários, algas e as doenças que eles causam",
+   "svg": "paramecio",
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 3). Fonte: Biologia Total (Jubilut), Protistas; Ministério da Saúde (doença de Chagas).",
+   "tam": 110
+  },
+  {
+   "tipo": "cards",
+   "rot": "Reino Protista",
+   "titulo": "Eucariontes simples",
+   "cards": [
+    {
+     "t": "Protozoários",
+     "svg": "ameba",
+     "itens": [
+      "Unicelulares",
+      "**Heterótrofos**"
+     ]
+    },
+    {
+     "t": "Algas",
+     "dest": true,
+     "svg": "alga",
+     "itens": [
+      "Uni ou multicelulares",
+      "**Fotossintetizantes**"
+     ]
+    }
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 3). Fonte: Biologia Total (Jubilut), Protistas; Ministério da Saúde (doença de Chagas). Grupo artificial (parafilético)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Protozoários",
+   "titulo": "Uma célula faz tudo",
+   "svg": "ameba",
+   "legenda": "Ameba fazendo fagocitose",
+   "itens": [
+    "**Fagocitose** e vacúolo digestivo",
+    "**Vacúolo contrátil** na água doce",
+    "**Cistos** de resistência"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 3). Fonte: Biologia Total (Jubilut), Protistas; Ministério da Saúde (doença de Chagas)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Grupos",
+   "titulo": "Classificados pela locomoção",
+   "cab": [
+    "Grupo",
+    "Locomoção",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Rizópodes",
+     "Pseudópodes",
+     "Ameba, Entamoeba"
+    ],
+    [
+     "Flagelados",
+     "Flagelos",
+     "Trypanosoma, Leishmania, Giardia"
+    ],
+    [
+     "Ciliados",
+     "Cílios",
+     "Paramécio"
+    ],
+    [
+     "Esporozoários",
+     "Nenhuma",
+     "Plasmodium, Toxoplasma"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 3). Fonte: Biologia Total (Jubilut), Protistas; Ministério da Saúde (doença de Chagas)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Doença de Chagas",
+   "titulo": "Trypanosoma cruzi",
+   "svg": "flagelado",
+   "itens": [
+    "Vetor: **barbeiro**",
+    "Parasita nas **fezes**, não na saliva",
+    "Via **oral**: açaí, caldo de cana",
+    "Lesa **coração** e tubo digestório"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 3). Fonte: Biologia Total (Jubilut), Protistas; Ministério da Saúde (doença de Chagas). Carlos Chagas, 1909."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Malária",
+   "titulo": "Plasmodium",
+   "svg": "mosquito",
+   "itens": [
+    "Vetor: fêmea do **Anopheles**",
+    "Fígado → **hemácias**",
+    "Febre a cada **48 h** ou **72 h**",
+    "Quase só na **Amazônia**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 3). Fonte: Biologia Total (Jubilut), Protistas; Ministério da Saúde (doença de Chagas)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Leishmanioses",
+   "titulo": "Mosquito-palha",
+   "cards": [
+    {
+     "t": "Tegumentar",
+     "itens": [
+      "**Feridas** na pele",
+      "Úlcera de Bauru"
+     ]
+    },
+    {
+     "t": "Visceral (calazar)",
+     "dest": true,
+     "itens": [
+      "Fígado e baço",
+      "**Cão** é reservatório"
+     ]
+    }
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 3). Fonte: Biologia Total (Jubilut), Protistas; Ministério da Saúde (doença de Chagas)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Fecal-oral",
+   "titulo": "Água, alimento e higiene",
+   "cab": [
+    "Doença",
+    "Agente",
+    "Prevenção"
+   ],
+   "linhas": [
+    [
+     "Amebíase",
+     "Entamoeba histolytica",
+     "Saneamento, água fervida"
+    ],
+    [
+     "Giardíase",
+     "Giardia lamblia",
+     "Lavar mãos e alimentos"
+    ],
+    [
+     "Toxoplasmose",
+     "Toxoplasma gondii",
+     "Evitar carne malpassada"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 3). Fonte: Biologia Total (Jubilut), Protistas; Ministério da Saúde (doença de Chagas). Tricomoníase (IST) na apostila."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Algas",
+   "titulo": "Grupos de algas",
+   "minis": [
+    [
+     "Diatomáceas",
+     "Carapaça de sílica"
+    ],
+    [
+     "Dinoflagelados",
+     "Maré vermelha"
+    ],
+    [
+     "Algas verdes",
+     "Ancestrais das plantas"
+    ],
+    [
+     "Pardas e vermelhas",
+     "Alginato, ágar"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 3). Fonte: Biologia Total (Jubilut), Protistas; Ministério da Saúde (doença de Chagas)."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Importância",
+   "titulo": "Muito oxigênio vem do mar",
+   "tag": "Curiosidade",
+   "paragrafos": [
+    "O **fitoplâncton** é a base das cadeias aquáticas e faz grande parte da **fotossíntese do planeta**.",
+    "Algas também **respiram**, como todo eucarionte."
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semana 3). Fonte: Biologia Total (Jubilut), Protistas; Ministério da Saúde (doença de Chagas)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Barbeiro transmite pelas **fezes**",
+    "Cianobactéria **não é alga**",
+    "Malária: ser humano é hospedeiro **intermediário**",
+    "Amebíase e giardíase: **sem vetor**"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D Protozoários em ação."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

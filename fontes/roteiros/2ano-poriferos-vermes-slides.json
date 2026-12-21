@@ -1,0 +1,224 @@
+{
+ "nome": "2ano-poriferos-vermes-slides",
+ "titulo": "Poríferos, cnidários e vermes",
+ "serie": "2º ano",
+ "tema": "vermes",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Poríferos, cnidários e vermes",
+   "sub": "Invertebrados e verminoses",
+   "svg": "aguaviva",
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 8–9). Fonte: Biologia Total (Jubilut), Porifera e Cnidaria; Platelminto e Nematoda; Ministério da Saúde (esquistossomose); OPAS (filariose, 2024).",
+   "tam": 110
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Classificação",
+   "titulo": "O que comparar nos animais",
+   "cab": [
+    "Grupo",
+    "Simetria",
+    "Folhetos",
+    "Tubo digestório"
+   ],
+   "linhas": [
+    [
+     "Poríferos",
+     "Assimetria",
+     "Sem tecidos",
+     "Não tem"
+    ],
+    [
+     "Cnidários",
+     "Radial",
+     "2",
+     "Incompleto"
+    ],
+    [
+     "Platelmintos",
+     "Bilateral",
+     "3 (acelomado)",
+     "Incompleto"
+    ],
+    [
+     "Nematódeos",
+     "Bilateral",
+     "3 (pseudocelomado)",
+     "Completo"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 8–9). Fonte: Biologia Total (Jubilut), Porifera e Cnidaria; Platelminto e Nematoda; Ministério da Saúde (esquistossomose); OPAS (filariose, 2024)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Poríferos",
+   "titulo": "Esponjas filtradoras",
+   "svg": "esponja",
+   "itens": [
+    "**Sem tecidos**, sésseis",
+    "Água: poros → átrio → **ósculo**",
+    "**Coanócitos**: corrente e alimento",
+    "Espículas de calcário ou sílica"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 8–9). Fonte: Biologia Total (Jubilut), Porifera e Cnidaria; Platelminto e Nematoda; Ministério da Saúde (esquistossomose); OPAS (filariose, 2024)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Cnidários",
+   "titulo": "Os urticantes",
+   "svg": "aguaviva",
+   "itens": [
+    "**Cnidócitos** com nematocisto",
+    "Cavidade com **uma abertura**",
+    "**Pólipo** e **medusa**",
+    "Corais formam **recifes**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 8–9). Fonte: Biologia Total (Jubilut), Porifera e Cnidaria; Platelminto e Nematoda; Ministério da Saúde (esquistossomose); OPAS (filariose, 2024). Queimadura: lavar com água do mar, não com água doce."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Platelmintos",
+   "titulo": "Vermes achatados",
+   "svg": "planaria",
+   "itens": [
+    "Triblásticos, **acelomados**",
+    "Simetria **bilateral**",
+    "**Cefalização**: ocelos",
+    "Tubo incompleto"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 8–9). Fonte: Biologia Total (Jubilut), Porifera e Cnidaria; Platelminto e Nematoda; Ministério da Saúde (esquistossomose); OPAS (filariose, 2024)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Esquistossomose",
+   "titulo": "O ciclo do Schistosoma",
+   "passos": [
+    [
+     "Ovos nas fezes",
+     "Chegam à água"
+    ],
+    [
+     "Miracídio",
+     "Entra no caramujo"
+    ],
+    [
+     "Cercária",
+     "Sai do caramujo"
+    ],
+    [
+     "Pele humana",
+     "Vermes nas veias do fígado"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 8–9). Fonte: Biologia Total (Jubilut), Porifera e Cnidaria; Platelminto e Nematoda; Ministério da Saúde (esquistossomose); OPAS (filariose, 2024). Endêmica em PE (Zona da Mata e litoral)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Tênias",
+   "titulo": "Teníase × cisticercose",
+   "cards": [
+    {
+     "t": "Teníase",
+     "svg": "tenia",
+     "itens": [
+      "Come **cisticerco** na carne",
+      "Tênia no **intestino**"
+     ]
+    },
+    {
+     "t": "Cisticercose",
+     "dest": true,
+     "itens": [
+      "Ingere **ovos** de T. solium",
+      "Cisticercos no **cérebro**"
+     ]
+    }
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 8–9). Fonte: Biologia Total (Jubilut), Porifera e Cnidaria; Platelminto e Nematoda; Ministério da Saúde (esquistossomose); OPAS (filariose, 2024)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Nematódeos",
+   "titulo": "Vermes cilíndricos",
+   "svg": "lombriga",
+   "itens": [
+    "**Tubo digestório completo**",
+    "Pseudocelomados",
+    "Sexos separados"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 8–9). Fonte: Biologia Total (Jubilut), Porifera e Cnidaria; Platelminto e Nematoda; Ministério da Saúde (esquistossomose); OPAS (filariose, 2024)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Verminoses",
+   "titulo": "Nematódeos parasitas",
+   "cab": [
+    "Doença",
+    "Como pega",
+    "Sinal típico"
+   ],
+   "linhas": [
+    [
+     "Ascaridíase",
+     "Ovos na boca",
+     "Tosse, obstrução"
+    ],
+    [
+     "Amarelão",
+     "Larva pela pele",
+     "Anemia"
+    ],
+    [
+     "Oxiurose",
+     "Ovos na boca",
+     "Coceira anal"
+    ],
+    [
+     "Filariose",
+     "Mosquito Culex",
+     "Inchaço (elefantíase)"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 8–9). Fonte: Biologia Total (Jubilut), Porifera e Cnidaria; Platelminto e Nematoda; Ministério da Saúde (esquistossomose); OPAS (filariose, 2024). Brasil eliminou a filariose como problema de saúde pública (OMS/OPAS, 2024)."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Prevenção",
+   "titulo": "Como evitar verminoses",
+   "minis": [
+    [
+     "Saneamento",
+     "A medida mais importante"
+    ],
+    [
+     "Higiene",
+     "Mãos e alimentos"
+    ],
+    [
+     "Calçados",
+     "Amarelão"
+    ],
+    [
+     "Carne cozida",
+     "Teníase"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre (semanas 8–9). Fonte: Biologia Total (Jubilut), Porifera e Cnidaria; Platelminto e Nematoda; Ministério da Saúde (esquistossomose); OPAS (filariose, 2024)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Esquistossomo **entra pela pele**",
+    "Carne malpassada: **teníase**, não cisticercose",
+    "Tubo completo surge nos **nematódeos**",
+    "Água-viva: **não** lavar com água doce"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D Esponja, hidra e vermes."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

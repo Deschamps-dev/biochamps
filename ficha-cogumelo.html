@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Do esporo ao cogumelo · Fichas interativas · Biochamps | Deschamps Biologia</title>
+  <meta name="description" content="Materiais de Biologia para o ensino médio: apostilas, flashcards, mapas mentais e fichas interativas, de graça. Deschamps Biologia.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#3815E8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=202612181345">
+</head>
+<body data-pagina="ficha" data-secao="fichas.html">
+  <main>
+    <section class="secao ficha">
+      <div class="container">
+        <a href="fichas.html" class="voltar">‹ Fichas</a>
+        <div class="ficha-topo">
+          <span class="deck-chip ficha-chip">2º ano · Fungos</span>
+          <h1>Do esporo ao cogumelo</h1>
+          <p>Veja o micélio crescer no solo e digerir uma folha, o cogumelo surgir e soltar esporos, a micorriza abraçar a raiz e a levedura brotar.</p>
+        </div>
+
+        <div class="f3d">
+          <div class="f3d-palco" id="f3d-palco">
+            <p class="f3d-carregando" id="f3d-carregando">Carregando o modelo 3D...</p>
+            <div class="f3d-info" id="f3d-info" hidden><strong></strong><span></span><button aria-label="Fechar">×</button></div>
+            <span class="f3d-dica">☝ arraste para girar · dois dedos para zoom</span>
+          </div>
+          <div class="f3d-partes" id="f3d-partes" aria-label="Partes do modelo"></div>
+          <div class="f3d-passos">
+            <div class="f3d-pontos" id="f3d-pontos"></div>
+            <h2 id="f3d-passo-titulo"></h2>
+            <p id="f3d-passo-texto"></p>
+            <div class="f3d-nav">
+              <button class="botao secundario" id="f3d-ant">‹ Voltar</button>
+              <button class="botao" id="f3d-prox">Próximo ›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ficha-bloco">
+          <h2><span class="faixa">Pratique</span></h2>
+          <div id="atividades-area"></div>
+        </div>
+
+        <div class="botoes ficha-links">
+          <a class="botao" href="flashcards.html?b=2ano-fungos">Flashcards: Fungos e micoses</a>
+          <a class="botao secundario" href="mapas.html?m=2ano-fungos">Mapa mental: Fungos e micoses</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="application/json" id="atividades">
+  {
+    "ordenar": {
+      "titulo": "O ciclo do cogumelo",
+      "instrucao": "Ordene a vida de um cogumelo.",
+      "etapas": [
+        "Um esporo cai no solo úmido",
+        "O esporo germina e forma hifas",
+        "As hifas crescem e formam o micélio",
+        "O micélio forma o corpo de frutificação (cogumelo)",
+        "As lamelas soltam novos esporos ao vento"
+      ]
+    },
+    "perguntas": [
+      {
+        "p": "A parte do fungo que fica no solo e absorve nutrientes é",
+        "opcoes": [
+          "O micélio",
+          "O chapéu",
+          "As lamelas",
+          "O esporo"
+        ],
+        "certa": 0,
+        "explica": "O micélio é o conjunto de hifas; o cogumelo é só o corpo de frutificação."
+      },
+      {
+        "p": "Os esporos dos cogumelos são produzidos",
+        "opcoes": [
+          "Nas lamelas, sob o chapéu",
+          "Nas raízes",
+          "No micélio dentro da folha",
+          "Nos cloroplastos"
+        ],
+        "certa": 0,
+        "explica": "As lamelas têm os basídios, que formam os basidiósporos."
+      },
+      {
+        "p": "Na micorriza, o fungo fornece à planta",
+        "opcoes": [
+          "Água e sais minerais",
+          "Glicose",
+          "Clorofila",
+          "Oxigênio"
+        ],
+        "certa": 0,
+        "explica": "Em troca, a planta fornece açúcares produzidos na fotossíntese."
+      },
+      {
+        "p": "O fermento biológico se multiplica por",
+        "opcoes": [
+          "Brotamento",
+          "Divisão binária",
+          "Fotossíntese",
+          "Conjugação"
+        ],
+        "certa": 0,
+        "explica": "As leveduras formam brotos que se separam da célula-mãe."
+      }
+    ]
+  }
+  </script>
+  <script type="importmap">
+  { "imports": { "three": "./assets/vendor/three/three.module.min.js", "three/addons/": "./assets/vendor/three/" } }
+  </script>
+  <script src="assets/js/site.js?v=202612181345"></script>
+  <script src="assets/js/fichas/atividades.js?v=202612181345"></script>
+  <script type="module" src="assets/js/fichas/cogumelo.js?v=202612181345"></script>
+</body>
+</html>

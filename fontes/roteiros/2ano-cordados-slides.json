@@ -1,0 +1,231 @@
+{
+ "nome": "2ano-cordados-slides",
+ "titulo": "Cordados",
+ "serie": "2º ano",
+ "tema": "cordados",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Cordados",
+   "sub": "Protocordados e vertebrados",
+   "svg": "peixe",
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre. Fonte: Biologia Total (Jubilut), Protocordados e Peixes; Anfíbios; Répteis e Aves; Mamíferos. Acidentes ofídicos: Ministério da Saúde.",
+   "tam": 110
+  },
+  {
+   "tipo": "l1",
+   "rot": "Cordados",
+   "titulo": "Quatro marcas do filo",
+   "svg": "plano",
+   "itens": [
+    "**Notocorda**",
+    "**Tubo nervoso dorsal** e oco",
+    "**Fendas faríngeas**",
+    "**Cauda pós-anal**"
+   ],
+   "legenda": "Em alguma fase da vida, geralmente no embrião",
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre. Fonte: Biologia Total (Jubilut), Protocordados e Peixes; Anfíbios; Répteis e Aves; Mamíferos. Acidentes ofídicos: Ministério da Saúde."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Cordados",
+   "titulo": "Três subfilos",
+   "cab": [
+    "Subfilo",
+    "Notocorda",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Urocordados",
+     "Só na larva",
+     "Ascídias"
+    ],
+    [
+     "Cefalocordados",
+     "A vida toda",
+     "Anfioxo"
+    ],
+    [
+     "Vertebrados",
+     "Substituída pela coluna",
+     "Peixes a mamíferos"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre. Fonte: Biologia Total (Jubilut), Protocordados e Peixes; Anfíbios; Répteis e Aves; Mamíferos. Acidentes ofídicos: Ministério da Saúde."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Peixes",
+   "titulo": "Cartilaginosos × ósseos",
+   "cab": [
+    "",
+    "Cartilaginosos",
+    "Ósseos"
+   ],
+   "linhas": [
+    [
+     "Exemplos",
+     "Tubarão, raia",
+     "Sardinha, tilápia"
+    ],
+    [
+     "Brânquias",
+     "Sem opérculo",
+     "Com opérculo"
+    ],
+    [
+     "Flutuação",
+     "Sem bexiga natatória",
+     "Bexiga natatória"
+    ],
+    [
+     "Fecundação",
+     "Interna",
+     "Geralmente externa"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre. Fonte: Biologia Total (Jubilut), Protocordados e Peixes; Anfíbios; Répteis e Aves; Mamíferos. Acidentes ofídicos: Ministério da Saúde. Agnatos (lampreias) não têm mandíbula."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Anfíbios",
+   "titulo": "Vida dupla",
+   "svg": "sapo",
+   "itens": [
+    "Pele **úmida**, respiração **cutânea**",
+    "Girino com **brânquias**",
+    "**Metamorfose**",
+    "Coração com **3 cavidades**"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre. Fonte: Biologia Total (Jubilut), Protocordados e Peixes; Anfíbios; Répteis e Aves; Mamíferos. Acidentes ofídicos: Ministério da Saúde."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Répteis",
+   "titulo": "Independência da água",
+   "svg": "lagarto",
+   "itens": [
+    "Escamas de **queratina**",
+    "Fecundação **interna**",
+    "Excretam **ácido úrico**",
+    "Ventrículo parcialmente dividido"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre. Fonte: Biologia Total (Jubilut), Protocordados e Peixes; Anfíbios; Répteis e Aves; Mamíferos. Acidentes ofídicos: Ministério da Saúde. Crocodilianos: 4 cavidades, mistura pelo forame de Panizza."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Répteis",
+   "titulo": "O ovo amniótico",
+   "cards": [
+    {
+     "t": "Proteção",
+     "svg": "ovo",
+     "itens": [
+      "**Casca** porosa",
+      "**Âmnio**: líquido ao redor do embrião",
+      "**Saco vitelínico**: alimento"
+     ]
+    },
+    {
+     "t": "Trocas e excretas",
+     "dest": true,
+     "itens": [
+      "**Alantoide**: guarda o ácido úrico",
+      "**Cório** + alantoide: trocas gasosas"
+     ]
+    }
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre. Fonte: Biologia Total (Jubilut), Protocordados e Peixes; Anfíbios; Répteis e Aves; Mamíferos. Acidentes ofídicos: Ministério da Saúde."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Saúde",
+   "titulo": "Serpentes peçonhentas",
+   "tag": "SSA",
+   "paragrafos": [
+    "Jararaca, cascavel, surucucu (com **fosseta loreal**) e coral-verdadeira.",
+    "Tratamento: **soro** específico. Não faça torniquete, não corte, não chupe."
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre. Fonte: Biologia Total (Jubilut), Protocordados e Peixes; Anfíbios; Répteis e Aves; Mamíferos. Acidentes ofídicos: Ministério da Saúde."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Aves",
+   "titulo": "Feitas para voar",
+   "svg": "ave",
+   "itens": [
+    "**Penas** e endotermia",
+    "**Ossos pneumáticos**",
+    "**Sacos aéreos**",
+    "**Quilha**, papo e moela"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre. Fonte: Biologia Total (Jubilut), Protocordados e Peixes; Anfíbios; Répteis e Aves; Mamíferos. Acidentes ofídicos: Ministério da Saúde."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Mamíferos",
+   "titulo": "Pelos e leite",
+   "svg": "coracao",
+   "itens": [
+    "**Glândulas mamárias** e pelos",
+    "**Diafragma**",
+    "Hemácias **sem núcleo**",
+    "Monotremados, marsupiais, placentários"
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre. Fonte: Biologia Total (Jubilut), Protocordados e Peixes; Anfíbios; Répteis e Aves; Mamíferos. Acidentes ofídicos: Ministério da Saúde."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparação",
+   "titulo": "Coração dos vertebrados",
+   "cab": [
+    "Classe",
+    "Cavidades",
+    "Circulação",
+    "Temperatura"
+   ],
+   "linhas": [
+    [
+     "Peixes",
+     "2",
+     "Simples",
+     "Ectotérmicos"
+    ],
+    [
+     "Anfíbios",
+     "3",
+     "Dupla incompleta",
+     "Ectotérmicos"
+    ],
+    [
+     "Répteis",
+     "3 (septo incompleto)",
+     "Dupla incompleta",
+     "Ectotérmicos"
+    ],
+    [
+     "Aves e mamíferos",
+     "4",
+     "Dupla completa",
+     "Endotérmicos"
+    ]
+   ],
+   "notas": "Planejamento 2027, 2º ano, 2º trimestre. Fonte: Biologia Total (Jubilut), Protocordados e Peixes; Anfíbios; Répteis e Aves; Mamíferos. Acidentes ofídicos: Ministério da Saúde."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Nem todo cordado é **vertebrado**",
+    "Lampreia não tem **mandíbula**",
+    "Ornitorrinco põe ovos e é **mamífero**",
+    "Diga **ectotérmico**, não sangue frio"
+   ],
+   "notas": "Indicar flashcards, mapa e a ficha 3D Cordados."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}
