@@ -1,0 +1,243 @@
+{
+ "nome": "3ano-bioetica-slides",
+ "titulo": "Genoma, nanotecnologia e bioética",
+ "serie": "3º ano",
+ "tema": "bioetica",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Bioética",
+   "sub": "Genoma, nanotecnologia e recursos naturais",
+   "svg": "balanca",
+   "notas": "Abrir com a pergunta: tudo o que a ciência pode fazer, ela deve fazer? Planejamento 2027, 3º ano, semana 4 do 2º trimestre.",
+   "tam": 110
+  },
+  {
+   "tipo": "l1",
+   "rot": "Genoma",
+   "titulo": "O genoma humano",
+   "svg": "genoma",
+   "legenda": "1990 a 2003; completo em 2022",
+   "itens": [
+    "Todo o **DNA** de um organismo",
+    "~**3 bilhões** de pares de bases",
+    "~**20 mil** genes codificam proteínas",
+    "Duas pessoas: **99,6%** iguais"
+   ],
+   "notas": "Em 2003, 92% da sequência estava pronta. As lacunas foram fechadas em 2022."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Genoma",
+   "titulo": "Código não é genoma",
+   "paragrafos": [
+    "**Código genético**: a regra que liga códons e aminoácidos. É quase universal.",
+    "**Genoma**: a sequência completa de cada organismo. É isso que se sequencia."
+   ],
+   "notas": "Pegadinha clássica: \"decifraram o código genético do paciente\".",
+   "tag": "Atenção",
+   "roxo": false
+  },
+  {
+   "tipo": "grade",
+   "rot": "Genoma",
+   "titulo": "Para que serve",
+   "minis": [
+    [
+     "Diagnóstico",
+     "Doenças hereditárias"
+    ],
+    [
+     "Remédio certo",
+     "Farmacogenética"
+    ],
+    [
+     "Câncer",
+     "Mutações do tumor"
+    ],
+    [
+     "Privacidade",
+     "Dado genético é sensível (LGPD)"
+    ]
+   ],
+   "notas": "Alelo de risco indica probabilidade, não certeza."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Nanotecnologia",
+   "titulo": "Muito, muito pequeno",
+   "svg": "nano",
+   "legenda": "Lipossomo com remédio",
+   "itens": [
+    "De **1 a 100 nanômetros**",
+    "1 nm = **um bilionésimo** de metro",
+    "DNA: 2 nm; hemácia: 7.000 nm",
+    "Propriedades mudam nessa escala"
+   ],
+   "notas": "Comparar com objetos: fio de cabelo tem cerca de 80 mil nm.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Nanotecnologia",
+   "titulo": "Remédio com endereço",
+   "passos": [
+    [
+     "Carregar",
+     "Remédio no lipossomo"
+    ],
+    [
+     "Circular",
+     "Protegido no sangue"
+    ],
+    [
+     "Chegar",
+     "Acumula no alvo"
+    ],
+    [
+     "Entrar",
+     "Endocitose"
+    ],
+    [
+     "Liberar",
+     "Menos efeito colateral"
+    ]
+   ],
+   "notas": "Doxorrubicina lipossomal aprovada em 1995. Vacinas de RNA usam nanopartículas de lipídios.",
+   "verde": true
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Bioética",
+   "titulo": "Quatro princípios",
+   "cab": [
+    "Princípio",
+    "Significa"
+   ],
+   "linhas": [
+    [
+     "Autonomia",
+     "Respeitar a decisão da pessoa"
+    ],
+    [
+     "Beneficência",
+     "Fazer o bem"
+    ],
+    [
+     "Não maleficência",
+     "Não causar dano"
+    ],
+    [
+     "Justiça",
+     "Distribuir riscos e benefícios"
+    ]
+   ],
+   "notas": "Origem: Código de Nuremberg, 1947. No Brasil, Comitês de Ética em Pesquisa e Lei Arouca (animais).",
+   "larg": [
+    0.35,
+    0.65
+   ]
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Fim da vida",
+   "titulo": "Três palavras parecidas",
+   "cab": [
+    "Termo",
+    "O que é",
+    "No Brasil"
+   ],
+   "linhas": [
+    [
+     "Eutanásia",
+     "Provoca a morte",
+     "Crime"
+    ],
+    [
+     "Distanásia",
+     "Prolonga o sofrimento",
+     "Condenada pela ética"
+    ],
+    [
+     "Ortotanásia",
+     "Não prolonga; cuida",
+     "Aceita pelo CFM"
+    ]
+   ],
+   "notas": "Resolução CFM 1.805/2006. Tema sensível: garantir respeito às diferentes opiniões e estar atento a alunos em luto.",
+   "larg": [
+    0.27,
+    0.4,
+    0.33
+   ]
+  },
+  {
+   "tipo": "l1",
+   "rot": "População",
+   "titulo": "8 bilhões de pessoas",
+   "svg": "populacao",
+   "legenda": "Pico previsto na década de 2080",
+   "itens": [
+    "Cresceu porque a **mortalidade caiu**",
+    "ONU: pico de **10,3 bilhões**",
+    "Malthus: população **geométrica** × alimento **aritmético**",
+    "Ele não previu a tecnologia nem a queda da natalidade"
+   ],
+   "notas": "Malthus influenciou Darwin e Wallace: gancho para evolução."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Recursos naturais",
+   "titulo": "Quantos somos e quanto usamos",
+   "cards": [
+    {
+     "t": "Renováveis",
+     "svg": "recursos",
+     "itens": [
+      "Água, solo, florestas",
+      "Só se o uso for **mais lento** que a reposição"
+     ]
+    },
+    {
+     "t": "Pegada ecológica",
+     "svg": "populacao",
+     "itens": [
+      "Mede o **consumo**",
+      "Muito **desigual** entre países"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Desenvolvimento sustentável e justiça entre gerações. Biorremediação como exemplo.",
+   "cols": 2
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Debate",
+   "titulo": "Júri simulado",
+   "paragrafos": [
+    "**Caso:** uma empresa quer exigir teste genético dos candidatos.",
+    "Um grupo defende, outro acusa, outro julga. Cada argumento deve citar **um princípio** da bioética."
+   ],
+   "notas": "Reservar 15 minutos. Fechar com a LGPD: dado genético é sensível.",
+   "tag": "Atividade",
+   "roxo": true
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Código genético **não** é genoma",
+    "Risco genético é **probabilidade**",
+    "1 nm = **10⁻⁹ m**",
+    "Ortotanásia **não** é eutanásia",
+    "População cresceu por **menos mortes**",
+    "Consumo é **desigual**"
+   ],
+   "notas": "Revisão rápida: peça aos alunos que expliquem cada item com as próprias palavras."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

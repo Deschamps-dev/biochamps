@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Clonagem, células-tronco e testes de DNA · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; break-inside: avoid; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 1mm 11mm; min-height: 8.5mm; margin-bottom: 1mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+
+  /* ===== Diagramas (cladogramas e esquemas) ===== */
+  .diagrama { margin: 4mm 0 5mm; break-inside: avoid; background: var(--fundo); border-radius: 4mm; padding: 4mm 5mm 3mm; }
+  .diagrama svg { width: 100%; height: auto; display: block; font-family: "Open Sans", Arial, sans-serif; }
+  .diagrama .leg { font-size: 9.4pt; color: var(--cinza); margin-top: 2mm; text-align: justify; }
+  .diagrama .leg strong { color: var(--preto); }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+
+  /* ===== Genética ===== */
+  table.punnett { width: auto; margin: 3mm auto 4mm; font-size: 10.5pt; }
+  table.punnett th, table.punnett td { text-align: center; padding: 2mm 5mm; border: 1px solid var(--borda); font-weight: 600; }
+  table.punnett th { border-radius: 0 !important; }
+  table.punnett td:first-child { background: var(--roxo); color: #fff; font-family: "Archivo"; }
+  table.punnett td.d { background: #EEEBFF; }
+  table.punnett td.r { background: var(--menta2); }
+  .conta { background: var(--fundo); border-radius: 3mm; padding: 3mm 5mm; margin: 3mm 0; break-inside: avoid; font-size: 10pt; }
+  .conta p { margin: 0 0 1.2mm; text-align: left; }
+  .conta p:last-child { margin-bottom: 0; }
+  .razao { font-family: "Archivo"; font-weight: 800; color: var(--roxo); }
+</style>
+</head>
+<body>
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:ovelha}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:34pt">Clonagem e células-tronco</h1>
+    <div class="barra">Dolly, fecundação in vitro e testes de paternidade</div>
+    <p class="sub">Como nasceu a ovelha Dolly, o que uma célula-tronco pode virar e como o DNA revela quem é o pai.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que é um clone</li>
+    <li>Dolly: a clonagem reprodutiva</li>
+    <li>Limites da clonagem</li>
+    <li>Células-tronco</li>
+    <li>Usos e lei</li>
+    <li>Fecundação in vitro</li>
+    <li>Testes de DNA</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta é a segunda de três apostilas sobre <strong>Biotecnologia e bioética</strong>. Antes dela vem <strong>Engenharia genética e transgênicos</strong>. Depois vem <strong>Genoma, nanotecnologia e bioética</strong>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que é um clone</h2></div>
+  <p><strong>Clones</strong> são indivíduos, células ou moléculas de DNA <strong>geneticamente idênticos</strong>, originados de um mesmo ponto de partida. A clonagem não é invenção humana: ela acontece o tempo todo na natureza.</p>
+  <ul class="marcadores">
+    <li><strong>Bactérias</strong> que se dividem por divisão binária formam clones.</li>
+    <li><strong>Plantas</strong> se multiplicam por estacas, mudas e brotos. Um bananal inteiro costuma ser um clone.</li>
+    <li><strong>Gêmeos idênticos</strong> (monozigóticos) são clones naturais: vêm de um só zigoto, que se separou no início do desenvolvimento.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte">{{svg:gemeos}}</div>
+    <div class="leg"><strong>Iguais no DNA, diferentes na vida.</strong> Gêmeos idênticos têm praticamente o mesmo genótipo, mas não o mesmo fenótipo. As <strong>impressões digitais</strong>, por exemplo, são diferentes, porque também dependem do ambiente dentro do útero.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:28%">Tipo de clonagem</th><th>O que é copiado</th><th>Para que serve</th></tr></thead>
+    <tbody>
+      <tr><td>Gênica</td><td>Um trecho de DNA</td><td>Produzir muitas cópias de um gene ou de sua proteína.</td></tr>
+      <tr><td>Reprodutiva</td><td>Um organismo inteiro</td><td>Obter um animal ou planta geneticamente igual ao doador.</td></tr>
+      <tr><td>Terapêutica</td><td>Um embrião inicial, em laboratório</td><td>Obter <strong>células-tronco</strong> compatíveis com o paciente, sem gestação.</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A palavra-chave de toda clonagem é <strong>mitose</strong>. Sem meiose e sem fecundação, não há mistura de genes, e os descendentes são iguais ao original, a não ser por mutações.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Dolly: a clonagem reprodutiva</h2></div>
+  <p>Em <strong>5 de julho de 1996</strong> nasceu na Escócia, no Instituto Roslin, a ovelha <strong>Dolly</strong>, o <strong>primeiro mamífero clonado a partir de uma célula adulta</strong>. A equipe foi liderada por Ian Wilmut e Keith Campbell. A técnica se chama <strong>transferência nuclear de célula somática</strong>.</p>
+  <ol class="etapas">
+    <li><strong>Célula doadora.</strong> Foi retirada uma célula da <strong>glândula mamária</strong> de uma ovelha adulta da raça Finn Dorset, de face branca.</li>
+    <li><strong>Óvulo sem núcleo.</strong> De outra ovelha, da raça Scottish Blackface, de face preta, foi retirado um óvulo, e seu núcleo foi removido.</li>
+    <li><strong>Fusão.</strong> A célula mamária e o óvulo sem núcleo foram unidos com um pulso elétrico, que também estimulou o início das divisões.</li>
+    <li><strong>Embrião.</strong> A nova célula se dividiu por mitose e formou um embrião.</li>
+    <li><strong>Gestação.</strong> O embrião foi implantado em uma terceira ovelha, a <strong>mãe de aluguel</strong>, também de face preta.</li>
+    <li><strong>Nascimento.</strong> Nasceu Dolly, de face branca, igual à doadora do <strong>núcleo</strong>.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte verde">{{svg:ovelha}}</div>
+    <div class="leg"><strong>Três fêmeas e nenhum macho.</strong> Dolly tinha o DNA nuclear da doadora da célula mamária, as mitocôndrias vindas quase todas do óvulo e o útero emprestado de uma terceira ovelha.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Dolly <strong>não é transgênica</strong>: ninguém inseriu gene de outra espécie nela. E ela não é 100% idêntica à doadora do núcleo, porque o <strong>DNA mitocondrial</strong> veio do óvulo. As duas afirmações são pegadinhas frequentes.</p>
+  </div>
+  <h3>Por que Dolly foi tão importante</h3>
+  <p>Até então, muitos cientistas pensavam que uma célula adulta diferenciada não poderia voltar atrás e originar um organismo inteiro. Dolly mostrou que o núcleo de uma célula especializada <strong>mantém todos os genes</strong> e pode ser <strong>reprogramado</strong> pelo citoplasma do óvulo.</p>
+  <p>O processo era pouco eficiente: Dolly foi o único cordeiro nascido vivo de <strong>277 tentativas</strong> de fusão. Ela teve seis filhotes, por reprodução comum, e foi sacrificada em fevereiro de 2003, aos seis anos, por causa de uma doença nos pulmões comum em ovelhas. Os pesquisadores não encontraram ligação entre a doença e a clonagem.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O Brasil também clonou animais. Em 2001 nasceu a bezerra <strong>Vitória</strong>, da Embrapa, o primeiro bovino clonado do país. A clonagem animal pode ajudar a multiplicar animais de grande valor e a preservar o material genético de espécies ameaçadas, mas <strong>não aumenta a variabilidade</strong> de uma população.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Limites da clonagem</h2></div>
+  <table>
+    <thead><tr><th style="width:50%">Vantagens possíveis</th><th>Problemas</th></tr></thead>
+    <tbody>
+      <tr><td>Multiplicar plantas e animais com características desejadas.</td><td>Baixa eficiência e muitos embriões perdidos.</td></tr>
+      <tr><td>Produzir animais que fabricam medicamentos no leite, quando combinada com a transgenia.</td><td>Mais casos de malformação e morte no início da vida.</td></tr>
+      <tr><td>Conservar o material genético de animais raros.</td><td>Populações uniformes, mais vulneráveis a doenças.</td></tr>
+    </tbody>
+  </table>
+  <p>A <strong>clonagem humana reprodutiva</strong> é rejeitada por organizações científicas do mundo todo, por riscos à saúde e por motivos éticos. No Brasil, a <strong>Lei de Biossegurança</strong> (Lei 11.105, de 2005) <strong>proíbe a clonagem humana</strong>.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Um clone humano não seria uma cópia da personalidade de ninguém. O genótipo é só parte da história: experiências, educação, alimentação e acaso também formam cada pessoa. <strong>Fenótipo = genótipo + ambiente.</strong></p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Células-tronco</h2></div>
+  <p><strong>Células-tronco</strong> têm duas propriedades: conseguem se <strong>autorrenovar</strong>, dividindo-se e mantendo células-tronco, e conseguem se <strong>diferenciar</strong>, originando células especializadas.</p>
+  <p>Elas são classificadas pelo que podem formar:</p>
+  <table>
+    <thead><tr><th style="width:24%">Potência</th><th>O que pode originar</th><th>Onde se encontra</th></tr></thead>
+    <tbody>
+      <tr><td>Totipotente</td><td>Todos os tecidos do corpo <strong>e</strong> os anexos embrionários, como a placenta. Pode gerar um organismo completo.</td><td>Zigoto e primeiras células do embrião.</td></tr>
+      <tr><td>Pluripotente</td><td>Todos os tecidos do corpo, mas não a placenta completa.</td><td><strong>Massa celular interna</strong> do blastocisto: células-tronco embrionárias.</td></tr>
+      <tr><td>Multipotente</td><td>Alguns tipos de células, em geral do mesmo tecido.</td><td>Medula óssea, sangue do cordão umbilical e outros tecidos.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte">{{svg:blastocisto}}</div>
+    <div class="leg"><strong>Blastocisto.</strong> Fase do embrião humano por volta do 5º dia. A camada de fora forma parte da placenta. O grupo de células de dentro forma o corpo, e é dele que se retiram as células-tronco embrionárias.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>As células-tronco embrionárias usadas em pesquisa são <strong>pluripotentes</strong>, não totipotentes. E o sangue do <strong>cordão umbilical</strong> tem células-tronco <strong>multipotentes</strong>, que formam as células do sangue. Elas não são embrionárias, apesar de o cordão vir do nascimento.</p>
+  </div>
+  <h3>Embrionárias × adultas × iPS</h3>
+  <table>
+    <thead><tr><th style="width:22%">Tipo</th><th>Vantagem</th><th>Limitação</th></tr></thead>
+    <tbody>
+      <tr><td>Embrionárias</td><td>Formam qualquer tecido do corpo.</td><td>Uso de embriões gera debate ético; risco de tumor e de <strong>rejeição</strong>.</td></tr>
+      <tr><td>Adultas</td><td>Podem vir do próprio paciente, o que evita rejeição; já têm uso médico.</td><td>Formam poucos tipos de célula.</td></tr>
+      <tr><td>iPS (induzidas)</td><td>Células adultas <strong>reprogramadas</strong> que voltam a ser pluripotentes, sem usar embriões.</td><td>Ainda exigem controle do risco de tumor.</td></tr>
+    </tbody>
+  </table>
+  <p>As células <strong>iPS</strong> foram obtidas em 2006 pelo japonês Shinya Yamanaka, que introduziu quatro genes em células adultas de camundongo. Ele dividiu o Nobel de Medicina de 2012 com John Gurdon, pioneiro da transferência de núcleos em sapos.</p>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Usos e lei</h2></div>
+  <h3>O que já é tratamento</h3>
+  <p>O uso mais consolidado é o <strong>transplante de medula óssea</strong>, empregado contra leucemias, linfomas e algumas anemias graves. A medula vermelha contém células-tronco que fabricam hemácias, leucócitos e plaquetas. O <strong>sangue de cordão</strong> é outra fonte dessas mesmas células.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:celulatronco}}</div>
+    <div class="leg"><strong>Do que depende a diferenciação?</strong> Quase todas as células do corpo têm o mesmo DNA. O que muda é <strong>quais genes estão ativos</strong>. Sinais químicos ligam uns e desligam outros, e a célula vira neurônio, músculo ou sangue.</div>
+  </div>
+  <h3>O que ainda é pesquisa</h3>
+  <p>Lesões da medula espinal, diabetes tipo 1, doença de Parkinson e infarto estão entre os alvos em estudo. Desconfie de clínicas que prometem cura para tudo com células-tronco: sem aprovação e sem estudos, o tratamento pode ser perigoso.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Medula <strong>óssea</strong> e medula <strong>espinal</strong> são coisas diferentes. A óssea fica dentro dos ossos e fabrica sangue. A espinal é tecido nervoso e passa dentro da coluna. O transplante é da medula óssea, e o doador pode se cadastrar em um hemocentro, no <strong>REDOME</strong>.</p>
+  </div>
+  <h3>O que a lei permite no Brasil</h3>
+  <p>A Lei de Biossegurança autoriza pesquisar células-tronco de embriões produzidos por fecundação <em>in vitro</em> e <strong>não usados</strong> no tratamento, com três condições:</p>
+  <ul class="marcadores">
+    <li>os embriões devem ser <strong>inviáveis</strong> ou estar <strong>congelados há três anos ou mais</strong>;</li>
+    <li>os genitores precisam <strong>autorizar</strong>;</li>
+    <li>o projeto precisa ser aprovado por comitê de ética, e é proibido <strong>vender</strong> embriões.</li>
+  </ul>
+  <p>Em 2008, o Supremo Tribunal Federal julgou uma ação contra essa parte da lei e <strong>manteve</strong> a autorização.</p>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Fecundação in vitro</h2></div>
+  <p>Na <strong>fecundação <em>in vitro</em> (FIV)</strong>, o encontro do óvulo com o espermatozoide acontece <strong>fora do corpo</strong>, em laboratório. A primeira pessoa nascida por FIV foi <strong>Louise Brown</strong>, na Inglaterra, em 1978. No Brasil, foi <strong>Anna Paula Caldeira</strong>, nascida em 1984, no Paraná.</p>
+  <ol class="etapas">
+    <li><strong>Estimulação.</strong> Hormônios fazem vários folículos amadurecerem nos ovários.</li>
+    <li><strong>Coleta.</strong> Os óvulos são retirados com uma agulha guiada por ultrassom, e os espermatozoides são preparados.</li>
+    <li><strong>Fecundação.</strong> Os gametas são reunidos em uma placa. Na técnica <strong>ICSI</strong>, um único espermatozoide é injetado no óvulo.</li>
+    <li><strong>Cultivo.</strong> Os embriões se desenvolvem por alguns dias.</li>
+    <li><strong>Transferência.</strong> Um ou mais embriões são colocados no útero. Os excedentes podem ser congelados.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte">{{svg:fiv}}</div>
+    <div class="leg"><strong>ICSI.</strong> A micropipeta segura o óvulo enquanto uma agulha muito fina injeta o espermatozoide. Ajuda casais em que há poucos espermatozoides ou eles se movem pouco.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Bebê de proveta não é clone.</strong> Na FIV há dois gametas e <strong>fecundação</strong>: o bebê recebe metade dos genes de cada genitor, como em qualquer gravidez. A gestação ocorre no útero.</p>
+  </div>
+  <h3>Diferenças que caem na prova</h3>
+  <table>
+    <thead><tr><th style="width:27%">Técnica</th><th>Há fecundação?</th><th>DNA do descendente</th></tr></thead>
+    <tbody>
+      <tr><td>Inseminação artificial</td><td>Sim, <strong>dentro</strong> do corpo.</td><td>Metade de cada genitor.</td></tr>
+      <tr><td>Fecundação <em>in vitro</em></td><td>Sim, <strong>fora</strong> do corpo.</td><td>Metade de cada genitor.</td></tr>
+      <tr><td>Clonagem reprodutiva</td><td><strong>Não</strong></td><td>Quase todo de um único doador.</td></tr>
+    </tbody>
+  </table>
+  <p>No Brasil, as regras são do <strong>Conselho Federal de Medicina</strong>. Pela Resolução 2.320, de 2022, podem ser transferidos até <strong>2 embriões</strong> em mulheres de até 37 anos e até <strong>3</strong> acima dessa idade, para reduzir gestações múltiplas. Escolher o sexo do bebê é proibido, exceto para evitar doenças ligadas ao sexo.</p>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Testes de DNA</h2></div>
+  <p>Cerca de 99,6% do DNA é igual entre duas pessoas quaisquer. Os testes de identificação olham para trechos que <strong>variam muito</strong>: sequências curtas repetidas, chamadas <strong>STR</strong> ou microssatélites. O que muda de uma pessoa para outra é o <strong>número de repetições</strong>.</p>
+  <p>Cada pessoa tem <strong>dois alelos</strong> para cada trecho: um veio da mãe e o outro, do pai. Por isso, no teste de paternidade, compara-se o filho com a mãe e com o suposto pai.</p>
+  <div class="diagrama">
+<svg viewBox="0 0 640 250"><g font-size="14" font-weight="700" fill="#141414" text-anchor="middle"><text x="150" y="24">Mãe</text><text x="280" y="24">Filho</text><text x="410" y="24">Homem 1</text><text x="540" y="24">Homem 2</text></g><g fill="#fff" stroke="#DCDCE2" stroke-width="2"><rect x="100" y="36" width="100" height="196" rx="8"/><rect x="230" y="36" width="100" height="196" rx="8"/><rect x="360" y="36" width="100" height="196" rx="8"/><rect x="490" y="36" width="100" height="196" rx="8"/></g><g stroke-width="8" stroke-linecap="round"><path d="M122 70h56M252 70h56" stroke="#3815E8"/><path d="M122 150h56" stroke="#9A9AA6"/><path d="M252 120h56M382 120h56" stroke="#1C8D70"/><path d="M382 200h56M512 90h56M512 175h56" stroke="#9A9AA6"/></g><g font-size="12" fill="#55555F" text-anchor="end"><text x="88" y="74">maior</text><text x="88" y="204">menor</text></g></svg>
+    <p class="leg"><strong>Teste de paternidade simplificado.</strong> A faixa roxa do filho veio da mãe. A verde precisa ter vindo do pai. Só o <strong>homem 1</strong> tem essa faixa. O homem 2 está excluído.</p>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Como resolver.</strong> Primeiro, marque no filho as faixas que também estão na mãe. <strong>Todas</strong> as que sobrarem precisam aparecer no pai biológico. Se faltar uma ou mais em vários trechos, o homem é excluído.</p>
+  </div>
+  <p>Na prática, os laboratórios copiam por <strong>PCR</strong> cerca de 15 a 20 trechos diferentes e separam os fragmentos por <strong>eletroforese</strong>. Uma coincidência em um só trecho pode ser acaso. Em todos eles, a probabilidade de paternidade passa de 99,9%.</p>
+  <h3>Outros usos</h3>
+  <ul class="marcadores">
+    <li><strong>Perícia criminal</strong>: comparar vestígios de sangue, saliva ou cabelo com o DNA de suspeitos. O teste também já <strong>inocentou</strong> pessoas condenadas por engano.</li>
+    <li><strong>Identificação de vítimas</strong> de acidentes e desastres.</li>
+    <li><strong>Linhagem materna</strong>, pelo <strong>DNA mitocondrial</strong>, que passa da mãe para todos os filhos.</li>
+    <li><strong>Linhagem paterna</strong>, pelo <strong>cromossomo Y</strong>, que passa de pai para filho homem.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte verde">{{svg:paternidade}}</div>
+    <div class="leg"><strong>De qual célula vem o DNA?</strong> Pode ser da mucosa da boca, do sangue ou da raiz do cabelo. As <strong>hemácias</strong> humanas maduras não servem, porque não têm núcleo. No sangue, o DNA vem dos <strong>leucócitos</strong>.</div>
+  </div>
+  <h3>Exemplo resolvido</h3>
+  <p>Os números indicam quantas vezes a sequência se repete em cada alelo. Quem pode ser o pai?</p>
+  <table>
+    <thead><tr><th style="width:16%">Trecho</th><th>Mãe</th><th>Criança</th><th>Homem 1</th><th>Homem 2</th></tr></thead>
+    <tbody>
+      <tr><td>A</td><td>12 e 15</td><td>12 e <strong>17</strong></td><td>14 e 17</td><td>16 e 18</td></tr>
+      <tr><td>B</td><td>8 e 9</td><td>9 e <strong>11</strong></td><td>11 e 11</td><td>10 e 11</td></tr>
+      <tr><td>C</td><td>20 e 22</td><td>20 e <strong>24</strong></td><td>21 e 24</td><td>23 e 25</td></tr>
+    </tbody>
+  </table>
+  <div class="conta"><p><strong>1.</strong> Tire da criança o alelo que veio da mãe: 12, 9 e 20.</p><p><strong>2.</strong> Sobram os alelos paternos: 17, 11 e 24.</p><p><strong>3.</strong> O homem 1 tem os três. Ele <strong>não pode ser excluído</strong>, e o exame com mais trechos confirma a paternidade.</p><p><strong>4.</strong> O homem 2 só tem o alelo 11. Ele está <strong>excluído</strong>.</p></div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Repare que o homem 2 tem um alelo em comum com a criança e mesmo assim não é o pai. Coincidência em um só trecho não prova nada: é preciso analisar vários.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>Para revisar antes da prova</h3>
+    <ul>
+      <li><strong>Clones</strong> são geneticamente idênticos. Gêmeos monozigóticos são clones naturais.</li>
+      <li><strong>Dolly</strong> (1996): núcleo de célula mamária adulta + óvulo sem núcleo + mãe de aluguel. Parece com a doadora do <strong>núcleo</strong>.</li>
+      <li>Dolly <strong>não é transgênica</strong>, e o DNA mitocondrial veio do <strong>óvulo</strong>.</li>
+      <li>Clonagem <strong>reprodutiva</strong> gera organismo; <strong>terapêutica</strong> gera células-tronco; <strong>gênica</strong> copia DNA.</li>
+      <li><strong>Totipotente</strong>: tudo, inclusive placenta. <strong>Pluripotente</strong>: todo o corpo. <strong>Multipotente</strong>: alguns tipos.</li>
+      <li>Embrionárias são pluripotentes; medula óssea e cordão têm multipotentes; <strong>iPS</strong> são adultas reprogramadas.</li>
+      <li><strong>FIV</strong>: fecundação fora do corpo. O bebê não é clone.</li>
+      <li>Lei de Biossegurança: permite pesquisa com embriões <strong>inviáveis ou congelados há 3 anos ou mais</strong> e proíbe clonagem humana.</li>
+      <li><strong>Teste de DNA</strong>: metade das faixas do filho vem da mãe; as que sobram têm de estar no pai.</li>
+      <li>DNA mitocondrial segue a linhagem <strong>materna</strong>; o cromossomo Y, a <strong>paterna</strong>.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Na clonagem de Dolly foram usadas três ovelhas: a doadora da célula mamária, a doadora do óvulo e a mãe de aluguel. A aparência de Dolly era a da</p>
+    <ol>
+      <li>a) mãe de aluguel, que a alimentou na gestação.</li>
+      <li>b) doadora da célula mamária, que forneceu o núcleo.</li>
+      <li>c) doadora do óvulo, que forneceu o citoplasma.</li>
+      <li>d) mistura das três ovelhas.</li>
+      <li>e) doadora do óvulo, que forneceu as mitocôndrias.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>O DNA mitocondrial de Dolly era igual ao da</p>
+    <ol>
+      <li>a) mãe de aluguel.</li>
+      <li>b) doadora da célula mamária, apenas.</li>
+      <li>c) mistura do pai com a mãe.</li>
+      <li>d) primeira cria de Dolly, apenas.</li>
+      <li>e) doadora do óvulo.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Células-tronco retiradas da massa celular interna do blastocisto são chamadas pluripotentes porque</p>
+    <ol class="longas">
+      <li>a) originam os tecidos do corpo, mas não formam sozinhas um organismo completo com placenta.</li>
+      <li>b) originam apenas células do sangue.</li>
+      <li>c) já estão totalmente diferenciadas.</li>
+      <li>d) formam somente a placenta.</li>
+      <li>e) não conseguem se dividir.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Uma vantagem de usar células-tronco adultas do próprio paciente é que elas</p>
+    <ol>
+      <li>a) originam qualquer tecido.</li>
+      <li>b) são totipotentes.</li>
+      <li>c) vêm de embriões congelados.</li>
+      <li>d) evitam a rejeição pelo sistema imunitário.</li>
+      <li>e) não precisam se dividir.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Um bebê gerado por fecundação <em>in vitro</em> é geneticamente</p>
+    <ol>
+      <li>a) idêntico à mãe.</li>
+      <li>b) idêntico ao pai.</li>
+      <li>c) resultado da união dos genes dos dois genitores.</li>
+      <li>d) um clone do óvulo.</li>
+      <li>e) igual a todos os embriões do mesmo casal.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Em um trecho de DNA, a mãe tem os alelos 12 e 15, e a criança, 12 e 17. Qual homem pode ser o pai?</p>
+    <ol>
+      <li>a) 12 e 15</li>
+      <li>b) 14 e 17</li>
+      <li>c) 15 e 16</li>
+      <li>d) 13 e 14</li>
+      <li>e) 12 e 12</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Para saber se duas pessoas descendem da mesma linhagem <strong>materna</strong>, o mais indicado é comparar</p>
+    <ol>
+      <li>a) o cromossomo Y.</li>
+      <li>b) as impressões digitais.</li>
+      <li>c) os tipos sanguíneos.</li>
+      <li>d) o DNA mitocondrial.</li>
+      <li>e) a cor dos olhos.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>A legislação brasileira sobre o tema permite, sob condições,</p>
+    <ol class="longas">
+      <li>a) pesquisar células-tronco de embriões de FIV inviáveis ou congelados há três anos ou mais.</li>
+      <li>b) clonar seres humanos com autorização da família.</li>
+      <li>c) vender embriões excedentes.</li>
+      <li>d) escolher livremente o sexo do bebê na FIV.</li>
+      <li>e) usar embriões sem consentimento dos genitores.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Uma fazenda formou todo o rebanho com clones de uma vaca muito produtiva. A principal desvantagem biológica é</p>
+    <ol class="longas">
+      <li>a) o aumento da variabilidade genética.</li>
+      <li>b) o excesso de recombinação gênica.</li>
+      <li>c) a impossibilidade de as vacas se alimentarem.</li>
+      <li>d) a transformação das vacas em transgênicas.</li>
+      <li>e) a baixa variabilidade, que deixa todas vulneráveis à mesma doença.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Dolly pode ser chamada de transgênica? Justifique.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Explique como as células iPS diminuem o problema ético das células-tronco embrionárias.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>(Discursiva) Por que as hemácias de uma pessoa não servem para o teste de DNA, mas uma gota de sangue serve?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. B.</strong> O DNA do núcleo, com quase todos os genes, veio da célula mamária.</div>
+  <div class="item"><strong>2. E.</strong> O óvulo sem núcleo manteve o citoplasma, com as mitocôndrias.</div>
+  <div class="item"><strong>3. A.</strong> Só as totipotentes, como o zigoto, geram também todos os anexos embrionários.</div>
+  <div class="item"><strong>4. D.</strong> São células do próprio corpo, reconhecidas pelo sistema imunitário.</div>
+  <div class="item"><strong>5. C.</strong> Houve gametas e fecundação. Só o local do encontro mudou.</div>
+  <div class="item"><strong>6. B.</strong> O 12 veio da mãe. O 17 tem de vir do pai, e só o par 14 e 17 o contém.</div>
+  <div class="item"><strong>7. D.</strong> As mitocôndrias são herdadas da mãe por todos os filhos.</div>
+  <div class="item"><strong>8. A.</strong> É o que diz a Lei de Biossegurança, que exige o consentimento e proíbe a clonagem humana e a venda.</div>
+  <div class="item"><strong>9. E.</strong> Indivíduos iguais respondem do mesmo modo a uma doença.</div>
+  <div class="item"><strong>10.</strong> Não. Transgênico recebe gene de outra espécie por engenharia genética. Dolly recebeu o núcleo inteiro de uma célula da mesma espécie, sem alteração dos genes.</div>
+  <div class="item"><strong>11.</strong> As iPS são células adultas reprogramadas para voltar a ser pluripotentes. Assim, obtém-se célula capaz de formar vários tecidos sem usar embriões.</div>
+  <div class="item"><strong>12.</strong> As hemácias maduras dos mamíferos não têm núcleo nem mitocôndrias. A gota de sangue contém também leucócitos, que têm núcleo com DNA.</div>
+  </div>
+</section>
+</body>
+</html>

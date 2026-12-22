@@ -1,0 +1,256 @@
+{
+ "nome": "3ano-teorias-evolutivas-slides",
+ "titulo": "Teorias evolutivas",
+ "serie": "3º ano",
+ "tema": "teorias-evolutivas",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Teorias evolutivas",
+   "sub": "Fixismo, Lamarck, Darwin e neodarwinismo",
+   "svg": "girafa",
+   "notas": "Abrir perguntando: por que a girafa tem o pescoço longo? Anotar as respostas e retomar no fim. Planejamento 2027, 3º ano, semanas 5 e 6 do 2º trimestre.",
+   "tam": 90
+  },
+  {
+   "tipo": "l1",
+   "rot": "Evolução",
+   "titulo": "O que é evoluir",
+   "svg": "arvore",
+   "legenda": "Uma árvore, não uma escada",
+   "itens": [
+    "Mudança das características **hereditárias**",
+    "Quem evolui é a **população**",
+    "Espécies têm **ancestrais comuns**",
+    "Ninguém é \"mais evoluído\""
+   ],
+   "notas": "Teoria em ciência é explicação testada, não palpite."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Antes de Darwin",
+   "titulo": "Espécies mudam ou não?",
+   "cards": [
+    {
+     "t": "Fixismo",
+     "svg": "lupa",
+     "itens": [
+      "Espécies **imutáveis**",
+      "Cuvier: extinção por catástrofes"
+     ]
+    },
+    {
+     "t": "Evolucionismo",
+     "svg": "arvore",
+     "itens": [
+      "Espécies se **modificam**",
+      "Lamarck, Darwin, Wallace"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Os fósseis e a idade da Terra (Lyell) enfraqueceram o fixismo.",
+   "cols": 2
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Lamarck",
+   "titulo": "Duas leis (1809)",
+   "cab": [
+    "Lei",
+    "O que diz"
+   ],
+   "linhas": [
+    [
+     "Uso e desuso",
+     "Órgão usado cresce; sem uso, atrofia"
+    ],
+    [
+     "Caracteres adquiridos",
+     "O que muda na vida passa aos filhos"
+    ]
+   ],
+   "notas": "Acertou que as espécies mudam. Weismann cortou caudas de camundongos por mais de 20 gerações: os filhotes nasciam com cauda.",
+   "larg": [
+    0.38,
+    0.62
+   ]
+  },
+  {
+   "tipo": "l1",
+   "rot": "Darwin",
+   "titulo": "A viagem do Beagle",
+   "svg": "navio",
+   "legenda": "1831 a 1836",
+   "itens": [
+    "Passou por **Brasil**, Patagônia e **Galápagos**",
+    "Fósseis parecidos com animais atuais",
+    "Ilhas com espécies **um pouco diferentes**",
+    "Malthus: nascem mais do que o ambiente sustenta"
+   ],
+   "notas": "Darwin se revoltou com a escravidão que viu no Brasil.",
+   "cor": "laranja"
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Seleção natural",
+   "titulo": "O raciocínio",
+   "passos": [
+    [
+     "Superprodução",
+     "Nascem mais do que cabem"
+    ],
+    [
+     "Variação",
+     "Indivíduos diferentes"
+    ],
+    [
+     "Herança",
+     "Passa aos filhos"
+    ],
+    [
+     "Seleção",
+     "Alguns deixam mais filhotes"
+    ],
+    [
+     "Resultado",
+     "Vantagem fica comum"
+    ]
+   ],
+   "notas": "Darwin e Wallace, 1858. A origem das espécies, 1859.",
+   "verde": true
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Girafas",
+   "titulo": "Lamarck × Darwin",
+   "cab": [
+    "",
+    "Lamarck",
+    "Darwin"
+   ],
+   "linhas": [
+    [
+     "No começo",
+     "Pescoços curtos",
+     "Pescoços variados"
+    ],
+    [
+     "O ambiente",
+     "Provoca a mudança",
+     "Seleciona"
+    ],
+    [
+     "Nos filhos",
+     "Herdam o que foi adquirido",
+     "Herdam a variação que já existia"
+    ]
+   ],
+   "notas": "Retomar as respostas da abertura e classificar cada uma.",
+   "larg": [
+    0.24,
+    0.38,
+    0.38
+   ]
+  },
+  {
+   "tipo": "l1",
+   "rot": "Darwin",
+   "titulo": "Tentilhões em ação",
+   "svg": "tentilhao",
+   "legenda": "Ilha Daphne Maior",
+   "itens": [
+    "**1977**: seca e sementes duras",
+    "Bicos **maiores** sobrevivem mais",
+    "Filhotes com bicos maiores, em média",
+    "A direção muda conforme o **ambiente**"
+   ],
+   "notas": "Em outra seca, em meados dos anos 2000, com um competidor maior na ilha, a seleção favoreceu bicos menores.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "grade",
+   "rot": "Neodarwinismo",
+   "titulo": "Seleção + genética",
+   "minis": [
+    [
+     "Mutação",
+     "Cria alelos, ao acaso"
+    ],
+    [
+     "Recombinação",
+     "Mistura alelos"
+    ],
+    [
+     "Migração",
+     "Leva alelos"
+    ],
+    [
+     "Deriva",
+     "Acaso em população pequena"
+    ]
+   ],
+   "notas": "Dobzhansky, Mayr, Fisher, Huxley. Evoluir é mudar a frequência dos alelos. Lembrar Hardy-Weinberg."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Neodarwinismo",
+   "titulo": "Acaso ou não?",
+   "paragrafos": [
+    "A **mutação** é ao acaso: não surge porque o ser vivo precisa.",
+    "A **seleção natural** não é ao acaso: favorece quem se reproduz mais naquele ambiente."
+   ],
+   "notas": "Erro comum: \"o antibiótico criou a resistência\".",
+   "tag": "Atenção",
+   "roxo": false
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Treino",
+   "titulo": "Qual é a teoria?",
+   "cab": [
+    "Frase",
+    "Teoria"
+   ],
+   "linhas": [
+    [
+     "\"De tanto não usar, perdeu as patas\"",
+     "Lamarck"
+    ],
+    [
+     "\"Os mais camuflados deixaram mais filhotes\"",
+     "Darwin"
+    ],
+    [
+     "\"A frequência do alelo aumentou\"",
+     "Neodarwinismo"
+    ],
+    [
+     "\"Sempre foram assim\"",
+     "Fixismo"
+    ]
+   ],
+   "notas": "Mostrar só a primeira coluna e pedir que os alunos respondam com cartões.",
+   "larg": [
+    0.7,
+    0.3
+   ]
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Quem evolui é a **população**",
+    "Lamarck: **uso e desuso**",
+    "Darwin: o ambiente **seleciona**",
+    "Mais apto: **mais descendentes**",
+    "Mutação é **ao acaso**",
+    "Deriva: **acaso** em população pequena"
+   ],
+   "notas": "Revisão rápida: peça aos alunos que expliquem cada item com as próprias palavras."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

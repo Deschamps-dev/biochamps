@@ -2959,6 +2959,734 @@
           "img": "cordados/ave.svg"
         }
       ]
+    },
+    {
+      "id": "3ano-engenharia-genetica",
+      "titulo": "Engenharia genética e transgênicos",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "material": "3ano-engenharia-genetica-apostila",
+      "capa": "engenharia-genetica/plasmideo.svg",
+      "descricao": "DNA recombinante, enzimas de restrição, PCR, eletroforese, transgênicos, melhoramento e controle de pragas.",
+      "cartoes": [
+        {
+          "f": "O que é engenharia genética?",
+          "v": "Conjunto de técnicas para isolar, cortar, unir, copiar e transferir trechos de DNA.",
+          "img": "engenharia-genetica/plasmideo.svg"
+        },
+        {
+          "f": "O que faz a enzima de restrição?",
+          "v": "Corta o DNA em uma sequência específica de bases. É a tesoura.",
+          "img": "engenharia-genetica/tesoura.svg"
+        },
+        {
+          "f": "O que faz a DNA ligase?",
+          "v": "Une os fragmentos de DNA. É a cola.",
+          "img": "engenharia-genetica/tesoura.svg"
+        },
+        {
+          "f": "O que é um plasmídeo?",
+          "v": "DNA circular pequeno das bactérias, usado como vetor para levar genes.",
+          "img": "engenharia-genetica/plasmideo.svg"
+        },
+        {
+          "f": "Por que usar a mesma enzima no gene e no plasmídeo?",
+          "v": "Para que as pontas coesivas sejam complementares e se encaixem.",
+          "img": "engenharia-genetica/tesoura.svg"
+        },
+        {
+          "f": "Por que uma bactéria consegue fazer insulina humana?",
+          "v": "Porque o código genético é praticamente universal.",
+          "img": "engenharia-genetica/bacteria.svg"
+        },
+        {
+          "f": "O que é DNA recombinante?",
+          "v": "Molécula formada pela união de DNA de origens diferentes.",
+          "img": "engenharia-genetica/plasmideo.svg"
+        },
+        {
+          "f": "Para que serve a PCR?",
+          "v": "Copiar um trecho de DNA milhões de vezes: 2ⁿ cópias após n ciclos.",
+          "img": "engenharia-genetica/pcr.svg"
+        },
+        {
+          "f": "Na eletroforese, quem vai mais longe?",
+          "v": "Os fragmentos menores, em direção ao polo positivo.",
+          "img": "engenharia-genetica/gel.svg"
+        },
+        {
+          "f": "OGM ou transgênico: qual a diferença?",
+          "v": "OGM teve o DNA alterado em laboratório; transgênico recebeu gene de outra espécie.",
+          "img": "engenharia-genetica/milho.svg"
+        },
+        {
+          "f": "O que é o milho Bt?",
+          "v": "Milho com gene da bactéria Bacillus thuringiensis, que produz proteína tóxica para lagartas.",
+          "img": "engenharia-genetica/milho.svg"
+        },
+        {
+          "f": "O que indica o T no triângulo amarelo?",
+          "v": "Que o produto tem mais de 1% de ingrediente transgênico.",
+          "img": "engenharia-genetica/milho.svg"
+        },
+        {
+          "f": "O que é vigor do híbrido?",
+          "v": "Superioridade dos descendentes do cruzamento de linhagens diferentes, com alta heterozigose.",
+          "img": "engenharia-genetica/gado.svg"
+        },
+        {
+          "f": "O que é controle biológico?",
+          "v": "Uso de inimigos naturais (predador, parasita ou microrganismo) contra a praga.",
+          "img": "engenharia-genetica/mosquito.svg"
+        },
+        {
+          "f": "Mosquito com Wolbachia é transgênico?",
+          "v": "Não. Ele leva uma bactéria que dificulta a multiplicação dos vírus, sem mudar seus genes.",
+          "img": "engenharia-genetica/mosquito.svg"
+        },
+        {
+          "f": "O que é CRISPR-Cas9?",
+          "v": "Técnica de edição: o RNA guia acha o alvo e a Cas9 corta o DNA.",
+          "img": "engenharia-genetica/tesoura.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-clonagem-celulas-tronco",
+      "titulo": "Clonagem, células-tronco e testes de DNA",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "material": "3ano-clonagem-celulas-tronco-apostila",
+      "capa": "clonagem-celulas-tronco/ovelha.svg",
+      "descricao": "Clones, Dolly, células-tronco, fecundação in vitro e testes de paternidade.",
+      "cartoes": [
+        {
+          "f": "O que são clones?",
+          "v": "Indivíduos, células ou moléculas de DNA geneticamente idênticos.",
+          "img": "clonagem-celulas-tronco/gemeos.svg"
+        },
+        {
+          "f": "Gêmeos idênticos são clones?",
+          "v": "Sim, naturais: vêm de um só zigoto.",
+          "img": "clonagem-celulas-tronco/gemeos.svg"
+        },
+        {
+          "f": "O que foi a Dolly?",
+          "v": "O primeiro mamífero clonado de uma célula adulta, em 1996.",
+          "img": "clonagem-celulas-tronco/ovelha.svg"
+        },
+        {
+          "f": "De onde veio o núcleo da Dolly?",
+          "v": "De uma célula da glândula mamária de uma ovelha adulta.",
+          "img": "clonagem-celulas-tronco/nucleo.svg"
+        },
+        {
+          "f": "De onde vieram as mitocôndrias da Dolly?",
+          "v": "Do óvulo sem núcleo, de outra ovelha.",
+          "img": "clonagem-celulas-tronco/nucleo.svg"
+        },
+        {
+          "f": "Dolly era transgênica?",
+          "v": "Não. Nenhum gene de outra espécie foi inserido.",
+          "img": "clonagem-celulas-tronco/ovelha.svg"
+        },
+        {
+          "f": "Clonagem reprodutiva ou terapêutica?",
+          "v": "A reprodutiva gera um organismo; a terapêutica gera células-tronco.",
+          "img": "clonagem-celulas-tronco/celulatronco.svg"
+        },
+        {
+          "f": "O que é uma célula-tronco?",
+          "v": "Célula que se autorrenova e se diferencia em outros tipos.",
+          "img": "clonagem-celulas-tronco/celulatronco.svg"
+        },
+        {
+          "f": "O que é totipotente?",
+          "v": "Origina todos os tecidos e os anexos embrionários, como o zigoto.",
+          "img": "clonagem-celulas-tronco/blastocisto.svg"
+        },
+        {
+          "f": "O que é pluripotente?",
+          "v": "Origina todos os tecidos do corpo, como as embrionárias do blastocisto.",
+          "img": "clonagem-celulas-tronco/blastocisto.svg"
+        },
+        {
+          "f": "Que células-tronco há no cordão umbilical?",
+          "v": "Multipotentes, que formam as células do sangue.",
+          "img": "clonagem-celulas-tronco/celulatronco.svg"
+        },
+        {
+          "f": "O que são células iPS?",
+          "v": "Células adultas reprogramadas que voltam a ser pluripotentes.",
+          "img": "clonagem-celulas-tronco/celulatronco.svg"
+        },
+        {
+          "f": "O que é FIV?",
+          "v": "Fecundação fora do corpo, seguida de transferência do embrião ao útero.",
+          "img": "clonagem-celulas-tronco/fiv.svg"
+        },
+        {
+          "f": "O que é ICSI?",
+          "v": "Injeção de um único espermatozoide dentro do óvulo.",
+          "img": "clonagem-celulas-tronco/fiv.svg"
+        },
+        {
+          "f": "Como se resolve um teste de paternidade?",
+          "v": "As faixas do filho que não estão na mãe têm de estar no pai.",
+          "img": "clonagem-celulas-tronco/paternidade.svg"
+        },
+        {
+          "f": "O que o DNA mitocondrial revela?",
+          "v": "A linhagem materna.",
+          "img": "clonagem-celulas-tronco/paternidade.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-bioetica",
+      "titulo": "Genoma, nanotecnologia e bioética",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "material": "3ano-bioetica-apostila",
+      "capa": "bioetica/balanca.svg",
+      "descricao": "Genoma humano, nanotecnologia, princípios da bioética, fim da vida, população e recursos naturais.",
+      "cartoes": [
+        {
+          "f": "O que é genoma?",
+          "v": "O conjunto completo do DNA de um organismo.",
+          "img": "bioetica/genoma.svg"
+        },
+        {
+          "f": "Genoma ou código genético?",
+          "v": "O código é a regra dos códons, quase universal; o genoma é a sequência de cada organismo.",
+          "img": "bioetica/genoma.svg"
+        },
+        {
+          "f": "Quando ocorreu o Projeto Genoma Humano?",
+          "v": "De 1990 a 2003. A sequência completa saiu em 2022.",
+          "img": "bioetica/genoma.svg"
+        },
+        {
+          "f": "Quantos genes codificadores temos?",
+          "v": "Cerca de 20 mil.",
+          "img": "bioetica/genoma.svg"
+        },
+        {
+          "f": "Ter um alelo de risco é ter a doença?",
+          "v": "Não. Indica maior probabilidade; o ambiente também conta.",
+          "img": "bioetica/sigilo.svg"
+        },
+        {
+          "f": "Quanto é 1 nanômetro?",
+          "v": "Um bilionésimo de metro (10⁻⁹ m).",
+          "img": "bioetica/nano.svg"
+        },
+        {
+          "f": "O que é um lipossomo?",
+          "v": "Vesícula com bicamada de fosfolipídios, usada para levar remédios.",
+          "img": "bioetica/nano.svg"
+        },
+        {
+          "f": "Onde há nanopartículas de lipídios em vacinas?",
+          "v": "Nas vacinas de RNA mensageiro contra a covid-19.",
+          "img": "bioetica/nano.svg"
+        },
+        {
+          "f": "O que é bioética?",
+          "v": "Estudo das questões éticas ligadas à vida, à saúde e às pesquisas.",
+          "img": "bioetica/balanca.svg"
+        },
+        {
+          "f": "Quais são os quatro princípios da bioética?",
+          "v": "Autonomia, beneficência, não maleficência e justiça.",
+          "img": "bioetica/balanca.svg"
+        },
+        {
+          "f": "O que é eutanásia?",
+          "v": "Provocar a morte de um paciente incurável para encerrar o sofrimento. É crime no Brasil.",
+          "img": "bioetica/hospital.svg"
+        },
+        {
+          "f": "O que é distanásia?",
+          "v": "Prolongar o processo de morte com tratamentos inúteis.",
+          "img": "bioetica/hospital.svg"
+        },
+        {
+          "f": "O que é ortotanásia?",
+          "v": "Não prolongar artificialmente a morte, mantendo o cuidado e o alívio da dor.",
+          "img": "bioetica/hospital.svg"
+        },
+        {
+          "f": "Por que a população mundial cresceu tanto?",
+          "v": "Porque a mortalidade caiu: saneamento, vacinas, remédios e alimento.",
+          "img": "bioetica/populacao.svg"
+        },
+        {
+          "f": "O que dizia Malthus?",
+          "v": "A população cresce em progressão geométrica e os alimentos, em aritmética.",
+          "img": "bioetica/populacao.svg"
+        },
+        {
+          "f": "O que é pegada ecológica?",
+          "v": "Estimativa da área necessária para sustentar o consumo de uma pessoa ou país.",
+          "img": "bioetica/recursos.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-teorias-evolutivas",
+      "titulo": "Teorias evolutivas",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "material": "3ano-teorias-evolutivas-apostila",
+      "capa": "teorias-evolutivas/girafa.svg",
+      "descricao": "Fixismo, Lamarck, Darwin, Wallace, seleção natural, neodarwinismo e deriva genética.",
+      "cartoes": [
+        {
+          "f": "O que é evolução biológica?",
+          "v": "Mudança das características hereditárias de uma população ao longo das gerações.",
+          "img": "teorias-evolutivas/arvore.svg"
+        },
+        {
+          "f": "Quem evolui: o indivíduo ou a população?",
+          "v": "A população.",
+          "img": "teorias-evolutivas/arvore.svg"
+        },
+        {
+          "f": "O que dizia o fixismo?",
+          "v": "Que as espécies são imutáveis.",
+          "img": "teorias-evolutivas/lupa.svg"
+        },
+        {
+          "f": "Quais são as duas leis de Lamarck?",
+          "v": "Uso e desuso; herança dos caracteres adquiridos.",
+          "img": "teorias-evolutivas/girafa.svg"
+        },
+        {
+          "f": "Em que Lamarck acertou?",
+          "v": "As espécies mudam com o tempo e o ambiente é importante.",
+          "img": "teorias-evolutivas/girafa.svg"
+        },
+        {
+          "f": "O que Weismann mostrou com camundongos?",
+          "v": "Que cortar a cauda por gerações não faz os filhotes nascerem sem cauda.",
+          "img": "teorias-evolutivas/girafa.svg"
+        },
+        {
+          "f": "Em que navio Darwin viajou?",
+          "v": "No Beagle, de 1831 a 1836.",
+          "img": "teorias-evolutivas/navio.svg"
+        },
+        {
+          "f": "Quem chegou à seleção natural junto com Darwin?",
+          "v": "Alfred Russel Wallace.",
+          "img": "teorias-evolutivas/navio.svg"
+        },
+        {
+          "f": "O que Malthus inspirou em Darwin?",
+          "v": "A ideia de que nascem mais indivíduos do que os recursos sustentam, o que gera competição.",
+          "img": "teorias-evolutivas/livro.svg"
+        },
+        {
+          "f": "Quando saiu A origem das espécies?",
+          "v": "Em 1859.",
+          "img": "teorias-evolutivas/livro.svg"
+        },
+        {
+          "f": "Qual o papel do ambiente para Darwin?",
+          "v": "Selecionar variações que já existem.",
+          "img": "teorias-evolutivas/tentilhao.svg"
+        },
+        {
+          "f": "O que é ser mais apto?",
+          "v": "Deixar mais descendentes férteis naquele ambiente.",
+          "img": "teorias-evolutivas/tentilhao.svg"
+        },
+        {
+          "f": "O que é neodarwinismo?",
+          "v": "A união da seleção natural com a genética.",
+          "img": "teorias-evolutivas/sintese.svg"
+        },
+        {
+          "f": "Mutação ou seleção: qual é ao acaso?",
+          "v": "A mutação. A seleção depende do ambiente.",
+          "img": "teorias-evolutivas/sintese.svg"
+        },
+        {
+          "f": "O que é deriva genética?",
+          "v": "Mudança das frequências dos alelos por acaso, forte em populações pequenas.",
+          "img": "teorias-evolutivas/sintese.svg"
+        },
+        {
+          "f": "O que é efeito fundador?",
+          "v": "Poucos indivíduos colonizam um lugar e levam só parte dos alelos.",
+          "img": "teorias-evolutivas/sintese.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-evidencias-evolucao",
+      "titulo": "Evidências da evolução",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "material": "3ano-evidencias-evolucao-apostila",
+      "capa": "evidencias-evolucao/amonite.svg",
+      "descricao": "Fósseis e datação, homologia e analogia, órgãos vestigiais, embriões e bioquímica comparada.",
+      "cartoes": [
+        {
+          "f": "O que é um fóssil?",
+          "v": "Resto ou vestígio de um ser vivo antigo preservado.",
+          "img": "evidencias-evolucao/amonite.svg"
+        },
+        {
+          "f": "Por que há poucos fósseis?",
+          "v": "Porque é preciso soterramento rápido e pouca decomposição, o que é raro.",
+          "img": "evidencias-evolucao/camadas.svg"
+        },
+        {
+          "f": "Em camadas intactas, qual fóssil é mais antigo?",
+          "v": "O da camada mais profunda.",
+          "img": "evidencias-evolucao/camadas.svg"
+        },
+        {
+          "f": "Até quando o carbono-14 funciona?",
+          "v": "Até cerca de 50 mil anos.",
+          "img": "evidencias-evolucao/camadas.svg"
+        },
+        {
+          "f": "O que é meia-vida?",
+          "v": "Tempo para metade dos átomos radioativos se transformar.",
+          "img": "evidencias-evolucao/camadas.svg"
+        },
+        {
+          "f": "O que o Tiktaalik mostra?",
+          "v": "Características de peixe e de tetrápode no mesmo animal.",
+          "img": "evidencias-evolucao/amonite.svg"
+        },
+        {
+          "f": "O que o Archaeopteryx mistura?",
+          "v": "Penas e asas com dentes, garras e cauda longa.",
+          "img": "evidencias-evolucao/amonite.svg"
+        },
+        {
+          "f": "O que são órgãos homólogos?",
+          "v": "Têm a mesma origem, com função igual ou diferente.",
+          "img": "evidencias-evolucao/braco.svg"
+        },
+        {
+          "f": "O que são órgãos análogos?",
+          "v": "Têm a mesma função e origens diferentes.",
+          "img": "evidencias-evolucao/asas.svg"
+        },
+        {
+          "f": "Homologia ou analogia: qual indica parentesco?",
+          "v": "A homologia.",
+          "img": "evidencias-evolucao/braco.svg"
+        },
+        {
+          "f": "O que é convergência evolutiva?",
+          "v": "Espécies distantes ficam parecidas por viverem sob pressões parecidas.",
+          "img": "evidencias-evolucao/asas.svg"
+        },
+        {
+          "f": "O que é irradiação adaptativa?",
+          "v": "Um ancestral origina formas adaptadas a ambientes diferentes.",
+          "img": "evidencias-evolucao/braco.svg"
+        },
+        {
+          "f": "O que é órgão vestigial?",
+          "v": "Estrutura reduzida que perdeu a função original.",
+          "img": "evidencias-evolucao/baleia.svg"
+        },
+        {
+          "f": "O que os embriões de vertebrados têm em comum?",
+          "v": "Notocorda, cauda e arcos faríngeos.",
+          "img": "evidencias-evolucao/embriao.svg"
+        },
+        {
+          "f": "Poucas diferenças nas proteínas indicam o quê?",
+          "v": "Ancestral comum mais recente.",
+          "img": "evidencias-evolucao/cadeia.svg"
+        },
+        {
+          "f": "Descendemos do chimpanzé?",
+          "v": "Não. Temos com ele um ancestral comum.",
+          "img": "evidencias-evolucao/cadeia.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-selecao-natural",
+      "titulo": "Seleção natural, sexual e artificial",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "material": "3ano-selecao-natural-apostila",
+      "capa": "selecao-natural/mariposa.svg",
+      "descricao": "Variabilidade, tipos de seleção natural, adaptações, seleção sexual e artificial.",
+      "cartoes": [
+        {
+          "f": "O que é seleção natural?",
+          "v": "Sobrevivência e reprodução desiguais conforme características hereditárias e o ambiente.",
+          "img": "selecao-natural/mariposa.svg"
+        },
+        {
+          "f": "Por que a variabilidade é necessária?",
+          "v": "Sem diferenças hereditárias, não há o que selecionar.",
+          "img": "selecao-natural/genes.svg"
+        },
+        {
+          "f": "Qual é a fonte primária de variabilidade?",
+          "v": "A mutação.",
+          "img": "selecao-natural/genes.svg"
+        },
+        {
+          "f": "Por que as mariposas escuras ficaram comuns?",
+          "v": "Nos troncos com fuligem elas eram menos vistas pelas aves.",
+          "img": "selecao-natural/mariposa.svg"
+        },
+        {
+          "f": "A poluição escureceu as mariposas?",
+          "v": "Não. A forma escura já existia e foi selecionada.",
+          "img": "selecao-natural/mariposa.svg"
+        },
+        {
+          "f": "Como surge uma população de superbactérias?",
+          "v": "O antibiótico mata as sensíveis e as resistentes se multiplicam.",
+          "img": "selecao-natural/superbacteria.svg"
+        },
+        {
+          "f": "O que é seleção direcional?",
+          "v": "Favorece um dos extremos e desloca a média.",
+          "img": "selecao-natural/curva.svg"
+        },
+        {
+          "f": "O que é seleção estabilizadora?",
+          "v": "Favorece o intermediário.",
+          "img": "selecao-natural/curva.svg"
+        },
+        {
+          "f": "O que é seleção disruptiva?",
+          "v": "Favorece os dois extremos.",
+          "img": "selecao-natural/curva.svg"
+        },
+        {
+          "f": "O que é aposematismo?",
+          "v": "Cores fortes que avisam perigo ou gosto ruim.",
+          "img": "selecao-natural/folha.svg"
+        },
+        {
+          "f": "Mimetismo batesiano?",
+          "v": "Espécie inofensiva parecida com uma perigosa.",
+          "img": "selecao-natural/folha.svg"
+        },
+        {
+          "f": "Mimetismo mülleriano?",
+          "v": "Duas espécies perigosas ou de gosto ruim que se parecem.",
+          "img": "selecao-natural/folha.svg"
+        },
+        {
+          "f": "Aclimatação é evolução?",
+          "v": "Não. É um ajuste do indivíduo, que não passa aos filhos.",
+          "img": "selecao-natural/genes.svg"
+        },
+        {
+          "f": "O que é seleção sexual?",
+          "v": "Favorece características que aumentam o sucesso no acasalamento.",
+          "img": "selecao-natural/pavao.svg"
+        },
+        {
+          "f": "O que é dimorfismo sexual?",
+          "v": "Machos e fêmeas da mesma espécie com aparências diferentes.",
+          "img": "selecao-natural/pavao.svg"
+        },
+        {
+          "f": "O que é seleção artificial?",
+          "v": "O ser humano escolhe quais indivíduos se reproduzem.",
+          "img": "selecao-natural/cao.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-especiacao",
+      "titulo": "Especiação e tempo geológico",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "material": "3ano-especiacao-apostila",
+      "capa": "especiacao/ilhas.svg",
+      "descricao": "Conceito de espécie, tipos de especiação, isolamento reprodutivo, eras geológicas e extinções.",
+      "cartoes": [
+        {
+          "f": "O que é espécie, no conceito biológico?",
+          "v": "Grupo que cruza na natureza, gera descendentes férteis e está isolado de outros.",
+          "img": "especiacao/mula.svg"
+        },
+        {
+          "f": "Por que a mula é estéril?",
+          "v": "Os 63 cromossomos não se emparelham direito na meiose.",
+          "img": "especiacao/mula.svg"
+        },
+        {
+          "f": "O que é especiação?",
+          "v": "Formação de novas espécies.",
+          "img": "especiacao/ilhas.svg"
+        },
+        {
+          "f": "O que é especiação alopátrica?",
+          "v": "A que começa com uma barreira geográfica.",
+          "img": "especiacao/barreira.svg"
+        },
+        {
+          "f": "O que é especiação simpátrica?",
+          "v": "A que ocorre no mesmo lugar, sem barreira física.",
+          "img": "especiacao/ilhas.svg"
+        },
+        {
+          "f": "O que é fluxo gênico?",
+          "v": "Troca de genes entre populações.",
+          "img": "especiacao/barreira.svg"
+        },
+        {
+          "f": "O que define que surgiram duas espécies?",
+          "v": "O isolamento reprodutivo.",
+          "img": "especiacao/barreira.svg"
+        },
+        {
+          "f": "Mecanismo pré-zigótico ou pós-zigótico?",
+          "v": "Pré: não forma zigoto. Pós: forma, mas o híbrido é inviável, estéril ou tem netos fracos.",
+          "img": "especiacao/mula.svg"
+        },
+        {
+          "f": "Cantos diferentes de sapos: que isolamento?",
+          "v": "Pré-zigótico comportamental.",
+          "img": "especiacao/ilhas.svg"
+        },
+        {
+          "f": "Cladogênese ou anagênese?",
+          "v": "Cladogênese divide a linhagem; anagênese modifica sem dividir.",
+          "img": "especiacao/ilhas.svg"
+        },
+        {
+          "f": "Qual a idade da Terra?",
+          "v": "Cerca de 4,6 bilhões de anos.",
+          "img": "especiacao/relogio.svg"
+        },
+        {
+          "f": "Quais são as três eras do Fanerozoico?",
+          "v": "Paleozoica, Mesozoica e Cenozoica.",
+          "img": "especiacao/relogio.svg"
+        },
+        {
+          "f": "Quando sumiram os dinossauros não avianos?",
+          "v": "Há 66 milhões de anos, no fim do Cretáceo.",
+          "img": "especiacao/meteoro.svg"
+        },
+        {
+          "f": "Qual foi a maior extinção em massa?",
+          "v": "A do fim do Permiano, há 252 milhões de anos.",
+          "img": "especiacao/meteoro.svg"
+        },
+        {
+          "f": "O que foi a Pangeia?",
+          "v": "Bloco único de terras no fim da era Paleozoica.",
+          "img": "especiacao/pangeia.svg"
+        },
+        {
+          "f": "O que é um fóssil-guia?",
+          "v": "O de espécie que viveu pouco tempo em muitos lugares e ajuda a datar rochas.",
+          "img": "especiacao/trilobita.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-evolucao-humana",
+      "titulo": "Evolução humana e diversidade",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "material": "3ano-evolucao-humana-apostila",
+      "capa": "evolucao-humana/cranio.svg",
+      "descricao": "Primatas, hominíneos, migrações, diversidade humana, darwinismo social e eugenia.",
+      "cartoes": [
+        {
+          "f": "O ser humano veio do macaco?",
+          "v": "Não dos atuais. Temos ancestrais comuns com eles.",
+          "img": "evolucao-humana/arvore.svg"
+        },
+        {
+          "f": "Quais são nossos parentes vivos mais próximos?",
+          "v": "O chimpanzé e o bonobo.",
+          "img": "evolucao-humana/arvore.svg"
+        },
+        {
+          "f": "Quando viveu o ancestral comum com o chimpanzé?",
+          "v": "Provavelmente entre 6 e 8 milhões de anos atrás.",
+          "img": "evolucao-humana/arvore.svg"
+        },
+        {
+          "f": "O que são hominíneos?",
+          "v": "Os humanos e os parentes extintos posteriores à separação da linhagem do chimpanzé.",
+          "img": "evolucao-humana/cranio.svg"
+        },
+        {
+          "f": "O que surgiu primeiro: andar bípede ou cérebro grande?",
+          "v": "O andar bípede, milhões de anos antes.",
+          "img": "evolucao-humana/pegada.svg"
+        },
+        {
+          "f": "Quem foi Lucy?",
+          "v": "Um Australopithecus afarensis da Etiópia, bípede, de 3,2 milhões de anos.",
+          "img": "evolucao-humana/cranio.svg"
+        },
+        {
+          "f": "O que é evolução cultural?",
+          "v": "Mudança transmitida por ensino, sem depender dos genes.",
+          "img": "evolucao-humana/pedra.svg"
+        },
+        {
+          "f": "Onde e quando surgiu o Homo sapiens?",
+          "v": "Na África, há cerca de 300 mil anos.",
+          "img": "evolucao-humana/mapa.svg"
+        },
+        {
+          "f": "Quanto DNA neandertal há em quem tem ancestrais de fora da África?",
+          "v": "Cerca de 1% a 4%.",
+          "img": "evolucao-humana/dna.svg"
+        },
+        {
+          "f": "Por que a África tem a maior diversidade genética?",
+          "v": "A espécie surgiu lá, e só pequenos grupos partiram.",
+          "img": "evolucao-humana/mapa.svg"
+        },
+        {
+          "f": "Quem é Luzia?",
+          "v": "Mulher de cerca de 11 mil anos, achada em Lagoa Santa, Minas Gerais.",
+          "img": "evolucao-humana/mapa.svg"
+        },
+        {
+          "f": "Existem raças humanas na Biologia?",
+          "v": "Não. Raça é uma construção social.",
+          "img": "evolucao-humana/pessoas.svg"
+        },
+        {
+          "f": "Por que a pele escura foi favorecida onde há muito sol?",
+          "v": "A melanina protege o folato da radiação ultravioleta.",
+          "img": "evolucao-humana/sol.svg"
+        },
+        {
+          "f": "O que foi o darwinismo social?",
+          "v": "Uso distorcido da seleção natural para justificar desigualdades.",
+          "img": "evolucao-humana/balanca.svg"
+        },
+        {
+          "f": "O que foi a eugenia?",
+          "v": "Proposta de controlar a reprodução humana por suposta superioridade.",
+          "img": "evolucao-humana/vela.svg"
+        },
+        {
+          "f": "O que a Constituição diz do racismo?",
+          "v": "É crime inafiançável e imprescritível.",
+          "img": "evolucao-humana/balanca.svg"
+        }
+      ]
     }
   ]
 }

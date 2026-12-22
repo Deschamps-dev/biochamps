@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Evidências da evolução · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; break-inside: avoid; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 1mm 11mm; min-height: 8.5mm; margin-bottom: 1mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+
+  /* ===== Diagramas (cladogramas e esquemas) ===== */
+  .diagrama { margin: 4mm 0 5mm; break-inside: avoid; background: var(--fundo); border-radius: 4mm; padding: 4mm 5mm 3mm; }
+  .diagrama svg { width: 100%; height: auto; display: block; font-family: "Open Sans", Arial, sans-serif; }
+  .diagrama .leg { font-size: 9.4pt; color: var(--cinza); margin-top: 2mm; text-align: justify; }
+  .diagrama .leg strong { color: var(--preto); }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+
+  /* ===== Genética ===== */
+  table.punnett { width: auto; margin: 3mm auto 4mm; font-size: 10.5pt; }
+  table.punnett th, table.punnett td { text-align: center; padding: 2mm 5mm; border: 1px solid var(--borda); font-weight: 600; }
+  table.punnett th { border-radius: 0 !important; }
+  table.punnett td:first-child { background: var(--roxo); color: #fff; font-family: "Archivo"; }
+  table.punnett td.d { background: #EEEBFF; }
+  table.punnett td.r { background: var(--menta2); }
+  .conta { background: var(--fundo); border-radius: 3mm; padding: 3mm 5mm; margin: 3mm 0; break-inside: avoid; font-size: 10pt; }
+  .conta p { margin: 0 0 1.2mm; text-align: left; }
+  .conta p:last-child { margin-bottom: 0; }
+  .razao { font-family: "Archivo"; font-weight: 800; color: var(--roxo); }
+</style>
+</head>
+<body>
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:amonite}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:33pt">Evidências da evolução</h1>
+    <div class="barra">Fósseis, anatomia e bioquímica comparadas</div>
+    <p class="sub">O que rochas, ossos, embriões e moléculas contam sobre o parentesco entre os seres vivos.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Como se prova o passado</li>
+    <li>Fósseis</li>
+    <li>Fósseis de transição</li>
+    <li>Anatomia comparada</li>
+    <li>Órgãos vestigiais e embriões</li>
+    <li>Bioquímica comparada</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta é a segunda de cinco apostilas sobre <strong>Evolução</strong>. Antes dela vem <strong>Teorias evolutivas</strong>. Depois vêm <strong>Seleção natural</strong>, <strong>Especiação e tempo geológico</strong> e <strong>Evolução humana</strong>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Como se prova o passado</h2></div>
+  <p>Ninguém viu um dinossauro vivo. Mesmo assim, sabemos muito sobre eles, porque o passado deixa <strong>marcas</strong>. A evolução é apoiada por evidências independentes, de áreas diferentes, que apontam para a <strong>mesma história de parentesco</strong>.</p>
+  <div class="figs3">
+    <div><div class="arte">{{svg:amonite}}</div><strong>Fósseis</strong>registram os seres do passado</div>
+    <div><div class="arte">{{svg:braco}}</div><strong>Anatomia comparada</strong>revela estruturas de mesma origem</div>
+    <div><div class="arte">{{svg:cadeia}}</div><strong>Bioquímica comparada</strong>compara DNA e proteínas</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A força do argumento está na <strong>concordância</strong>. Uma árvore de parentesco feita com ossos e outra feita com DNA dão resultados muito parecidos, mesmo sendo métodos sem relação entre si.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Fósseis</h2></div>
+  <p><strong>Fósseis</strong> são restos ou vestígios de seres vivos antigos, em geral com mais de 11 mil anos, preservados em rochas, gelo, âmbar ou outros materiais. A ciência que os estuda é a <strong>paleontologia</strong>.</p>
+  <table>
+    <thead><tr><th style="width:24%">Tipo</th><th>O que é</th><th>Exemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Restos</td><td>Partes do corpo preservadas, muitas vezes com a matéria orgânica trocada por minerais.</td><td>Ossos, dentes, conchas, troncos petrificados.</td></tr>
+      <tr><td>Moldes e impressões</td><td>Marca deixada pelo corpo no sedimento.</td><td>Folha impressa na rocha.</td></tr>
+      <tr><td>Vestígios</td><td>Sinais da atividade do ser vivo.</td><td>Pegadas, tocas, fezes fossilizadas (coprólitos).</td></tr>
+      <tr><td>Preservação completa</td><td>O corpo quase inteiro, sem decomposição.</td><td>Insetos no âmbar, mamutes no gelo.</td></tr>
+    </tbody>
+  </table>
+  <h3>Como um fóssil se forma</h3>
+  <ol class="etapas">
+    <li>O ser vivo morre e é <strong>coberto rapidamente</strong> por sedimentos, em geral no fundo de um rio, lago ou mar.</li>
+    <li>Com pouco oxigênio, a <strong>decomposição é lenta</strong>. As partes moles somem, e as duras ficam.</li>
+    <li>Novas camadas se acumulam e viram <strong>rocha sedimentar</strong>. Minerais ocupam o lugar da matéria orgânica.</li>
+    <li>Movimentos da crosta e a <strong>erosão</strong> trazem a rocha à superfície, e o fóssil é encontrado.</li>
+  </ol>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Fossilizar é <strong>raro</strong>. A maioria dos seres vivos se decompõe por completo. Animais de corpo mole, como as águas-vivas, deixam poucos fósseis. Por isso o registro é incompleto, e as lacunas são esperadas: elas não são prova contra a evolução.</p>
+  </div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:camadas}}</div>
+    <div class="leg"><strong>Ler as camadas.</strong> Em rochas que não foram reviradas, as camadas <strong>mais profundas são mais antigas</strong>. É a datação <strong>relativa</strong>. Para saber a idade em anos, usa-se a datação <strong>absoluta</strong>, com elementos radioativos.</div>
+  </div>
+  <h3>Datação radioativa</h3>
+  <p>Elementos radioativos se transformam em outros em ritmo constante. <strong>Meia-vida</strong> é o tempo para que <strong>metade</strong> dos átomos se transforme.</p>
+  <div class="conta"><p><strong>Carbono-14</strong>: meia-vida de cerca de 5.730 anos. Serve para restos orgânicos de até uns 50 mil anos.</p><p>Se resta 1/4 do carbono-14, passaram-se 2 meias-vidas: 2 × 5.730 = <strong>11.460 anos</strong>.</p><p>Para rochas com milhões de anos usam-se elementos de meia-vida longa, como <strong>urânio</strong> e <strong>potássio-argônio</strong>.</p></div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Carbono-14 <strong>não data dinossauros</strong>. Eles sumiram há 66 milhões de anos, e depois de umas dez meias-vidas quase não sobra carbono-14 para medir.</p>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Fósseis de transição</h2></div>
+  <p>Alguns fósseis reúnem características de um grupo mais antigo e de outro que surgiu depois.</p>
+  <table>
+    <thead><tr><th style="width:22%">Fóssil</th><th>Idade</th><th>O que mistura</th></tr></thead>
+    <tbody>
+      <tr><td><em>Tiktaalik</em></td><td>Cerca de 375 milhões de anos</td><td>Escamas e brânquias de peixe; pescoço e ossos fortes na nadadeira, como os dos animais de quatro patas.</td></tr>
+      <tr><td><em>Archaeopteryx</em></td><td>Cerca de 150 milhões de anos</td><td>Penas e asas; dentes, garras e cauda longa de réptil.</td></tr>
+      <tr><td>Baleias antigas</td><td>De 50 a 35 milhões de anos</td><td>Mamíferos com patas traseiras cada vez menores, até sumirem por fora do corpo.</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Evite a expressão <strong>"elo perdido"</strong>. Ela sugere uma corrente em linha reta com uma peça faltando. A evolução se parece com uma <strong>árvore cheia de ramos</strong>, e já existem muitas formas de transição conhecidas. O <em>Archaeopteryx</em>, por exemplo, não é necessariamente o avô das aves atuais, mas mostra como foi essa etapa.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Pernambuco está ao lado de um dos sítios de fósseis mais importantes do mundo: a <strong>Bacia do Araripe</strong>, dividida com o Ceará e o Piauí. Ali se encontram peixes, insetos, plantas, <strong>pterossauros</strong> e dinossauros com mais de 100 milhões de anos, muito bem preservados. No Brasil, os fósseis são <strong>patrimônio da União</strong>, e vendê-los é proibido.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Anatomia comparada</h2></div>
+  <h3>Homologia: mesma origem</h3>
+  <p><strong>Órgãos homólogos</strong> têm a <strong>mesma origem embrionária e evolutiva</strong>, com ou sem a mesma função. O braço humano, a nadadeira da baleia, a asa do morcego e a pata do cavalo têm os mesmos ossos, na mesma ordem: um osso (úmero), dois ossos (rádio e ulna), vários ossinhos do punho e os dedos.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:braco}}</div>
+    <div class="leg"><strong>Um osso, dois ossos, ossinhos, dedos.</strong> Os mesmos ossos, em proporções diferentes, servem para agarrar, nadar, voar e correr. A melhor explicação é um <strong>ancestral comum</strong> com esse padrão.</div>
+  </div>
+  <p>Quando estruturas homólogas se modificam para funções diferentes, dizemos que houve <strong>irradiação adaptativa</strong> ou <strong>evolução divergente</strong>.</p>
+  <h3>Analogia: mesma função</h3>
+  <p><strong>Órgãos análogos</strong> têm a <strong>mesma função</strong>, mas <strong>origens diferentes</strong>. A asa do inseto e a da ave servem para voar. A da ave tem ossos, músculos e penas. A do inseto é uma expansão do revestimento do corpo.</p>
+  <p>A semelhança surge porque ambientes parecidos selecionam soluções parecidas. É a <strong>convergência evolutiva</strong> ou adaptativa, como no corpo alongado e liso do tubarão (peixe) e do golfinho (mamífero).</p>
+  <div class="fig">
+    <div class="arte">{{svg:asas}}</div>
+    <div class="leg"><strong>Asa contra asa.</strong> As asas do <strong>morcego</strong> e da <strong>ave</strong> são um caso especial: como <strong>braços</strong>, são homólogas, pois vêm do mesmo membro ancestral. Como <strong>asas</strong>, são análogas, pois o voo surgiu separadamente em cada grupo.</div>
+  </div>
+  <table>
+    <thead><tr><th style="width:22%">Comparação</th><th>Homologia</th><th>Analogia</th></tr></thead>
+    <tbody>
+      <tr><td>Origem</td><td>A mesma</td><td>Diferente</td></tr>
+      <tr><td>Função</td><td>Igual ou diferente</td><td>A mesma</td></tr>
+      <tr><td>Processo</td><td>Divergência (irradiação adaptativa)</td><td>Convergência</td></tr>
+      <tr><td>Indica parentesco?</td><td><strong>Sim</strong></td><td><strong>Não</strong></td></tr>
+      <tr><td>Exemplo</td><td>Braço humano e nadadeira da baleia</td><td>Asa do inseto e asa da ave</td></tr>
+    </tbody>
+  </table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Só a <strong>homologia</strong> é prova de parentesco próximo. Por isso o golfinho é parente do cavalo, e não do tubarão, apesar da aparência.</p>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Órgãos vestigiais e embriões</h2></div>
+  <h3>Vestigiais</h3>
+  <p><strong>Órgãos vestigiais</strong> são estruturas reduzidas, que perderam a função original. Em outras espécies aparentadas, elas podem ser bem desenvolvidas.</p>
+  <table>
+    <thead><tr><th style="width:30%">Estrutura</th><th>Por que é uma pista</th></tr></thead>
+    <tbody>
+      <tr><td>Ossos da bacia em <strong>baleias</strong></td><td>Descendem de mamíferos terrestres de quatro patas.</td></tr>
+      <tr><td>Cóccix humano</td><td>É o resto da cauda dos ancestrais.</td></tr>
+      <tr><td>Músculos que mexem as orelhas</td><td>Úteis em outros mamíferos; quase sem uso em nós.</td></tr>
+      <tr><td>Olhos reduzidos em animais de caverna</td><td>Os ancestrais viviam na luz.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte laranja">{{svg:baleia}}</div>
+    <div class="leg"><strong>Vestigial não quer dizer inútil.</strong> O apêndice humano é bem menor que a parte correspondente de muitos herbívoros, mas tem tecido de defesa. O cóccix ainda serve de apoio a músculos. O que se perdeu foi a <strong>função original</strong>.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Os órgãos não reduziram "por falta de uso". Isso é Lamarck. Quando uma estrutura deixa de ser vantajosa, indivíduos com ela menor <strong>não são prejudicados</strong>, ou até economizam energia, e as mutações que a reduzem se acumulam.</p>
+  </div>
+  <h3>Embriologia comparada</h3>
+  <p>Embriões de peixes, répteis, aves e mamíferos têm, no início, <strong>notocorda</strong>, <strong>cauda</strong> e <strong>arcos faríngeos</strong>. Nos peixes, esses arcos participam das brânquias. Nos seres humanos, formam partes da mandíbula, da orelha média e da laringe.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:embriao}}</div>
+    <div class="leg"><strong>Parecidos, mas não iguais.</strong> No século XIX, Ernst Haeckel fez desenhos que exageravam a semelhança entre os embriões. Os desenhos foram corrigidos. As estruturas em comum são reais, e o embrião humano <strong>não passa</strong> pelas fases de peixe ou réptil adulto.</div>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Bioquímica comparada</h2></div>
+  <p>Todos os seres vivos usam DNA, RNA, as mesmas bases, os mesmos vinte aminoácidos principais e, com raras exceções, o <strong>mesmo código genético</strong>. É um sinal forte de origem comum.</p>
+  <p>Além disso, quanto <strong>mais próximo</strong> o parentesco, <strong>mais parecidas</strong> são as sequências de DNA e de proteínas. As mutações vão se acumulando depois que as linhagens se separam.</p>
+  <table>
+    <thead><tr><th style="width:44%">Comparação com o ser humano</th><th>Diferenças na cadeia beta da hemoglobina (146 aminoácidos)</th></tr></thead>
+    <tbody>
+      <tr><td>Chimpanzé</td><td>0</td></tr>
+      <tr><td>Macaco <em>rhesus</em></td><td>8</td></tr>
+      <tr><td>Cão</td><td>32</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte">{{svg:cadeia}}</div>
+    <div class="leg"><strong>Lendo a tabela.</strong> Menos diferenças indicam ancestral comum mais recente. Humanos e chimpanzés tiveram um ancestral comum entre 6 e 8 milhões de anos atrás, e seu DNA difere em cerca de <strong>1,2%</strong> quando se comparam as bases dos trechos equivalentes.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Isso <strong>não</strong> significa que descendemos do chimpanzé. Ele é um <strong>primo</strong>: as duas espécies descendem de um ancestral que não existe mais e que não era nem um nem outro.</p>
+  </div>
+  <h3>Relógio molecular</h3>
+  <p>Se as mutações de um trecho se acumulam em ritmo mais ou menos constante, o número de diferenças permite <strong>estimar o tempo</strong> desde a separação de duas linhagens. O relógio é ajustado com fósseis de idade conhecida.</p>
+  <h3>Biogeografia</h3>
+  <p>A <strong>distribuição geográfica</strong> também é evidência. A Austrália é rica em marsupiais porque ficou isolada dos outros continentes por milhões de anos. Ilhas oceânicas têm espécies únicas, parecidas com as do continente mais próximo, e não com as de ilhas distantes de clima igual.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Fósseis do mesmo réptil de água doce, o <strong><em>Mesosaurus</strong></em>, aparecem no <strong>Brasil</strong> e no <strong>sul da África</strong>. Ele não atravessaria um oceano. A explicação é que os continentes já estiveram unidos: é uma prova da evolução e também da deriva continental.</p>
+  </div>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>Para revisar antes da prova</h3>
+    <ul>
+      <li>Evidências independentes (fósseis, anatomia, embriões, moléculas) contam a <strong>mesma história</strong>.</li>
+      <li><strong>Fóssil</strong>: resto ou vestígio. Fossilizar é raro; as camadas mais profundas são mais antigas.</li>
+      <li><strong>Carbono-14</strong> data restos de até uns 50 mil anos; rochas antigas exigem urânio ou potássio-argônio.</li>
+      <li><strong>Transição</strong>: <em>Tiktaalik</em> (peixe e tetrápode), <em>Archaeopteryx</em> (réptil e ave).</li>
+      <li><strong>Homologia</strong>: mesma origem, função igual ou não; indica <strong>parentesco</strong> (divergência).</li>
+      <li><strong>Analogia</strong>: mesma função, origem diferente; resulta de <strong>convergência</strong>.</li>
+      <li><strong>Vestigiais</strong>: perderam a função original, como o cóccix.</li>
+      <li><strong>Bioquímica</strong>: menos diferenças no DNA e nas proteínas, parentesco mais próximo.</li>
+      <li>Humanos e chimpanzés têm um <strong>ancestral comum</strong>; um não descende do outro.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>A nadadeira da baleia e o braço humano têm os mesmos ossos, em proporções diferentes. Esses órgãos são</p>
+    <ol>
+      <li>a) análogos, por terem a mesma função.</li>
+      <li>b) homólogos, por terem a mesma origem.</li>
+      <li>c) vestigiais, por terem perdido a função.</li>
+      <li>d) análogos, por terem a mesma origem.</li>
+      <li>e) homólogos, por terem a mesma função.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Tubarões e golfinhos têm corpo alongado e nadadeiras, mas são de grupos distantes. A semelhança resulta de</p>
+    <ol>
+      <li>a) parentesco muito próximo.</li>
+      <li>b) irradiação adaptativa.</li>
+      <li>c) uso e desuso.</li>
+      <li>d) convergência evolutiva.</li>
+      <li>e) homologia recente.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Um osso tem apenas 1/8 do carbono-14 original. Considerando meia-vida de 5.730 anos, sua idade é próxima de</p>
+    <ol>
+      <li>a) 17.190 anos.</li>
+      <li>b) 5.730 anos.</li>
+      <li>c) 11.460 anos.</li>
+      <li>d) 45.840 anos.</li>
+      <li>e) 716 anos.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Em um barranco com camadas intactas, o fóssil X está na camada mais profunda e o Y, em uma camada acima. Conclui-se que</p>
+    <ol>
+      <li>a) Y é ancestral direto de X.</li>
+      <li>b) X é mais recente que Y.</li>
+      <li>c) X e Y viveram juntos.</li>
+      <li>d) X é maior que Y.</li>
+      <li>e) X é mais antigo que Y.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>O <em>Archaeopteryx</em> tinha penas, dentes e cauda longa com ossos. Ele é importante porque</p>
+    <ol class="longas">
+      <li>a) prova que as aves voavam antes dos insetos.</li>
+      <li>b) é o único fóssil de ave conhecido.</li>
+      <li>c) mostra características de répteis e de aves no mesmo animal.</li>
+      <li>d) é o elo perdido entre aves e mamíferos.</li>
+      <li>e) foi datado por carbono-14.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>A cadeia beta da hemoglobina de uma espécie A difere da humana em 8 aminoácidos, e a da espécie B, em 32. A interpretação correta é que</p>
+    <ol class="longas">
+      <li>a) B é mais próxima do ser humano.</li>
+      <li>b) A descende do ser humano.</li>
+      <li>c) A e B não têm parentesco conosco.</li>
+      <li>d) A tem ancestral comum mais recente conosco do que B.</li>
+      <li>e) a espécie B não sofreu mutações.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Baleias têm pequenos ossos de bacia dentro do corpo, sem ligação com patas. Isso indica que elas</p>
+    <ol>
+      <li>a) vão desenvolver patas no futuro.</li>
+      <li>b) descendem de mamíferos com patas traseiras.</li>
+      <li>c) são peixes que ganharam ossos.</li>
+      <li>d) perderam as patas por falta de exercício.</li>
+      <li>e) são parentes próximas dos tubarões.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Por que o registro fóssil é incompleto?</p>
+    <ol class="longas">
+      <li>a) Porque a fossilização depende de condições raras, como soterramento rápido.</li>
+      <li>b) Porque a maioria das espécies nunca morreu.</li>
+      <li>c) Porque os fósseis duram poucos anos.</li>
+      <li>d) Porque só existem fósseis de animais grandes.</li>
+      <li>e) Porque a evolução não aconteceu.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>As asas do morcego e as da borboleta são</p>
+    <ol class="longas">
+      <li>a) homólogas, pois servem para voar.</li>
+      <li>b) vestigiais, pois perderam a função.</li>
+      <li>c) análogas, pois têm a mesma função e origens diferentes.</li>
+      <li>d) homólogas, pois têm os mesmos ossos.</li>
+      <li>e) análogas, pois têm a mesma origem.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Explique por que é errado dizer que o ser humano descende do chimpanzé.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Um estudante afirmou que o apêndice é vestigial e, por isso, não serve para nada. Corrija a afirmação.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>(Discursiva) Por que a universalidade do código genético é considerada evidência de ancestralidade comum?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. B.</strong> Homologia é definida pela origem comum, ainda que as funções sejam diferentes.</div>
+  <div class="item"><strong>2. D.</strong> Pressões parecidas do ambiente aquático selecionaram formas parecidas.</div>
+  <div class="item"><strong>3. A.</strong> 1/8 corresponde a 3 meias-vidas: 3 × 5.730 = 17.190.</div>
+  <div class="item"><strong>4. E.</strong> As camadas de baixo se depositaram primeiro.</div>
+  <div class="item"><strong>5. C.</strong> É uma forma de transição, com cerca de 150 milhões de anos.</div>
+  <div class="item"><strong>6. D.</strong> Menos diferenças indicam separação mais recente.</div>
+  <div class="item"><strong>7. B.</strong> São estruturas vestigiais. A alternativa D expressa a ideia de Lamarck.</div>
+  <div class="item"><strong>8. A.</strong> A maior parte dos corpos se decompõe por completo.</div>
+  <div class="item"><strong>9. C.</strong> A do morcego é um membro com ossos; a da borboleta é uma expansão do revestimento do corpo.</div>
+  <div class="item"><strong>10.</strong> As duas espécies são atuais e têm um ancestral comum, que viveu entre 6 e 8 milhões de anos atrás e já não existe. Depois da separação, cada linhagem seguiu sua própria evolução.</div>
+  <div class="item"><strong>11.</strong> Vestigial é a estrutura reduzida que perdeu a função original, não toda função. O apêndice tem tecido de defesa, embora não participe da digestão como a parte correspondente em muitos herbívoros.</div>
+  <div class="item"><strong>12.</strong> A relação entre códons e aminoácidos é praticamente a mesma em bactérias, plantas e animais. A explicação mais simples é que todos a herdaram de um mesmo ancestral.</div>
+  </div>
+</section>
+</body>
+</html>

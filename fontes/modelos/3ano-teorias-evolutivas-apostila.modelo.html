@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Teorias evolutivas · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; break-inside: avoid; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 1mm 11mm; min-height: 8.5mm; margin-bottom: 1mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+
+  /* ===== Diagramas (cladogramas e esquemas) ===== */
+  .diagrama { margin: 4mm 0 5mm; break-inside: avoid; background: var(--fundo); border-radius: 4mm; padding: 4mm 5mm 3mm; }
+  .diagrama svg { width: 100%; height: auto; display: block; font-family: "Open Sans", Arial, sans-serif; }
+  .diagrama .leg { font-size: 9.4pt; color: var(--cinza); margin-top: 2mm; text-align: justify; }
+  .diagrama .leg strong { color: var(--preto); }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+
+  /* ===== Genética ===== */
+  table.punnett { width: auto; margin: 3mm auto 4mm; font-size: 10.5pt; }
+  table.punnett th, table.punnett td { text-align: center; padding: 2mm 5mm; border: 1px solid var(--borda); font-weight: 600; }
+  table.punnett th { border-radius: 0 !important; }
+  table.punnett td:first-child { background: var(--roxo); color: #fff; font-family: "Archivo"; }
+  table.punnett td.d { background: #EEEBFF; }
+  table.punnett td.r { background: var(--menta2); }
+  .conta { background: var(--fundo); border-radius: 3mm; padding: 3mm 5mm; margin: 3mm 0; break-inside: avoid; font-size: 10pt; }
+  .conta p { margin: 0 0 1.2mm; text-align: left; }
+  .conta p:last-child { margin-bottom: 0; }
+  .razao { font-family: "Archivo"; font-weight: 800; color: var(--roxo); }
+</style>
+</head>
+<body>
+<!-- ============ CAPA ============ -->
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:girafa}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:40pt">Teorias evolutivas</h1>
+    <div class="barra">Fixismo, Lamarck, Darwin e neodarwinismo</div>
+    <p class="sub">Como a ciência deixou de ver as espécies como imutáveis e chegou à explicação atual para a diversidade da vida.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<!-- ============ SUMÁRIO ============ -->
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que é evolução</li>
+    <li>Fixismo</li>
+    <li>Lamarck</li>
+    <li>Darwin e a viagem do Beagle</li>
+    <li>A seleção natural</li>
+    <li>Neodarwinismo</li>
+    <li>Comparando as teorias</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta é a primeira de cinco apostilas sobre <strong>Evolução</strong>. Depois dela vêm <strong>Evidências da evolução</strong>, <strong>Seleção natural</strong>, <strong>Especiação e tempo geológico</strong> e <strong>Evolução humana</strong>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+
+<!-- ============ 01 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que é evolução</h2></div>
+  <p><strong>Evolução biológica</strong> é a mudança das características hereditárias de uma <strong>população</strong> ao longo das gerações. É ela que explica, ao mesmo tempo, a <strong>diversidade</strong> (tantas espécies diferentes) e a <strong>unidade</strong> da vida (todas com DNA, células e o mesmo código genético): os seres vivos descendem de <strong>ancestrais comuns</strong>.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Quem evolui é a população, não o indivíduo.</strong> Um animal cresce, aprende e envelhece, mas isso não é evolução. Evolução é a mudança na proporção de características hereditárias de uma geração para outra.</p>
+  </div>
+  <div class="fig">
+    <div class="arte">{{svg:arvore}}</div>
+    <div class="leg"><strong>Uma árvore, não uma escada.</strong> As espécies atuais são as pontas dos ramos. Nenhuma é "mais evoluída" que a outra. Uma bactéria de hoje tem tanto tempo de evolução quanto nós.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Em ciência, <strong>teoria</strong> não é palpite. É uma explicação ampla, apoiada em muitas evidências e testada várias vezes, como a teoria celular ou a da gravitação. A evolução é um fato observado; a teoria explica <strong>como</strong> ela acontece.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Fixismo</h2></div>
+  <p>Até o começo do século XIX, predominava na Europa o <strong>fixismo</strong>: a ideia de que as espécies são <strong>imutáveis</strong> e sempre existiram com a forma atual. O sueco <strong>Lineu</strong>, criador da nomenclatura científica, trabalhou dentro dessa visão durante a maior parte da vida.</p>
+  <p>Alguns achados começaram a causar problemas para o fixismo:</p>
+  <ul class="marcadores">
+    <li><strong>Fósseis</strong> de seres que não existem mais.</li>
+    <li>Camadas de rocha diferentes com <strong>fósseis diferentes</strong>.</li>
+    <li>A Terra parecia ser <strong>muito mais antiga</strong> do que se pensava, como defendeu o geólogo Charles <strong>Lyell</strong>.</li>
+  </ul>
+  <p>Georges <strong>Cuvier</strong>, fundador da paleontologia, mostrou que espécies se <strong>extinguem</strong>. Ainda assim, ele continuou fixista: explicava as extinções por grandes catástrofes.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:lupa}}</div>
+    <div class="leg"><strong>Fixismo × transformismo.</strong> Para o fixismo, as espécies não mudam. Para o transformismo, ou evolucionismo, elas se modificam com o tempo e originam outras. Lamarck, Darwin e Wallace são evolucionistas. O que muda entre eles é a <strong>explicação</strong>.</div>
+  </div>
+</section>
+
+<!-- ============ 03 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Lamarck</h2></div>
+  <p>O francês Jean-Baptiste de <strong>Lamarck</strong> (1744–1829) publicou em <strong>1809</strong> o livro <em>Filosofia zoológica</em>, a primeira teoria completa da evolução. Para ele, o ambiente cria <strong>necessidades</strong>, os animais mudam seus hábitos, e os órgãos se modificam. Suas duas leis:</p>
+  <table>
+    <thead><tr><th style="width:32%">Lei</th><th>O que diz</th><th>Exemplo</th></tr></thead>
+    <tbody>
+      <tr><td>Uso e desuso</td><td>Órgãos muito usados se desenvolvem; os pouco usados se atrofiam.</td><td>A girafa estica o pescoço para alcançar folhas altas, e ele cresce.</td></tr>
+      <tr><td>Herança dos caracteres adquiridos</td><td>As mudanças obtidas <strong>durante a vida</strong> passam aos filhos.</td><td>Os filhotes já nascem com o pescoço um pouco mais longo.</td></tr>
+    </tbody>
+  </table>
+  <h3>Onde Lamarck acertou e onde errou</h3>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Acertos</h4><ol><li>As espécies <strong>mudam</strong> ao longo do tempo</li><li>O <strong>ambiente</strong> tem papel importante</li><li>A mudança é lenta e gradual</li></ol></div>
+    <div class="ciclo g"><h4>Erros</h4><ol><li>Características adquiridas pelo uso <strong>não</strong> passam aos filhos</li><li>O ambiente não <strong>provoca</strong> a mudança necessária</li><li>Não há tendência interna ao aperfeiçoamento</li></ol></div>
+  </div>
+  <p>O uso realmente aumenta um músculo. O problema está na segunda lei: a musculatura de um atleta não altera o DNA de seus gametas, e o filho não nasce musculoso por causa dela. No fim do século XIX, o alemão August <strong>Weismann</strong> cortou a cauda de camundongos por mais de vinte gerações, e os filhotes continuaram nascendo com cauda normal.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Hoje se sabe que o ambiente pode ligar ou desligar genes sem mudar a sequência do DNA: é a <strong>epigenética</strong>. Algumas dessas marcas chegam a passar por poucas gerações. Isso <strong>não</strong> confirma Lamarck: não há herança do órgão exercitado, e as adaptações continuam explicadas pela seleção natural.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Não trate Lamarck como alguém ridículo. Defender a evolução em 1809, contra a opinião dominante, foi um grande avanço. O próprio Darwin aceitava alguma herança pelo uso, porque ninguém ainda conhecia a genética.</p>
+  </div>
+</section>
+
+<!-- ============ 04 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Darwin e a viagem do Beagle</h2></div>
+  <p>O inglês Charles <strong>Darwin</strong> (1809–1882) partiu em dezembro de <strong>1831</strong> no navio <em>Beagle</em>, em uma viagem de quase cinco anos ao redor do mundo. Passou pelo <strong>Brasil</strong>, onde se encantou com a mata da Bahia e se revoltou com a escravidão, pela Patagônia e pelas <strong>Ilhas Galápagos</strong>.</p>
+  <table>
+    <thead><tr><th style="width:36%">O que observou</th><th>O que isso sugeria</th></tr></thead>
+    <tbody>
+      <tr><td>Fósseis de animais gigantes parecidos com tatus e preguiças atuais da América do Sul</td><td>Espécies atuais descendem de outras, da mesma região.</td></tr>
+      <tr><td>Aves e tartarugas um pouco diferentes em cada ilha de Galápagos</td><td>Populações isoladas mudam de formas diferentes.</td></tr>
+      <tr><td>Espécies das ilhas parecidas com as do continente mais próximo</td><td>Ancestrais vieram do continente e se modificaram.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte laranja">{{svg:navio}}</div>
+    <div class="leg"><strong>Outras pistas.</strong> Darwin também estudou <strong>criadores de pombos</strong>, que obtinham raças muito diferentes escolhendo quem se reproduzia. Se a seleção feita por pessoas muda uma população em poucos anos, o que a natureza poderia fazer em milhões?</div>
+  </div>
+  <h3>A influência de Malthus</h3>
+  <p>Ao ler o ensaio de Thomas <strong>Malthus</strong> sobre população, Darwin percebeu que todos os seres vivos geram mais descendentes do que o ambiente pode sustentar. Logo, há <strong>competição</strong>, e nem todos sobrevivem.</p>
+  <h3>Darwin e Wallace</h3>
+  <p>O naturalista Alfred Russel <strong>Wallace</strong>, que trabalhou na Amazônia e no arquipélago Malaio, chegou por conta própria à mesma ideia. Em <strong>1858</strong>, textos dos dois foram apresentados juntos em Londres. Em <strong>1859</strong>, Darwin publicou <strong><em>A origem das espécies</strong></em>.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:tentilhao}}</div>
+    <div class="leg"><strong>Tentilhões de Galápagos.</strong> São cerca de quinze espécies aparentadas, com bicos adequados a alimentos diferentes: sementes duras, insetos, cactos. Todas descendem de um ancestral que chegou do continente.</div>
+  </div>
+</section>
+
+<!-- ============ 05 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>A seleção natural</h2></div>
+  <p>O raciocínio de Darwin e Wallace pode ser resumido em cinco passos:</p>
+  <ol class="etapas">
+    <li><strong>Superprodução.</strong> Nascem mais indivíduos do que o ambiente sustenta.</li>
+    <li><strong>Variação.</strong> Os indivíduos de uma população são diferentes entre si.</li>
+    <li><strong>Herança.</strong> Parte dessas diferenças passa aos descendentes.</li>
+    <li><strong>Sobrevivência e reprodução desiguais.</strong> Em cada ambiente, algumas variantes sobrevivem e se reproduzem mais.</li>
+    <li><strong>Resultado.</strong> Com as gerações, as características vantajosas ficam <strong>mais comuns</strong> na população.</li>
+  </ol>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Para Darwin, a variação <strong>já existe antes</strong> da mudança do ambiente. O ambiente não cria a característica: ele <strong>seleciona</strong>. Em Lamarck, a ordem é inversa: a necessidade vem primeiro e provoca a mudança.</p>
+  </div>
+  <div class="diagrama">
+<svg viewBox="0 0 640 210"><g font-size="14" font-weight="700"><text x="20" y="28" fill="#E07A00">Lamarck</text><text x="20" y="128" fill="#1C8D70">Darwin</text></g><g fill="#fff" stroke-width="2"><g stroke="#E07A00"><rect x="20" y="40" width="130" height="50" rx="10"/><rect x="180" y="40" width="130" height="50" rx="10"/><rect x="340" y="40" width="130" height="50" rx="10"/><rect x="500" y="40" width="120" height="50" rx="10"/></g><g stroke="#1C8D70"><rect x="20" y="140" width="130" height="50" rx="10"/><rect x="180" y="140" width="130" height="50" rx="10"/><rect x="340" y="140" width="130" height="50" rx="10"/><rect x="500" y="140" width="120" height="50" rx="10"/></g></g><g font-size="12" fill="#141414" text-anchor="middle"><text x="85" y="62">Pescoços curtos,</text><text x="85" y="78">folhas altas</text><text x="245" y="62">Necessidade: todas</text><text x="245" y="78">esticam o pescoço</text><text x="405" y="62">O pescoço cresce</text><text x="405" y="78">com o uso</text><text x="560" y="62">Filhotes nascem</text><text x="560" y="78">com ele maior</text><text x="85" y="162">Já existem pescoços</text><text x="85" y="178">de vários tamanhos</text><text x="245" y="162">Falta alimento</text><text x="245" y="178">baixo</text><text x="405" y="162">As de pescoço longo</text><text x="405" y="178">sobrevivem mais</text><text x="560" y="162">Elas deixam mais</text><text x="560" y="178">descendentes</text></g><g stroke="#55555F" stroke-width="2" fill="none"><path d="M154 65h20M174 65l-6-4M174 65l-6 4M314 65h20M334 65l-6-4M334 65l-6 4M474 65h20M494 65l-6-4M494 65l-6 4M154 165h20M174 165l-6-4M174 165l-6 4M314 165h20M334 165l-6-4M334 165l-6 4M474 165h20M494 165l-6-4M494 165l-6 4"/></g></svg>
+    <p class="leg"><strong>A mesma girafa, duas explicações.</strong> O exemplo é didático e ajuda a comparar as teorias. Na natureza, os cientistas ainda discutem quais vantagens mais pesaram no pescoço longo, como o alimento e as disputas entre machos.</p>
+  </div>
+  <h3>"O mais forte sobrevive"?</h3>
+  <p>Não exatamente. <strong>Mais apto</strong> é quem deixa <strong>mais descendentes férteis</strong> naquele ambiente. Pode ser o mais camuflado, o que resiste a uma doença ou o que gasta menos energia. E o que é vantagem em um lugar pode ser desvantagem em outro.</p>
+  <h3>Evidência diante dos nossos olhos</h3>
+  <p>Em 1977, uma seca na ilha Daphne Maior, em Galápagos, deixou quase só sementes grandes e duras. Os tentilhões de <strong>bico maior</strong> conseguiram quebrá-las e sobreviveram mais. Os filhotes da geração seguinte tinham, em média, bicos maiores. Anos depois, em outra seca, com um competidor maior na ilha, a seleção favoreceu bicos <strong>menores</strong>.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Essas medidas foram feitas pelo casal de biólogos <strong>Peter e Rosemary Grant</strong>, que acompanhou as aves da mesma ilha por cerca de quarenta anos. A evolução nem sempre leva milhões de anos: em alguns casos, dá para medi-la em poucas gerações.</p>
+  </div>
+</section>
+
+<!-- ============ 06 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Neodarwinismo</h2></div>
+  <p>Darwin não sabia responder a duas perguntas: <strong>de onde vêm as variações</strong> e <strong>como elas são herdadas</strong>. Mendel publicou seus trabalhos em 1866, mas eles só foram reconhecidos em 1900.</p>
+  <p>Nas décadas de 1930 e 1940, cientistas como Theodosius <strong>Dobzhansky</strong>, Ernst <strong>Mayr</strong>, Ronald <strong>Fisher</strong> e Julian <strong>Huxley</strong> uniram a seleção natural à <strong>genética</strong>. Nasceu a <strong>teoria sintética da evolução</strong>, ou <strong>neodarwinismo</strong>.</p>
+  <table>
+    <thead><tr><th style="width:30%">Fator evolutivo</th><th>O que faz</th></tr></thead>
+    <tbody>
+      <tr><td>Mutação</td><td>Cria <strong>novos alelos</strong>, ao acaso. É a fonte primária da variabilidade.</td></tr>
+      <tr><td>Recombinação gênica</td><td>Mistura os alelos existentes, na meiose e na fecundação.</td></tr>
+      <tr><td>Seleção natural</td><td>Aumenta a frequência dos alelos vantajosos naquele ambiente.</td></tr>
+      <tr><td>Migração (fluxo gênico)</td><td>Leva alelos de uma população para outra.</td></tr>
+      <tr><td>Deriva genética</td><td>Muda as frequências <strong>por acaso</strong>, com mais força em populações pequenas.</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte">{{svg:sintese}}</div>
+    <div class="leg"><strong>Acaso e não acaso.</strong> A <strong>mutação</strong> é aleatória: não surge porque o ser vivo precisa. A <strong>seleção natural</strong> não é aleatória: favorece quem se reproduz mais naquele ambiente. Confundir as duas é um dos erros mais comuns em prova.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Para o neodarwinismo, evoluir é <strong>mudar a frequência dos alelos</strong> em uma população. Você já viu isso em Hardy-Weinberg: se as frequências ficam constantes, a população está em equilíbrio e não evolui.</p>
+  </div>
+  <h3>Deriva genética</h3>
+  <p>Imagine um incêndio que mata, por azar, quase todos os besouros verdes de uma mata, sem relação com a cor. A população que se recupera terá mais besouros marrons, embora marrom não seja vantagem. Isso é <strong>deriva</strong>. Dois casos importantes:</p>
+  <ul class="marcadores">
+    <li><strong>Efeito gargalo</strong>: um desastre reduz muito a população, e os sobreviventes têm só parte da variedade original.</li>
+    <li><strong>Efeito fundador</strong>: poucos indivíduos colonizam um lugar novo e levam uma amostra pequena dos alelos.</li>
+  </ul>
+</section>
+
+<!-- ============ 07 ============ -->
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Comparando as teorias</h2></div>
+  <table>
+    <thead><tr><th style="width:22%">Pergunta</th><th>Lamarck</th><th>Darwin</th><th>Neodarwinismo</th></tr></thead>
+    <tbody>
+      <tr><td>As espécies mudam?</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+      <tr><td>Origem da variação</td><td>Uso e desuso</td><td>Já existe na população; causa desconhecida</td><td>Mutação e recombinação</td></tr>
+      <tr><td>Papel do ambiente</td><td>Cria a necessidade que provoca a mudança</td><td>Seleciona</td><td>Seleciona</td></tr>
+      <tr><td>O que é herdado</td><td>Caracteres adquiridos</td><td>Características favoráveis</td><td>Alelos</td></tr>
+      <tr><td>Unidade que muda</td><td>Cada indivíduo</td><td>A população</td><td>A população (frequência dos alelos)</td></tr>
+    </tbody>
+  </table>
+  <div class="fig">
+    <div class="arte laranja">{{svg:livro}}</div>
+    <div class="leg"><strong>Como identificar na prova.</strong> Procure as palavras. "Para se adaptar", "de tanto usar", "precisou" indicam <strong>Lamarck</strong>. "Já existiam", "foram selecionados", "deixaram mais descendentes" indicam <strong>Darwin</strong>. "Mutação", "alelo", "frequência gênica" indicam <strong>neodarwinismo</strong>.</div>
+  </div>
+  <h3>Treine com frases</h3>
+  <table>
+    <thead><tr><th style="width:58%">Frase</th><th>Teoria</th></tr></thead>
+    <tbody>
+      <tr><td>"As cobras perderam as patas porque deixaram de usá-las."</td><td>Lamarck</td></tr>
+      <tr><td>"Entre os insetos havia alguns verdes, menos vistos pelas aves, que deixaram mais filhotes."</td><td>Darwin</td></tr>
+      <tr><td>"Uma mutação tornou a bactéria resistente, e o antibiótico aumentou a frequência desse alelo."</td><td>Neodarwinismo</td></tr>
+      <tr><td>"Cada espécie sempre existiu como é hoje."</td><td>Fixismo</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============ RESUMO ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>Para revisar antes da prova</h3>
+    <ul>
+      <li><strong>Evolução</strong>: mudança das características hereditárias de uma <strong>população</strong> ao longo das gerações.</li>
+      <li><strong>Fixismo</strong>: espécies imutáveis.</li>
+      <li><strong>Lamarck</strong> (1809): <strong>uso e desuso</strong> e <strong>herança dos caracteres adquiridos</strong>. Acertou que as espécies mudam; errou no mecanismo.</li>
+      <li><strong>Darwin e Wallace</strong> (1858–1859): a variação já existe e o ambiente <strong>seleciona</strong>.</li>
+      <li><strong>Malthus</strong> inspirou a ideia de competição por recursos.</li>
+      <li>Mais apto é quem deixa <strong>mais descendentes férteis</strong>, não o mais forte.</li>
+      <li><strong>Neodarwinismo</strong>: seleção natural + <strong>genética</strong> (mutação, recombinação, migração, deriva).</li>
+      <li>A <strong>mutação</strong> é ao acaso; a <strong>seleção</strong> não é.</li>
+      <li><strong>Deriva genética</strong>: mudança por acaso, forte em populações pequenas (gargalo e fundador).</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXERCÍCIOS ============ -->
+<section class="capitulo nova">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>"Os peixes de caverna ficaram cegos porque, no escuro, deixaram de usar os olhos, e isso passou aos filhos." A frase expressa ideias de</p>
+    <ol class="longas">
+      <li>a) Darwin, por citar o ambiente.</li>
+      <li>b) Mendel, por citar a herança.</li>
+      <li>c) Lamarck, por citar uso e desuso e herança do que foi adquirido.</li>
+      <li>d) Cuvier, por citar a extinção.</li>
+      <li>e) neodarwinistas, por citar mutações.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>A explicação darwinista para a mesma situação seria:</p>
+    <ol class="longas">
+      <li>a) peixes com olhos reduzidos já existiam, e no escuro deixaram mais descendentes.</li>
+      <li>b) o escuro provocou a mutação de que os peixes precisavam.</li>
+      <li>c) os peixes escolheram não enxergar para poupar energia.</li>
+      <li>d) cada peixe perdeu os olhos aos poucos durante a vida.</li>
+      <li>e) as espécies de caverna sempre foram cegas.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>O ensaio de Malthus sobre população influenciou Darwin porque</p>
+    <ol class="longas">
+      <li>a) provava que as espécies são fixas.</li>
+      <li>b) explicava as leis da herança.</li>
+      <li>c) descrevia os fósseis da Patagônia.</li>
+      <li>d) defendia o uso e desuso.</li>
+      <li>e) mostrava que nascem mais indivíduos do que os recursos sustentam, o que leva à competição.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>A teoria sintética completou a de Darwin ao explicar</p>
+    <ol class="longas">
+      <li>a) que o ambiente é importante.</li>
+      <li>b) a origem e a transmissão das variações, com a mutação e a genética.</li>
+      <li>c) que as espécies mudam.</li>
+      <li>d) que há competição por recursos.</li>
+      <li>e) que os caracteres adquiridos são herdados.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Um agricultor disse: "O veneno fez os insetos criarem resistência". Corrigindo a frase segundo o neodarwinismo:</p>
+    <ol class="longas">
+      <li>a) Os insetos se esforçaram para resistir.</li>
+      <li>b) O veneno provocou a mutação certa em todos.</li>
+      <li>c) Os insetos se acostumaram com o veneno.</li>
+      <li>d) O veneno selecionou insetos que já eram resistentes por mutação ao acaso.</li>
+      <li>e) A resistência apareceu porque era necessária.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Em evolução, o indivíduo mais apto é aquele que</p>
+    <ol>
+      <li>a) é o maior e mais forte da população.</li>
+      <li>b) deixa mais descendentes férteis naquele ambiente.</li>
+      <li>c) vive mais tempo, mesmo sem se reproduzir.</li>
+      <li>d) se modifica durante a vida.</li>
+      <li>e) vence todas as lutas.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Dez aves levadas por uma tempestade colonizaram uma ilha. Por acaso, várias tinham um alelo raro, que hoje é comum ali. O caso é exemplo de</p>
+    <ol>
+      <li>a) deriva genética, por efeito fundador.</li>
+      <li>b) seleção natural direcional.</li>
+      <li>c) uso e desuso.</li>
+      <li>d) mutação induzida.</li>
+      <li>e) seleção artificial.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>O experimento de Weismann, que cortou a cauda de camundongos por gerações sem que os filhotes nascessem sem cauda, contraria</p>
+    <ol>
+      <li>a) a seleção natural.</li>
+      <li>b) a existência de mutações.</li>
+      <li>c) o conceito de gene.</li>
+      <li>d) a herança dos caracteres adquiridos.</li>
+      <li>e) a extinção das espécies.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Sobre mutação e seleção natural, é correto afirmar que</p>
+    <ol class="longas">
+      <li>a) as duas são dirigidas pela necessidade do organismo.</li>
+      <li>b) as duas ocorrem totalmente ao acaso.</li>
+      <li>c) a mutação é ao acaso, e a seleção favorece certas variantes conforme o ambiente.</li>
+      <li>d) a seleção cria novos alelos, e a mutação os elimina.</li>
+      <li>e) a mutação só acontece em ambientes hostis.</li>
+    </ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>(Discursiva) Compare as explicações de Lamarck e de Darwin para o pescoço longo das girafas.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>(Discursiva) Por que é errado dizer que um ser vivo atual é "mais evoluído" que outro?</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>(Discursiva) Os exercícios físicos de um pai podem fazer o filho nascer mais musculoso? Justifique.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ GABARITO ============ -->
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. C.</strong> O desuso atrofiaria o órgão e a mudança seria herdada: as duas leis de Lamarck.</div>
+  <div class="item"><strong>2. A.</strong> A variação já existia. Sem luz, olhos não trazem vantagem e têm custo.</div>
+  <div class="item"><strong>3. E.</strong> Darwin aplicou a ideia a todos os seres vivos.</div>
+  <div class="item"><strong>4. B.</strong> Darwin desconhecia a causa das variações e o mecanismo da herança.</div>
+  <div class="item"><strong>5. D.</strong> O veneno é o agente seletivo, não a causa da variação.</div>
+  <div class="item"><strong>6. B.</strong> Aptidão é medida pelo sucesso reprodutivo.</div>
+  <div class="item"><strong>7. A.</strong> O alelo ficou comum por acaso, pela amostra pequena que fundou a população.</div>
+  <div class="item"><strong>8. D.</strong> A mudança no corpo não alterou os gametas e não foi herdada.</div>
+  <div class="item"><strong>9. C.</strong> Uma gera a variação sem direção; a outra dá direção à mudança.</div>
+  <div class="item"><strong>10.</strong> Lamarck: as girafas esticaram o pescoço para alcançar folhas, ele cresceu com o uso e isso passou aos filhotes. Darwin: já havia girafas com pescoços de tamanhos diferentes; as de pescoço mais longo se alimentaram melhor, sobreviveram e deixaram mais descendentes.</div>
+  <div class="item"><strong>11.</strong> Todas as espécies atuais têm o mesmo tempo de evolução desde o ancestral comum e estão adaptadas a seus ambientes. A evolução é ramificada e não tem uma meta.</div>
+  <div class="item"><strong>12.</strong> Não. O exercício altera as células musculares, que são somáticas. O filho recebe apenas os genes dos gametas, que não mudam por causa do treino.</div>
+  </div>
+</section>
+</body>
+</html>

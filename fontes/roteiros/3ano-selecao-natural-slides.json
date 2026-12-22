@@ -1,0 +1,238 @@
+{
+ "nome": "3ano-selecao-natural-slides",
+ "titulo": "Seleção natural, sexual e artificial",
+ "serie": "3º ano",
+ "tema": "selecao-natural",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Seleção natural",
+   "sub": "Natural, sexual e artificial",
+   "svg": "mariposa",
+   "notas": "Abrir perguntando: a cauda do pavão ajuda ou atrapalha? Planejamento 2027, 3º ano, semana 8 do 2º trimestre.",
+   "tam": 100
+  },
+  {
+   "tipo": "grade",
+   "rot": "Variabilidade",
+   "titulo": "De onde vêm as diferenças",
+   "minis": [
+    [
+     "Mutação",
+     "Alelos novos, ao acaso"
+    ],
+    [
+     "Meiose",
+     "Crossing-over e segregação"
+    ],
+    [
+     "Fecundação",
+     "Junta dois genitores"
+    ],
+    [
+     "Fluxo gênico",
+     "Alelos de outra população"
+    ]
+   ],
+   "notas": "Sem variabilidade não há seleção. Reprodução assexuada: só mutação."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Seleção natural",
+   "titulo": "As mariposas inglesas",
+   "passos": [
+    [
+     "Tronco claro",
+     "Escuras são vistas e raras"
+    ],
+    [
+     "Fuligem",
+     "Claras são vistas"
+    ],
+    [
+     "Escuras comuns",
+     "Deixam mais filhotes"
+    ],
+    [
+     "Ar limpo",
+     "Claras voltam"
+    ]
+   ],
+   "notas": "Biston betularia. Majerus soltou 4.864 mariposas e confirmou a predação por aves.",
+   "verde": false
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Seleção natural",
+   "titulo": "Cuidado com a frase",
+   "paragrafos": [
+    "A poluição **não escureceu** as mariposas.",
+    "A forma escura **já existia**. O ambiente mudou **quem sobrevivia mais**."
+   ],
+   "notas": "Pedir que os alunos reescrevam: \"as mariposas ficaram escuras para se esconder\".",
+   "tag": "Atenção",
+   "roxo": false
+  },
+  {
+   "tipo": "l1",
+   "rot": "Seleção natural",
+   "titulo": "Superbactérias",
+   "svg": "superbacteria",
+   "legenda": "Resistentes se multiplicam",
+   "itens": [
+    "Algumas já são **resistentes**",
+    "O antibiótico mata as **sensíveis**",
+    "As resistentes ficam **sem competição**",
+    "Antibiótico só com **receita**"
+   ],
+   "notas": "Antibiótico não age contra vírus. Resistência pode passar por conjugação.",
+   "cor": "laranja"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Tipos de seleção",
+   "titulo": "Quem leva vantagem?",
+   "cab": [
+    "Tipo",
+    "Favorece",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Direcional",
+     "Um extremo",
+     "Bico maior depois da seca"
+    ],
+    [
+     "Estabilizadora",
+     "O intermediário",
+     "Peso ao nascer"
+    ],
+    [
+     "Disruptiva",
+     "Os dois extremos",
+     "Bicos grandes e pequenos"
+    ]
+   ],
+   "notas": "Desenhar as três curvas no quadro, com antes e depois.",
+   "larg": [
+    0.28,
+    0.3,
+    0.42
+   ]
+  },
+  {
+   "tipo": "cards",
+   "rot": "Adaptações",
+   "titulo": "Esconder, avisar, imitar",
+   "cards": [
+    {
+     "t": "Camuflagem",
+     "svg": "folha",
+     "itens": [
+      "Some no ambiente",
+      "**Bicho-pau**"
+     ]
+    },
+    {
+     "t": "Aposematismo",
+     "svg": "mariposa",
+     "itens": [
+      "Cor de **aviso**",
+      "Sapos venenosos"
+     ]
+    },
+    {
+     "t": "Mimetismo",
+     "svg": "mariposa",
+     "itens": [
+      "**Imita** outra espécie",
+      "Falsa-coral"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Batesiano: inofensivo imita perigoso. Mülleriano: dois perigosos se parecem.",
+   "cols": 3
+  },
+  {
+   "tipo": "l1",
+   "rot": "Seleção sexual",
+   "titulo": "A cauda do pavão",
+   "svg": "pavao",
+   "legenda": "Dimorfismo sexual",
+   "itens": [
+    "Favorece quem consegue **mais parceiros**",
+    "**Escolha**: cores, cantos e danças",
+    "**Disputa**: chifres, tamanho, força",
+    "Pode ir contra a sobrevivência"
+   ],
+   "notas": "A pavoa é discreta: camuflagem ao chocar os ovos.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "l1",
+   "rot": "Seleção artificial",
+   "titulo": "Do lobo ao chihuahua",
+   "svg": "cao",
+   "legenda": "Todos da mesma espécie",
+   "itens": [
+    "O **ser humano** escolhe quem se reproduz",
+    "Raças de cães, gado, vegetais",
+    "Couve, brócolis e repolho: **mesma espécie**",
+    "**Reduz** a variabilidade"
+   ],
+   "notas": "Buldogue: dificuldade para respirar. Endogamia aumenta doenças recessivas.",
+   "cor": "laranja"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparando",
+   "titulo": "Natural × artificial",
+   "cab": [
+    "",
+    "Natural",
+    "Artificial"
+   ],
+   "linhas": [
+    [
+     "Quem seleciona",
+     "Ambiente",
+     "Pessoas"
+    ],
+    [
+     "Favorece",
+     "Sobrevivência e reprodução",
+     "Interesse humano"
+    ],
+    [
+     "Variabilidade",
+     "Pode ser mantida",
+     "Diminui"
+    ]
+   ],
+   "notas": "Inseticida que favorece resistentes é seleção natural: ninguém escolheu os reprodutores.",
+   "larg": [
+    0.28,
+    0.38,
+    0.34
+   ]
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Variação vem **antes** da seleção",
+    "Antibiótico **seleciona**",
+    "Estabilizadora favorece a **média**",
+    "Batesiano: **inofensivo** imita perigoso",
+    "Aclimatação **não** é herdada",
+    "Artificial **reduz** a variabilidade"
+   ],
+   "notas": "Revisão rápida: peça aos alunos que expliquem cada item com as próprias palavras."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

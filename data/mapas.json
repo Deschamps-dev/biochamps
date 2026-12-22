@@ -4404,6 +4404,1110 @@
           ]
         }
       ]
+    },
+    {
+      "id": "3ano-engenharia-genetica",
+      "titulo": "Engenharia genética e transgênicos",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "material": "3ano-engenharia-genetica-apostila",
+      "baralho": "3ano-engenharia-genetica",
+      "capa": "engenharia-genetica/plasmideo.svg",
+      "descricao": "Ferramentas, DNA recombinante, PCR e eletroforese, transgênicos, melhoramento e controle de pragas.",
+      "ramos": [
+        {
+          "t": "Ferramentas",
+          "img": "engenharia-genetica/tesoura.svg",
+          "filhos": [
+            {
+              "t": "Restrição",
+              "n": "Corta em sequência específica."
+            },
+            {
+              "t": "Ligase",
+              "n": "Une os fragmentos."
+            },
+            {
+              "t": "Vetor",
+              "n": "Plasmídeo ou vírus."
+            }
+          ]
+        },
+        {
+          "t": "DNA recombinante",
+          "img": "engenharia-genetica/plasmideo.svg",
+          "filhos": [
+            {
+              "t": "Código universal",
+              "n": "Genes funcionam entre espécies."
+            },
+            {
+              "t": "Insulina",
+              "n": "Feita por bactérias."
+            },
+            {
+              "t": "Clonagem gênica",
+              "n": "Muitas cópias do gene."
+            }
+          ]
+        },
+        {
+          "t": "Análise do DNA",
+          "img": "engenharia-genetica/gel.svg",
+          "filhos": [
+            {
+              "t": "PCR",
+              "n": "2ⁿ cópias."
+            },
+            {
+              "t": "Eletroforese",
+              "n": "Separa por tamanho."
+            },
+            {
+              "t": "Polo positivo",
+              "n": "Destino do DNA."
+            }
+          ]
+        },
+        {
+          "t": "Transgênicos",
+          "img": "engenharia-genetica/milho.svg",
+          "filhos": [
+            {
+              "t": "OGM",
+              "n": "DNA alterado em laboratório."
+            },
+            {
+              "t": "Bt",
+              "n": "Toxina contra lagartas."
+            },
+            {
+              "t": "Rótulo T",
+              "n": "Acima de 1%."
+            }
+          ]
+        },
+        {
+          "t": "Melhoramento",
+          "img": "engenharia-genetica/gado.svg",
+          "filhos": [
+            {
+              "t": "Seleção artificial",
+              "n": "Escolhe quem reproduz."
+            },
+            {
+              "t": "Endogamia",
+              "n": "Mais homozigose."
+            },
+            {
+              "t": "Hibridação",
+              "n": "Vigor do híbrido."
+            }
+          ]
+        },
+        {
+          "t": "Controle de pragas",
+          "img": "engenharia-genetica/mosquito.svg",
+          "filhos": [
+            {
+              "t": "Biológico",
+              "n": "Inimigo natural."
+            },
+            {
+              "t": "Insetos estéreis",
+              "n": "Não deixam filhotes."
+            },
+            {
+              "t": "Wolbachia",
+              "n": "Menos dengue."
+            }
+          ]
+        },
+        {
+          "t": "Terapia gênica",
+          "img": "engenharia-genetica/bacteria.svg",
+          "filhos": [
+            {
+              "t": "Vírus modificado",
+              "n": "Leva o gene."
+            },
+            {
+              "t": "Somática",
+              "n": "Não passa aos filhos."
+            },
+            {
+              "t": "CRISPR-Cas9",
+              "n": "Edita o gene."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-clonagem-celulas-tronco",
+      "titulo": "Clonagem, células-tronco e testes de DNA",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "material": "3ano-clonagem-celulas-tronco-apostila",
+      "baralho": "3ano-clonagem-celulas-tronco",
+      "capa": "clonagem-celulas-tronco/ovelha.svg",
+      "descricao": "Clonagem e Dolly, células-tronco, fecundação in vitro e testes de DNA.",
+      "ramos": [
+        {
+          "t": "Clones",
+          "img": "clonagem-celulas-tronco/gemeos.svg",
+          "filhos": [
+            {
+              "t": "Naturais",
+              "n": "Bactérias, mudas, gêmeos idênticos."
+            },
+            {
+              "t": "Mitose",
+              "n": "Sem mistura de genes."
+            },
+            {
+              "t": "Ambiente",
+              "n": "Muda o fenótipo."
+            }
+          ]
+        },
+        {
+          "t": "Dolly",
+          "img": "clonagem-celulas-tronco/ovelha.svg",
+          "filhos": [
+            {
+              "t": "Núcleo",
+              "n": "Célula mamária adulta."
+            },
+            {
+              "t": "Óvulo",
+              "n": "Dá citoplasma e mitocôndrias."
+            },
+            {
+              "t": "Não transgênica",
+              "n": "Sem gene de outra espécie."
+            }
+          ]
+        },
+        {
+          "t": "Células-tronco",
+          "img": "clonagem-celulas-tronco/blastocisto.svg",
+          "filhos": [
+            {
+              "t": "Totipotentes",
+              "n": "Zigoto."
+            },
+            {
+              "t": "Pluripotentes",
+              "n": "Embrionárias."
+            },
+            {
+              "t": "Multipotentes",
+              "n": "Medula e cordão."
+            }
+          ]
+        },
+        {
+          "t": "Usos e iPS",
+          "img": "clonagem-celulas-tronco/celulatronco.svg",
+          "filhos": [
+            {
+              "t": "Medula óssea",
+              "n": "Transplante já usado."
+            },
+            {
+              "t": "iPS",
+              "n": "Adultas reprogramadas."
+            },
+            {
+              "t": "Próprio paciente",
+              "n": "Sem rejeição."
+            }
+          ]
+        },
+        {
+          "t": "Lei",
+          "img": "clonagem-celulas-tronco/nucleo.svg",
+          "filhos": [
+            {
+              "t": "Embriões",
+              "n": "Inviáveis ou congelados há 3 anos."
+            },
+            {
+              "t": "Autorização",
+              "n": "Dos genitores."
+            },
+            {
+              "t": "Clonagem humana",
+              "n": "Proibida."
+            }
+          ]
+        },
+        {
+          "t": "Fecundação in vitro",
+          "img": "clonagem-celulas-tronco/fiv.svg",
+          "filhos": [
+            {
+              "t": "Fora do corpo",
+              "n": "Encontro dos gametas."
+            },
+            {
+              "t": "ICSI",
+              "n": "Injeta o espermatozoide."
+            },
+            {
+              "t": "Não é clone",
+              "n": "Metade de cada genitor."
+            }
+          ]
+        },
+        {
+          "t": "Testes de DNA",
+          "img": "clonagem-celulas-tronco/paternidade.svg",
+          "filhos": [
+            {
+              "t": "STR",
+              "n": "Repetições que variam."
+            },
+            {
+              "t": "Paternidade",
+              "n": "Metade da mãe, metade do pai."
+            },
+            {
+              "t": "Mitocondrial",
+              "n": "Linhagem materna."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-bioetica",
+      "titulo": "Genoma, nanotecnologia e bioética",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "material": "3ano-bioetica-apostila",
+      "baralho": "3ano-bioetica",
+      "capa": "bioetica/balanca.svg",
+      "descricao": "Genoma, nanotecnologia, princípios da bioética, eutanásia e crescimento populacional.",
+      "ramos": [
+        {
+          "t": "Genoma humano",
+          "img": "bioetica/genoma.svg",
+          "filhos": [
+            {
+              "t": "Tamanho",
+              "n": "3 bilhões de pares de bases."
+            },
+            {
+              "t": "Genes",
+              "n": "Cerca de 20 mil."
+            },
+            {
+              "t": "Datas",
+              "n": "1990 a 2003; completo em 2022."
+            }
+          ]
+        },
+        {
+          "t": "Dados genéticos",
+          "img": "bioetica/sigilo.svg",
+          "filhos": [
+            {
+              "t": "Risco",
+              "n": "Probabilidade, não destino."
+            },
+            {
+              "t": "Aconselhamento",
+              "n": "Apoia a decisão do casal."
+            },
+            {
+              "t": "Privacidade",
+              "n": "Dado sensível."
+            }
+          ]
+        },
+        {
+          "t": "Nanotecnologia",
+          "img": "bioetica/nano.svg",
+          "filhos": [
+            {
+              "t": "Escala",
+              "n": "1 a 100 nm."
+            },
+            {
+              "t": "Lipossomo",
+              "n": "Leva o remédio."
+            },
+            {
+              "t": "Vacinas de RNA",
+              "n": "Nanopartículas de lipídios."
+            }
+          ]
+        },
+        {
+          "t": "Princípios",
+          "img": "bioetica/balanca.svg",
+          "filhos": [
+            {
+              "t": "Autonomia",
+              "n": "Decisão da pessoa."
+            },
+            {
+              "t": "Beneficência",
+              "n": "Fazer o bem e não causar dano."
+            },
+            {
+              "t": "Justiça",
+              "n": "Dividir riscos e benefícios."
+            }
+          ]
+        },
+        {
+          "t": "Fim da vida",
+          "img": "bioetica/hospital.svg",
+          "filhos": [
+            {
+              "t": "Eutanásia",
+              "n": "Provoca a morte."
+            },
+            {
+              "t": "Distanásia",
+              "n": "Prolonga o sofrimento."
+            },
+            {
+              "t": "Ortotanásia",
+              "n": "Cuida sem prolongar."
+            }
+          ]
+        },
+        {
+          "t": "População",
+          "img": "bioetica/populacao.svg",
+          "filhos": [
+            {
+              "t": "8 bilhões",
+              "n": "Em 2022."
+            },
+            {
+              "t": "Mortalidade",
+              "n": "Caiu e a população cresceu."
+            },
+            {
+              "t": "Malthus",
+              "n": "Geométrica × aritmética."
+            }
+          ]
+        },
+        {
+          "t": "Recursos",
+          "img": "bioetica/recursos.svg",
+          "filhos": [
+            {
+              "t": "Renováveis",
+              "n": "Precisam de tempo."
+            },
+            {
+              "t": "Pegada ecológica",
+              "n": "Consumo desigual."
+            },
+            {
+              "t": "Sustentável",
+              "n": "Pensa no futuro."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-teorias-evolutivas",
+      "titulo": "Teorias evolutivas",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "material": "3ano-teorias-evolutivas-apostila",
+      "baralho": "3ano-teorias-evolutivas",
+      "capa": "teorias-evolutivas/girafa.svg",
+      "descricao": "Do fixismo ao neodarwinismo: as explicações para a mudança das espécies.",
+      "ramos": [
+        {
+          "t": "Evolução",
+          "img": "teorias-evolutivas/arvore.svg",
+          "filhos": [
+            {
+              "t": "População",
+              "n": "É ela que evolui."
+            },
+            {
+              "t": "Ancestral comum",
+              "n": "Une todos os seres vivos."
+            },
+            {
+              "t": "Teoria",
+              "n": "Explicação testada."
+            }
+          ]
+        },
+        {
+          "t": "Fixismo",
+          "img": "teorias-evolutivas/lupa.svg",
+          "filhos": [
+            {
+              "t": "Imutáveis",
+              "n": "Espécies não mudam."
+            },
+            {
+              "t": "Cuvier",
+              "n": "Extinção por catástrofes."
+            },
+            {
+              "t": "Fósseis",
+              "n": "Enfraquecem a ideia."
+            }
+          ]
+        },
+        {
+          "t": "Lamarck",
+          "img": "teorias-evolutivas/girafa.svg",
+          "filhos": [
+            {
+              "t": "Uso e desuso",
+              "n": "Órgão usado cresce."
+            },
+            {
+              "t": "Adquiridos",
+              "n": "Passariam aos filhos."
+            },
+            {
+              "t": "1809",
+              "n": "Filosofia zoológica."
+            }
+          ]
+        },
+        {
+          "t": "Darwin",
+          "img": "teorias-evolutivas/navio.svg",
+          "filhos": [
+            {
+              "t": "Beagle",
+              "n": "1831 a 1836."
+            },
+            {
+              "t": "Malthus",
+              "n": "Competição por recursos."
+            },
+            {
+              "t": "Wallace",
+              "n": "Mesma ideia, 1858."
+            }
+          ]
+        },
+        {
+          "t": "Seleção natural",
+          "img": "teorias-evolutivas/tentilhao.svg",
+          "filhos": [
+            {
+              "t": "Variação",
+              "n": "Já existe."
+            },
+            {
+              "t": "Ambiente",
+              "n": "Seleciona."
+            },
+            {
+              "t": "Mais apto",
+              "n": "Mais descendentes."
+            }
+          ]
+        },
+        {
+          "t": "Neodarwinismo",
+          "img": "teorias-evolutivas/sintese.svg",
+          "filhos": [
+            {
+              "t": "Mutação",
+              "n": "Alelos novos ao acaso."
+            },
+            {
+              "t": "Recombinação",
+              "n": "Mistura alelos."
+            },
+            {
+              "t": "Migração",
+              "n": "Fluxo gênico."
+            }
+          ]
+        },
+        {
+          "t": "Deriva genética",
+          "img": "teorias-evolutivas/livro.svg",
+          "filhos": [
+            {
+              "t": "Acaso",
+              "n": "Sem relação com vantagem."
+            },
+            {
+              "t": "Gargalo",
+              "n": "Desastre reduz a população."
+            },
+            {
+              "t": "Fundador",
+              "n": "Poucos colonizam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-evidencias-evolucao",
+      "titulo": "Evidências da evolução",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "material": "3ano-evidencias-evolucao-apostila",
+      "baralho": "3ano-evidencias-evolucao",
+      "capa": "evidencias-evolucao/amonite.svg",
+      "descricao": "Fósseis, homologia, analogia, órgãos vestigiais, embriões e bioquímica como provas da evolução.",
+      "ramos": [
+        {
+          "t": "Fósseis",
+          "img": "evidencias-evolucao/amonite.svg",
+          "filhos": [
+            {
+              "t": "Formação",
+              "n": "Soterramento rápido."
+            },
+            {
+              "t": "Tipos",
+              "n": "Restos, moldes e vestígios."
+            },
+            {
+              "t": "Transição",
+              "n": "Tiktaalik, Archaeopteryx."
+            }
+          ]
+        },
+        {
+          "t": "Datação",
+          "img": "evidencias-evolucao/camadas.svg",
+          "filhos": [
+            {
+              "t": "Relativa",
+              "n": "Mais fundo, mais antigo."
+            },
+            {
+              "t": "Carbono-14",
+              "n": "Até 50 mil anos."
+            },
+            {
+              "t": "Urânio",
+              "n": "Milhões de anos."
+            }
+          ]
+        },
+        {
+          "t": "Homologia",
+          "img": "evidencias-evolucao/braco.svg",
+          "filhos": [
+            {
+              "t": "Origem",
+              "n": "A mesma."
+            },
+            {
+              "t": "Divergência",
+              "n": "Irradiação adaptativa."
+            },
+            {
+              "t": "Exemplo",
+              "n": "Braço e nadadeira da baleia."
+            }
+          ]
+        },
+        {
+          "t": "Analogia",
+          "img": "evidencias-evolucao/asas.svg",
+          "filhos": [
+            {
+              "t": "Função",
+              "n": "A mesma."
+            },
+            {
+              "t": "Convergência",
+              "n": "Ambientes parecidos."
+            },
+            {
+              "t": "Exemplo",
+              "n": "Asa do inseto e da ave."
+            }
+          ]
+        },
+        {
+          "t": "Vestigiais",
+          "img": "evidencias-evolucao/baleia.svg",
+          "filhos": [
+            {
+              "t": "Cóccix",
+              "n": "Resto da cauda."
+            },
+            {
+              "t": "Baleia",
+              "n": "Ossos da bacia."
+            },
+            {
+              "t": "Atenção",
+              "n": "Não são inúteis."
+            }
+          ]
+        },
+        {
+          "t": "Embriões",
+          "img": "evidencias-evolucao/embriao.svg",
+          "filhos": [
+            {
+              "t": "Em comum",
+              "n": "Notocorda, cauda, arcos."
+            },
+            {
+              "t": "Peixes",
+              "n": "Arcos nas brânquias."
+            },
+            {
+              "t": "Humanos",
+              "n": "Mandíbula e laringe."
+            }
+          ]
+        },
+        {
+          "t": "Bioquímica",
+          "img": "evidencias-evolucao/cadeia.svg",
+          "filhos": [
+            {
+              "t": "Código genético",
+              "n": "Quase universal."
+            },
+            {
+              "t": "Proteínas",
+              "n": "Menos diferenças, mais próximos."
+            },
+            {
+              "t": "Chimpanzé",
+              "n": "DNA cerca de 1,2% diferente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-selecao-natural",
+      "titulo": "Seleção natural, sexual e artificial",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "material": "3ano-selecao-natural-apostila",
+      "baralho": "3ano-selecao-natural",
+      "capa": "selecao-natural/mariposa.svg",
+      "descricao": "Variabilidade, seleção natural e seus tipos, adaptações, seleção sexual e artificial.",
+      "ramos": [
+        {
+          "t": "Variabilidade",
+          "img": "selecao-natural/genes.svg",
+          "filhos": [
+            {
+              "t": "Mutação",
+              "n": "Fonte primária."
+            },
+            {
+              "t": "Meiose",
+              "n": "Crossing-over e segregação."
+            },
+            {
+              "t": "Fluxo gênico",
+              "n": "Alelos de fora."
+            }
+          ]
+        },
+        {
+          "t": "Seleção natural",
+          "img": "selecao-natural/mariposa.svg",
+          "filhos": [
+            {
+              "t": "Biston betularia",
+              "n": "Clara × escura."
+            },
+            {
+              "t": "Ambiente",
+              "n": "Define a vantagem."
+            },
+            {
+              "t": "Adaptação",
+              "n": "Resultado na população."
+            }
+          ]
+        },
+        {
+          "t": "Resistência",
+          "img": "selecao-natural/superbacteria.svg",
+          "filhos": [
+            {
+              "t": "Antibiótico",
+              "n": "Seleciona resistentes."
+            },
+            {
+              "t": "Já existiam",
+              "n": "Por mutação."
+            },
+            {
+              "t": "Conjugação",
+              "n": "Espalha genes."
+            }
+          ]
+        },
+        {
+          "t": "Tipos",
+          "img": "selecao-natural/curva.svg",
+          "filhos": [
+            {
+              "t": "Direcional",
+              "n": "Um extremo."
+            },
+            {
+              "t": "Estabilizadora",
+              "n": "A média."
+            },
+            {
+              "t": "Disruptiva",
+              "n": "Os dois extremos."
+            }
+          ]
+        },
+        {
+          "t": "Adaptações",
+          "img": "selecao-natural/folha.svg",
+          "filhos": [
+            {
+              "t": "Camuflagem",
+              "n": "Esconde."
+            },
+            {
+              "t": "Aposematismo",
+              "n": "Avisa."
+            },
+            {
+              "t": "Mimetismo",
+              "n": "Imita."
+            }
+          ]
+        },
+        {
+          "t": "Seleção sexual",
+          "img": "selecao-natural/pavao.svg",
+          "filhos": [
+            {
+              "t": "Escolha",
+              "n": "Cores e danças."
+            },
+            {
+              "t": "Disputa",
+              "n": "Chifres e força."
+            },
+            {
+              "t": "Dimorfismo",
+              "n": "Machos e fêmeas diferentes."
+            }
+          ]
+        },
+        {
+          "t": "Seleção artificial",
+          "img": "selecao-natural/cao.svg",
+          "filhos": [
+            {
+              "t": "Pessoas",
+              "n": "Escolhem os reprodutores."
+            },
+            {
+              "t": "Exemplos",
+              "n": "Cães, couve, gado."
+            },
+            {
+              "t": "Risco",
+              "n": "Menos variabilidade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-especiacao",
+      "titulo": "Especiação e tempo geológico",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "material": "3ano-especiacao-apostila",
+      "baralho": "3ano-especiacao",
+      "capa": "especiacao/ilhas.svg",
+      "descricao": "Conceito de espécie, especiação, isolamento reprodutivo, eras geológicas e extinções.",
+      "ramos": [
+        {
+          "t": "Espécie",
+          "img": "especiacao/mula.svg",
+          "filhos": [
+            {
+              "t": "Férteis",
+              "n": "Descendentes se reproduzem."
+            },
+            {
+              "t": "Natureza",
+              "n": "Cativeiro não conta."
+            },
+            {
+              "t": "Limites",
+              "n": "Bactérias e fósseis."
+            }
+          ]
+        },
+        {
+          "t": "Especiação",
+          "img": "especiacao/ilhas.svg",
+          "filhos": [
+            {
+              "t": "Alopátrica",
+              "n": "Com barreira."
+            },
+            {
+              "t": "Simpátrica",
+              "n": "No mesmo lugar."
+            },
+            {
+              "t": "Peripátrica",
+              "n": "Grupo pequeno isolado."
+            }
+          ]
+        },
+        {
+          "t": "Isolamento",
+          "img": "especiacao/barreira.svg",
+          "filhos": [
+            {
+              "t": "Pré-zigótico",
+              "n": "Hábitat, época, comportamento."
+            },
+            {
+              "t": "Pós-zigótico",
+              "n": "Inviável ou estéril."
+            },
+            {
+              "t": "Pergunta",
+              "n": "Formou zigoto?"
+            }
+          ]
+        },
+        {
+          "t": "Linhagens",
+          "img": "especiacao/trilobita.svg",
+          "filhos": [
+            {
+              "t": "Cladogênese",
+              "n": "Divide."
+            },
+            {
+              "t": "Anagênese",
+              "n": "Muda sem dividir."
+            },
+            {
+              "t": "Fóssil-guia",
+              "n": "Ajuda a datar."
+            }
+          ]
+        },
+        {
+          "t": "Tempo geológico",
+          "img": "especiacao/relogio.svg",
+          "filhos": [
+            {
+              "t": "Paleozoica",
+              "n": "539 milhões de anos."
+            },
+            {
+              "t": "Mesozoica",
+              "n": "252 milhões."
+            },
+            {
+              "t": "Cenozoica",
+              "n": "66 milhões."
+            }
+          ]
+        },
+        {
+          "t": "Continentes",
+          "img": "especiacao/pangeia.svg",
+          "filhos": [
+            {
+              "t": "Pangeia",
+              "n": "Bloco único."
+            },
+            {
+              "t": "Deriva",
+              "n": "Separa populações."
+            },
+            {
+              "t": "Mesosaurus",
+              "n": "Brasil e África."
+            }
+          ]
+        },
+        {
+          "t": "Extinções",
+          "img": "especiacao/meteoro.svg",
+          "filhos": [
+            {
+              "t": "Permiano",
+              "n": "A maior."
+            },
+            {
+              "t": "Cretáceo",
+              "n": "Asteroide."
+            },
+            {
+              "t": "Hoje",
+              "n": "Causa humana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-evolucao-humana",
+      "titulo": "Evolução humana e diversidade",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "material": "3ano-evolucao-humana-apostila",
+      "baralho": "3ano-evolucao-humana",
+      "capa": "evolucao-humana/cranio.svg",
+      "descricao": "Primatas, hominíneos, migrações, diversidade humana e usos indevidos da teoria.",
+      "ramos": [
+        {
+          "t": "Primatas",
+          "img": "evolucao-humana/arvore.svg",
+          "filhos": [
+            {
+              "t": "Parentes",
+              "n": "Chimpanzé e bonobo."
+            },
+            {
+              "t": "Ancestral comum",
+              "n": "6 a 8 milhões de anos."
+            },
+            {
+              "t": "Marcas",
+              "n": "Mãos que agarram, visão frontal."
+            }
+          ]
+        },
+        {
+          "t": "Mudanças",
+          "img": "evolucao-humana/pegada.svg",
+          "filhos": [
+            {
+              "t": "Bipedalismo",
+              "n": "Veio primeiro."
+            },
+            {
+              "t": "Cérebro",
+              "n": "Cresceu depois."
+            },
+            {
+              "t": "Cultura",
+              "n": "Passa pelo ensino."
+            }
+          ]
+        },
+        {
+          "t": "Hominíneos",
+          "img": "evolucao-humana/cranio.svg",
+          "filhos": [
+            {
+              "t": "Lucy",
+              "n": "Bípede, cérebro pequeno."
+            },
+            {
+              "t": "Erectus",
+              "n": "África e Ásia."
+            },
+            {
+              "t": "Neandertal",
+              "n": "Cruzou conosco."
+            }
+          ]
+        },
+        {
+          "t": "Migrações",
+          "img": "evolucao-humana/mapa.svg",
+          "filhos": [
+            {
+              "t": "Origem",
+              "n": "África, 300 mil anos."
+            },
+            {
+              "t": "Américas",
+              "n": "Região de Bering."
+            },
+            {
+              "t": "Brasil",
+              "n": "Luzia e Serra da Capivara."
+            }
+          ]
+        },
+        {
+          "t": "Diversidade",
+          "img": "evolucao-humana/pessoas.svg",
+          "filhos": [
+            {
+              "t": "DNA",
+              "n": "99,6% igual."
+            },
+            {
+              "t": "Raça",
+              "n": "Construção social."
+            },
+            {
+              "t": "Pele",
+              "n": "Radiação ultravioleta."
+            }
+          ]
+        },
+        {
+          "t": "Usos indevidos",
+          "img": "evolucao-humana/vela.svg",
+          "filhos": [
+            {
+              "t": "Darwinismo social",
+              "n": "Justificou desigualdade."
+            },
+            {
+              "t": "Eugenia",
+              "n": "Galton, 1883."
+            },
+            {
+              "t": "Nazismo",
+              "n": "Política de Estado."
+            }
+          ]
+        },
+        {
+          "t": "Direitos",
+          "img": "evolucao-humana/balanca.svg",
+          "filhos": [
+            {
+              "t": "Constituição",
+              "n": "Racismo é crime."
+            },
+            {
+              "t": "Lei 7.716",
+              "n": "Punições."
+            },
+            {
+              "t": "Lei 14.532",
+              "n": "Injúria racial."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,262 @@
+{
+ "nome": "3ano-evolucao-humana-slides",
+ "titulo": "Evolução humana e diversidade",
+ "serie": "3º ano",
+ "tema": "evolucao-humana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Evolução humana",
+   "sub": "Diversidade e usos indevidos da teoria",
+   "svg": "cranio",
+   "notas": "Abrir com a pergunta: viemos do macaco? Planejamento 2027, 3º ano, semanas 10 e 11 do 2º trimestre.",
+   "tam": 115
+  },
+  {
+   "tipo": "l1",
+   "rot": "Primatas",
+   "titulo": "Primos, não avós",
+   "svg": "arvore",
+   "legenda": "Ancestral comum: 6 a 8 milhões de anos",
+   "itens": [
+    "Somos **primatas**",
+    "Parentes vivos mais próximos: **chimpanzé** e **bonobo**",
+    "DNA: cerca de **1,2%** de diferença",
+    "Nenhum macaco atual é nosso ancestral"
+   ],
+   "notas": "Corrigir a frase \"o homem veio do macaco\"."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Nossa linhagem",
+   "titulo": "Primeiro os pés",
+   "svg": "pegada",
+   "legenda": "Laetoli: 3,6 milhões de anos",
+   "itens": [
+    "**Bipedalismo** veio antes",
+    "Ferramentas: cerca de **2,6 milhões** de anos",
+    "**Cérebro grande**: últimos 2 milhões",
+    "Fogo, linguagem e **cultura**"
+   ],
+   "notas": "Cultura é transmitida por ensino e muda mais rápido que os genes.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Hominíneos",
+   "titulo": "Quem foi quem",
+   "cab": [
+    "Espécie",
+    "Quando",
+    "Marca"
+   ],
+   "linhas": [
+    [
+     "*A. afarensis*",
+     "3,85 a 2,95 milhões",
+     "**Lucy**, bípede"
+    ],
+    [
+     "*H. habilis*",
+     "2,4 a 1,4 milhões",
+     "Ferramentas"
+    ],
+    [
+     "*H. erectus*",
+     "1,89 milhão a 110 mil",
+     "África e Ásia"
+    ],
+    [
+     "*H. neanderthalensis*",
+     "400 a 40 mil",
+     "Cruzou conosco"
+    ],
+    [
+     "*H. sapiens*",
+     "Desde 300 mil",
+     "Nós"
+    ]
+   ],
+   "notas": "Datas do Smithsonian Human Origins. Reforçar que várias espécies conviveram.",
+   "larg": [
+    0.36,
+    0.34,
+    0.3
+   ],
+   "peq": true
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Hominíneos",
+   "titulo": "A fila está errada",
+   "paragrafos": [
+    "O desenho do macaco que vira homem **engana**.",
+    "A evolução humana é uma **árvore com muitos ramos**. Várias espécies viveram ao mesmo tempo, e só a nossa restou."
+   ],
+   "notas": "Mostrar a figura famosa e pedir que a turma ache o erro.",
+   "tag": "Atenção",
+   "roxo": false
+  },
+  {
+   "tipo": "l1",
+   "rot": "Neandertais",
+   "titulo": "Um pouco deles em nós",
+   "svg": "dna",
+   "legenda": "DNA antigo",
+   "itens": [
+    "Cérebro tão grande quanto o nosso",
+    "Controlavam o **fogo**",
+    "Alguns grupos enterravam os mortos",
+    "**1% a 4%** do DNA de quem tem ancestrais de fora da África"
+   ],
+   "notas": "Citar também os denisovanos.",
+   "cor": "laranja"
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Migrações",
+   "titulo": "Da África para o mundo",
+   "passos": [
+    [
+     "Origem",
+     "África, 300 mil anos"
+    ],
+    [
+     "Saída",
+     "Menos de 100 mil anos"
+    ],
+    [
+     "Expansão",
+     "Ásia, Oceania, Europa"
+    ],
+    [
+     "Américas",
+     "Pela região de Bering"
+    ]
+   ],
+   "notas": "Brasil: Luzia, cerca de 11 mil anos, e Serra da Capivara. Datas da chegada às Américas em debate.",
+   "verde": true
+  },
+  {
+   "tipo": "l1",
+   "rot": "Diversidade",
+   "titulo": "Somos 99,6% iguais",
+   "svg": "pessoas",
+   "legenda": "Uma só espécie",
+   "itens": [
+    "Maior variação **dentro** das populações",
+    "**Raça**: construção social",
+    "Não há raças biológicas humanas",
+    "O **racismo** é real"
+   ],
+   "notas": "Tratar com cuidado; combinar regras de respeito para a conversa."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Diversidade",
+   "titulo": "Cor da pele e sol",
+   "svg": "sol",
+   "legenda": "Melanina e ultravioleta",
+   "itens": [
+    "Muito sol: **melanina** protege o folato",
+    "Pouco sol: pele clara ajuda na **vitamina D**",
+    "Depende de **muitos genes**",
+    "Nada diz sobre capacidade"
+   ],
+   "notas": "Exemplo de seleção natural na nossa espécie.",
+   "cor": "laranja"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Usos indevidos",
+   "titulo": "A teoria distorcida",
+   "cab": [
+    "Ideia",
+    "O que dizia",
+    "O erro"
+   ],
+   "linhas": [
+    [
+     "Darwinismo social",
+     "Ricos são os mais aptos",
+     "Riqueza não é aptidão"
+    ],
+    [
+     "Racismo científico",
+     "Raças superiores",
+     "Não há raças biológicas"
+    ],
+    [
+     "Eugenia",
+     "Controlar quem tem filhos",
+     "Preconceito, não ciência"
+    ]
+   ],
+   "notas": "Spencer: sobrevivência do mais apto. Galton: eugenia, 1883.",
+   "larg": [
+    0.27,
+    0.37,
+    0.36
+   ]
+  },
+  {
+   "tipo": "cards",
+   "rot": "Eugenia",
+   "titulo": "Quando virou política",
+   "cards": [
+    {
+     "t": "No Brasil",
+     "svg": "balanca",
+     "itens": [
+      "Sociedade em **1918**",
+      "Renato **Kehl**",
+      "Constituição de **1934**"
+     ]
+    },
+    {
+     "t": "No nazismo",
+     "svg": "vela",
+     "itens": [
+      "Esterilização: **1933**",
+      "Morte de pessoas com deficiência",
+      "**Holocausto**: 6 milhões de judeus"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Tema sensível. Citar também ciganos, poloneses, prisioneiros soviéticos, homossexuais e testemunhas de Jeová.",
+   "cols": 2
+  },
+  {
+   "tipo": "l1",
+   "rot": "Lei",
+   "titulo": "Racismo é crime",
+   "svg": "balanca",
+   "legenda": "Constituição de 1988",
+   "itens": [
+    "**Inafiançável** e **imprescritível**",
+    "Lei **7.716/1989**",
+    "Lei **14.532/2023**: injúria racial é racismo",
+    "Pena de **2 a 5 anos** e multa"
+   ],
+   "notas": "Lembrar os canais de denúncia da escola.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "**Ancestral comum**, não macaco atual",
+    "**Bipedalismo** antes do cérebro",
+    "Árvore **ramificada**",
+    "Origem na **África**, 300 mil anos",
+    "Raça é **construção social**",
+    "Eugenia **não** é ciência"
+   ],
+   "notas": "Revisão rápida: peça aos alunos que expliquem cada item com as próprias palavras."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

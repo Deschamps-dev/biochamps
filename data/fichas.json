@@ -489,6 +489,118 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "dna-recombinante",
+      "titulo": "Bactéria que faz insulina",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "pagina": "ficha-dna-recombinante.html",
+      "capa": "engenharia-genetica/plasmideo.svg",
+      "descricao": "Corte o plasmídeo e o gene humano com a mesma enzima, cole com a ligase, devolva à bactéria e veja as cópias produzirem insulina.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "clonagem",
+      "titulo": "Como nasceu a ovelha Dolly",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "pagina": "ficha-clonagem.html",
+      "capa": "clonagem-celulas-tronco/ovelha.svg",
+      "descricao": "Retire o núcleo do óvulo, junte com a célula mamária, veja o embrião crescer e descubra com qual das três ovelhas Dolly se parece.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "nanotecnologia",
+      "titulo": "Remédio em um nanocarregador",
+      "serie": "3ano",
+      "tema": "biotecnologia",
+      "pagina": "ficha-nanotecnologia.html",
+      "capa": "bioetica/nano.svg",
+      "descricao": "Abra um lipossomo, acompanhe a viagem pelo sangue e veja a célula-alvo absorver a partícula e liberar o remédio.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "girafas",
+      "titulo": "As girafas de Lamarck e de Darwin",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "pagina": "ficha-girafas.html",
+      "capa": "teorias-evolutivas/girafa.svg",
+      "descricao": "Veja a mesma população de girafas mudar segundo Lamarck e segundo Darwin e descubra onde está a diferença entre as duas explicações.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "homologia",
+      "titulo": "Os mesmos ossos, quatro funções",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "pagina": "ficha-homologia.html",
+      "capa": "evidencias-evolucao/braco.svg",
+      "descricao": "Compare braço humano, asa de morcego, nadadeira de baleia e pata de cavalo osso por osso e veja um membro se transformar no outro.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "mariposas",
+      "titulo": "Mariposas e fuligem",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "pagina": "ficha-mariposas.html",
+      "capa": "selecao-natural/mariposa.svg",
+      "descricao": "Acompanhe as mariposas claras e escuras antes, durante e depois da poluição e veja como as aves mudam a proporção de cada cor.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "especiacao",
+      "titulo": "De uma espécie a duas",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "pagina": "ficha-especiacao.html",
+      "capa": "especiacao/barreira.svg",
+      "descricao": "Um rio divide uma população de besouros. Acompanhe as mutações, a seleção em cada margem e o reencontro que não gera mais descendentes férteis.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "hominineos",
+      "titulo": "Os crânios da nossa linhagem",
+      "serie": "3ano",
+      "tema": "evolucao",
+      "pagina": "ficha-hominineos.html",
+      "capa": "evolucao-humana/cranio.svg",
+      "descricao": "Compare cinco crânios em 3D, veja o cérebro crescer e a face recuar, e descubra por que a nossa história é uma árvore, e não uma fila.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

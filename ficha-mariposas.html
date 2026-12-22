@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mariposas e fuligem · Fichas interativas · Biochamps | Deschamps Biologia</title>
+  <meta name="description" content="Materiais de Biologia para o ensino médio: apostilas, flashcards, mapas mentais e fichas interativas, de graça. Deschamps Biologia.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#3815E8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=202612181345">
+</head>
+<body data-pagina="ficha" data-secao="fichas.html">
+  <main>
+    <section class="secao ficha">
+      <div class="container">
+        <a href="fichas.html" class="voltar">‹ Fichas</a>
+        <div class="ficha-topo">
+          <span class="deck-chip ficha-chip">3º ano · Evolução</span>
+          <h1>Mariposas e fuligem</h1>
+          <p>Acompanhe as mariposas claras e escuras antes, durante e depois da poluição e veja como as aves mudam a proporção de cada cor.</p>
+        </div>
+
+        <div class="f3d">
+          <div class="f3d-palco" id="f3d-palco">
+            <p class="f3d-carregando" id="f3d-carregando">Carregando o modelo 3D...</p>
+            <div class="f3d-info" id="f3d-info" hidden><strong></strong><span></span><button aria-label="Fechar">×</button></div>
+            <span class="f3d-dica">☝ arraste para girar · dois dedos para zoom</span>
+          </div>
+          <div class="f3d-partes" id="f3d-partes" aria-label="Partes do modelo"></div>
+          <div class="f3d-passos">
+            <div class="f3d-pontos" id="f3d-pontos"></div>
+            <h2 id="f3d-passo-titulo"></h2>
+            <p id="f3d-passo-texto"></p>
+            <div class="f3d-nav">
+              <button class="botao secundario" id="f3d-ant">‹ Voltar</button>
+              <button class="botao" id="f3d-prox">Próximo ›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ficha-bloco">
+          <h2><span class="faixa">Pratique</span></h2>
+          <div id="atividades-area"></div>
+        </div>
+
+        <div class="botoes ficha-links">
+          <a class="botao" href="flashcards.html?b=3ano-selecao-natural">Flashcards: Seleção natural, sexual e artificial</a>
+          <a class="botao secundario" href="mapas.html?m=3ano-selecao-natural">Mapa mental: Seleção natural, sexual e artificial</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="application/json" id="atividades">
+  {
+    "ordenar": {
+      "titulo": "A história das mariposas",
+      "instrucao": "Ordene os acontecimentos.",
+      "etapas": [
+        "Troncos claros: mariposas escuras são raras",
+        "A fuligem escurece os troncos",
+        "As aves comem mais mariposas claras",
+        "As escuras deixam mais descendentes",
+        "Com o ar limpo, as claras voltam a ser maioria"
+      ]
+    },
+    "perguntas": [
+      {
+        "p": "De onde vieram as mariposas escuras?",
+        "opcoes": [
+          "De uma mutação que já existia na população",
+          "Da fuligem que tingiu as asas",
+          "Do esforço para se esconder",
+          "De outra espécie"
+        ],
+        "certa": 0,
+        "explica": "A variação vem antes da seleção."
+      },
+      {
+        "p": "Quem é o agente que seleciona?",
+        "opcoes": [
+          "As aves que caçam pela visão",
+          "A própria mariposa",
+          "O tronco, que muda de cor",
+          "O cientista"
+        ],
+        "certa": 0,
+        "explica": "As aves comem mais as que se destacam no tronco."
+      },
+      {
+        "p": "O tipo de seleção que aumentou as escuras foi",
+        "opcoes": [
+          "Direcional",
+          "Estabilizadora",
+          "Disruptiva",
+          "Artificial"
+        ],
+        "certa": 0,
+        "explica": "A média da população se deslocou para um extremo."
+      },
+      {
+        "p": "O que mudou de uma geração para outra?",
+        "opcoes": [
+          "A proporção de cada cor na população",
+          "A cor de cada mariposa adulta",
+          "O número de asas",
+          "A espécie da ave"
+        ],
+        "certa": 0,
+        "explica": "Quem evolui é a população, não o indivíduo."
+      }
+    ]
+  }
+  </script>
+  <script type="importmap">
+  { "imports": { "three": "./assets/vendor/three/three.module.min.js", "three/addons/": "./assets/vendor/three/" } }
+  </script>
+  <script src="assets/js/site.js?v=202612181345"></script>
+  <script src="assets/js/fichas/atividades.js?v=202612181345"></script>
+  <script type="module" src="assets/js/fichas/mariposas.js?v=202612181345"></script>
+</body>
+</html>

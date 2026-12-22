@@ -1,0 +1,257 @@
+{
+ "nome": "3ano-evidencias-evolucao-slides",
+ "titulo": "Evidências da evolução",
+ "serie": "3º ano",
+ "tema": "evidencias-evolucao",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Evidências da evolução",
+   "sub": "Fósseis, anatomia e bioquímica comparadas",
+   "svg": "amonite",
+   "notas": "Abrir perguntando: como sabemos algo que ninguém viu? Planejamento 2027, 3º ano, semana 7 do 2º trimestre.",
+   "tam": 72
+  },
+  {
+   "tipo": "cards",
+   "rot": "Evidências",
+   "titulo": "Três testemunhas",
+   "cards": [
+    {
+     "t": "Fósseis",
+     "svg": "amonite",
+     "itens": [
+      "Registro do **passado**"
+     ]
+    },
+    {
+     "t": "Anatomia",
+     "svg": "braco",
+     "itens": [
+      "Estruturas de **mesma origem**"
+     ]
+    },
+    {
+     "t": "Bioquímica",
+     "svg": "cadeia",
+     "itens": [
+      "**DNA e proteínas** parecidos"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Métodos independentes contam a mesma história de parentesco.",
+   "cols": 3
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Fósseis",
+   "titulo": "Como se formam",
+   "passos": [
+    [
+     "Soterramento",
+     "Rápido, por sedimentos"
+    ],
+    [
+     "Conservação",
+     "Pouco oxigênio"
+    ],
+    [
+     "Mineralização",
+     "Vira rocha"
+    ],
+    [
+     "Exposição",
+     "Erosão revela"
+    ]
+   ],
+   "notas": "Fossilizar é raro: lacunas são esperadas.",
+   "verde": false
+  },
+  {
+   "tipo": "l1",
+   "rot": "Fósseis",
+   "titulo": "Qual é a idade?",
+   "svg": "camadas",
+   "legenda": "Mais fundo, mais antigo",
+   "itens": [
+    "**Relativa**: posição nas camadas",
+    "**Absoluta**: elementos radioativos",
+    "Carbono-14: até uns **50 mil anos**",
+    "Dinossauros: urânio, potássio-argônio"
+   ],
+   "notas": "Meia-vida do C-14: 5.730 anos. Exercício rápido: resta 1/4, qual a idade? 11.460 anos.",
+   "cor": "laranja"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Fósseis",
+   "titulo": "Formas de transição",
+   "cab": [
+    "Fóssil",
+    "Idade",
+    "Mistura"
+   ],
+   "linhas": [
+    [
+     "*Tiktaalik*",
+     "375 milhões de anos",
+     "Peixe e tetrápode"
+    ],
+    [
+     "*Archaeopteryx*",
+     "150 milhões de anos",
+     "Réptil e ave"
+    ],
+    [
+     "Baleias antigas",
+     "50 a 35 milhões de anos",
+     "Patas cada vez menores"
+    ]
+   ],
+   "notas": "Evitar a expressão elo perdido. Falar da Bacia do Araripe (CE, PE e PI).",
+   "larg": [
+    0.3,
+    0.32,
+    0.38
+   ]
+  },
+  {
+   "tipo": "cards",
+   "rot": "Anatomia comparada",
+   "titulo": "Homologia × analogia",
+   "cards": [
+    {
+     "t": "Homologia",
+     "svg": "braco",
+     "itens": [
+      "Mesma **origem**",
+      "Função igual ou diferente",
+      "Indica **parentesco**"
+     ]
+    },
+    {
+     "t": "Analogia",
+     "svg": "asas",
+     "itens": [
+      "Mesma **função**",
+      "Origem diferente",
+      "**Convergência**"
+     ],
+     "dest": true
+    }
+   ],
+   "notas": "Morcego e ave: homólogas como braços, análogas como asas.",
+   "cols": 2
+  },
+  {
+   "tipo": "grade",
+   "rot": "Anatomia comparada",
+   "titulo": "Um osso, dois ossos, dedos",
+   "minis": [
+    [
+     "Humano",
+     "Agarrar"
+    ],
+    [
+     "Baleia",
+     "Nadar"
+    ],
+    [
+     "Morcego",
+     "Voar"
+    ],
+    [
+     "Cavalo",
+     "Correr"
+    ]
+   ],
+   "notas": "Úmero; rádio e ulna; ossos do punho; dedos. Irradiação adaptativa."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Vestigiais",
+   "titulo": "Restos do passado",
+   "svg": "baleia",
+   "legenda": "Ossos da bacia da baleia",
+   "itens": [
+    "Perderam a **função original**",
+    "Bacia da baleia, **cóccix**, músculos da orelha",
+    "Vestigial **não é inútil**",
+    "Não sumiram \"por falta de uso\""
+   ],
+   "notas": "Dizer que sumiu por falta de uso é Lamarck."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Embriologia",
+   "titulo": "Embriões comparados",
+   "svg": "embriao",
+   "legenda": "Estruturas em comum",
+   "itens": [
+    "**Notocorda**, cauda e arcos faríngeos",
+    "Nos peixes, os arcos formam as brânquias",
+    "Em nós, mandíbula, orelha média e laringe",
+    "Haeckel **exagerou** nos desenhos"
+   ],
+   "notas": "O embrião humano não passa pela fase de peixe adulto.",
+   "cor": "verde"
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Bioquímica",
+   "titulo": "Hemoglobina beta × ser humano",
+   "cab": [
+    "Espécie",
+    "Diferenças em 146 aminoácidos"
+   ],
+   "linhas": [
+    [
+     "Chimpanzé",
+     "0"
+    ],
+    [
+     "Macaco rhesus",
+     "8"
+    ],
+    [
+     "Cão",
+     "32"
+    ]
+   ],
+   "notas": "Menos diferenças, ancestral comum mais recente. DNA humano e de chimpanzé diferem em cerca de 1,2% nas bases comparáveis.",
+   "larg": [
+    0.45,
+    0.55
+   ]
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Parentesco",
+   "titulo": "Primo, não avô",
+   "paragrafos": [
+    "Não descendemos do **chimpanzé**.",
+    "As duas espécies têm um **ancestral comum**, que viveu entre 6 e 8 milhões de anos atrás e não existe mais."
+   ],
+   "notas": "Desenhar uma árvore simples no quadro.",
+   "tag": "Atenção",
+   "roxo": false
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Camada mais funda: **mais antiga**",
+    "Carbono-14 **não** data dinossauros",
+    "Homologia: **origem**; analogia: **função**",
+    "Só a homologia indica **parentesco**",
+    "Vestigial **não** é inútil",
+    "Menos diferenças no DNA: **mais próximos**"
+   ],
+   "notas": "Revisão rápida: peça aos alunos que expliquem cada item com as próprias palavras."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}
