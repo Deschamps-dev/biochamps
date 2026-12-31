@@ -3687,6 +3687,845 @@
           "img": "evolucao-humana/balanca.svg"
         }
       ]
+    },
+    {
+      "id": "1ano-ciclo-celular",
+      "titulo": "Ciclo celular e interfase",
+      "serie": "1ano",
+      "tema": "divisao-celular",
+      "material": "1ano-ciclo-celular-apostila",
+      "capa": "ciclo-celular/ciclo.svg",
+      "descricao": "Interfase (G1, S, G2 e G0), duplicação do DNA, controle do ciclo e câncer.",
+      "cartoes": [
+        {
+          "f": "O que é o ciclo celular?",
+          "v": "O conjunto de etapas entre a formação de uma célula e a sua divisão: interfase + divisão.",
+          "img": "ciclo-celular/ciclo.svg"
+        },
+        {
+          "f": "A interfase é um período de repouso?",
+          "v": "Não. A célula cresce, produz proteínas e duplica o DNA. É a etapa mais longa do ciclo.",
+          "img": "ciclo-celular/ciclo.svg"
+        },
+        {
+          "f": "O que acontece em G1?",
+          "v": "A célula cresce, produz RNA e proteínas e realiza suas funções.",
+          "img": "ciclo-celular/ciclo.svg"
+        },
+        {
+          "f": "O que acontece no período S?",
+          "v": "A duplicação do DNA. Cada cromossomo passa a ter duas cromátides-irmãs.",
+          "img": "ciclo-celular/replicacao.svg"
+        },
+        {
+          "f": "O que acontece em G2?",
+          "v": "A célula se prepara para a divisão e verifica se o DNA foi copiado corretamente.",
+          "img": "ciclo-celular/checagem.svg"
+        },
+        {
+          "f": "O que é G0?",
+          "v": "Estado das células fora do ciclo, vivas e ativas, como a maioria dos neurônios.",
+          "img": "ciclo-celular/ciclo.svg"
+        },
+        {
+          "f": "Por que a duplicação do DNA é semiconservativa?",
+          "v": "Porque cada molécula-filha tem uma fita antiga e uma fita nova.",
+          "img": "ciclo-celular/dna.svg"
+        },
+        {
+          "f": "Qual é o papel da helicase?",
+          "v": "Separar as fitas do DNA, rompendo as ligações de hidrogênio entre as bases.",
+          "img": "ciclo-celular/replicacao.svg"
+        },
+        {
+          "f": "Qual é o papel da DNA-polimerase?",
+          "v": "Encaixar os nucleotídeos novos (A com T, C com G) e corrigir erros.",
+          "img": "ciclo-celular/replicacao.svg"
+        },
+        {
+          "f": "O S dobra o número de cromossomos?",
+          "v": "Não. Dobra a quantidade de DNA e de cromátides. Conte os centrômeros!",
+          "img": "ciclo-celular/cromossomo.svg"
+        },
+        {
+          "f": "Quantas cromátides tem uma célula humana em G2?",
+          "v": "92 cromátides, em 46 cromossomos duplicados.",
+          "img": "ciclo-celular/cromossomo.svg"
+        },
+        {
+          "f": "No gráfico de DNA por célula, o que indica a subida? E a queda?",
+          "v": "Subida: período S. Queda: separação das células no fim da divisão.",
+          "img": "ciclo-celular/grafico.svg"
+        },
+        {
+          "f": "O que são pontos de checagem?",
+          "v": "Etapas de controle (G1, G2 e metáfase) que só deixam o ciclo avançar se tudo estiver certo.",
+          "img": "ciclo-celular/checagem.svg"
+        },
+        {
+          "f": "O que é apoptose?",
+          "v": "Morte celular programada, que elimina células danificadas ou desnecessárias.",
+          "img": "ciclo-celular/checagem.svg"
+        },
+        {
+          "f": "O que é câncer?",
+          "v": "Doenças em que células alteradas se dividem sem controle e podem invadir outros tecidos.",
+          "img": "ciclo-celular/tumor.svg"
+        },
+        {
+          "f": "O que é metástase?",
+          "v": "A formação de novos tumores longe do original, a partir de células levadas pelo sangue ou pela linfa.",
+          "img": "ciclo-celular/tumor.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-mitose-meiose",
+      "titulo": "Mitose e meiose",
+      "serie": "1ano",
+      "tema": "divisao-celular",
+      "material": "1ano-mitose-meiose-apostila",
+      "capa": "mitose-meiose/anafase.svg",
+      "descricao": "Fases da mitose e da meiose, citocinese, divisão binária e variabilidade genética.",
+      "cartoes": [
+        {
+          "f": "Quais são as fases da mitose, em ordem?",
+          "v": "Prófase, metáfase, anáfase e telófase.",
+          "img": "mitose-meiose/metafase.svg"
+        },
+        {
+          "f": "Em que fase os cromossomos estão mais condensados?",
+          "v": "Na metáfase, alinhados na placa equatorial. É a melhor fase para o cariótipo.",
+          "img": "mitose-meiose/metafase.svg"
+        },
+        {
+          "f": "O que se separa na anáfase da mitose?",
+          "v": "As cromátides-irmãs, puxadas pelas fibras do fuso para polos opostos.",
+          "img": "mitose-meiose/anafase.svg"
+        },
+        {
+          "f": "O que acontece na telófase?",
+          "v": "Os cromossomos se descondensam e a carioteca e o nucléolo reaparecem: há dois núcleos.",
+          "img": "mitose-meiose/telofase.svg"
+        },
+        {
+          "f": "O que é citocinese?",
+          "v": "A divisão do citoplasma. É centrípeta na célula animal.",
+          "img": "mitose-meiose/telofase.svg"
+        },
+        {
+          "f": "Por que a citocinese vegetal é centrífuga?",
+          "v": "A parede é rígida; uma nova divisória se forma do centro para fora, no fragmoplasto.",
+          "img": "mitose-meiose/vegetal.svg"
+        },
+        {
+          "f": "Quantas duplicações e quantas divisões há na meiose?",
+          "v": "Uma duplicação do DNA e duas divisões. Resultado: 4 células haploides.",
+          "img": "mitose-meiose/meiose.svg"
+        },
+        {
+          "f": "O que se separa na meiose I?",
+          "v": "Os cromossomos homólogos. É a divisão reducional (2n → n).",
+          "img": "mitose-meiose/meiose.svg"
+        },
+        {
+          "f": "O que se separa na meiose II?",
+          "v": "As cromátides-irmãs. É a divisão equacional.",
+          "img": "mitose-meiose/meiose.svg"
+        },
+        {
+          "f": "O que é crossing-over e quando ocorre?",
+          "v": "Troca de segmentos entre cromátides de homólogos, no paquíteno da prófase I.",
+          "img": "mitose-meiose/crossing.svg"
+        },
+        {
+          "f": "O que são quiasmas?",
+          "v": "Pontos visíveis no diplóteno, onde houve crossing-over.",
+          "img": "mitose-meiose/crossing.svg"
+        },
+        {
+          "f": "O que gera variabilidade na reprodução sexuada?",
+          "v": "Crossing-over, segregação independente dos homólogos e fecundação ao acaso.",
+          "img": "mitose-meiose/crossing.svg"
+        },
+        {
+          "f": "O que é não disjunção?",
+          "v": "Falha na separação dos cromossomos. Pode causar, por exemplo, a trissomia do 21.",
+          "img": "mitose-meiose/meiose.svg"
+        },
+        {
+          "f": "Como as bactérias se dividem?",
+          "v": "Por divisão binária: copiam o cromossomo circular e se dividem em duas. Não é mitose.",
+          "img": "mitose-meiose/binaria.svg"
+        },
+        {
+          "f": "Mitose x meiose: resultado?",
+          "v": "Mitose: 2 células iguais à mãe. Meiose: 4 células haploides e diferentes.",
+          "img": "mitose-meiose/anafase.svg"
+        },
+        {
+          "f": "O que quer dizer mitose acêntrica e anastral?",
+          "v": "Sem centríolos e sem áster, como nas células das angiospermas.",
+          "img": "mitose-meiose/vegetal.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-reproducao",
+      "titulo": "Reprodução e gametogênese",
+      "serie": "1ano",
+      "tema": "embriologia",
+      "material": "1ano-reproducao-apostila",
+      "capa": "reproducao/gametas.svg",
+      "descricao": "Reprodução assexuada e sexuada, tipos de fecundação e de desenvolvimento, partenogênese e gametogênese.",
+      "cartoes": [
+        {
+          "f": "Qual é a principal vantagem da reprodução assexuada?",
+          "v": "É rápida e não exige parceiro. Boa para ambientes estáveis.",
+          "img": "reproducao/planaria.svg"
+        },
+        {
+          "f": "Qual é a principal vantagem da reprodução sexuada?",
+          "v": "Gera variabilidade genética, o que ajuda a espécie em ambientes que mudam.",
+          "img": "reproducao/gametas.svg"
+        },
+        {
+          "f": "O que é brotamento?",
+          "v": "Um broto cresce no corpo e origina outro indivíduo. Ex.: hidra, esponja, levedura.",
+          "img": "reproducao/brotamento.svg"
+        },
+        {
+          "f": "Regeneração é sempre reprodução?",
+          "v": "Não. Só quando aumenta o número de indivíduos, como na planária.",
+          "img": "reproducao/planaria.svg"
+        },
+        {
+          "f": "O que são esporos?",
+          "v": "Células que se dispersam e originam novos indivíduos sem fecundação, como nos fungos.",
+          "img": "reproducao/esporos.svg"
+        },
+        {
+          "f": "O que é partenogênese?",
+          "v": "Desenvolvimento de um embrião a partir de um gameta feminino não fecundado.",
+          "img": "reproducao/abelha.svg"
+        },
+        {
+          "f": "Quantos cromossomos têm o zangão e a operária?",
+          "v": "Zangão: 16 (n). Operária e rainha: 32 (2n).",
+          "img": "reproducao/abelha.svg"
+        },
+        {
+          "f": "Ovíparo, ovovivíparo, vivíparo?",
+          "v": "Põe ovos; retém os ovos até a eclosão; embrião se nutre da mãe.",
+          "img": "reproducao/gametas.svg"
+        },
+        {
+          "f": "Desenvolvimento direto x indireto?",
+          "v": "Direto: sem larva. Indireto: com larva e metamorfose (sapo, borboleta).",
+          "img": "reproducao/gametas.svg"
+        },
+        {
+          "f": "Quantos espermatozoides vêm de 1 espermatócito I?",
+          "v": "Quatro.",
+          "img": "reproducao/espermatogenese.svg"
+        },
+        {
+          "f": "O que é espermiogênese?",
+          "v": "A transformação da espermátide em espermatozoide, sem divisão celular.",
+          "img": "reproducao/espermatogenese.svg"
+        },
+        {
+          "f": "Quantos óvulos vêm de 1 ovócito I?",
+          "v": "Um. As outras células são corpúsculos polares.",
+          "img": "reproducao/ovogenese.svg"
+        },
+        {
+          "f": "Em que fases a meiose do ovócito para?",
+          "v": "Ovócito I: prófase I. Ovócito II: metáfase II.",
+          "img": "reproducao/ovogenese.svg"
+        },
+        {
+          "f": "O que é liberado na ovulação humana?",
+          "v": "Um ovócito II em metáfase II, e não um óvulo pronto.",
+          "img": "reproducao/ovogenese.svg"
+        },
+        {
+          "f": "O que é o acrossomo?",
+          "v": "Vesícula com enzimas na cabeça do espermatozoide, formada pelo complexo golgiense.",
+          "img": "reproducao/gametas.svg"
+        },
+        {
+          "f": "Onde ficam as mitocôndrias do espermatozoide?",
+          "v": "Na peça intermediária, fornecendo ATP para o flagelo.",
+          "img": "reproducao/espermatogenese.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-reproducao-humana",
+      "titulo": "Reprodução humana",
+      "serie": "1ano",
+      "tema": "embriologia",
+      "material": "1ano-reproducao-humana-apostila",
+      "capa": "reproducao-humana/utero.svg",
+      "descricao": "Sistemas genitais, puberdade, ciclo menstrual, métodos contraceptivos e ISTs.",
+      "cartoes": [
+        {
+          "f": "O que dispara a puberdade?",
+          "v": "O hipotálamo libera GnRH, que estimula a hipófise a liberar FSH e LH.",
+          "img": "reproducao-humana/hormonios.svg"
+        },
+        {
+          "f": "Qual hormônio provoca a ovulação?",
+          "v": "O LH, em um pico por volta do meio do ciclo.",
+          "img": "reproducao-humana/hormonios.svg"
+        },
+        {
+          "f": "Quem produz a progesterona no ciclo?",
+          "v": "O corpo lúteo, formado depois da ovulação.",
+          "img": "reproducao-humana/hormonios.svg"
+        },
+        {
+          "f": "Qual é o caminho do espermatozoide?",
+          "v": "Testículo, epidídimo, ducto deferente, ducto ejaculatório e uretra.",
+          "img": "reproducao-humana/masculino.svg"
+        },
+        {
+          "f": "O que os testículos produzem?",
+          "v": "Espermatozoides e testosterona.",
+          "img": "reproducao-humana/masculino.svg"
+        },
+        {
+          "f": "Por que os testículos ficam no escroto?",
+          "v": "A espermatogênese exige temperatura um pouco menor que a do corpo.",
+          "img": "reproducao-humana/masculino.svg"
+        },
+        {
+          "f": "Onde costuma ocorrer a fecundação?",
+          "v": "Na tuba uterina.",
+          "img": "reproducao-humana/utero.svg"
+        },
+        {
+          "f": "O que é o endométrio?",
+          "v": "O revestimento interno do útero, que descama na menstruação.",
+          "img": "reproducao-humana/utero.svg"
+        },
+        {
+          "f": "Por que ocorre a menstruação?",
+          "v": "Pela queda de progesterona e estrogênios quando o corpo lúteo regride.",
+          "img": "reproducao-humana/calendario.svg"
+        },
+        {
+          "f": "O que o teste de gravidez detecta?",
+          "v": "O hCG, produzido pelos tecidos do embrião.",
+          "img": "reproducao-humana/calendario.svg"
+        },
+        {
+          "f": "Qual método protege da gravidez e das ISTs?",
+          "v": "O preservativo, externo ou interno.",
+          "img": "reproducao-humana/preservativo.svg"
+        },
+        {
+          "f": "Como age a pílula combinada?",
+          "v": "Inibe a ovulação e espessa o muco do colo do útero.",
+          "img": "reproducao-humana/pilula.svg"
+        },
+        {
+          "f": "Vasectomia altera a testosterona?",
+          "v": "Não. Ela só interrompe os ductos deferentes.",
+          "img": "reproducao-humana/masculino.svg"
+        },
+        {
+          "f": "Por que IST e não DST?",
+          "v": "Porque a pessoa pode ter e transmitir a infecção sem sintomas.",
+          "img": "reproducao-humana/escudo.svg"
+        },
+        {
+          "f": "A ferida da sífilis sumiu. Está curada?",
+          "v": "Não. A bactéria continua no corpo até ser tratada com penicilina.",
+          "img": "reproducao-humana/escudo.svg"
+        },
+        {
+          "f": "HIV e aids são a mesma coisa?",
+          "v": "Não. HIV é o vírus; aids é a doença que surge sem tratamento.",
+          "img": "reproducao-humana/escudo.svg"
+        },
+        {
+          "f": "Quais ISTs têm vacina no SUS?",
+          "v": "HPV e hepatite B.",
+          "img": "reproducao-humana/escudo.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-embriologia",
+      "titulo": "Embriologia",
+      "serie": "1ano",
+      "tema": "embriologia",
+      "material": "1ano-embriologia-apostila",
+      "capa": "embriologia/embriao.svg",
+      "descricao": "Fecundação, tipos de ovos, segmentação, gastrulação, folhetos, organogênese e anexos embrionários.",
+      "cartoes": [
+        {
+          "f": "Onde ocorre a fecundação humana?",
+          "v": "Na tuba uterina.",
+          "img": "embriologia/fecundacao.svg"
+        },
+        {
+          "f": "O que a fecundação restaura?",
+          "v": "O número diploide (2n): 23 + 23 = 46 cromossomos.",
+          "img": "embriologia/fecundacao.svg"
+        },
+        {
+          "f": "O que é vitelo?",
+          "v": "A reserva nutritiva do ovo.",
+          "img": "embriologia/ovos.svg"
+        },
+        {
+          "f": "Qual é o tipo de ovo humano?",
+          "v": "Oligolécito: pouco vitelo e segmentação total (holoblástica).",
+          "img": "embriologia/ovos.svg"
+        },
+        {
+          "f": "Qual é o tipo de ovo das aves?",
+          "v": "Telolécito: muito vitelo; só a cicatrícula se divide.",
+          "img": "embriologia/ovos.svg"
+        },
+        {
+          "f": "O que é a mórula?",
+          "v": "Uma esfera maciça de blastômeros, quase do tamanho do zigoto.",
+          "img": "embriologia/morula.svg"
+        },
+        {
+          "f": "O que caracteriza a blástula?",
+          "v": "A presença de uma cavidade com líquido, a blastocele.",
+          "img": "embriologia/morula.svg"
+        },
+        {
+          "f": "O que é o blastocisto?",
+          "v": "A fase que se implanta no útero: trofoblasto (placenta) e embrioblasto (embrião).",
+          "img": "embriologia/embriao.svg"
+        },
+        {
+          "f": "O que surge na gastrulação?",
+          "v": "Os folhetos embrionários, o arquêntero e o blastóporo.",
+          "img": "embriologia/gastrula.svg"
+        },
+        {
+          "f": "Protostômio x deuterostômio?",
+          "v": "O blastóporo forma a boca (protostômio) ou o ânus (deuterostômio).",
+          "img": "embriologia/gastrula.svg"
+        },
+        {
+          "f": "O que a ectoderme origina?",
+          "v": "Epiderme e anexos, sistema nervoso e esmalte dos dentes.",
+          "img": "embriologia/folhetos.svg"
+        },
+        {
+          "f": "O que a mesoderme origina?",
+          "v": "Músculos, ossos, derme, sangue, vasos, rins e gônadas.",
+          "img": "embriologia/folhetos.svg"
+        },
+        {
+          "f": "O que a endoderme origina?",
+          "v": "Revestimento digestório e respiratório, fígado, pâncreas e tireoide.",
+          "img": "embriologia/folhetos.svg"
+        },
+        {
+          "f": "Para que serve o âmnio?",
+          "v": "Forma uma bolsa com líquido: evita dessecação e amortece choques.",
+          "img": "embriologia/embriao.svg"
+        },
+        {
+          "f": "O que a placenta faz?",
+          "v": "Troca gases, nutrientes e excretas e produz hormônios.",
+          "img": "embriologia/placenta.svg"
+        },
+        {
+          "f": "O sangue da mãe se mistura ao do feto?",
+          "v": "Normalmente, não. As trocas ocorrem através da placenta.",
+          "img": "embriologia/placenta.svg"
+        },
+        {
+          "f": "Por que tomar ácido fólico antes da gravidez?",
+          "v": "Para reduzir o risco de defeitos do tubo neural.",
+          "img": "embriologia/embriao.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-tecido-epitelial",
+      "titulo": "Tecido epitelial",
+      "serie": "1ano",
+      "tema": "histologia",
+      "material": "1ano-tecido-epitelial-apostila",
+      "capa": "tecido-epitelial/epitelio.svg",
+      "descricao": "Conceito de tecido, epitélios de revestimento, junções celulares, glândulas, pele e queimaduras.",
+      "cartoes": [
+        {
+          "f": "Qual é a marca do tecido epitelial?",
+          "v": "Células muito unidas, pouca matriz e ausência de vasos.",
+          "img": "tecido-epitelial/epitelio.svg"
+        },
+        {
+          "f": "Como o epitélio recebe nutrientes?",
+          "v": "Por difusão, a partir do tecido conjuntivo abaixo da lâmina basal.",
+          "img": "tecido-epitelial/epitelio.svg"
+        },
+        {
+          "f": "O que faz a junção de oclusão?",
+          "v": "Veda o espaço entre as células.",
+          "img": "tecido-epitelial/juncoes.svg"
+        },
+        {
+          "f": "O que faz o desmossomo?",
+          "v": "Prende fortemente uma célula à outra.",
+          "img": "tecido-epitelial/juncoes.svg"
+        },
+        {
+          "f": "O que passa pela junção comunicante?",
+          "v": "Íons e pequenas moléculas, de uma célula para outra.",
+          "img": "tecido-epitelial/juncoes.svg"
+        },
+        {
+          "f": "Microvilosidades x cílios?",
+          "v": "Microvilosidades aumentam a absorção; cílios movimentam muco e partículas.",
+          "img": "tecido-epitelial/epitelio.svg"
+        },
+        {
+          "f": "Quais são as formas das células epiteliais?",
+          "v": "Pavimentosa, cúbica e prismática.",
+          "img": "tecido-epitelial/formas.svg"
+        },
+        {
+          "f": "Simples x estratificado?",
+          "v": "Simples: uma camada, boa para trocas. Estratificado: várias, bom para proteção.",
+          "img": "tecido-epitelial/formas.svg"
+        },
+        {
+          "f": "Onde há epitélio de transição?",
+          "v": "Na bexiga e nos ureteres.",
+          "img": "tecido-epitelial/formas.svg"
+        },
+        {
+          "f": "Exócrina x endócrina?",
+          "v": "Exócrina: ducto. Endócrina: hormônio no sangue.",
+          "img": "tecido-epitelial/glandulas.svg"
+        },
+        {
+          "f": "Por que o pâncreas é misto?",
+          "v": "Produz suco pancreático (exócrina) e insulina e glucagon (endócrina).",
+          "img": "tecido-epitelial/glandulas.svg"
+        },
+        {
+          "f": "O que é secreção holócrina?",
+          "v": "A célula inteira se rompe e vira secreção, como na glândula sebácea.",
+          "img": "tecido-epitelial/glandulas.svg"
+        },
+        {
+          "f": "Quais são as camadas da pele?",
+          "v": "Epiderme (epitelial) e derme (conjuntivo). A hipoderme fica abaixo.",
+          "img": "tecido-epitelial/pele.svg"
+        },
+        {
+          "f": "O que faz a melanina?",
+          "v": "Protege o DNA das células contra a radiação ultravioleta.",
+          "img": "tecido-epitelial/pele.svg"
+        },
+        {
+          "f": "Por que a tatuagem não sai?",
+          "v": "A tinta fica na derme, que não descama.",
+          "img": "tecido-epitelial/pele.svg"
+        },
+        {
+          "f": "O que fazer em uma queimadura?",
+          "v": "Água corrente, cobrir com pano limpo e procurar atendimento. Não estourar bolhas.",
+          "img": "tecido-epitelial/queimadura.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-tecido-conjuntivo",
+      "titulo": "Tecidos conjuntivos",
+      "serie": "1ano",
+      "tema": "histologia",
+      "material": "1ano-tecido-conjuntivo-apostila",
+      "capa": "tecido-conjuntivo/osso.svg",
+      "descricao": "Matriz, células e fibras, conjuntivo propriamente dito, adiposo, cartilaginoso e ósseo.",
+      "cartoes": [
+        {
+          "f": "Qual é a marca dos tecidos conjuntivos?",
+          "v": "Células afastadas e muita matriz extracelular.",
+          "img": "tecido-conjuntivo/conjuntivo.svg"
+        },
+        {
+          "f": "Quais são as fibras da matriz?",
+          "v": "Colágenas, elásticas e reticulares.",
+          "img": "tecido-conjuntivo/conjuntivo.svg"
+        },
+        {
+          "f": "O que faz o fibroblasto?",
+          "v": "Produz fibras e substância fundamental; atua na cicatrização.",
+          "img": "tecido-conjuntivo/conjuntivo.svg"
+        },
+        {
+          "f": "O que faz o macrófago?",
+          "v": "Fagocitose. Ele se origina do monócito.",
+          "img": "tecido-conjuntivo/conjuntivo.svg"
+        },
+        {
+          "f": "O que o mastócito libera?",
+          "v": "Histamina, que participa da inflamação e da alergia.",
+          "img": "tecido-conjuntivo/conjuntivo.svg"
+        },
+        {
+          "f": "Tendão x ligamento?",
+          "v": "Tendão: músculo a osso. Ligamento: osso a osso.",
+          "img": "tecido-conjuntivo/osso.svg"
+        },
+        {
+          "f": "Para que serve o tecido adiposo branco?",
+          "v": "Reserva de energia, isolamento térmico e proteção contra choques.",
+          "img": "tecido-conjuntivo/adiposo.svg"
+        },
+        {
+          "f": "E o tecido adiposo marrom?",
+          "v": "Produz calor. Tem muitas mitocôndrias.",
+          "img": "tecido-conjuntivo/adiposo.svg"
+        },
+        {
+          "f": "Por que a cartilagem se regenera mal?",
+          "v": "Porque não tem vasos sanguíneos; é nutrida por difusão.",
+          "img": "tecido-conjuntivo/cartilagem.svg"
+        },
+        {
+          "f": "Quais são os tipos de cartilagem?",
+          "v": "Hialina, elástica e fibrosa.",
+          "img": "tecido-conjuntivo/cartilagem.svg"
+        },
+        {
+          "f": "O que faz o osteoblasto?",
+          "v": "Constrói: produz a matriz óssea.",
+          "img": "tecido-conjuntivo/osteon.svg"
+        },
+        {
+          "f": "O que faz o osteoclasto?",
+          "v": "Reabsorve a matriz óssea.",
+          "img": "tecido-conjuntivo/osteon.svg"
+        },
+        {
+          "f": "O que é um ósteon?",
+          "v": "Lâminas ósseas em volta de um canal de Havers, com vasos e nervos.",
+          "img": "tecido-conjuntivo/osteon.svg"
+        },
+        {
+          "f": "Do que é feita a matriz óssea?",
+          "v": "Colágeno (flexibilidade) e fosfato de cálcio (rigidez).",
+          "img": "tecido-conjuntivo/osso.svg"
+        },
+        {
+          "f": "Paratormônio x calcitonina?",
+          "v": "Paratormônio aumenta o cálcio no sangue; calcitonina reduz.",
+          "img": "tecido-conjuntivo/osso.svg"
+        },
+        {
+          "f": "Medula óssea x medula espinal?",
+          "v": "Óssea: produz sangue. Espinal: parte do sistema nervoso.",
+          "img": "tecido-conjuntivo/osso.svg"
+        },
+        {
+          "f": "O que fazer em uma fratura?",
+          "v": "Imobilizar na posição, não recolocar o osso e ligar para 192 ou 193.",
+          "img": "tecido-conjuntivo/fratura.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-sangue",
+      "titulo": "Sangue e tecido hematopoético",
+      "serie": "1ano",
+      "tema": "histologia",
+      "material": "1ano-sangue-apostila",
+      "capa": "sangue/gota.svg",
+      "descricao": "Plasma, células do sangue, hematopoese, coagulação, hemograma e doação.",
+      "cartoes": [
+        {
+          "f": "Por que o sangue é tecido conjuntivo?",
+          "v": "Porque tem células dispersas em uma matriz, o plasma, que é líquida.",
+          "img": "sangue/gota.svg"
+        },
+        {
+          "f": "O que é o plasma?",
+          "v": "A parte líquida do sangue: água, proteínas, sais, nutrientes, hormônios e excretas.",
+          "img": "sangue/tubo.svg"
+        },
+        {
+          "f": "O que é o hematócrito?",
+          "v": "A porcentagem do volume do sangue ocupada pelas hemácias.",
+          "img": "sangue/tubo.svg"
+        },
+        {
+          "f": "O que a hemoglobina transporta?",
+          "v": "Oxigênio e parte do gás carbônico. Ela contém ferro.",
+          "img": "sangue/hemacia.svg"
+        },
+        {
+          "f": "Quanto tempo vive uma hemácia?",
+          "v": "Cerca de 120 dias.",
+          "img": "sangue/hemacia.svg"
+        },
+        {
+          "f": "Quem produz a eritropoetina?",
+          "v": "Os rins, quando falta oxigênio. Ela estimula a produção de hemácias.",
+          "img": "sangue/hemacia.svg"
+        },
+        {
+          "f": "O que faz o neutrófilo?",
+          "v": "Fagocita bactérias. É o leucócito mais numeroso.",
+          "img": "sangue/leucocitos.svg"
+        },
+        {
+          "f": "O que faz o linfócito B?",
+          "v": "Origina plasmócitos, que produzem anticorpos.",
+          "img": "sangue/leucocitos.svg"
+        },
+        {
+          "f": "O que indicam eosinófilos altos?",
+          "v": "Podem indicar alergia ou verminose.",
+          "img": "sangue/leucocitos.svg"
+        },
+        {
+          "f": "O que é diapedese?",
+          "v": "A passagem dos leucócitos pela parede dos capilares.",
+          "img": "sangue/leucocitos.svg"
+        },
+        {
+          "f": "O que são as plaquetas?",
+          "v": "Fragmentos de megacariócitos que atuam na coagulação.",
+          "img": "sangue/plaquetas.svg"
+        },
+        {
+          "f": "O que a trombina faz?",
+          "v": "Transforma fibrinogênio em fibrina, que forma a rede do coágulo.",
+          "img": "sangue/plaquetas.svg"
+        },
+        {
+          "f": "Que vitamina e que íon a coagulação exige?",
+          "v": "Vitamina K e cálcio.",
+          "img": "sangue/plaquetas.svg"
+        },
+        {
+          "f": "O que é hematopoese?",
+          "v": "A produção das células do sangue, na medula óssea vermelha.",
+          "img": "sangue/medula.svg"
+        },
+        {
+          "f": "Onde amadurecem os linfócitos T?",
+          "v": "No timo. Os linfócitos B amadurecem na medula óssea.",
+          "img": "sangue/medula.svg"
+        },
+        {
+          "f": "Quem pode doar sangue?",
+          "v": "Pessoas saudáveis de 16 a 69 anos, com no mínimo 50 kg. Menores precisam de consentimento.",
+          "img": "sangue/doacao.svg"
+        }
+      ]
+    },
+    {
+      "id": "1ano-muscular-nervoso",
+      "titulo": "Tecidos muscular e nervoso",
+      "serie": "1ano",
+      "tema": "histologia",
+      "material": "1ano-muscular-nervoso-apostila",
+      "capa": "muscular-nervoso/neuronio.svg",
+      "descricao": "Tipos de músculo, contração, neurônio, impulso nervoso, sinapse e ação das drogas.",
+      "cartoes": [
+        {
+          "f": "Quais são os três tipos de músculo?",
+          "v": "Estriado esquelético, estriado cardíaco e liso.",
+          "img": "muscular-nervoso/musculos.svg"
+        },
+        {
+          "f": "Qual músculo é voluntário?",
+          "v": "O estriado esquelético.",
+          "img": "muscular-nervoso/musculos.svg"
+        },
+        {
+          "f": "O que são discos intercalares?",
+          "v": "Junções entre células cardíacas, que permitem a contração sincronizada.",
+          "img": "muscular-nervoso/musculos.svg"
+        },
+        {
+          "f": "O que faz o músculo liso no intestino?",
+          "v": "O peristaltismo, que empurra o alimento.",
+          "img": "muscular-nervoso/musculos.svg"
+        },
+        {
+          "f": "O que é o sarcômero?",
+          "v": "A unidade de contração do músculo estriado, entre duas linhas Z.",
+          "img": "muscular-nervoso/sarcomero.svg"
+        },
+        {
+          "f": "O que acontece na contração?",
+          "v": "A actina desliza sobre a miosina e o sarcômero encurta.",
+          "img": "muscular-nervoso/sarcomero.svg"
+        },
+        {
+          "f": "Do que a contração precisa?",
+          "v": "De cálcio e de ATP.",
+          "img": "muscular-nervoso/sarcomero.svg"
+        },
+        {
+          "f": "Fibras lentas x rápidas?",
+          "v": "Lentas: resistência, mioglobina e mitocôndrias. Rápidas: explosão e fadiga rápida.",
+          "img": "muscular-nervoso/sarcomero.svg"
+        },
+        {
+          "f": "Qual é o caminho do sinal no neurônio?",
+          "v": "Dendritos, corpo celular, axônio e terminais.",
+          "img": "muscular-nervoso/neuronio.svg"
+        },
+        {
+          "f": "Para que serve a mielina?",
+          "v": "Isola o axônio e acelera o impulso.",
+          "img": "muscular-nervoso/neuronio.svg"
+        },
+        {
+          "f": "Quem produz a mielina?",
+          "v": "Oligodendrócitos (sistema central) e células de Schwann (periférico).",
+          "img": "muscular-nervoso/neuronio.svg"
+        },
+        {
+          "f": "O que ocorre na despolarização?",
+          "v": "Entra sódio e o interior do neurônio fica positivo.",
+          "img": "muscular-nervoso/impulso.svg"
+        },
+        {
+          "f": "O que é a lei do tudo ou nada?",
+          "v": "O impulso ocorre por completo ou não ocorre.",
+          "img": "muscular-nervoso/impulso.svg"
+        },
+        {
+          "f": "O que é um neurotransmissor?",
+          "v": "Uma substância liberada na sinapse que age na célula seguinte.",
+          "img": "muscular-nervoso/sinapse.svg"
+        },
+        {
+          "f": "Como se classificam as drogas?",
+          "v": "Depressoras, estimulantes e perturbadoras.",
+          "img": "muscular-nervoso/cerebro.svg"
+        },
+        {
+          "f": "O que fazer em uma convulsão?",
+          "v": "Proteger a cabeça, virar de lado e não pôr nada na boca.",
+          "img": "muscular-nervoso/cerebro.svg"
+        },
+        {
+          "f": "Qual é o ritmo das compressões na RCP?",
+          "v": "De 100 a 120 por minuto, no centro do peito. Ligue 192.",
+          "img": "muscular-nervoso/coracao.svg"
+        }
+      ]
     }
   ]
 }

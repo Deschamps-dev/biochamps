@@ -1,0 +1,244 @@
+{
+ "nome": "1ano-mitose-meiose-slides",
+ "titulo": "Mitose e meiose",
+ "serie": "1º ano",
+ "tema": "mitose-meiose",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Mitose e meiose",
+   "sub": "Copiar ou misturar o material genético",
+   "svg": "anafase",
+   "tam": 96,
+   "notas": "Planejamento 2027, 3º trimestre. Fonte: Biologia Total (Jubilut), 17 Mitose e 18 Meiose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Conceitos",
+   "titulo": "Antes de dividir",
+   "cards": [
+    {
+     "t": "Homólogos",
+     "txt": "Par de cromossomos: um da mãe, um do pai"
+    },
+    {
+     "t": "Cromátides-irmãs",
+     "dest": true,
+     "txt": "Cópias iguais do mesmo cromossomo"
+    },
+    {
+     "t": "2n e n",
+     "txt": "Diploide: 46 na espécie humana. Haploide: 23"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose e 18 Meiose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Mitose",
+   "titulo": "As quatro fases",
+   "passos": [
+    [
+     "Prófase",
+     "Condensação; fuso; carioteca se desfaz"
+    ],
+    [
+     "Metáfase",
+     "Cromossomos no equador"
+    ],
+    [
+     "Anáfase",
+     "Cromátides se separam"
+    ],
+    [
+     "Telófase",
+     "Dois núcleos"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose e 18 Meiose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Mitose",
+   "titulo": "Metáfase",
+   "svg": "metafase",
+   "legenda": "Máxima condensação",
+   "itens": [
+    "Cromossomos na **placa equatorial**",
+    "Melhor fase para montar o **cariótipo**",
+    "**Colchicina** impede o fuso e para a divisão aqui"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose e 18 Meiose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Mitose",
+   "titulo": "Anáfase",
+   "svg": "anafase",
+   "legenda": "Afastamento",
+   "itens": [
+    "**Cromátides-irmãs** se separam",
+    "Fibras do fuso **encurtam**",
+    "Cada polo recebe **46** cromossomos (célula humana)"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose e 18 Meiose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Citocinese",
+   "titulo": "Animal × vegetal",
+   "cards": [
+    {
+     "t": "Célula animal",
+     "svg": "telofase",
+     "txt": "Centrípeta: anel de actina e miosina estrangula a célula"
+    },
+    {
+     "t": "Célula vegetal",
+     "svg": "vegetal",
+     "dest": true,
+     "txt": "Centrífuga: fragmoplasto forma a nova parede"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose e 18 Meiose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Meiose",
+   "titulo": "Visão geral",
+   "svg": "meiose",
+   "legenda": "1 duplicação, 2 divisões",
+   "itens": [
+    "**Meiose I** (reducional): separa os **homólogos**",
+    "**Meiose II** (equacional): separa as **cromátides**",
+    "Resultado: **4 células haploides** e diferentes"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose e 18 Meiose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Prófase I",
+   "titulo": "As cinco subfases",
+   "cab": [
+    "Subfase",
+    "Evento"
+   ],
+   "linhas": [
+    [
+     "Leptóteno",
+     "Início da condensação"
+    ],
+    [
+     "Zigóteno",
+     "Começa o emparelhamento dos homólogos"
+    ],
+    [
+     "Paquíteno",
+     "Emparelhamento completo e crossing-over"
+    ],
+    [
+     "Diplóteno",
+     "Homólogos se afastam; quiasmas visíveis"
+    ],
+    [
+     "Diacinese",
+     "Quiasmas nas pontas; carioteca se desfaz"
+    ]
+   ],
+   "larg": [
+    0.26,
+    0.74
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose e 18 Meiose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Variabilidade",
+   "titulo": "Crossing-over",
+   "svg": "crossing",
+   "legenda": "Troca entre homólogos",
+   "itens": [
+    "Ocorre no **paquíteno**",
+    "Cria **novas combinações** de genes",
+    "Com a **segregação independente**: mais de 8 milhões de combinações",
+    "A **fecundação** multiplica a variedade"
+   ],
+   "cor": "laranja",
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose e 18 Meiose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Procariontes",
+   "titulo": "Divisão binária",
+   "svg": "binaria",
+   "legenda": "Bactérias e arqueas",
+   "itens": [
+    "Copia o **cromossomo circular**",
+    "Separa as cópias e divide a célula",
+    "**Sem** núcleo, **sem** fuso: não é mitose",
+    "*E. coli*: cerca de **20 minutos** em condições ideais"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose e 18 Meiose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparação",
+   "titulo": "Mitose × meiose",
+   "cab": [
+    "Característica",
+    "Mitose",
+    "Meiose"
+   ],
+   "linhas": [
+    [
+     "Divisões",
+     "1",
+     "2"
+    ],
+    [
+     "Células formadas",
+     "2",
+     "4"
+    ],
+    [
+     "Cromossomos",
+     "Número mantido",
+     "Reduzido à metade"
+    ],
+    [
+     "Crossing-over",
+     "Não, em geral",
+     "Sim"
+    ],
+    [
+     "Função",
+     "Crescer, renovar, reproduzir sem sexo",
+     "Formar gametas (animais) ou esporos (plantas)"
+    ]
+   ],
+   "larg": [
+    0.34,
+    0.33,
+    0.33
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose e 18 Meiose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Meiose **I** reduz; meiose **II** não",
+    "Homólogos **≠** cromátides-irmãs",
+    "Só há **uma** duplicação do DNA na meiose",
+    "Gametas de plantas: por **mitose**",
+    "Bactéria **não** faz mitose"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose e 18 Meiose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

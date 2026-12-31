@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Sangue e tecido hematopoético · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:gota}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:50pt">Sangue</h1>
+    <div class="barra">Transporte, defesa e coagulação</div>
+    <p class="sub">Plasma, hemácias, leucócitos e plaquetas, a medula óssea que os produz, a coagulação, o hemograma e a doação de sangue.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Um tecido que circula</li>
+    <li>Hemácias: transporte de gases</li>
+    <li>Leucócitos: a defesa</li>
+    <li>Plaquetas e coagulação</li>
+    <li>Medula óssea e sistema linfático</li>
+    <li>Como ler um hemograma</li>
+    <li>Doação e primeiros socorros</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>O sangue é um <strong>tecido conjuntivo</strong> com matriz líquida. Para os grupos sanguíneos ABO e Rh, que envolvem herança genética, há uma apostila no material do 3º ano. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Um tecido que circula</h2></div>
+  <p>O <strong>sangue</strong> é um tecido <strong>conjuntivo</strong> diferente: sua matriz, o <strong>plasma</strong>, é <strong>líquida</strong>. Ele transporta gases, nutrientes, excretas e hormônios, defende o corpo, ajuda a regular a temperatura e evita perdas por sangramento.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:tubo}}</div>
+    <div class="leg"><strong>Sangue centrifugado.</strong> Em cima fica o plasma. No meio, uma faixa fina com leucócitos e plaquetas. Embaixo, as hemácias.</div>
+  </div>
+  <table><thead><tr><th style="width:26%">Parte</th><th>Proporção aproximada</th><th>O que contém</th></tr></thead><tbody>
+      <tr><td><strong>Plasma</strong></td><td>55% do volume</td><td>Água (cerca de 90%), proteínas, sais, glicose, hormônios, gases, ureia</td></tr>
+      <tr><td><strong>Elementos figurados</strong></td><td>45% do volume</td><td><strong>Hemácias</strong>, <strong>leucócitos</strong> e <strong>plaquetas</strong></td></tr>
+    </tbody></table>
+  <p>O <strong>hematócrito</strong> é a porcentagem do volume do sangue ocupada pelas hemácias.</p>
+  <h3>Proteínas do plasma</h3>
+  <ul class="marcadores">
+    <li><strong>Albumina</strong>: a mais abundante; mantém a água dentro dos vasos (pressão osmótica) e transporta substâncias.</li>
+    <li><strong>Globulinas</strong>: incluem os <strong>anticorpos</strong> (imunoglobulinas).</li>
+    <li><strong>Fibrinogênio</strong>: atua na <strong>coagulação</strong>.</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Plasma não é soro.</strong> O soro é o plasma <strong>sem</strong> o fibrinogênio e outros fatores que foram gastos na coagulação. E o "soro fisiológico" da farmácia é outra coisa: água com cloreto de sódio.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Hemácias: transporte de gases</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:hemacia}}</div>
+    <div class="leg"><strong>Hemácias.</strong> Discos bicôncavos, vistos de frente e de lado. A forma aumenta a superfície de troca e facilita a passagem por capilares estreitos.</div>
+  </div>
+  <p>As <strong>hemácias</strong> (eritrócitos ou glóbulos vermelhos) são as células mais numerosas do sangue.</p>
+  <ul class="marcadores">
+    <li>São cheias de <strong>hemoglobina</strong>, proteína com <strong>ferro</strong> que transporta <strong>oxigênio</strong> e parte do gás carbônico.</li>
+    <li>Nos mamíferos, as hemácias maduras são <strong>anucleadas</strong> e <strong>não têm mitocôndrias</strong>. Assim sobra espaço para a hemoglobina e o oxigênio transportado não é gasto por elas.</li>
+    <li>Vivem cerca de <strong>120 dias</strong> e são destruídas principalmente no <strong>baço</strong> e no fígado. O ferro é reaproveitado.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Sem mitocôndrias, a hemácia obtém ATP por <strong>fermentação láctica</strong>, mesmo cercada de oxigênio. E atenção: <strong>aves, répteis, anfíbios e peixes</strong> têm hemácias <strong>com núcleo</strong>, em regra.</p>
+  </div>
+  <h3>O rim manda, a medula obedece</h3>
+  <p>Quando falta oxigênio nos tecidos, os <strong>rins</strong> liberam o hormônio <strong>eritropoetina</strong> (EPO), que estimula a medula óssea a produzir hemácias. É o que ocorre em pessoas que passam semanas em <strong>grande altitude</strong>, onde o ar é rarefeito.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Alguns atletas já usaram EPO sintética para aumentar o número de hemácias. É <strong>doping</strong>, e é perigoso: o sangue fica mais viscoso, o que aumenta o risco de <strong>trombose</strong>, infarto e AVC.</p>
+  </div>
+  <h3>Quando o transporte falha</h3>
+  <ul class="marcadores">
+    <li><strong>Anemia</strong>: redução da hemoglobina. Causa cansaço, palidez e falta de ar. A causa mais comum é a <strong>falta de ferro</strong>; também pode vir da falta de vitamina <strong>B12</strong> ou de <strong>folato</strong>.</li>
+    <li><strong>Anemia falciforme</strong>: doença <strong>hereditária</strong>. A hemoglobina alterada deforma as hemácias, que ficam em forma de foice. É mais frequente na população negra, e o <strong>teste do pezinho</strong> a detecta.</li>
+    <li><strong>Monóxido de carbono (CO)</strong>: liga-se fortemente à hemoglobina e ocupa o lugar do oxigênio. Por isso é perigoso deixar um carro ligado em garagem fechada.</li>
+  </ul>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Leucócitos: a defesa</h2></div>
+  <p>Os <strong>leucócitos</strong> (glóbulos brancos) têm <strong>núcleo</strong> e defendem o corpo. Muitos conseguem atravessar a parede dos capilares e chegar aos tecidos, processo chamado <strong>diapedese</strong>.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:leucocitos}}</div>
+    <div class="leg"><strong>Leucócitos.</strong> Cada tipo tem um núcleo característico: segmentado no neutrófilo, arredondado e grande no linfócito, em forma de rim no monócito.</div>
+  </div>
+  <table><thead><tr><th style="width:22%">Tipo</th><th>Grupo</th><th>Função principal</th></tr></thead><tbody>
+      <tr><td><strong>Neutrófilo</strong></td><td>Granulócito</td><td>O mais numeroso; <strong>fagocita</strong> bactérias. Forma o pus</td></tr>
+      <tr><td><strong>Eosinófilo</strong></td><td>Granulócito</td><td>Atua contra <strong>vermes</strong> e em <strong>alergias</strong></td></tr>
+      <tr><td><strong>Basófilo</strong></td><td>Granulócito</td><td>Libera <strong>histamina</strong>; participa das alergias</td></tr>
+      <tr><td><strong>Linfócito</strong></td><td>Agranulócito</td><td><strong>B</strong>: origina plasmócitos, que produzem anticorpos. <strong>T</strong>: coordena a defesa e destrói células infectadas</td></tr>
+      <tr><td><strong>Monócito</strong></td><td>Agranulócito</td><td>Nos tecidos vira <strong>macrófago</strong>, grande fagócito</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Leitura rápida: <strong>neutrófilos altos</strong> sugerem infecção <strong>bacteriana</strong>; <strong>linfócitos altos</strong>, infecção <strong>viral</strong>; <strong>eosinófilos altos</strong>, <strong>alergia ou verminose</strong>. São pistas. O diagnóstico é feito por um profissional, junto com os sintomas.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O <strong>HIV</strong> infecta principalmente os <strong>linfócitos T CD4</strong>, que coordenam a resposta imune. Sem tratamento, o número deles cai e surgem infecções oportunistas: é a <strong>aids</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Plaquetas e coagulação</h2></div>
+  <p>As <strong>plaquetas</strong> (trombócitos) são <strong>fragmentos</strong> de células grandes da medula óssea, os <strong>megacariócitos</strong>. Não têm núcleo e vivem cerca de 10 dias.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:plaquetas}}</div>
+    <div class="leg"><strong>Coágulo.</strong> Plaquetas e uma rede de fibrina fecham a lesão do vaso e retêm células do sangue.</div>
+  </div>
+  <ol class="etapas">
+    <li>O vaso lesado se <strong>contrai</strong>.</li>
+    <li>As plaquetas aderem ao local e formam um <strong>tampão</strong>.</li>
+    <li>O tecido lesado e as plaquetas ativam uma cascata de reações. Com <strong>cálcio</strong>, a <strong>protrombina</strong> vira <strong>trombina</strong>.</li>
+    <li>A trombina converte o <strong>fibrinogênio</strong>, solúvel, em <strong>fibrina</strong>, insolúvel.</li>
+    <li>A rede de fibrina prende as células: está formado o <strong>coágulo</strong>.</li>
+  </ol>
+  <table><thead><tr><th style="width:38%">Substância</th><th>Papel na coagulação</th></tr></thead><tbody>
+      <tr><td><strong>Cálcio</strong></td><td>Necessário em várias etapas</td></tr>
+      <tr><td><strong>Vitamina K</strong></td><td>Usada pelo <strong>fígado</strong> para produzir protrombina e outros fatores</td></tr>
+      <tr><td><strong>Trombina</strong></td><td>Enzima que transforma fibrinogênio em fibrina</td></tr>
+      <tr><td><strong>Fibrina</strong></td><td>Rede que forma o coágulo</td></tr>
+    </tbody></table>
+  <ul class="marcadores">
+    <li><strong>Hemofilia</strong>: doença hereditária em que falta um <strong>fator de coagulação</strong> (o VIII ou o IX). O sangramento demora a parar.</li>
+    <li><strong>Trombose</strong>: coágulo que se forma dentro do vaso e <strong>obstrui</strong> a circulação.</li>
+    <li><strong>Dengue</strong>: pode reduzir o número de plaquetas. Em caso de suspeita, <strong>não tome ácido acetilsalicílico</strong> (aspirina) nem outros anti-inflamatórios, porque aumentam o risco de sangramento. Procure atendimento.</li>
+  </ul>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Medula óssea e sistema linfático</h2></div>
+  <p><strong>Hematopoese</strong> é a produção das células do sangue. No adulto, ela ocorre na <strong>medula óssea vermelha</strong>, em ossos como os do quadril, o esterno, as costelas e as vértebras. No embrião e no feto, também o <strong>saco vitelínico</strong>, o <strong>fígado</strong> e o <strong>baço</strong> participam.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:medula}}</div>
+    <div class="leg"><strong>Medula óssea.</strong> Uma célula-tronco hematopoética origina hemácias, leucócitos e plaquetas.</div>
+  </div>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Linhagem mieloide</h4><ol><li>Hemácias</li><li>Plaquetas (megacariócitos)</li><li>Neutrófilos, eosinófilos e basófilos</li><li>Monócitos</li></ol></div>
+    <div class="ciclo g"><h4>Linhagem linfoide</h4><ol><li>Linfócitos <strong>B</strong>: amadurecem na <strong>medula óssea</strong></li><li>Linfócitos <strong>T</strong>: amadurecem no <strong>timo</strong></li><li>Células <strong>NK</strong> (exterminadoras naturais)</li></ol></div>
+  </div>
+  <p>A <strong>leucemia</strong> é um câncer das células que originam o sangue. Leucócitos anormais se multiplicam e atrapalham a produção das outras células. O tratamento pode incluir quimioterapia e <strong>transplante de medula óssea</strong>.</p>
+  <h3>Sistema linfático</h3>
+  <p>Parte do líquido do plasma sai dos capilares para os tecidos. Os <strong>vasos linfáticos</strong> recolhem esse excesso, a <strong>linfa</strong>, e o devolvem ao sangue. No caminho, os <strong>linfonodos</strong> filtram a linfa e reúnem células de defesa. A "íngua" é um linfonodo inchado, em geral por causa de uma infecção próxima. O <strong>baço</strong>, as <strong>tonsilas</strong> e o <strong>timo</strong> também fazem parte desse sistema.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Como ler um hemograma</h2></div>
+  <p>O <strong>hemograma</strong> conta e avalia as células do sangue. Os valores de referência mudam com a idade, o sexo e o laboratório. A tabela traz faixas aproximadas para adultos brasileiros.</p>
+  <table><thead><tr><th style="width:30%">Exame</th><th>Homens</th><th>Mulheres</th><th>Alterações possíveis</th></tr></thead><tbody>
+      <tr><td>Hemácias (milhões/mm³)</td><td>4,3 a 5,8</td><td>3,9 a 5,1</td><td>Baixas: anemia</td></tr>
+      <tr><td>Hemoglobina (g/dL)</td><td>13,0 a 16,9</td><td>11,5 a 14,9</td><td>Baixa: <strong>anemia</strong></td></tr>
+      <tr><td>Leucócitos (mil/mm³)</td><td>2,8 a 9,4</td><td>2,9 a 10,0</td><td>Altos: infecção, leucemia. Baixos: defesa reduzida</td></tr>
+      <tr><td>Plaquetas (mil/mm³)</td><td>128 a 300</td><td>136 a 343</td><td>Baixas: risco de <strong>sangramento</strong></td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Um valor fora da faixa <strong>não é diagnóstico</strong>. Pode haver variação individual. Quem interpreta o exame é um profissional de saúde.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Doação e primeiros socorros</h2></div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:doacao}}</div>
+    <div class="leg"><strong>Doação de sangue.</strong> O sangue doado pode ser separado em hemácias, plasma e plaquetas e ajudar mais de uma pessoa.</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Quem pode doar</strong>: pessoas de <strong>16 a 69 anos</strong>, com no mínimo <strong>50 kg</strong>, bem de saúde, descansadas e alimentadas. Menores de 18 precisam de <strong>consentimento</strong> do responsável. Depois dos 60, só quem já doou antes dessa idade.</li>
+    <li><strong>Intervalo</strong>: homens, <strong>60 dias</strong> (até 4 vezes por ano); mulheres, <strong>90 dias</strong> (até 3 vezes por ano).</li>
+    <li>Doar <strong>não engrossa nem afina</strong> o sangue e não vicia. O corpo repõe o que foi doado, e todo o material é estéril e descartável.</li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p><strong>Medula óssea</strong>: para entrar no cadastro nacional de doadores (Redome), colhe-se só uma pequena amostra de sangue. A chance de duas pessoas sem parentesco serem compatíveis é muito pequena. Por isso, quanto mais cadastros, melhor.</p>
+  </div>
+  <h3>Sangramentos</h3>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Faça</h4><ol><li><strong>Comprima</strong> o local com pano limpo ou gaze.</li><li>Se o pano encharcar, ponha outro <strong>por cima</strong>.</li><li>Use luvas ou uma proteção, se possível.</li><li>Em sangramento intenso, ligue <strong>192</strong>.</li><li>No nariz: sente-se, incline a cabeça <strong>para a frente</strong> e aperte as narinas.</li></ol></div>
+    <div class="ciclo g"><h4>Não faça</h4><ol><li>Não passe pó de café, açúcar ou fumo na ferida.</li><li>Não retire <strong>objetos cravados</strong>.</li><li>Não incline a cabeça <strong>para trás</strong> no sangramento nasal.</li><li>Não toque no sangue de outra pessoa sem proteção.</li></ol></div>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Sangue = <strong>plasma</strong> (matriz líquida) + <strong>hemácias, leucócitos e plaquetas</strong>.</li>
+      <li><strong>Hemácias</strong>: hemoglobina com ferro; em mamíferos, sem núcleo; vivem cerca de <strong>120 dias</strong>.</li>
+      <li><strong>Eritropoetina</strong> (rins) estimula a produção de hemácias.</li>
+      <li><strong>Neutrófilo</strong>: bactérias. <strong>Eosinófilo</strong>: vermes e alergia. <strong>Linfócito B</strong>: anticorpos. <strong>Monócito</strong>: macrófago.</li>
+      <li><strong>Diapedese</strong>: saída dos leucócitos dos vasos.</li>
+      <li>Coagulação: <strong>protrombina → trombina</strong>; <strong>fibrinogênio → fibrina</strong>. Precisa de <strong>cálcio</strong> e <strong>vitamina K</strong>.</li>
+      <li><strong>Medula óssea vermelha</strong>: hematopoese. Linfócitos T amadurecem no <strong>timo</strong>.</li>
+      <li>Anemia: <strong>hemoglobina baixa</strong>. Poucas plaquetas: <strong>sangramento</strong>.</li>
+      <li>Doação: <strong>16 a 69 anos</strong> e no mínimo <strong>50 kg</strong>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>O sangue é considerado um tecido conjuntivo porque</p>
+    <ol class="longas"><li>a) suas células são justapostas e sem matriz.</li><li>b) é produzido pelo coração.</li><li>c) tem células dispersas em uma matriz extracelular, o plasma.</li><li>d) é capaz de se contrair.</li><li>e) reveste internamente os vasos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>As hemácias maduras dos mamíferos não têm mitocôndrias. Uma vantagem disso é que elas</p>
+    <ol><li>a) não consomem o oxigênio que transportam.</li><li>b) se dividem mais rápido.</li><li>c) produzem anticorpos.</li><li>d) vivem para sempre.</li><li>e) fazem fotossíntese.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span><span class="fonte">(UFF, adaptada)</span> Em uma infecção, leucócitos atravessam a parede dos capilares e chegam ao tecido lesado. Esse processo chama-se</p>
+    <ol><li>a) fagocitose.</li><li>b) coagulação.</li><li>c) hematopoese.</li><li>d) diapedese.</li><li>e) hemólise.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Um time de futebol treina por três semanas em uma cidade a 3 600 m de altitude. É esperado que ocorra</p>
+    <ol class="longas"><li>a) redução das hemácias, por excesso de oxigênio.</li><li>b) aumento de eritropoetina e do número de hemácias.</li><li>c) destruição da medula óssea.</li><li>d) queda da hemoglobina.</li><li>e) aumento de anticorpos contra o oxigênio.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Na coagulação, a trombina atua como enzima que</p>
+    <ol><li>a) destrói as plaquetas.</li><li>b) transforma fibrina em fibrinogênio.</li><li>c) produz vitamina K.</li><li>d) dissolve o coágulo.</li><li>e) transforma fibrinogênio em fibrina.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span><span class="fonte">(UNESP, adaptada)</span> Um hemograma mostrou hemácias e hemoglobina baixas, leucócitos normais e plaquetas muito baixas. É esperado que essa pessoa apresente</p>
+    <ol><li>a) infecção bacteriana e febre.</li><li>b) coagulação rápida demais.</li><li>c) cansaço e tendência a sangramentos.</li><li>d) excesso de anticorpos.</li><li>e) aumento da resistência física.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Uma criança com verminose fez um hemograma. O resultado mais provável é o aumento de</p>
+    <ol><li>a) eosinófilos.</li><li>b) hemácias.</li><li>c) plaquetas.</li><li>d) albumina.</li><li>e) megacariócitos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Uma pessoa com doença grave do fígado pode ter dificuldade de coagulação porque o fígado</p>
+    <ol><li>a) produz as plaquetas.</li><li>b) armazena oxigênio.</li><li>c) produz os leucócitos no adulto.</li><li>d) produz a protrombina e o fibrinogênio.</li><li>e) destrói a vitamina D.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Sobre a doação de sangue no Brasil, é correto afirmar que</p>
+    <ol class="longas"><li>a) só pessoas com mais de 21 anos podem doar.</li><li>b) quem doa uma vez fica obrigado a doar sempre.</li><li>c) o doador deve estar em jejum completo.</li><li>d) o doador pode contrair doenças pela agulha reutilizada.</li><li>e) jovens de 16 e 17 anos podem doar com o consentimento do responsável.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Um estudante teve sangramento no nariz durante a aula. A conduta correta é</p>
+    <ol class="longas"><li>a) deitar com a cabeça para trás.</li><li>b) sentar, inclinar a cabeça para a frente e apertar as narinas.</li><li>c) assoar o nariz com força.</li><li>d) colocar açúcar na narina.</li><li>e) correr para aumentar a circulação.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Uma pessoa com suspeita de dengue tem dor de cabeça e pensa em tomar ácido acetilsalicílico. Explique por que ela não deve fazer isso.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Relacione a falta de ferro na alimentação ao cansaço sentido por uma pessoa com anemia.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. C.</strong> O plasma funciona como matriz líquida. Quem reveste os vasos é o endotélio, um epitélio.</div>
+  <div class="item"><strong>2. A.</strong> Sem mitocôndrias, a hemácia obtém ATP por fermentação láctica e entrega aos tecidos o oxigênio transportado.</div>
+  <div class="item"><strong>3. D.</strong> Diapedese é a passagem pela parede do vaso. A fagocitose ocorre depois, quando a célula engloba o microrganismo.</div>
+  <div class="item"><strong>4. B.</strong> Com menos oxigênio disponível, os rins liberam eritropoetina e a medula óssea produz mais hemácias.</div>
+  <div class="item"><strong>5. E.</strong> A fibrina é insolúvel e forma a rede que prende as células do sangue. A trombina, por sua vez, vem da protrombina.</div>
+  <div class="item"><strong>6. C.</strong> Pouca hemoglobina reduz o transporte de oxigênio e causa cansaço. Poucas plaquetas dificultam a coagulação.</div>
+  <div class="item"><strong>7. A.</strong> Os eosinófilos participam da defesa contra vermes e também aumentam em alergias.</div>
+  <div class="item"><strong>8. D.</strong> A maior parte dos fatores de coagulação é produzida no fígado, vários deles com a participação da vitamina K. As plaquetas vêm da medula óssea.</div>
+  <div class="item"><strong>9. E.</strong> O material é descartável, a doação é voluntária e o doador deve estar alimentado e descansado.</div>
+  <div class="item"><strong>10. B.</strong> Com a cabeça para a frente, o sangue não escorre para a garganta. A compressão ajuda a formar o coágulo.</div>
+  <div class="item"><strong>11.</strong> A dengue pode reduzir o número de plaquetas, essenciais para a coagulação. O ácido acetilsalicílico inibe a ação das plaquetas e aumenta ainda mais o risco de sangramento. A pessoa deve se hidratar e procurar atendimento para receber a orientação correta.</div>
+  <div class="item"><strong>12.</strong> O ferro faz parte da hemoglobina, que transporta o oxigênio. Com pouco ferro, a medula óssea produz menos hemoglobina e os tecidos recebem menos oxigênio. A respiração celular nas mitocôndrias fica limitada, as células produzem menos ATP e a pessoa sente cansaço.</div>
+  </div>
+</section>
+
+</body>
+</html>

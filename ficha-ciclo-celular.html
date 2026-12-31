@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>O relógio da célula · Fichas interativas · Biochamps | Deschamps Biologia</title>
+  <meta name="description" content="Materiais de Biologia para o ensino médio: apostilas, flashcards, mapas mentais e fichas interativas, de graça. Deschamps Biologia.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#3815E8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=202612181345">
+</head>
+<body data-pagina="ficha" data-secao="fichas.html">
+  <main>
+    <section class="secao ficha">
+      <div class="container">
+        <a href="fichas.html" class="voltar">‹ Fichas</a>
+        <div class="ficha-topo">
+          <span class="deck-chip ficha-chip">1º ano · Divisão celular</span>
+          <h1>O relógio da célula</h1>
+          <p>Gire o ciclo celular, veja o DNA se duplicar no período S, acompanhe os pontos de checagem e descubra o que acontece quando o controle falha.</p>
+        </div>
+
+        <div class="f3d">
+          <div class="f3d-palco" id="f3d-palco">
+            <p class="f3d-carregando" id="f3d-carregando">Carregando o modelo 3D...</p>
+            <div class="f3d-info" id="f3d-info" hidden><strong></strong><span></span><button aria-label="Fechar">×</button></div>
+            <span class="f3d-dica">☝ arraste para girar · dois dedos para zoom</span>
+          </div>
+          <div class="f3d-partes" id="f3d-partes" aria-label="Partes do modelo"></div>
+          <div class="f3d-passos">
+            <div class="f3d-pontos" id="f3d-pontos"></div>
+            <h2 id="f3d-passo-titulo"></h2>
+            <p id="f3d-passo-texto"></p>
+            <div class="f3d-nav">
+              <button class="botao secundario" id="f3d-ant">‹ Voltar</button>
+              <button class="botao" id="f3d-prox">Próximo ›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ficha-bloco">
+          <h2><span class="faixa">Pratique</span></h2>
+          <div id="atividades-area"></div>
+        </div>
+
+        <div class="botoes ficha-links">
+          <a class="botao" href="flashcards.html?b=1ano-ciclo-celular">Flashcards: Ciclo celular e interfase</a>
+          <a class="botao secundario" href="mapas.html?m=1ano-ciclo-celular">Mapa mental: Ciclo celular e interfase</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="application/json" id="atividades">
+  {
+    "ordenar": {
+      "titulo": "As etapas do ciclo",
+      "instrucao": "Ordene as etapas, a partir do nascimento da célula.",
+      "etapas": [
+        "G1: a célula cresce e produz proteínas",
+        "S: o DNA é duplicado",
+        "G2: a célula confere o DNA e se prepara",
+        "Mitose: os cromossomos são distribuídos",
+        "Citocinese: o citoplasma se divide"
+      ]
+    },
+    "perguntas": [
+      {
+        "p": "O DNA é duplicado no período",
+        "opcoes": [
+          "S",
+          "G1",
+          "G2",
+          "G0"
+        ],
+        "certa": 0,
+        "explica": "S vem de síntese (de DNA)."
+      },
+      {
+        "p": "Uma célula humana em G2 tem",
+        "opcoes": [
+          "46 cromossomos e 92 cromátides",
+          "92 cromossomos e 92 cromátides",
+          "23 cromossomos e 46 cromátides",
+          "46 cromossomos e 46 cromátides"
+        ],
+        "certa": 0,
+        "explica": "O S dobra as cromátides, não os cromossomos."
+      },
+      {
+        "p": "Cada molécula de DNA formada na duplicação tem",
+        "opcoes": [
+          "Uma fita antiga e uma nova",
+          "Duas fitas novas",
+          "Duas fitas antigas",
+          "Uma fita de DNA e uma de RNA"
+        ],
+        "certa": 0,
+        "explica": "Por isso a duplicação é semiconservativa."
+      },
+      {
+        "p": "A maioria dos neurônios fica em",
+        "opcoes": [
+          "G0",
+          "S",
+          "G2",
+          "Mitose"
+        ],
+        "certa": 0,
+        "explica": "Estão fora do ciclo, mas vivos e ativos."
+      }
+    ]
+  }
+  </script>
+  <script type="importmap">
+  { "imports": { "three": "./assets/vendor/three/three.module.min.js", "three/addons/": "./assets/vendor/three/" } }
+  </script>
+  <script src="assets/js/site.js?v=202612181345"></script>
+  <script src="assets/js/fichas/atividades.js?v=202612181345"></script>
+  <script type="module" src="assets/js/fichas/ciclo-celular.js?v=202612181345"></script>
+</body>
+</html>

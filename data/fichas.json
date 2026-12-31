@@ -601,6 +601,132 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "ciclo-celular",
+      "titulo": "O relógio da célula",
+      "serie": "1ano",
+      "tema": "divisao-celular",
+      "pagina": "ficha-ciclo-celular.html",
+      "capa": "ciclo-celular/ciclo.svg",
+      "descricao": "Gire o ciclo celular, veja o DNA se duplicar no período S, acompanhe os pontos de checagem e descubra o que acontece quando o controle falha.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "mitose-meiose",
+      "titulo": "Mitose e meiose em movimento",
+      "serie": "1ano",
+      "tema": "divisao-celular",
+      "pagina": "ficha-mitose-meiose.html",
+      "capa": "mitose-meiose/anafase.svg",
+      "descricao": "Mova os cromossomos: acompanhe cada fase da mitose, veja o crossing-over acontecer e compare com as duas divisões da meiose.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "gametogenese",
+      "titulo": "Do cito ao gameta",
+      "serie": "1ano",
+      "tema": "embriologia",
+      "pagina": "ficha-gametogenese.html",
+      "capa": "reproducao/gametas.svg",
+      "descricao": "Veja um espermatócito gerar quatro espermatozoides e um ovócito gerar um só óvulo, abra os dois gametas em 3D e compare clones com filhos da reprodução sexuada.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "ciclo-menstrual",
+      "titulo": "O ciclo menstrual em 3D",
+      "serie": "1ano",
+      "tema": "embriologia",
+      "pagina": "ficha-ciclo-menstrual.html",
+      "capa": "reproducao-humana/utero.svg",
+      "descricao": "Explore útero, tubas e ovários em 3D e acompanhe os 28 dias do ciclo: folículo, ovulação, corpo lúteo, endométrio e hormônios.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "embriao",
+      "titulo": "Do zigoto ao embrião",
+      "serie": "1ano",
+      "tema": "embriologia",
+      "pagina": "ficha-embriao.html",
+      "capa": "embriologia/morula.svg",
+      "descricao": "Acompanhe em 3D a segmentação, a mórula, a blástula, a gastrulação e a formação do tubo neural, com os três folhetos em cores diferentes.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "pele",
+      "titulo": "A pele em camadas",
+      "serie": "1ano",
+      "tema": "histologia",
+      "pagina": "ficha-pele.html",
+      "capa": "tecido-epitelial/pele.svg",
+      "descricao": "Corte um bloco de pele em 3D: explore epiderme, derme, hipoderme, pelos e glândulas e veja a renovação das células, o suor e os graus de queimadura.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "osso",
+      "titulo": "O osso por dentro",
+      "serie": "1ano",
+      "tema": "histologia",
+      "pagina": "ficha-osso.html",
+      "capa": "tecido-conjuntivo/osteon.svg",
+      "descricao": "Abra um osso longo em 3D: veja o osso compacto, o esponjoso, a medula e o ósteon, e acompanhe osteoclastos e osteoblastos na remodelação.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "sangue",
+      "titulo": "Viagem por um vaso sanguíneo",
+      "serie": "1ano",
+      "tema": "histologia",
+      "pagina": "ficha-sangue.html",
+      "capa": "sangue/hemacia.svg",
+      "descricao": "Entre em um vaso em 3D: veja hemácias, leucócitos e plaquetas em movimento, a troca de oxigênio, a diapedese e a formação de um coágulo.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "sinapse-contracao",
+      "titulo": "Da sinapse à contração",
+      "serie": "1ano",
+      "tema": "histologia",
+      "pagina": "ficha-sinapse-contracao.html",
+      "capa": "muscular-nervoso/neuronio.svg",
+      "descricao": "Dispare um impulso em 3D: ele percorre o axônio, libera neurotransmissores na sinapse e faz o sarcômero encurtar.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

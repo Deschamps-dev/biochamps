@@ -830,6 +830,114 @@
       "capa": "materiais/capas/3ano-evolucao-humana-apostila.jpg",
       "paginas": 12,
       "data": "2026-12-21"
+    },
+    {
+      "id": "1ano-ciclo-celular-apostila",
+      "titulo": "Apostila: Ciclo celular e interfase",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "divisao-celular",
+      "descricao": "Por que as células se dividem, etapas do ciclo celular, interfase (G1, S e G2), G0, duplicação semiconservativa do DNA, gráfico da quantidade de DNA, pontos de checagem, morte celular programada e câncer, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-ciclo-celular-apostila.pdf",
+      "capa": "materiais/capas/1ano-ciclo-celular-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "1ano-mitose-meiose-apostila",
+      "titulo": "Apostila: Mitose e meiose",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "divisao-celular",
+      "descricao": "Cromossomos homólogos, fuso mitótico, fases da mitose, citocinese animal e vegetal, meiose I e II, crossing-over, erros na separação dos cromossomos, divisão binária, comparação entre os processos e variabilidade genética, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-mitose-meiose-apostila.pdf",
+      "capa": "materiais/capas/1ano-mitose-meiose-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "1ano-reproducao-apostila",
+      "titulo": "Apostila: Reprodução e gametogênese",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "embriologia",
+      "descricao": "Reprodução assexuada (divisão binária, brotamento, fragmentação, esporulação), reprodução sexuada, partenogênese, poliembrionia, tipos de fecundação e de desenvolvimento, espermatogênese, ovogênese e estrutura dos gametas, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-reproducao-apostila.pdf",
+      "capa": "materiais/capas/1ano-reproducao-apostila.jpg",
+      "paginas": 13,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "1ano-reproducao-humana-apostila",
+      "titulo": "Apostila: Reprodução humana",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "embriologia",
+      "descricao": "Sistemas genitais masculino e feminino, puberdade e hormônios, ciclo menstrual, diversidade e respeito, métodos contraceptivos disponíveis no SUS, infecções sexualmente transmissíveis, vacinação e prevenção, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-reproducao-humana-apostila.pdf",
+      "capa": "materiais/capas/1ano-reproducao-humana-apostila.jpg",
+      "paginas": 13,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "1ano-embriologia-apostila",
+      "titulo": "Apostila: Embriologia",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "embriologia",
+      "descricao": "Fecundação, tipos de ovos, segmentação, mórula, blástula, gástrula, nêurula, folhetos embrionários, celoma e blastóporo, anexos embrionários, desenvolvimento humano, placenta, gêmeos e células-tronco, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-embriologia-apostila.pdf",
+      "capa": "materiais/capas/1ano-embriologia-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "1ano-tecido-epitelial-apostila",
+      "titulo": "Apostila: Tecido epitelial",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "histologia",
+      "descricao": "Os quatro tecidos animais, características dos epitélios, junções celulares, epitélios de revestimento, glândulas exócrinas, endócrinas e mistas, tipos de secreção, camadas da pele, melanina e primeiros socorros em queimaduras, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-tecido-epitelial-apostila.pdf",
+      "capa": "materiais/capas/1ano-tecido-epitelial-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "1ano-tecido-conjuntivo-apostila",
+      "titulo": "Apostila: Tecidos conjuntivos",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "histologia",
+      "descricao": "Matriz extracelular, células e fibras do conjuntivo, tecido propriamente dito, adiposo, cartilaginoso e ósseo, ossificação, remodelação e osteoporose, cicatrização e primeiros socorros em fraturas, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-tecido-conjuntivo-apostila.pdf",
+      "capa": "materiais/capas/1ano-tecido-conjuntivo-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "1ano-sangue-apostila",
+      "titulo": "Apostila: Sangue e tecido hematopoético",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "histologia",
+      "descricao": "Composição do sangue, plasma, hemácias, leucócitos, plaquetas, medula óssea e hematopoese, coagulação, leitura do hemograma, anemias, leucemia, sistema linfático, doação de sangue e primeiros socorros em sangramentos, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-sangue-apostila.pdf",
+      "capa": "materiais/capas/1ano-sangue-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "1ano-muscular-nervoso-apostila",
+      "titulo": "Apostila: Tecidos muscular e nervoso",
+      "tipo": "Apostila",
+      "serie": "1ano",
+      "tema": "histologia",
+      "descricao": "Músculos estriado esquelético, estriado cardíaco e liso, sarcômero e contração, fibras lentas e rápidas, neurônio e glia, impulso nervoso, sinapse e neurotransmissores, efeito das drogas no sistema nervoso e primeiros socorros em convulsão e parada cardíaca, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/1ano-muscular-nervoso-apostila.pdf",
+      "capa": "materiais/capas/1ano-muscular-nervoso-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-31"
     }
   ]
 }

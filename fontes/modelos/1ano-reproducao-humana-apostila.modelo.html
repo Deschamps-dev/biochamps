@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Reprodução humana · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:utero}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:33pt">Reprodução humana</h1>
+    <div class="barra">Corpo, hormônios, prevenção e cuidado</div>
+    <p class="sub">Sistemas genitais, puberdade, ciclo menstrual, métodos contraceptivos e prevenção das infecções sexualmente transmissíveis.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Puberdade: o corpo em mudança</li>
+    <li>Sistema genital masculino</li>
+    <li>Sistema genital feminino</li>
+    <li>Ciclo menstrual</li>
+    <li>Sexualidade, diversidade e respeito</li>
+    <li>Métodos contraceptivos</li>
+    <li>Infecções sexualmente transmissíveis</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Revise <strong>Reprodução e gametogênese</strong> antes de começar. Este é um assunto de <strong>saúde</strong>: dúvidas pessoais podem ser levadas a uma Unidade Básica de Saúde, onde o atendimento a adolescentes é gratuito e sigiloso. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Puberdade: o corpo em mudança</h2></div>
+  <p>A <strong>puberdade</strong> é a fase em que o corpo se torna capaz de se reproduzir. A <strong>adolescência</strong> é mais ampla: inclui também mudanças emocionais e sociais. A idade de início varia de pessoa para pessoa, e essa variação é normal.</p>
+  <p>Tudo começa no cérebro:</p>
+  <ol class="etapas">
+    <li>O <strong>hipotálamo</strong> passa a liberar pulsos do hormônio <strong>GnRH</strong>.</li>
+    <li>O GnRH estimula a <strong>hipófise</strong> a liberar <strong>FSH</strong> e <strong>LH</strong>, as gonadotrofinas.</li>
+    <li>O FSH e o LH estimulam as <strong>gônadas</strong> (ovários e testículos) a amadurecer gametas e a produzir <strong>hormônios sexuais</strong>.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte ">{{svg:hormonios}}</div>
+    <div class="leg"><strong>Eixo hormonal.</strong> Hipotálamo e hipófise comandam as gônadas. Os hormônios das gônadas, por sua vez, regulam o cérebro por retroalimentação.</div>
+  </div>
+  <table><thead><tr><th style="width:26%">Hormônio</th><th style="width:22%">Onde é produzido</th><th>Principais efeitos</th></tr></thead><tbody>
+      <tr><td>FSH</td><td>Hipófise</td><td>Amadurece os folículos nos ovários; estimula a espermatogênese</td></tr>
+      <tr><td>LH</td><td>Hipófise</td><td>Provoca a <strong>ovulação</strong>; estimula a produção de <strong>testosterona</strong></td></tr>
+      <tr><td>Estrogênios</td><td>Ovários</td><td>Desenvolvimento das mamas; crescimento do <strong>endométrio</strong></td></tr>
+      <tr><td>Progesterona</td><td>Ovários (corpo lúteo) e placenta</td><td>Mantém o <strong>endométrio</strong> preparado para a gravidez</td></tr>
+      <tr><td>Testosterona</td><td>Testículos (células intersticiais)</td><td>Espermatogênese; pelos, voz grave, massa muscular</td></tr>
+    </tbody></table>
+  <p>Pelos, mamas, mudança de voz e aumento da oleosidade da pele são <strong>características sexuais secundárias</strong>. A primeira menstruação chama-se <strong>menarca</strong>.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Ovários e testículos produzem <strong>os dois grupos</strong> de hormônios, em quantidades diferentes. A testosterona também existe no corpo das mulheres, e os estrogênios, no dos homens. Não há hormônio exclusivo de um sexo.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Sistema genital masculino</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:masculino}}</div>
+    <div class="leg"><strong>Caminho do espermatozoide.</strong> Testículo, epidídimo, ducto deferente, ducto ejaculatório e uretra. As glândulas anexas produzem os líquidos do sêmen.</div>
+  </div>
+  <table><thead><tr><th style="width:30%">Estrutura</th><th>Função</th></tr></thead><tbody>
+      <tr><td>Testículos</td><td>Produzem <strong>espermatozoides</strong> (túbulos seminíferos) e <strong>testosterona</strong> (células intersticiais ou de Leydig)</td></tr>
+      <tr><td>Escroto</td><td>Bolsa de pele que mantém os testículos um pouco <strong>abaixo</strong> da temperatura do corpo</td></tr>
+      <tr><td>Epidídimo</td><td>Armazena e <strong>amadurece</strong> os espermatozoides, que ganham mobilidade</td></tr>
+      <tr><td>Ductos deferentes</td><td>Levam os espermatozoides até a região da próstata</td></tr>
+      <tr><td>Glândulas seminais</td><td>Líquido com <strong>frutose</strong>, fonte de energia; formam a maior parte do sêmen</td></tr>
+      <tr><td>Próstata</td><td>Secreção que ajuda na mobilidade e na sobrevivência dos espermatozoides</td></tr>
+      <tr><td>Glândulas bulbouretrais</td><td>Líquido que limpa e lubrifica a <strong>uretra</strong></td></tr>
+      <tr><td>Pênis</td><td>Órgão por onde passa a <strong>uretra</strong>, comum à urina e ao sêmen</td></tr>
+    </tbody></table>
+  <p><strong>Sêmen</strong> (ou esperma) é o conjunto de espermatozoides e secreções das glândulas.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Por que os testículos ficam fora do abdome? Porque a <strong>espermatogênese</strong> exige temperatura cerca de 2 °C <strong>menor</strong> que a do corpo. A <strong>criptorquidia</strong>, em que o testículo não desce para o escroto, deve ser tratada cedo, pois pode causar infertilidade.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Sistema genital feminino</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:utero}}</div>
+    <div class="leg"><strong>Órgãos internos.</strong> Ovários, tubas uterinas, útero e vagina. A fecundação costuma ocorrer na tuba; o desenvolvimento do embrião, no útero.</div>
+  </div>
+  <table><thead><tr><th style="width:26%">Estrutura</th><th>Função</th></tr></thead><tbody>
+      <tr><td>Ovários</td><td>Amadurecem os <strong>ovócitos</strong> e produzem <strong>estrogênios</strong> e <strong>progesterona</strong></td></tr>
+      <tr><td>Tubas uterinas</td><td>Captam o ovócito; é onde costuma ocorrer a <strong>fecundação</strong>. Os cílios ajudam a levar o embrião ao útero</td></tr>
+      <tr><td>Útero</td><td>Abriga o embrião e o feto. Tem o <strong>miométrio</strong> (músculo) e o <strong>endométrio</strong> (revestimento interno)</td></tr>
+      <tr><td>Colo do útero</td><td>Parte inferior do útero, que se abre na vagina e se dilata no parto normal</td></tr>
+      <tr><td>Vagina</td><td>Canal que liga o útero ao exterior; via do parto normal e da saída da menstruação</td></tr>
+      <tr><td>Vulva</td><td>Parte externa: lábios maiores e menores, clitóris e as aberturas da uretra e da vagina</td></tr>
+    </tbody></table>
+  <p>No corpo feminino, a <strong>uretra</strong> (urina) e a <strong>vagina</strong> têm aberturas <strong>separadas</strong>. No masculino, a uretra serve aos dois sistemas.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Vagina não é vulva.</strong> A vulva é a parte externa; a vagina é o canal interno. Usar os nomes corretos ajuda a descrever sintomas a um profissional de saúde e a reconhecer e denunciar situações de abuso. O <strong>Disque 100</strong> recebe denúncias, inclusive anônimas.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Ciclo menstrual</h2></div>
+  <p>O ciclo menstrual prepara o corpo para uma possível gravidez. Ele vai do <strong>primeiro dia da menstruação</strong> até a véspera da menstruação seguinte. O modelo de <strong>28 dias</strong> é uma média: ciclos um pouco mais curtos ou mais longos são comuns, sobretudo nos primeiros anos depois da menarca.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:calendario}}</div>
+    <div class="leg"><strong>O ciclo-modelo de 28 dias.</strong> O dia 1 é o primeiro dia de menstruação. A ovulação ocorre por volta do dia 14.</div>
+  </div>
+  <table><thead><tr><th style="width:24%">Momento</th><th style="width:26%">No ovário</th><th style="width:24%">Hormônio em destaque</th><th>No útero</th></tr></thead><tbody>
+      <tr><td>Dias 1 a 5</td><td>Folículos começam a crescer</td><td>FSH</td><td><strong>Menstruação</strong>: o endométrio descama</td></tr>
+      <tr><td>Dias 6 a 13</td><td>Um folículo se destaca</td><td><strong>Estrogênios</strong> em alta</td><td>Endométrio cresce</td></tr>
+      <tr><td>Dia 14</td><td><strong>Ovulação</strong></td><td><strong>Pico de LH</strong></td><td>Endométrio já espesso</td></tr>
+      <tr><td>Dias 15 a 28</td><td>Folículo vira <strong>corpo lúteo</strong></td><td><strong>Progesterona</strong> em alta</td><td>Endométrio mantido e rico em vasos</td></tr>
+    </tbody></table>
+  <h3>E depois?</h3>
+  <ul class="marcadores">
+    <li><strong>Sem fecundação</strong>: o corpo lúteo regride, a progesterona e os estrogênios <strong>caem</strong> e o endométrio descama. É a menstruação.</li>
+    <li><strong>Com gravidez</strong>: o embrião produz <strong>hCG</strong>, que mantém o corpo lúteo ativo. A progesterona continua alta e não há menstruação. O <strong>hCG</strong> é o hormônio detectado nos <strong>testes de gravidez</strong>.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Para ler gráficos de ciclo, procure primeiro o <strong>pico de LH</strong>: a ovulação vem logo depois. Depois observe a <strong>progesterona</strong>: ela só sobe <strong>após</strong> a ovulação. Se ela continua alta depois do dia 28, houve gravidez.</p>
+  </div>
+  <h3>Período fértil</h3>
+  <p>O ovócito vive cerca de <strong>24 horas</strong> após a ovulação. Já os espermatozoides podem sobreviver até <strong>5 dias</strong> no corpo feminino. Por isso, o período fértil inclui os dias <strong>antes</strong> da ovulação e o próprio dia dela. Em ciclos irregulares, é difícil prever essa data, o que torna a "tabelinha" pouco confiável.</p>
+  <h3>Menopausa</h3>
+  <p>É a última menstruação, confirmada depois de 12 meses sem menstruar. Ocorre, em geral, entre os 45 e os 55 anos, quando os folículos ovarianos se esgotam.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>A <strong>cólica</strong> é causada pela contração do miométrio, estimulada por substâncias chamadas prostaglandinas. Cólica muito forte, que impede de estudar ou trabalhar, <strong>não é normal</strong> e merece avaliação: pode ser sinal de <strong>endometriose</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Sexualidade, diversidade e respeito</h2></div>
+  <p>A sexualidade humana vai além da reprodução. Envolve afeto, identidade, cultura e valores. Alguns conceitos ajudam a conversar com respeito:</p>
+  <table><thead><tr><th style="width:30%">Conceito</th><th>Significado</th></tr></thead><tbody>
+      <tr><td>Sexo biológico</td><td>Conjunto de características do corpo: cromossomos, gônadas, hormônios e genitais</td></tr>
+      <tr><td>Identidade de gênero</td><td>Como a pessoa se reconhece: mulher, homem ou outra identidade</td></tr>
+      <tr><td>Orientação sexual</td><td>Por quem a pessoa sente atração afetiva ou sexual</td></tr>
+      <tr><td>Intersexo</td><td>Pessoa que nasce com características sexuais que não se encaixam nas definições típicas de masculino ou feminino</td></tr>
+    </tbody></table>
+  <p>Orientação sexual e identidade de gênero <strong>não são doenças</strong>. A Organização Mundial da Saúde retirou a homossexualidade da lista de doenças em <strong>1990</strong>. No Brasil, em <strong>2019</strong>, o Supremo Tribunal Federal enquadrou a homofobia e a transfobia na lei dos crimes de racismo.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Consentimento</strong> é um acordo livre, claro e que pode ser retirado a qualquer momento. No Brasil, qualquer ato sexual com menor de <strong>14 anos</strong> é crime de <strong>estupro de vulnerável</strong>, mesmo que se diga que houve consentimento. Quem precisa de ajuda pode procurar um adulto de confiança, a escola, uma unidade de saúde ou ligar para o <strong>Disque 100</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Métodos contraceptivos</h2></div>
+  <p>Os métodos evitam a gravidez de formas diferentes. A escolha deve ser feita com um <strong>profissional de saúde</strong>, porque depende da saúde e da rotina de cada pessoa.</p>
+  <div class="figs3">
+    <div><div class="arte">{{svg:preservativo}}</div><strong>Barreira</strong>impede o encontro dos gametas</div>
+    <div><div class="arte">{{svg:pilula}}</div><strong>Hormonal</strong>inibe a ovulação</div>
+    <div><div class="arte">{{svg:calendario}}</div><strong>Comportamental</strong>evita os dias férteis e falha muito</div>
+  </div>
+  <table><thead><tr><th style="width:27%">Método</th><th>Como age</th><th>Protege de ISTs?</th></tr></thead><tbody>
+      <tr><td>Preservativo externo ou interno</td><td><strong>Barreira</strong>: impede o contato dos espermatozoides com o ovócito</td><td><strong>Sim</strong></td></tr>
+      <tr><td>Pílula combinada e injetáveis</td><td>Hormônios que <strong>inibem a ovulação</strong> e espessam o muco do colo do útero</td><td>Não</td></tr>
+      <tr><td>Minipílula</td><td>Só progestagênio: espessa o muco e pode inibir a ovulação</td><td>Não</td></tr>
+      <tr><td>Implante de etonogestrel</td><td>Bastão sob a pele do braço; dura até <strong>3 anos</strong> e inibe a ovulação</td><td>Não</td></tr>
+      <tr><td>DIU de cobre</td><td>O cobre prejudica os espermatozoides e <strong>impede a fecundação</strong></td><td>Não</td></tr>
+      <tr><td>Laqueadura</td><td>Interrompe as <strong>tubas uterinas</strong></td><td>Não</td></tr>
+      <tr><td>Vasectomia</td><td>Interrompe os <strong>ductos deferentes</strong></td><td>Não</td></tr>
+      <tr><td>Tabelinha e coito interrompido</td><td>Dependem do comportamento; <strong>falham com frequência</strong></td><td>Não</td></tr>
+    </tbody></table>
+  <p>Todos os métodos da tabela, exceto os comportamentais, são oferecidos de graça pelo <strong>SUS</strong>. Pela Lei 14.443/2022, a laqueadura e a vasectomia podem ser feitas a partir dos <strong>21 anos</strong>, ou antes disso por quem tem pelo menos dois filhos vivos, sem necessidade de autorização do cônjuge.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Vasectomia não impede a ejaculação nem reduz a testosterona.</strong> O sêmen continua a ser produzido, mas sem espermatozoides. Do mesmo modo, a <strong>laqueadura não interrompe a menstruação</strong>, pois os ovários e o útero continuam funcionando.</p>
+  </div>
+  <h3>Contracepção de emergência</h3>
+  <p>A chamada "pílula do dia seguinte" age principalmente <strong>adiando ou inibindo a ovulação</strong>. É para <strong>emergências</strong>, como falha do preservativo ou violência sexual, e deve ser tomada <strong>o quanto antes</strong>. Ela não interrompe uma gravidez já existente, não protege de ISTs e não substitui os métodos regulares.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Dupla proteção</strong>: só o <strong>preservativo</strong> protege, ao mesmo tempo, da gravidez e das ISTs. O ideal é combiná-lo com outro método. Nunca se usam dois preservativos juntos, pois o atrito facilita o rompimento.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Infecções sexualmente transmissíveis</h2></div>
+  <p>O termo <strong>IST</strong> substituiu "DST" porque uma pessoa pode ter e transmitir a <strong>infecção sem apresentar sintomas</strong>. As ISTs passam principalmente por relação sexual sem preservativo. Algumas também passam pelo sangue ou da mãe para o bebê.</p>
+  <table><thead><tr><th style="width:20%">Infecção</th><th style="width:24%">Agente</th><th>Sinais mais comuns</th><th>Tratamento</th></tr></thead><tbody>
+      <tr><td>Sífilis</td><td>Bactéria <em>Treponema pallidum</em></td><td>Ferida sem dor que <strong>some sozinha</strong>; depois, manchas na pele</td><td><strong>Cura</strong> com penicilina</td></tr>
+      <tr><td>Gonorreia</td><td>Bactéria <em>Neisseria gonorrhoeae</em></td><td>Corrimento e dor ao urinar; pode não ter sintomas</td><td><strong>Cura</strong> com antibiótico</td></tr>
+      <tr><td>Clamídia</td><td>Bactéria <em>Chlamydia trachomatis</em></td><td>Muitas vezes <strong>sem sintomas</strong>; pode causar infertilidade</td><td><strong>Cura</strong> com antibiótico</td></tr>
+      <tr><td>Tricomoníase</td><td>Protozoário <em>Trichomonas vaginalis</em></td><td>Corrimento e coceira</td><td><strong>Cura</strong> com antiparasitário</td></tr>
+      <tr><td>HPV</td><td>Vírus</td><td>Verrugas; alguns tipos causam <strong>câncer</strong> de colo do útero, pênis, ânus e garganta</td><td>Tratam-se as lesões; há <strong>vacina</strong></td></tr>
+      <tr><td>Herpes genital</td><td>Vírus</td><td>Pequenas bolhas que voltam de tempos em tempos</td><td>Controle, sem cura</td></tr>
+      <tr><td>HIV</td><td>Vírus</td><td>Pode ficar anos sem sintomas; sem tratamento, causa a <strong>aids</strong></td><td>Controle com antirretrovirais</td></tr>
+      <tr><td>Hepatite B</td><td>Vírus</td><td>Muitas vezes silenciosa; atinge o fígado</td><td>Controle; há <strong>vacina</strong></td></tr>
+    </tbody></table>
+  <p>A <strong>pediculose pubiana</strong> ("chato") é causada por um <strong>inseto</strong>, o piolho <em>Phthirus pubis</em>, e tem tratamento simples.</p>
+  <h3>Sífilis: por que a ferida que some engana</h3>
+  <ol class="etapas">
+    <li><strong>Primária</strong>: ferida (cancro duro), em geral única e indolor, no local da infecção. Some sem tratamento, mas a bactéria <strong>continua no corpo</strong>.</li>
+    <li><strong>Secundária</strong>: manchas pelo corpo, inclusive nas palmas das mãos e plantas dos pés.</li>
+    <li><strong>Latente</strong>: sem sinais, só detectada por exame.</li>
+    <li><strong>Terciária</strong>: anos depois, pode afetar coração, sistema nervoso e ossos.</li>
+  </ol>
+  <p>Na gravidez, a sífilis pode passar para o bebê (<strong>sífilis congênita</strong>). Por isso o teste faz parte do <strong>pré-natal</strong>. Quem já teve sífilis pode se infectar <strong>de novo</strong>.</p>
+  <h3>HIV não é aids</h3>
+  <p><strong>HIV</strong> é o vírus, que ataca os linfócitos <strong>T CD4</strong>. <strong>Aids</strong> é a doença que surge quando a defesa do corpo fica muito comprometida. Com o tratamento, gratuito no SUS, a pessoa vive bem. Quem mantém a carga viral <strong>indetectável não transmite</strong> o HIV por via sexual.</p>
+  <p>Não se pega HIV por abraço, beijo no rosto, talheres, piscina ou picada de mosquito.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:escudo}}</div>
+    <div class="leg"><strong>Prevenção combinada.</strong> Preservativo, vacinas, testes, tratamento, PrEP e PEP. Cada pessoa pode combinar as estratégias mais adequadas.</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Vacina contra o HPV</strong>: no SUS, dose única para meninas e meninos de <strong>9 a 14 anos</strong>. Há esquemas especiais para outros grupos.</li>
+    <li><strong>Vacina contra a hepatite B</strong>: disponível para todas as idades.</li>
+    <li><strong>Testes rápidos</strong> de HIV, sífilis e hepatites B e C: gratuitos e sigilosos no SUS.</li>
+    <li><strong>PEP</strong>: medicamentos tomados em até <strong>72 horas</strong> após uma situação de risco para o HIV. <strong>PrEP</strong>: tomados antes, por quem tem maior exposição.</li>
+  </ul>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>GnRH → FSH e LH → gônadas → hormônios sexuais</strong>: é o que dispara a puberdade.</li>
+      <li>Testículos: espermatozoides e <strong>testosterona</strong>. Ovários: ovócitos, <strong>estrogênios</strong> e <strong>progesterona</strong>.</li>
+      <li>Fecundação costuma ocorrer na <strong>tuba uterina</strong>; o embrião se implanta no <strong>endométrio</strong>.</li>
+      <li><strong>Pico de LH</strong> → ovulação. <strong>Corpo lúteo</strong> → progesterona. Queda hormonal → menstruação.</li>
+      <li><strong>hCG</strong>: hormônio do embrião, detectado no teste de gravidez.</li>
+      <li><strong>Só o preservativo</strong> protege da gravidez <strong>e</strong> das ISTs.</li>
+      <li>Vasectomia: ductos deferentes. Laqueadura: tubas uterinas. Nenhuma altera a produção de hormônios.</li>
+      <li><strong>Bacterianas</strong> (sífilis, gonorreia, clamídia) têm <strong>cura</strong>. HIV e herpes têm <strong>controle</strong>.</li>
+      <li><strong>HPV e hepatite B</strong> têm <strong>vacina</strong>. HIV é o vírus; aids é a doença.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span><span class="fonte">(UEPA, adaptada)</span> O hormônio responsável pelo aparecimento de pelos no rosto, pela voz mais grave e pelo aumento da massa muscular na puberdade masculina é</p>
+    <ol class="longas"><li>a) o FSH, produzido nos testículos.</li><li>b) a progesterona, produzida na próstata.</li><li>c) a testosterona, produzida nas células intersticiais dos testículos.</li><li>d) o hCG, produzido na hipófise.</li><li>e) o estrogênio, produzido no epidídimo.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Os testículos ficam no escroto, fora da cavidade abdominal, porque</p>
+    <ol class="longas"><li>a) a produção de espermatozoides exige temperatura um pouco menor que a do corpo.</li><li>b) a testosterona só é produzida no frio.</li><li>c) o sêmen precisa ser resfriado antes da ejaculação.</li><li>d) a urina passa pelos testículos.</li><li>e) não há espaço no abdome dos adultos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Em um ciclo de 28 dias, a dosagem hormonal mostrou um pico de LH. O evento que ocorre logo em seguida é</p>
+    <ol><li>a) a menstruação.</li><li>b) a menopausa.</li><li>c) a implantação do embrião.</li><li>d) a ovulação.</li><li>e) a descamação do endométrio.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>A menstruação é provocada diretamente</p>
+    <ol class="longas"><li>a) pelo aumento da progesterona.</li><li>b) pela queda da progesterona e dos estrogênios, após a regressão do corpo lúteo.</li><li>c) pelo pico de LH.</li><li>d) pela produção de hCG.</li><li>e) pela fecundação do ovócito.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Um teste de farmácia deu positivo para gravidez. O hormônio detectado foi</p>
+    <ol><li>a) o FSH.</li><li>b) o LH.</li><li>c) a testosterona.</li><li>d) a progesterona.</li><li>e) o hCG.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span><span class="fonte">(UECE, adaptada)</span> Após a vasectomia, o homem</p>
+    <ol class="longas"><li>a) deixa de produzir testosterona.</li><li>b) continua a ejacular, mas o sêmen não contém espermatozoides.</li><li>c) não tem mais ereção.</li><li>d) deixa de produzir sêmen.</li><li>e) fica protegido das ISTs.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Um casal quer evitar a gravidez e, ao mesmo tempo, reduzir o risco de infecções sexualmente transmissíveis. O método que atende sozinho aos dois objetivos é</p>
+    <ol><li>a) o preservativo.</li><li>b) o DIU de cobre.</li><li>c) a pílula combinada.</li><li>d) o implante hormonal.</li><li>e) a tabelinha.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span><span class="fonte">(UEPA, adaptada)</span> A vacinação de meninas e meninos contra o HPV tem como principal objetivo prevenir</p>
+    <ol class="longas"><li>a) a sífilis congênita.</li><li>b) a gravidez na adolescência.</li><li>c) a aids.</li><li>d) verrugas genitais e cânceres, como o de colo do útero.</li><li>e) a gonorreia resistente.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Uma pessoa teve uma ferida genital indolor, que desapareceu sozinha em poucas semanas. Ela não procurou atendimento. Sobre o caso, é correto afirmar que</p>
+    <ol class="longas"><li>a) o desaparecimento da ferida comprova a cura.</li><li>b) pode ser sífilis, causada por um vírus sem cura.</li><li>c) pode ser sífilis, e a bactéria permanece no organismo se não houver tratamento.</li><li>d) só há risco de transmissão enquanto a ferida existir.</li><li>e) quem já teve a doença fica imune.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Sobre HIV e aids, assinale a alternativa correta.</p>
+    <ol class="longas"><li>a) Todo portador de HIV tem aids.</li><li>b) O HIV é transmitido por abraço e talheres.</li><li>c) O tratamento elimina o vírus do organismo.</li><li>d) O HIV ataca principalmente as hemácias.</li><li>e) Quem faz tratamento e tem carga viral indetectável não transmite o vírus por via sexual.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Explique por que a "tabelinha" é um método pouco confiável, considerando a sobrevivência dos gametas e a variação dos ciclos.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Por que a sigla IST passou a ser usada no lugar de DST? Relacione sua resposta à importância da testagem.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. C.</strong> As células intersticiais (de Leydig), estimuladas pelo LH, produzem testosterona, que desenvolve as características sexuais secundárias masculinas.</div>
+  <div class="item"><strong>2. A.</strong> Temperaturas mais altas prejudicam a espermatogênese. Por isso a criptorquidia não tratada pode causar infertilidade.</div>
+  <div class="item"><strong>3. D.</strong> O pico de LH rompe o folículo maduro e libera o ovócito II. O folículo restante se transforma em corpo lúteo.</div>
+  <div class="item"><strong>4. B.</strong> Sem os hormônios que mantinham o endométrio, ele descama. Se houver gravidez, o hCG mantém o corpo lúteo e a menstruação não ocorre.</div>
+  <div class="item"><strong>5. E.</strong> A gonadotrofina coriônica humana (hCG) é produzida pelos tecidos embrionários e aparece no sangue e na urina.</div>
+  <div class="item"><strong>6. B.</strong> A cirurgia interrompe os ductos deferentes. As glândulas seguem produzindo os líquidos do sêmen, e os hormônios chegam ao sangue normalmente. O preservativo continua necessário contra ISTs.</div>
+  <div class="item"><strong>7. A.</strong> O preservativo externo ou interno é barreira tanto para os espermatozoides quanto para os agentes infecciosos. Os demais não protegem de ISTs.</div>
+  <div class="item"><strong>8. D.</strong> Alguns tipos de HPV causam verrugas e outros estão ligados a cânceres de colo do útero, pênis, ânus e garganta. A vacina não protege de outras ISTs.</div>
+  <div class="item"><strong>9. C.</strong> O cancro duro some sem tratamento, mas o <em>Treponema pallidum</em> continua no corpo. A sífilis tem cura com penicilina, e a pessoa pode se reinfectar.</div>
+  <div class="item"><strong>10. E.</strong> O tratamento controla o vírus, protege os linfócitos T CD4 e impede a transmissão sexual quando a carga viral está indetectável, mas ainda não elimina o HIV do corpo.</div>
+  <div class="item"><strong>11.</strong> A tabelinha depende de prever a ovulação, cuja data varia entre pessoas e entre ciclos. Além disso, os espermatozoides podem sobreviver até cerca de 5 dias no corpo feminino e o ovócito, cerca de 24 horas, o que torna o período fértil maior que um único dia. Também não protege de ISTs.</div>
+  <div class="item"><strong>12.</strong> "Doença" sugere sinais visíveis, mas muitas infecções, como clamídia, HIV e sífilis latente, podem não ter sintomas e mesmo assim ser transmitidas. Por isso a testagem é importante: permite descobrir e tratar cedo, evitar complicações e interromper a transmissão.</div>
+  </div>
+</section>
+
+</body>
+</html>

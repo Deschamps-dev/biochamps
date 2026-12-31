@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Tecidos conjuntivos · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+  .questao .linhas { height: 14mm; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:osso}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:36pt">Tecidos conjuntivos</h1>
+    <div class="barra">Unir, sustentar, preencher e defender</div>
+    <p class="sub">Células e fibras do tecido conjuntivo, tecido adiposo, cartilagem, osso, cicatrização e primeiros socorros em fraturas.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que os conjuntivos têm em comum</li>
+    <li>Tecido conjuntivo propriamente dito</li>
+    <li>Tecido adiposo</li>
+    <li>Tecido cartilaginoso</li>
+    <li>Tecido ósseo</li>
+    <li>Crescimento, renovação e saúde dos ossos</li>
+    <li>Primeiros socorros: fraturas e entorses</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Compare sempre com o <strong>tecido epitelial</strong>: lá, células unidas e pouca matriz; aqui, <strong>células afastadas e muita matriz</strong>. O sangue também é conjuntivo, e tem uma apostila só para ele. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que os conjuntivos têm em comum</h2></div>
+  <p>Os <strong>tecidos conjuntivos</strong> ligam, sustentam, preenchem, nutrem e defendem. São muito diferentes entre si, da gordura ao osso e ao sangue, mas têm duas marcas em comum: <strong>células afastadas</strong> umas das outras e <strong>muita matriz extracelular</strong>. Eles se originam principalmente da <strong>mesoderme</strong>.</p>
+  <table><thead><tr><th style="width:28%">Aspecto</th><th>Epitelial</th><th>Conjuntivo</th></tr></thead><tbody>
+      <tr><td>Células</td><td>Unidas, justapostas</td><td>Afastadas, de vários tipos</td></tr>
+      <tr><td>Matriz extracelular</td><td>Muito pouca</td><td><strong>Abundante</strong></td></tr>
+      <tr><td>Vasos sanguíneos</td><td>Ausentes</td><td>Presentes, exceto na <strong>cartilagem</strong></td></tr>
+      <tr><td>Função geral</td><td>Revestir e secretar</td><td>Unir, sustentar, nutrir e defender</td></tr>
+    </tbody></table>
+  <h3>A matriz extracelular</h3>
+  <p>A <strong>matriz</strong> é formada pela <strong>substância fundamental</strong>, um gel rico em água, proteínas e açúcares, e por <strong>fibras</strong> de proteína:</p>
+  <ul class="marcadores">
+    <li><strong>Fibras colágenas</strong>: grossas e muito <strong>resistentes à tração</strong>. O colágeno é a proteína mais abundante do corpo dos mamíferos.</li>
+    <li><strong>Fibras elásticas</strong>: feitas principalmente de <strong>elastina</strong>; esticam e voltam ao tamanho original.</li>
+    <li><strong>Fibras reticulares</strong>: finas, de um tipo de colágeno; formam redes de sustentação em órgãos como baço, fígado e medula óssea.</li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Para fabricar colágeno estável, o corpo precisa de <strong>vitamina C</strong>. Sem ela surge o <strong>escorbuto</strong>, com sangramento nas gengivas e cicatrização ruim. A doença era comum em marinheiros, que passavam meses sem comer frutas frescas.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Tecido conjuntivo propriamente dito</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:conjuntivo}}</div>
+    <div class="leg"><strong>Tecido conjuntivo frouxo.</strong> Células dispersas em uma matriz com fibras colágenas (grossas) e elásticas (finas).</div>
+  </div>
+  <h3>Células principais</h3>
+  <table><thead><tr><th style="width:24%">Célula</th><th>Função</th></tr></thead><tbody>
+      <tr><td><strong>Fibroblasto</strong></td><td>Produz as <strong>fibras</strong> e a substância fundamental; atua na <strong>cicatrização</strong></td></tr>
+      <tr><td><strong>Macrófago</strong></td><td>Faz <strong>fagocitose</strong> de microrganismos e restos celulares; vem do <strong>monócito</strong> do sangue</td></tr>
+      <tr><td><strong>Mastócito</strong></td><td>Libera <strong>histamina</strong> e outras substâncias da inflamação e da alergia</td></tr>
+      <tr><td><strong>Plasmócito</strong></td><td>Produz <strong>anticorpos</strong>; vem do <strong>linfócito B</strong></td></tr>
+      <tr><td><strong>Adipócito</strong></td><td>Armazena gordura</td></tr>
+    </tbody></table>
+  <h3>Tipos</h3>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Frouxo</h4><ol><li>Fibras em <strong>pouca</strong> quantidade e muita substância fundamental.</li><li>Flexível, com muitos vasos.</li><li>Fica sob os epitélios e entre os órgãos: preenche e nutre.</li></ol></div>
+    <div class="ciclo g"><h4>Denso</h4><ol><li><strong>Muitas</strong> fibras colágenas.</li><li><strong>Não modelado</strong>: fibras em várias direções (derme).</li><li><strong>Modelado</strong>: fibras paralelas (<strong>tendões</strong> e <strong>ligamentos</strong>).</li></ol></div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Tendão</strong> liga <strong>músculo a osso</strong>. <strong>Ligamento</strong> liga <strong>osso a osso</strong>. As fibras paralelas dão grande resistência na direção em que o tecido é puxado. Como têm poucos vasos, tendões e ligamentos demoram a se recuperar.</p>
+  </div>
+  <h3>Inflamação e cicatrização</h3>
+  <ol class="etapas">
+    <li><strong>Coágulo</strong>: as plaquetas e a fibrina estancam o sangramento.</li>
+    <li><strong>Inflamação</strong>: a histamina dilata os vasos. A área fica <strong>vermelha, quente, inchada e dolorida</strong>, e as células de defesa chegam.</li>
+    <li><strong>Reparo</strong>: os <strong>fibroblastos</strong> produzem colágeno, novos vasos se formam e o epitélio se refaz.</li>
+    <li><strong>Remodelação</strong>: as fibras se reorganizam e forma-se a <strong>cicatriz</strong>.</li>
+  </ol>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Tecido adiposo</h2></div>
+  <p>O tecido adiposo é formado por <strong>adipócitos</strong>, células que guardam <strong>triglicerídeos</strong>.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:adiposo}}</div>
+    <div class="leg"><strong>Tecido adiposo branco.</strong> Uma grande gota de gordura ocupa a célula e empurra o núcleo para a borda.</div>
+  </div>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Tecido adiposo branco</h4><ol><li><strong>Uma grande gota</strong> de gordura por célula.</li><li>Reserva de energia, <strong>isolamento térmico</strong> e proteção contra choques.</li><li>Produz hormônios, como a <strong>leptina</strong>, que participa do controle da fome.</li></ol></div>
+    <div class="ciclo g"><h4>Tecido adiposo marrom</h4><ol><li><strong>Várias gotas</strong> pequenas e <strong>muitas mitocôndrias</strong>.</li><li>Gasta gordura para produzir <strong>calor</strong> (termogênese).</li><li>Comum em recém-nascidos e em mamíferos que hibernam.</li></ol></div>
+  </div>
+  <p>O tecido adiposo é necessário à saúde. O problema está no <strong>excesso</strong> e na distribuição: o acúmulo de gordura entre os órgãos do abdome aumenta o risco de diabetes tipo 2 e de doenças do coração.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A <strong>obesidade</strong> é uma doença com muitas causas: genéticas, hormonais, sociais e ambientais. Não é falta de força de vontade. Zombar do corpo de alguém é <strong>bullying</strong> e prejudica a saúde de quem sofre.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Tecido cartilaginoso</h2></div>
+  <p>A <strong>cartilagem</strong> é firme, mas flexível. Ela sustenta, dá forma e reduz o atrito nas articulações.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:cartilagem}}</div>
+    <div class="leg"><strong>Cartilagem.</strong> Os condrócitos ficam em pequenas cavidades, as lacunas, dentro de uma matriz firme.</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Condroblastos</strong>: produzem a matriz.</li>
+    <li><strong>Condrócitos</strong>: células maduras, dentro de <strong>lacunas</strong>; mantêm a matriz.</li>
+    <li><strong>Pericôndrio</strong>: camada de conjuntivo que envolve a maioria das cartilagens; tem vasos e as nutre por difusão.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A cartilagem <strong>não tem vasos sanguíneos, linfáticos nem nervos</strong>. Por isso recebe nutrientes por <strong>difusão</strong> e se <strong>regenera muito pouco</strong>. É a razão pela qual lesões no menisco e o desgaste das articulações são difíceis de tratar.</p>
+  </div>
+  <table><thead><tr><th style="width:22%">Tipo</th><th>Característica</th><th>Onde fica</th></tr></thead><tbody>
+      <tr><td><strong>Hialina</strong></td><td>A mais comum; colágeno fino</td><td>Septo nasal, traqueia, extremidades dos ossos, esqueleto do embrião</td></tr>
+      <tr><td><strong>Elástica</strong></td><td>Muitas fibras <strong>elásticas</strong>; flexível</td><td>Orelha externa e epiglote</td></tr>
+      <tr><td><strong>Fibrosa</strong></td><td>Muito colágeno; a mais <strong>resistente</strong></td><td>Discos intervertebrais e meniscos</td></tr>
+    </tbody></table>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Tubarões e raias têm o esqueleto formado por <strong>cartilagem</strong>. É por isso que são chamados de <strong>peixes cartilaginosos</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Tecido ósseo</h2></div>
+  <p>O <strong>osso</strong> é um tecido <strong>vivo</strong>, com vasos, nervos e renovação constante. Ele sustenta o corpo, protege órgãos, serve de alavanca para os músculos, armazena <strong>cálcio</strong> e <strong>fósforo</strong> e abriga a <strong>medula óssea</strong>.</p>
+  <h3>Do que é feito</h3>
+  <ul class="marcadores">
+    <li>Parte <strong>orgânica</strong>: principalmente <strong>colágeno</strong>. Dá <strong>flexibilidade</strong> e resistência à tração.</li>
+    <li>Parte <strong>mineral</strong>: cristais de fosfato de cálcio (<strong>hidroxiapatita</strong>). Dá <strong>rigidez</strong>.</li>
+  </ul>
+  <table><thead><tr><th style="width:24%">Célula</th><th>Função</th></tr></thead><tbody>
+      <tr><td><strong>Osteoblasto</strong></td><td><strong>Constrói</strong>: produz a matriz óssea</td></tr>
+      <tr><td><strong>Osteócito</strong></td><td><strong>Mantém</strong>: célula madura, presa em lacunas; comunica-se por canalículos</td></tr>
+      <tr><td><strong>Osteoclasto</strong></td><td><strong>Reabsorve</strong>: célula grande, com vários núcleos, que dissolve a matriz</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Para não esquecer: osteo<strong>B</strong>lasto <strong>B</strong>ota osso; osteo<strong>C</strong>lasto <strong>C</strong>ome osso; osteócito fica no meio, cuidando do que já existe.</p>
+  </div>
+  <h3>Compacto e esponjoso</h3>
+  <div class="fig">
+    <div class="arte ">{{svg:osteon}}</div>
+    <div class="leg"><strong>Ósteon (sistema de Havers).</strong> Lâminas de matriz em volta de um canal central, por onde passam vasos e nervos. Entre as lâminas ficam os osteócitos.</div>
+  </div>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Osso compacto</h4><ol><li>Denso, na parte externa dos ossos.</li><li>Organizado em <strong>ósteons</strong>.</li><li>Canais de <strong>Havers</strong> (ao longo) e de <strong>Volkmann</strong> (transversais) levam vasos e nervos.</li></ol></div>
+    <div class="ciclo g"><h4>Osso esponjoso</h4><ol><li>Rede de <strong>trabéculas</strong> com espaços.</li><li>Leve e resistente.</li><li>Nos espaços fica a <strong>medula óssea vermelha</strong>, que produz as células do sangue.</li></ol></div>
+  </div>
+  <p>Nos adultos, o canal central dos ossos longos guarda a <strong>medula óssea amarela</strong>, rica em gordura.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Medula óssea não é medula espinal.</strong> A óssea fica dentro dos ossos e produz sangue; é a do transplante. A <strong>espinal</strong> é parte do sistema nervoso e fica dentro da coluna vertebral.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Crescimento, renovação e saúde dos ossos</h2></div>
+  <h3>Como os ossos se formam</h3>
+  <ul class="marcadores">
+    <li><strong>Ossificação intramembranosa</strong>: o osso se forma direto no conjuntivo. Ex.: ossos chatos do <strong>crânio</strong>.</li>
+    <li><strong>Ossificação endocondral</strong>: um molde de <strong>cartilagem hialina</strong> é substituído por osso. Ex.: ossos longos, como o fêmur.</li>
+  </ul>
+  <p>Durante o crescimento, os ossos longos mantêm o <strong>disco epifisário</strong>, uma faixa de cartilagem que se multiplica e faz o osso <strong>crescer em comprimento</strong>. No fim da adolescência, ele se ossifica e o crescimento em altura termina.</p>
+  <h3>Remodelação óssea</h3>
+  <p>O osso é destruído e refeito durante toda a vida. Dois hormônios controlam o cálcio do sangue:</p>
+  <table><thead><tr><th style="width:28%">Hormônio</th><th>Quando age</th><th>Efeito</th></tr></thead><tbody>
+      <tr><td><strong>Paratormônio</strong> (paratireoides)</td><td>Cálcio <strong>baixo</strong> no sangue</td><td>Estimula a reabsorção óssea: o cálcio <strong>sai do osso</strong></td></tr>
+      <tr><td><strong>Calcitonina</strong> (tireoide)</td><td>Cálcio <strong>alto</strong> no sangue</td><td>Inibe os osteoclastos: o cálcio <strong>fica no osso</strong></td></tr>
+    </tbody></table>
+  <p>A <strong>vitamina D</strong> aumenta a absorção de cálcio no intestino. Sua falta causa <strong>raquitismo</strong> em crianças e <strong>osteomalácia</strong> em adultos.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O <strong>aparelho ortodôntico</strong> funciona graças à remodelação. No lado em que o dente <strong>pressiona</strong> o osso, os osteoclastos reabsorvem. No lado oposto, os osteoblastos produzem osso novo. O dente se desloca devagar.</p>
+  </div>
+  <h3>Osteoporose</h3>
+  <p>Na <strong>osteoporose</strong>, a reabsorção supera a formação e o osso fica <strong>frágil</strong>. É mais comum depois da <strong>menopausa</strong>, com a queda dos <strong>estrogênios</strong>, e com a idade. Previne-se desde a juventude com alimentação rica em cálcio, vitamina D, atividade física e sem cigarro.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Primeiros socorros: fraturas e entorses</h2></div>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Fratura</h4><ol><li>O <strong>osso</strong> se quebra.</li><li>Fechada: a pele fica íntegra.</li><li>Exposta: há ferida, com risco de infecção.</li></ol></div>
+    <div class="ciclo g"><h4>Entorse e luxação</h4><ol><li><strong>Entorse</strong>: os <strong>ligamentos</strong> são forçados ou se rompem.</li><li><strong>Luxação</strong>: os ossos saem do lugar na articulação.</li><li>Só exames confirmam o tipo de lesão.</li></ol></div>
+  </div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:fratura}}</div>
+    <div class="leg"><strong>Imobilização.</strong> O membro deve ser imobilizado na posição em que está, com algo rígido, sem forçar.</div>
+  </div>
+  <ol class="etapas">
+    <li>Mantenha a pessoa parada e ligue para o <strong>192</strong> (SAMU) ou <strong>193</strong> (Bombeiros).</li>
+    <li><strong>Imobilize</strong> a região na posição em que foi encontrada.</li>
+    <li>Em fratura exposta, cubra com pano limpo. <strong>Não tente recolocar o osso</strong> no lugar.</li>
+    <li>Se houver suspeita de lesão na <strong>coluna</strong>, <strong>não movimente</strong> a pessoa. Espere o socorro especializado.</li>
+  </ol>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Mover alguém com lesão na coluna pode ferir a <strong>medula espinal</strong> e causar paralisia. A exceção é o perigo imediato, como fogo ou risco de desabamento.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Conjuntivos: <strong>células afastadas</strong> e <strong>muita matriz</strong> (substância fundamental + fibras).</li>
+      <li>Fibras <strong>colágenas</strong> (resistência), <strong>elásticas</strong> (elastina) e <strong>reticulares</strong> (redes).</li>
+      <li><strong>Fibroblasto</strong>: fibras. <strong>Macrófago</strong>: fagocitose. <strong>Mastócito</strong>: histamina. <strong>Plasmócito</strong>: anticorpos.</li>
+      <li><strong>Tendão</strong>: músculo a osso. <strong>Ligamento</strong>: osso a osso.</li>
+      <li><strong>Adiposo branco</strong>: reserva e isolamento. <strong>Marrom</strong>: calor.</li>
+      <li><strong>Cartilagem</strong>: sem vasos nem nervos; hialina, elástica e fibrosa.</li>
+      <li><strong>Osteoblasto</strong> constrói, <strong>osteócito</strong> mantém, <strong>osteoclasto</strong> reabsorve.</li>
+      <li><strong>Paratormônio</strong> aumenta o cálcio no sangue; <strong>calcitonina</strong> reduz.</li>
+      <li>Fratura: <strong>imobilizar, não recolocar o osso, 192 ou 193</strong>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Em uma lâmina de microscópio, vê-se um tecido com células afastadas, muitas fibras colágenas e abundante material entre elas. Trata-se de um tecido</p>
+    <ol><li>a) epitelial de revestimento.</li><li>b) conjuntivo.</li><li>c) nervoso.</li><li>d) muscular.</li><li>e) epitelial glandular.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Durante a cicatrização de um corte, a célula responsável por produzir o colágeno é</p>
+    <ol><li>a) o macrófago.</li><li>b) o plasmócito.</li><li>c) o mastócito.</li><li>d) o fibroblasto.</li><li>e) o adipócito.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span><span class="fonte">(UDESC, adaptada)</span> Analise: I. A cartilagem hialina forma o esqueleto do embrião. II. A cartilagem fibrosa é encontrada nos discos intervertebrais. III. A cartilagem é rica em vasos sanguíneos. Está correto o que se afirma em</p>
+    <ol><li>a) I, II e III.</li><li>b) apenas I.</li><li>c) apenas I e II.</li><li>d) apenas II e III.</li><li>e) apenas III.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span><span class="fonte">(CFTMG, adaptada)</span> No tratamento com aparelho ortodôntico, o dente se move porque, no lado pressionado, ocorre</p>
+    <ol><li>a) reabsorção óssea pelos osteoclastos.</li><li>b) produção de cartilagem pelos condrócitos.</li><li>c) multiplicação dos osteócitos.</li><li>d) formação de tecido adiposo.</li><li>e) contração do osso.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span><span class="fonte">(UNESP, adaptada)</span> Baleias e golfinhos vivem em águas frias e têm uma espessa camada de tecido adiposo sob a pele. Além de reserva de energia, essa camada</p>
+    <ol><li>a) produz as células do sangue.</li><li>b) absorve oxigênio da água.</li><li>c) funciona como isolante térmico.</li><li>d) produz colágeno para os tendões.</li><li>e) elimina o excesso de sal.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Recém-nascidos têm tecido adiposo marrom, com muitas mitocôndrias. Sua principal função é</p>
+    <ol><li>a) formar cicatrizes.</li><li>b) sustentar a coluna.</li><li>c) armazenar cálcio.</li><li>d) produzir anticorpos.</li><li>e) produzir calor.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>O nível de cálcio no sangue de uma pessoa caiu. A resposta esperada do organismo é</p>
+    <ol class="longas"><li>a) liberar calcitonina, que fixa cálcio no osso.</li><li>b) liberar paratormônio, que estimula a retirada de cálcio do osso.</li><li>c) interromper a remodelação óssea.</li><li>d) destruir a vitamina D.</li><li>e) transformar cartilagem em osso.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Uma pessoa vai doar medula óssea para tratar um paciente com leucemia. A medula óssea vermelha</p>
+    <ol class="longas"><li>a) faz parte do sistema nervoso central.</li><li>b) fica dentro da coluna vertebral e conduz impulsos.</li><li>c) é um tipo de cartilagem.</li><li>d) produz as células do sangue.</li><li>e) é formada por osteoclastos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Em ossos longos de adolescentes, o crescimento em comprimento depende</p>
+    <ol class="longas"><li>a) do disco epifisário, formado por cartilagem.</li><li>b) do canal de Havers.</li><li>c) da medula óssea amarela.</li><li>d) dos tendões.</li><li>e) do tecido adiposo.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Um colega caiu na quadra, sente muita dor e está com a perna deformada. A conduta correta é</p>
+    <ol class="longas"><li>a) puxar a perna para recolocar o osso no lugar.</li><li>b) pedir que ele ande para testar a perna.</li><li>c) massagear o local com força.</li><li>d) dar um analgésico e esperar passar.</li><li>e) imobilizar na posição em que está e acionar o socorro.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Uma lesão no menisco costuma demorar muito mais para se recuperar do que uma fratura no osso. Explique essa diferença.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Uma mulher de 60 anos foi diagnosticada com osteoporose. Explique o que ocorre no tecido ósseo e cite duas formas de prevenção.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. B.</strong> Células afastadas e matriz abundante são a marca dos conjuntivos. No epitelial, as células são unidas e há pouca matriz.</div>
+  <div class="item"><strong>2. D.</strong> O fibroblasto produz as fibras e a substância fundamental. O macrófago limpa a área por fagocitose.</div>
+  <div class="item"><strong>3. C.</strong> A III é falsa: a cartilagem é avascular e recebe nutrientes por difusão, o que dificulta sua regeneração.</div>
+  <div class="item"><strong>4. A.</strong> A pressão estimula os osteoclastos a reabsorver a matriz. No lado oposto, os osteoblastos formam osso novo.</div>
+  <div class="item"><strong>5. C.</strong> A gordura conduz mal o calor e reduz sua perda para a água. Ela também contribui para a flutuação.</div>
+  <div class="item"><strong>6. E.</strong> No tecido marrom, a energia da gordura é liberada em grande parte como calor, o que ajuda a manter a temperatura do bebê.</div>
+  <div class="item"><strong>7. B.</strong> O paratormônio eleva o cálcio do sangue. A calcitonina age no sentido contrário.</div>
+  <div class="item"><strong>8. D.</strong> A medula óssea vermelha é o tecido hematopoético, que fica nos espaços do osso esponjoso. A medula espinal é que faz parte do sistema nervoso.</div>
+  <div class="item"><strong>9. A.</strong> A cartilagem do disco epifisário se multiplica e é substituída por osso. Quando ele se ossifica, o crescimento em altura termina.</div>
+  <div class="item"><strong>10. E.</strong> Movimentar ou tentar alinhar o osso pode lesar vasos e nervos. Deve-se imobilizar e ligar para 192 ou 193.</div>
+  <div class="item"><strong>11.</strong> O menisco é formado por cartilagem fibrosa, quase sem vasos, que recebe nutrientes principalmente por difusão. A chegada de células e materiais para o reparo é pequena. O osso é bem vascularizado e tem osteoblastos e osteoclastos ativos, por isso se refaz com mais eficiência.</div>
+  <div class="item"><strong>12.</strong> A reabsorção pelos osteoclastos passa a superar a formação de osso pelos osteoblastos, e a massa óssea diminui, o que aumenta o risco de fraturas. A queda dos estrogênios depois da menopausa contribui para isso. Prevenção: atividade física, alimentação com cálcio, vitamina D e não fumar.</div>
+  </div>
+</section>
+
+</body>
+</html>

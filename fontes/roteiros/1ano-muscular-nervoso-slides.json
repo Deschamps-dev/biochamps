@@ -1,0 +1,228 @@
+{
+ "nome": "1ano-muscular-nervoso-slides",
+ "titulo": "Tecidos muscular e nervoso",
+ "serie": "1º ano",
+ "tema": "muscular-nervoso",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Muscular e nervoso",
+   "sub": "Movimento e comunicação",
+   "svg": "neuronio",
+   "tam": 90,
+   "notas": "Planejamento 2027, 3º trimestre. Fonte: Biologia Total (Jubilut), Tecido Muscular e Nervoso; IESDE Pré-vestibular, Biologia (Tecidos nervoso e muscular); SENAD/CEBRID (drogas); American Heart Association e Manual MSD (RCP)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Muscular",
+   "titulo": "Os três tipos de músculo",
+   "cab": [
+    "Aspecto",
+    "Esquelético",
+    "Cardíaco",
+    "Liso"
+   ],
+   "linhas": [
+    [
+     "Estrias",
+     "Sim",
+     "Sim",
+     "Não"
+    ],
+    [
+     "Núcleos",
+     "Vários",
+     "Um ou dois",
+     "Um"
+    ],
+    [
+     "Controle",
+     "Voluntário",
+     "Involuntário",
+     "Involuntário"
+    ],
+    [
+     "Onde",
+     "Preso aos ossos",
+     "Coração",
+     "Órgãos e vasos"
+    ]
+   ],
+   "larg": [
+    0.22,
+    0.26,
+    0.26,
+    0.26
+   ],
+   "peq": true,
+   "notas": "Fonte: Biologia Total (Jubilut), Tecido Muscular e Nervoso; IESDE Pré-vestibular, Biologia (Tecidos nervoso e muscular); SENAD/CEBRID (drogas); American Heart Association e Manual MSD (RCP)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Contração",
+   "titulo": "O sarcômero",
+   "svg": "sarcomero",
+   "legenda": "Actina e miosina",
+   "itens": [
+    "Unidade de contração, entre **linhas Z**",
+    "A **actina desliza** sobre a miosina",
+    "Precisa de **cálcio** e **ATP**",
+    "Os filamentos **não encurtam**"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), Tecido Muscular e Nervoso; IESDE Pré-vestibular, Biologia (Tecidos nervoso e muscular); SENAD/CEBRID (drogas); American Heart Association e Manual MSD (RCP)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Contração",
+   "titulo": "Da ordem ao movimento",
+   "passos": [
+    [
+     "Acetilcolina",
+     "Liberada pelo neurônio"
+    ],
+    [
+     "Cálcio",
+     "Sai do retículo"
+    ],
+    [
+     "Deslizamento",
+     "Miosina puxa a actina"
+    ],
+    [
+     "Relaxamento",
+     "Cálcio volta ao retículo"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Tecido Muscular e Nervoso; IESDE Pré-vestibular, Biologia (Tecidos nervoso e muscular); SENAD/CEBRID (drogas); American Heart Association e Manual MSD (RCP)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Energia",
+   "titulo": "Fibras lentas e rápidas",
+   "cards": [
+    {
+     "t": "Lentas",
+     "txt": "Vermelhas, com mioglobina e mitocôndrias. Maratona"
+    },
+    {
+     "t": "Rápidas",
+     "dest": true,
+     "txt": "Brancas, mais fermentação láctica. 100 m rasos"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Tecido Muscular e Nervoso; IESDE Pré-vestibular, Biologia (Tecidos nervoso e muscular); SENAD/CEBRID (drogas); American Heart Association e Manual MSD (RCP)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Nervoso",
+   "titulo": "O neurônio",
+   "svg": "neuronio",
+   "legenda": "Sinal em um sentido",
+   "itens": [
+    "**Dendritos** recebem",
+    "**Axônio** conduz",
+    "**Mielina** acelera o impulso",
+    "**Glia**: sustenta, nutre e defende"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Tecido Muscular e Nervoso; IESDE Pré-vestibular, Biologia (Tecidos nervoso e muscular); SENAD/CEBRID (drogas); American Heart Association e Manual MSD (RCP)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Impulso",
+   "titulo": "Uma onda elétrica",
+   "svg": "impulso",
+   "legenda": "Potencial de ação",
+   "itens": [
+    "**Repouso**: interior negativo",
+    "**Despolarização**: entra Na⁺",
+    "**Repolarização**: sai K⁺",
+    "Lei do **tudo ou nada**"
+   ],
+   "cor": "laranja",
+   "notas": "Fonte: Biologia Total (Jubilut), Tecido Muscular e Nervoso; IESDE Pré-vestibular, Biologia (Tecidos nervoso e muscular); SENAD/CEBRID (drogas); American Heart Association e Manual MSD (RCP)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Sinapse",
+   "titulo": "A passagem do sinal",
+   "svg": "sinapse",
+   "legenda": "Sinapse química",
+   "itens": [
+    "Vesículas liberam **neurotransmissores**",
+    "Receptores na célula **seguinte**",
+    "Sentido **único**",
+    "Dopamina, serotonina, acetilcolina, GABA"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), Tecido Muscular e Nervoso; IESDE Pré-vestibular, Biologia (Tecidos nervoso e muscular); SENAD/CEBRID (drogas); American Heart Association e Manual MSD (RCP)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Drogas",
+   "titulo": "Efeitos no sistema nervoso",
+   "cab": [
+    "Grupo",
+    "Efeito",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Depressoras",
+     "Reduzem a atividade",
+     "Álcool, calmantes, opioides"
+    ],
+    [
+     "Estimulantes",
+     "Aumentam a atividade",
+     "Nicotina, cocaína, anfetaminas"
+    ],
+    [
+     "Perturbadoras",
+     "Alteram a percepção",
+     "THC, LSD, ecstasy"
+    ]
+   ],
+   "larg": [
+    0.22,
+    0.38,
+    0.4
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Tecido Muscular e Nervoso; IESDE Pré-vestibular, Biologia (Tecidos nervoso e muscular); SENAD/CEBRID (drogas); American Heart Association e Manual MSD (RCP)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Primeiros socorros",
+   "titulo": "Convulsão e parada cardíaca",
+   "cards": [
+    {
+     "t": "Convulsão",
+     "svg": "cerebro",
+     "txt": "Proteger a cabeça, virar de lado, nada na boca"
+    },
+    {
+     "t": "Parada cardíaca",
+     "svg": "coracao",
+     "dest": true,
+     "txt": "192, desfibrilador e 100 a 120 compressões por minuto"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Tecido Muscular e Nervoso; IESDE Pré-vestibular, Biologia (Tecidos nervoso e muscular); SENAD/CEBRID (drogas); American Heart Association e Manual MSD (RCP)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Cardíaco é **estriado** e **involuntário**",
+    "Filamentos **deslizam**, não encurtam",
+    "Nervo **≠** neurônio",
+    "Álcool é **depressor**",
+    "Ninguém **engole a língua**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), Tecido Muscular e Nervoso; IESDE Pré-vestibular, Biologia (Tecidos nervoso e muscular); SENAD/CEBRID (drogas); American Heart Association e Manual MSD (RCP)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

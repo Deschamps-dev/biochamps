@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Mitose e meiose · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:anafase}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:44pt">Mitose e meiose</h1>
+    <div class="barra">Divisão celular · copiar ou misturar</div>
+    <p class="sub">As fases da mitose e da meiose, a citocinese, a divisão binária das bactérias e a origem da variabilidade genética.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Antes de dividir: conceitos-chave</li>
+    <li>Mitose: as quatro fases</li>
+    <li>Citocinese: dividindo o citoplasma</li>
+    <li>Meiose I: separam-se os homólogos</li>
+    <li>Meiose II: separam-se as cromátides</li>
+    <li>Por que a meiose importa</li>
+    <li>Divisão binária e comparação final</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Antes de começar, revise a apostila <strong>Ciclo celular e interfase</strong>: lembre que o DNA é duplicado no período S e que cada cromossomo duplicado tem duas cromátides-irmãs. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Antes de dividir: conceitos-chave</h2></div>
+  <p>Uma célula eucariótica pode se dividir de duas formas. Na <strong>mitose</strong>, uma célula origina <strong>duas células geneticamente iguais</strong> a ela. Na <strong>meiose</strong>, uma célula diploide origina <strong>quatro células com metade dos cromossomos</strong>, diferentes entre si. Para entender as duas, é preciso dominar alguns conceitos.</p>
+  <ul class="marcadores">
+    <li><strong>Cromossomos homólogos</strong>: formam pares, têm o mesmo tamanho e genes para as mesmas características. Um veio da mãe e o outro, do pai.</li>
+    <li><strong>Célula diploide (2n)</strong>: tem os pares completos. Na espécie humana, 2n = 46.</li>
+    <li><strong>Célula haploide (n)</strong>: tem um cromossomo de cada par. Na espécie humana, n = 23.</li>
+    <li><strong>Cromátides-irmãs</strong>: cópias idênticas de um mesmo cromossomo, unidas pelo centrômero.</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Homólogos não são cromátides-irmãs.</strong> Homólogos são dois cromossomos diferentes, com possíveis versões diferentes dos genes. Cromátides-irmãs são cópias iguais do mesmo cromossomo. Quase todos os erros em divisão celular nascem dessa confusão.</p>
+  </div>
+  <h3>O fuso</h3>
+  <p>Durante a divisão, <strong>microtúbulos</strong> formam o <strong>fuso</strong>, um conjunto de fibras que prende os cromossomos e os leva para os polos. Nas células animais, ele se organiza a partir dos <strong>centrossomos</strong>, onde ficam os <strong>centríolos</strong>. Os microtúbulos que irradiam em volta dos centrossomos formam o <strong>áster</strong>.</p>
+  <p>Cada centrômero tem uma placa de proteínas chamada <strong>cinetócoro</strong>, que é o ponto de encaixe das fibras do fuso.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Mitose: as quatro fases</h2></div>
+  <p>A mitose é um processo contínuo, dividido em fases para facilitar o estudo. Ela é chamada de <strong>equacional</strong>, pois o número de cromossomos das células-filhas é <strong>igual</strong> ao da célula-mãe.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:metafase}}</div>
+    <div class="leg"><strong>Metáfase.</strong> Os cromossomos, no máximo de condensação, ficam alinhados no plano equatorial, presos às fibras do fuso.</div>
+  </div>
+  <h3>Prófase</h3>
+  <ul class="marcadores">
+    <li>A cromatina se <strong>condensa</strong> e os cromossomos ficam visíveis, cada um com duas cromátides.</li>
+    <li>O <strong>nucléolo desaparece</strong> e o <strong>fuso</strong> começa a se formar.</li>
+    <li>No final, a <strong>carioteca se desfaz</strong> e as fibras se ligam aos cinetócoros. Alguns autores chamam essa etapa de <strong>prometáfase</strong>.</li>
+  </ul>
+  <h3>Metáfase</h3>
+  <ul class="marcadores">
+    <li>Os cromossomos se alinham no meio da célula, na <strong>placa equatorial</strong> (ou metafásica).</li>
+    <li>É a fase de <strong>máxima condensação</strong>, a melhor para observar e contar cromossomos e montar o <strong>cariótipo</strong>.</li>
+  </ul>
+  <h3>Anáfase</h3>
+  <ul class="marcadores">
+    <li>Os centrômeros se dividem e as <strong>cromátides-irmãs se separam</strong>.</li>
+    <li>As fibras do fuso encurtam e puxam as cromátides para polos opostos.</li>
+    <li>Cada cromátide separada passa a ser considerada um cromossomo.</li>
+  </ul>
+  <h3>Telófase</h3>
+  <ul class="marcadores">
+    <li>Os cromossomos chegam aos polos e se <strong>descondensam</strong>.</li>
+    <li>A <strong>carioteca</strong> e os <strong>nucléolos reaparecem</strong> e o fuso se desfaz.</li>
+    <li>Ao final, há <strong>dois núcleos</strong> iguais.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte verde">{{svg:anafase}}</div>
+    <div class="leg"><strong>Anáfase.</strong> As cromátides-irmãs se separam e são puxadas para polos opostos. É o que garante que cada célula-filha receba uma cópia de cada cromossomo.</div>
+  </div>
+  <table><thead><tr><th style="width:18%">Fase</th><th>Palavra-chave</th><th>Cromossomos em uma célula humana</th></tr></thead><tbody>
+      <tr><td>Prófase</td><td>Condensação</td><td>46 (92 cromátides)</td></tr>
+      <tr><td>Metáfase</td><td>Meio, alinhamento</td><td>46 (92 cromátides)</td></tr>
+      <tr><td>Anáfase</td><td>Afastamento</td><td>92 por pouco tempo (46 em cada polo)</td></tr>
+      <tr><td>Telófase</td><td>Término, dois núcleos</td><td>46 em cada núcleo</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Memorize a ordem com <strong>PRO-META-ANA-TELO</strong> e associe: <strong>pró</strong> (antes), <strong>meta</strong> (meio), <strong>ana</strong> (afasta), <strong>telo</strong> (fim). A <strong>colchicina</strong> é uma substância que impede a formação do fuso e, por isso, faz a divisão parar na <strong>metáfase</strong>. Ela é usada para obter cromossomos bem visíveis no estudo do cariótipo.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Citocinese: dividindo o citoplasma</h2></div>
+  <p>A <strong>citocinese</strong> é a divisão do citoplasma. Ela costuma começar no fim da anáfase ou na telófase e completa a formação das duas células-filhas.</p>
+  <div class="figs3">
+    <div><div class="arte">{{svg:telofase}}</div><strong>Célula animal</strong>estrangulamento de fora para dentro</div>
+    <div><div class="arte">{{svg:vegetal}}</div><strong>Célula vegetal</strong>placa que cresce de dentro para fora</div>
+    <div><div class="arte">{{svg:anafase}}</div><strong>Antes das duas</strong>separação das cromátides</div>
+  </div>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Célula animal</h4><ol><li>Citocinese <strong>centrípeta</strong>: de fora para dentro.</li><li>Um anel de <strong>actina e miosina</strong> estrangula a membrana.</li><li>Tem centríolos e áster: mitose <strong>cêntrica e astral</strong>.</li></ol></div>
+    <div class="ciclo g"><h4>Célula vegetal</h4><ol><li>Citocinese <strong>centrífuga</strong>: de dentro para fora.</li><li>Vesículas do <strong>complexo golgiense</strong> se reúnem no <strong>fragmoplasto</strong> e formam a nova parede.</li><li>Nas angiospermas não há centríolos nem áster: mitose <strong>acêntrica e anastral</strong>.</li></ol></div>
+  </div>
+  <p>A diferença se explica pela <strong>parede celular</strong>. Por ser rígida, ela não pode ser estrangulada. Por isso a célula vegetal constrói uma divisória nova no meio.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Se a mitose ocorre <strong>sem citocinese</strong>, a célula fica com mais de um núcleo. É o que acontece em alguns fungos e nos primeiros estágios do embrião de insetos, em que muitos núcleos dividem o mesmo citoplasma.</p>
+  </div>
+  <h3>Para que serve a mitose</h3>
+  <ul class="marcadores">
+    <li><strong>Crescimento</strong> e <strong>renovação</strong> de tecidos em organismos multicelulares.</li>
+    <li><strong>Regeneração</strong>, como na cicatrização.</li>
+    <li><strong>Reprodução assexuada</strong> de eucariontes, como protozoários, leveduras e plantas que brotam.</li>
+    <li><strong>Clones</strong>: as células-filhas são geneticamente iguais, salvo quando ocorre uma mutação.</li>
+  </ul>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Meiose I: separam-se os homólogos</h2></div>
+  <p>A meiose tem <strong>uma única duplicação do DNA</strong>, na interfase, seguida de <strong>duas divisões</strong>. A primeira, a <strong>meiose I</strong>, é a <strong>reducional</strong>: o número de cromossomos cai pela metade, porque os <strong>homólogos se separam</strong>.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:meiose}}</div>
+    <div class="leg"><strong>Visão geral da meiose.</strong> Uma célula diploide origina duas células haploides na meiose I e quatro células haploides ao fim da meiose II.</div>
+  </div>
+  <h3>Prófase I</h3>
+  <p>É a fase mais longa e mais importante. Os homólogos se <strong>emparelham</strong> (sinapse) e trocam pedaços entre si, no processo chamado <strong>crossing-over</strong> ou <strong>permutação</strong>. Ela é dividida em cinco subfases:</p>
+  <table><thead><tr><th style="width:20%">Subfase</th><th>O que acontece</th></tr></thead><tbody>
+      <tr><td>Leptóteno</td><td>Os cromossomos, já duplicados, começam a se condensar</td></tr>
+      <tr><td>Zigóteno</td><td>Os homólogos iniciam o <strong>emparelhamento</strong></td></tr>
+      <tr><td>Paquíteno</td><td>Emparelhamento completo; ocorre o <strong>crossing-over</strong></td></tr>
+      <tr><td>Diplóteno</td><td>Os homólogos começam a se afastar; ficam visíveis os <strong>quiasmas</strong>, pontos onde houve troca</td></tr>
+      <tr><td>Diacinese</td><td>Condensação aumenta, quiasmas vão para as pontas; carioteca se desfaz</td></tr>
+    </tbody></table>
+  <div class="fig">
+    <div class="arte laranja">{{svg:crossing}}</div>
+    <div class="leg"><strong>Crossing-over.</strong> Cromátides de cromossomos homólogos trocam segmentos. Surgem combinações de genes que não existiam nos cromossomos originais.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Para lembrar a ordem: <strong>LE</strong>ptóteno, <strong>ZI</strong>góteno, <strong>PA</strong>quíteno, <strong>DI</strong>plóteno, <strong>DIA</strong>cinese. E grave a dupla mais cobrada: <strong>paquíteno = crossing-over</strong>; <strong>diplóteno = quiasmas visíveis</strong>.</p>
+  </div>
+  <h3>Metáfase I, anáfase I e telófase I</h3>
+  <ul class="marcadores">
+    <li><strong>Metáfase I</strong>: os <strong>pares de homólogos</strong> ficam lado a lado no plano equatorial. O lado para o qual cada homólogo fica voltado é <strong>ao acaso</strong>.</li>
+    <li><strong>Anáfase I</strong>: os <strong>homólogos se separam</strong>. As cromátides-irmãs <strong>continuam unidas</strong>.</li>
+    <li><strong>Telófase I</strong>: formam-se dois núcleos <strong>haploides (n)</strong>, com cromossomos ainda duplicados. Em geral ocorre a citocinese.</li>
+  </ul>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Meiose II: separam-se as cromátides</h2></div>
+  <p>Entre as duas divisões pode haver um curto intervalo, a <strong>intercinese</strong>, <strong>sem nova duplicação do DNA</strong>. A <strong>meiose II</strong> é <strong>equacional</strong> e muito parecida com uma mitose, mas ocorre em células haploides.</p>
+  <ul class="marcadores">
+    <li><strong>Prófase II</strong>: forma-se um novo fuso em cada célula.</li>
+    <li><strong>Metáfase II</strong>: os cromossomos ficam em fila única no equador.</li>
+    <li><strong>Anáfase II</strong>: as <strong>cromátides-irmãs se separam</strong>.</li>
+    <li><strong>Telófase II</strong>: refazem-se os núcleos. Com a citocinese, há <strong>quatro células haploides</strong>.</li>
+  </ul>
+  <table><thead><tr><th style="width:34%">Etapa (célula humana)</th><th>Cromossomos por célula</th><th>Cromátides por cromossomo</th></tr></thead><tbody>
+      <tr><td>Início da meiose I (2n)</td><td>46</td><td>2</td></tr>
+      <tr><td>Fim da meiose I (n)</td><td>23</td><td>2</td></tr>
+      <tr><td>Fim da meiose II (n)</td><td>23</td><td>1</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A meiose <strong>I</strong> é a <strong>reducional</strong> e a meiose <strong>II</strong> é a <strong>equacional</strong>. Alguns materiais trocam os nomes. Para não errar, pense: quando o número cai de 46 para 23? Na separação dos <strong>homólogos</strong>, isto é, na meiose I.</p>
+  </div>
+  <h3>Quando a separação falha</h3>
+  <p>Se um par de homólogos ou de cromátides não se separa, ocorre a <strong>não disjunção</strong>. Os gametas formados têm um cromossomo a mais ou a menos. Um exemplo é a <strong>trissomia do cromossomo 21</strong>, que causa a <strong>síndrome de Down</strong>: a pessoa tem 47 cromossomos, com três cópias do 21. A chance de não disjunção aumenta com a idade materna. Pessoas com a síndrome estudam, trabalham e têm os mesmos direitos de todas as outras.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Por que a meiose importa</h2></div>
+  <p>A meiose tem duas grandes consequências para a vida.</p>
+  <h3>Mantém o número de cromossomos</h3>
+  <p>Se os gametas fossem diploides, o número de cromossomos dobraria a cada geração. Como a meiose reduz o número à metade e a <strong>fecundação</strong> o restaura, a espécie mantém sua quantidade: 23 + 23 = 46.</p>
+  <h3>Gera variabilidade genética</h3>
+  <ol class="etapas">
+    <li><strong>Crossing-over</strong>: troca de segmentos entre homólogos na prófase I.</li>
+    <li><strong>Segregação independente</strong>: na metáfase I, cada par se orienta ao acaso. Com 23 pares, são 2<sup>23</sup> combinações possíveis, <strong>mais de 8 milhões</strong>, sem contar o crossing-over.</li>
+    <li><strong>Fecundação ao acaso</strong>: qualquer espermatozoide pode encontrar aquele ovócito.</li>
+  </ol>
+  <p>Essa variabilidade é a matéria-prima da <strong>seleção natural</strong>. Em um ambiente que muda, populações variadas têm mais chance de ter indivíduos capazes de sobreviver.</p>
+  <h3>Onde ocorre a meiose</h3>
+  <ul class="marcadores">
+    <li>Nos <strong>animais</strong>: nas gônadas (testículos e ovários), formando <strong>gametas</strong> (meiose gamética).</li>
+    <li>Nas <strong>plantas</strong>: formando <strong>esporos</strong> (meiose espórica). Os gametas das plantas surgem por <strong>mitose</strong>.</li>
+    <li>Em muitos <strong>fungos e algumas algas</strong>: logo depois da formação do zigoto (meiose zigótica).</li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Pense em dois irmãos que não são gêmeos idênticos. Eles têm os mesmos pais e receberam metade do DNA de cada um, mas são diferentes. A razão está na meiose e na fecundação: a chance de o mesmo casal repetir exatamente a mesma combinação é praticamente nula.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Divisão binária e comparação final</h2></div>
+  <p>Bactérias e arqueas são <strong>procariontes</strong>: não têm núcleo nem fuso mitótico. Elas se dividem por <strong>divisão binária</strong> (bipartição ou cissiparidade).</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:binaria}}</div>
+    <div class="leg"><strong>Divisão binária.</strong> O cromossomo circular é copiado, as cópias se afastam e a célula se divide em duas.</div>
+  </div>
+  <ol class="etapas">
+    <li>O <strong>cromossomo circular</strong> é duplicado.</li>
+    <li>As duas cópias se afastam, à medida que a célula cresce.</li>
+    <li>A membrana e a parede crescem para dentro e separam <strong>duas células iguais</strong>.</li>
+  </ol>
+  <p>Em condições ideais, a <em>Escherichia coli</em> se divide a cada <strong>20 minutos</strong>, aproximadamente. Por isso um alimento contaminado e fora da geladeira pode estragar em poucas horas.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Bactéria não faz mitose.</strong> Mitose exige núcleo, vários cromossomos lineares e fuso. Já protozoários unicelulares, como a ameba, são eucariontes: também se dividem em dois, mas por meio de <strong>mitose</strong>.</p>
+  </div>
+  <table><thead><tr><th style="width:26%">Característica</th><th style="width:20%">Divisão binária</th><th>Mitose</th><th>Meiose</th></tr></thead><tbody>
+      <tr><td>Células</td><td>Procarióticas</td><td>Eucarióticas</td><td>Eucarióticas diploides (nos animais, germinativas)</td></tr>
+      <tr><td>Divisões</td><td>1</td><td>1</td><td>2</td></tr>
+      <tr><td>Células formadas</td><td>2</td><td>2</td><td>4</td></tr>
+      <tr><td>Número de cromossomos</td><td>Mantido</td><td><strong>Mantido</strong> (2n → 2n ou n → n)</td><td><strong>Reduzido à metade</strong> (2n → n)</td></tr>
+      <tr><td>Emparelhamento e crossing-over</td><td>Não</td><td>Não, em geral</td><td><strong>Sim</strong>, na prófase I</td></tr>
+      <tr><td>O que se separa</td><td>Cópias do cromossomo circular</td><td>Cromátides-irmãs</td><td>Homólogos (I) e cromátides (II)</td></tr>
+      <tr><td>Células-filhas</td><td>Iguais à mãe</td><td>Iguais à mãe</td><td>Diferentes entre si</td></tr>
+    </tbody></table>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Mitose</strong>: 1 divisão, 2 células <strong>iguais</strong> à mãe. Fases: prófase, metáfase, anáfase e telófase.</li>
+      <li>Metáfase: <strong>máxima condensação</strong>. Anáfase: <strong>separação das cromátides-irmãs</strong>.</li>
+      <li>Citocinese animal <strong>centrípeta</strong>; vegetal <strong>centrífuga</strong>, com <strong>fragmoplasto</strong>.</li>
+      <li><strong>Meiose</strong>: 1 duplicação do DNA e <strong>2 divisões</strong>; forma 4 células <strong>haploides</strong> e diferentes.</li>
+      <li><strong>Meiose I (reducional)</strong>: separa <strong>homólogos</strong>. <strong>Meiose II (equacional)</strong>: separa <strong>cromátides-irmãs</strong>.</li>
+      <li><strong>Paquíteno</strong>: crossing-over. <strong>Diplóteno</strong>: quiasmas visíveis.</li>
+      <li>Variabilidade: <strong>crossing-over + segregação independente + fecundação</strong>.</li>
+      <li><strong>Não disjunção</strong> gera gametas com cromossomos a mais ou a menos (ex.: trissomia do 21).</li>
+      <li>Bactérias: <strong>divisão binária</strong>, sem mitose e sem fuso.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span><span class="fonte">(UDESC, adaptada)</span> Associe corretamente as fases da mitose aos eventos: (1) separação das cromátides-irmãs; (2) início da condensação dos cromossomos; (3) descondensação dos cromossomos e fim do fuso; (4) alinhamento na placa equatorial.</p>
+    <ol class="longas"><li>a) 1 anáfase, 2 prófase, 3 telófase, 4 metáfase.</li><li>b) 1 metáfase, 2 anáfase, 3 prófase, 4 telófase.</li><li>c) 1 telófase, 2 metáfase, 3 anáfase, 4 prófase.</li><li>d) 1 prófase, 2 telófase, 3 metáfase, 4 anáfase.</li><li>e) 1 anáfase, 2 telófase, 3 prófase, 4 metáfase.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span><span class="fonte">(CFTMG, adaptada)</span> Um pesquisador quer estudar a forma e o tamanho dos cromossomos e interrompe a divisão quando eles estão na máxima condensação. A fase escolhida foi a</p>
+    <ol><li>a) interfase.</li><li>b) prófase.</li><li>c) metáfase.</li><li>d) anáfase.</li><li>e) telófase.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span><span class="fonte">(CFTMG, adaptada)</span> Os animais produzem gametas por meiose e regeneram tecidos por mitose. Um evento que ocorre apenas na meiose é</p>
+    <ol><li>a) a formação do fuso.</li><li>b) a duplicação do DNA antes da divisão.</li><li>c) a condensação dos cromossomos.</li><li>d) a separação das cromátides-irmãs.</li><li>e) a segregação de cromossomos homólogos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Na célula vegetal, a citocinese é centrífuga porque</p>
+    <ol class="longas"><li>a) não há DNA nas células vegetais.</li><li>b) a parede celular rígida impede o estrangulamento, e a nova divisória se forma do centro para fora.</li><li>c) os centríolos empurram a membrana para fora.</li><li>d) a célula vegetal não tem complexo golgiense.</li><li>e) a célula vegetal só se divide por meiose.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span><span class="fonte">(FUVEST, adaptada)</span> Uma célula diploide sofre meiose e origina quatro células haploides. Nesse processo,</p>
+    <ol class="longas"><li>a) houve um único período de síntese de DNA, seguido de uma única divisão.</li><li>b) houve dois períodos de síntese de DNA, seguidos de duas divisões.</li><li>c) não pode ter ocorrido permutação.</li><li>d) houve um único período de síntese de DNA, seguido de duas divisões.</li><li>e) a quantidade de DNA das células-filhas é igual à da célula-mãe.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span><span class="fonte">(UNEMAT, adaptada)</span> Uma célula animal com 20 pares de cromossomos passa por meiose. Ao final da telófase II, após a citocinese, cada célula terá</p>
+    <ol><li>a) 10 cromossomos.</li><li>b) 20 pares de cromossomos.</li><li>c) 20 cromossomos.</li><li>d) 40 cromossomos.</li><li>e) 80 cromossomos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>A troca de segmentos entre cromátides de cromossomos homólogos ocorre</p>
+    <ol><li>a) no paquíteno da prófase I.</li><li>b) na anáfase da mitose.</li><li>c) na metáfase II.</li><li>d) na telófase I.</li><li>e) no período G1 da interfase.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span><span class="fonte">(PUC-RJ, adaptada)</span> Considere as afirmativas: I. Na mitose, a célula-mãe origina duas células geneticamente idênticas. II. Em todos os organismos com reprodução sexuada, os gametas são produzidos por meiose. III. Na primeira divisão da meiose ocorre a segregação dos homólogos. IV. Na mitose, ocorre a separação das cromátides-irmãs. Estão corretas</p>
+    <ol><li>a) I, II, III e IV.</li><li>b) apenas I e IV.</li><li>c) apenas I, II e III.</li><li>d) apenas II e IV.</li><li>e) apenas I, III e IV.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Uma célula germinativa humana sofre não disjunção do cromossomo 21 durante a formação de um gameta. Se esse gameta, com um cromossomo a mais, for fecundado por outro normal, o zigoto terá</p>
+    <ol><li>a) 23 cromossomos.</li><li>b) 45 cromossomos.</li><li>c) 46 cromossomos.</li><li>d) 47 cromossomos.</li><li>e) 69 cromossomos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Sobre a reprodução das bactérias, é correto afirmar que elas</p>
+    <ol class="longas"><li>a) fazem mitose com fuso e centríolos.</li><li>b) realizam divisão binária, que origina duas células geneticamente iguais, salvo mutações.</li><li>c) realizam meiose para formar gametas.</li><li>d) só se reproduzem dentro de outras células.</li><li>e) não duplicam o DNA antes de se dividir.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Compare a anáfase I e a anáfase II da meiose quanto ao que se separa e ao efeito sobre o número de cromossomos.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Explique dois mecanismos da meiose que fazem os filhos de um mesmo casal serem geneticamente diferentes.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. A.</strong> A ordem dos eventos na célula é 2, 4, 1 e 3: prófase, metáfase, anáfase e telófase.</div>
+  <div class="item"><strong>2. C.</strong> Na metáfase os cromossomos estão no máximo de condensação e alinhados, o que facilita a montagem do cariótipo.</div>
+  <div class="item"><strong>3. E.</strong> Os homólogos só se emparelham e se separam na meiose I. Fuso, duplicação prévia, condensação e separação de cromátides ocorrem nos dois processos.</div>
+  <div class="item"><strong>4. B.</strong> Vesículas do complexo golgiense se fundem no fragmoplasto, no centro da célula, e a divisória cresce até encontrar a parede.</div>
+  <div class="item"><strong>5. D.</strong> O DNA é copiado uma só vez, no período S, e depois é repartido em duas divisões. Por isso cada célula final fica com metade dos cromossomos.</div>
+  <div class="item"><strong>6. C.</strong> 20 pares correspondem a 2n = 40. As células formadas são haploides: n = 20 cromossomos, sem pares.</div>
+  <div class="item"><strong>7. A.</strong> O crossing-over acontece com os homólogos totalmente emparelhados, no paquíteno. Os quiasmas ficam visíveis no diplóteno.</div>
+  <div class="item"><strong>8. E.</strong> A II é falsa: nas plantas, por exemplo, a meiose forma esporos, e os gametas surgem por mitose.</div>
+  <div class="item"><strong>9. D.</strong> O gameta tem 24 cromossomos (23 + 1). Somado aos 23 do outro gameta, o zigoto tem 47, com três cópias do cromossomo 21.</div>
+  <div class="item"><strong>10. B.</strong> Procariontes não têm núcleo nem fuso. O cromossomo circular é copiado e a célula se divide em duas.</div>
+  <div class="item"><strong>11.</strong> Na anáfase I separam-se os cromossomos homólogos, ainda com duas cromátides, e por isso o número de cromossomos por célula cai de 2n para n. Na anáfase II separam-se as cromátides-irmãs; cada célula final continua com n cromossomos, agora com uma cromátide cada.</div>
+  <div class="item"><strong>12.</strong> O crossing-over troca segmentos entre homólogos na prófase I e cria combinações novas de genes no mesmo cromossomo. A segregação independente, na metáfase I e na anáfase I, distribui ao acaso os homólogos de origem materna e paterna. Assim, cada gameta é diferente dos demais.</div>
+  </div>
+</section>
+
+</body>
+</html>

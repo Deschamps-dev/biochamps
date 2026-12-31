@@ -1,0 +1,220 @@
+{
+ "nome": "1ano-tecido-conjuntivo-slides",
+ "titulo": "Tecidos conjuntivos",
+ "serie": "1º ano",
+ "tema": "tecido-conjuntivo",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Tecidos conjuntivos",
+   "sub": "Unir, sustentar, preencher e defender",
+   "svg": "osso",
+   "tam": 90,
+   "notas": "Planejamento 2027, 3º trimestre. Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido conjuntivo); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Visão geral",
+   "titulo": "O que eles têm em comum",
+   "svg": "conjuntivo",
+   "legenda": "Células afastadas, muita matriz",
+   "itens": [
+    "**Matriz**: substância fundamental e fibras",
+    "**Colágenas**: resistência",
+    "**Elásticas**: esticam e voltam",
+    "**Reticulares**: redes de sustentação"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido conjuntivo); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Células",
+   "titulo": "Quem trabalha no conjuntivo",
+   "minis": [
+    [
+     "Fibroblasto",
+     "Produz as fibras"
+    ],
+    [
+     "Macrófago",
+     "Fagocitose"
+    ],
+    [
+     "Mastócito",
+     "Libera histamina"
+    ],
+    [
+     "Plasmócito",
+     "Produz anticorpos"
+    ],
+    [
+     "Adipócito",
+     "Guarda gordura"
+    ],
+    [
+     "Condrócito",
+     "Mantém a cartilagem"
+    ],
+    [
+     "Osteócito",
+     "Mantém o osso"
+    ],
+    [
+     "Origem",
+     "Principalmente mesoderme"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido conjuntivo); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Propriamente dito",
+   "titulo": "Frouxo e denso",
+   "cards": [
+    {
+     "t": "Frouxo",
+     "svg": "conjuntivo",
+     "txt": "Poucas fibras, muitos vasos; preenche e nutre"
+    },
+    {
+     "t": "Denso não modelado",
+     "txt": "Fibras em várias direções: derme"
+    },
+    {
+     "t": "Denso modelado",
+     "dest": true,
+     "txt": "Fibras paralelas: tendões e ligamentos"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido conjuntivo); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Adiposo",
+   "titulo": "Branco e marrom",
+   "svg": "adiposo",
+   "legenda": "Reserva e calor",
+   "itens": [
+    "**Branco**: uma gota grande; reserva, isolamento, proteção",
+    "**Marrom**: muitas mitocôndrias; produz **calor**",
+    "Obesidade é **doença**, com muitas causas"
+   ],
+   "cor": "laranja",
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido conjuntivo); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Cartilaginoso",
+   "titulo": "Firme e flexível",
+   "svg": "cartilagem",
+   "legenda": "Sem vasos e sem nervos",
+   "itens": [
+    "**Hialina**: traqueia, septo nasal, embrião",
+    "**Elástica**: orelha e epiglote",
+    "**Fibrosa**: discos e meniscos",
+    "Nutrida por **difusão**: regenera pouco"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido conjuntivo); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Ósseo",
+   "titulo": "Um tecido vivo",
+   "svg": "osteon",
+   "legenda": "Ósteon",
+   "itens": [
+    "**Osteoblasto** constrói",
+    "**Osteócito** mantém",
+    "**Osteoclasto** reabsorve",
+    "**Colágeno** dá flexibilidade; **cálcio**, rigidez"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido conjuntivo); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Ossos",
+   "titulo": "Compacto e esponjoso",
+   "cards": [
+    {
+     "t": "Compacto",
+     "svg": "osteon",
+     "txt": "Ósteons com canais de Havers"
+    },
+    {
+     "t": "Esponjoso",
+     "svg": "osso",
+     "dest": true,
+     "txt": "Trabéculas com medula óssea vermelha, que produz sangue"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido conjuntivo); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Remodelação",
+   "titulo": "Controle do cálcio",
+   "cab": [
+    "Substância",
+    "Quando ou onde",
+    "Efeito"
+   ],
+   "linhas": [
+    [
+     "Paratormônio",
+     "Cálcio baixo",
+     "Retira cálcio do osso"
+    ],
+    [
+     "Calcitonina",
+     "Cálcio alto",
+     "Mantém cálcio no osso"
+    ],
+    [
+     "Vitamina D",
+     "Intestino",
+     "Aumenta a absorção de cálcio"
+    ]
+   ],
+   "larg": [
+    0.3,
+    0.34,
+    0.36
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido conjuntivo); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Primeiros socorros",
+   "titulo": "Suspeita de fratura",
+   "cards": [
+    {
+     "t": "Faça",
+     "svg": "fratura",
+     "dest": true,
+     "txt": "Imobilizar na posição, cobrir ferida, ligar 192 ou 193"
+    },
+    {
+     "t": "Não faça",
+     "txt": "Recolocar o osso, massagear, mover quem pode ter lesão na coluna"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido conjuntivo); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Tendão: **músculo a osso**; ligamento: **osso a osso**",
+    "Medula óssea **≠** medula espinal",
+    "Cartilagem **não tem** vasos",
+    "Osteo**clasto** reabsorve",
+    "Septo nasal é cartilagem **hialina**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido conjuntivo); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

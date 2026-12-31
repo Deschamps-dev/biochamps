@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Ciclo celular e interfase · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+  .questao .linhas { height: 14mm; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:ciclo}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:42pt">Ciclo celular</h1>
+    <div class="barra">Divisão celular · antes da divisão</div>
+    <p class="sub">Interfase, duplicação do DNA e controle do ciclo: como a célula se prepara para se dividir e o que acontece quando esse controle falha.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Por que as células se dividem</li>
+    <li>Interfase: a célula em atividade</li>
+    <li>G0: células fora do ciclo</li>
+    <li>A duplicação do DNA</li>
+    <li>Lendo o gráfico da quantidade de DNA</li>
+    <li>O controle do ciclo</li>
+    <li>Quando o controle falha: o câncer</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Este assunto continua as apostilas <strong>Núcleo celular</strong> (cromatina, cromossomos, cromátides) e <strong>Ácidos nucleicos</strong> (estrutura do DNA) e prepara para <strong>Mitose e meiose</strong>. Revise as duas primeiras se tiver dúvidas. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Por que as células se dividem</h2></div>
+  <p>Toda célula vem de outra célula. Essa é uma das ideias da <strong>teoria celular</strong>, resumida por <strong>Rudolf Virchow</strong> no século XIX. Você começou como uma única célula, o <strong>zigoto</strong>, e hoje tem trilhões delas. Isso só foi possível porque as células <strong>crescem, copiam seu DNA e se dividem</strong>.</p>
+  <p>A divisão celular serve para:</p>
+  <ul class="marcadores">
+    <li><strong>Crescimento</strong> dos organismos multicelulares, com o aumento do número de células.</li>
+    <li><strong>Renovação</strong> de tecidos: as células da pele, do sangue e do revestimento do intestino são trocadas o tempo todo.</li>
+    <li><strong>Regeneração</strong> de partes lesadas, como na cicatrização de um corte.</li>
+    <li><strong>Reprodução</strong>: em organismos unicelulares, dividir-se é reproduzir-se. Nos animais, uma divisão especial (a meiose) participa da formação dos gametas.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte ">{{svg:ciclo}}</div>
+    <div class="leg"><strong>Ciclo celular.</strong> Conjunto de etapas entre o surgimento de uma célula e a sua divisão em duas células-filhas. A interfase ocupa quase todo o tempo.</div>
+  </div>
+  <p>O <strong>ciclo celular</strong> é o conjunto de etapas que vai da formação de uma célula até a sua própria divisão. Ele tem duas grandes partes:</p>
+  <table><thead><tr><th style="width:26%">Parte</th><th>O que acontece</th><th>Duração</th></tr></thead><tbody>
+      <tr><td>Interfase</td><td>A célula cresce, funciona, <strong>duplica o DNA</strong> e se prepara para dividir</td><td>A maior parte do ciclo (em geral mais de 90%)</td></tr>
+      <tr><td>Divisão (fase M)</td><td>Os cromossomos são distribuídos (<strong>mitose</strong>) e o citoplasma se separa (<strong>citocinese</strong>)</td><td>Uma pequena parte do ciclo</td></tr>
+    </tbody></table>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Uma célula humana em cultura, que se divide rápido, completa o ciclo em cerca de <strong>24 horas</strong>. Desse total, a divisão leva mais ou menos <strong>1 hora</strong>. As outras 23 horas são de interfase.</p>
+    <p>No corpo, o tempo varia muito: células do revestimento do intestino se renovam em poucos dias, e a maioria dos neurônios não se divide mais depois de formada.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Interfase: a célula em atividade</h2></div>
+  <p>Durante muito tempo, a interfase foi chamada de "repouso", porque ao microscópio não se viam cromossomos se movendo. Esse nome engana: na interfase a célula está em <strong>intensa atividade metabólica</strong>. Ela produz proteínas, respira, cresce e, se for se dividir, copia todo o seu DNA.</p>
+  <p>O núcleo interfásico tem <strong>carioteca</strong>, <strong>nucléolo</strong> visível e <strong>cromatina</strong> descondensada, o que permite que os genes sejam lidos. A interfase é dividida em três períodos: <strong>G1, S e G2</strong>. A letra G vem do inglês <em>gap</em> (intervalo) e o S, de <em>synthesis</em> (síntese de DNA).</p>
+  <h3>G1: crescer e funcionar</h3>
+  <p>É o período entre o nascimento da célula e o início da duplicação do DNA. A célula <strong>cresce</strong>, produz <strong>RNA e proteínas</strong>, forma organelas e realiza as funções do tecido a que pertence. É o período de duração <strong>mais variável</strong>. Cada cromossomo tem <strong>uma</strong> cromátide (uma molécula de DNA).</p>
+  <h3>S: copiar o DNA</h3>
+  <p>O <strong>DNA é duplicado</strong> e são produzidas <strong>histonas</strong> para empacotá-lo. No fim do S, cada cromossomo tem <strong>duas cromátides-irmãs</strong>, idênticas, unidas pelo <strong>centrômero</strong>. Nas células animais, os <strong>centríolos</strong> também começam a se duplicar.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:cromossomo}}</div>
+    <div class="leg"><strong>Antes e depois do período S.</strong> À esquerda, cromossomo simples, com uma cromátide. À direita, cromossomo duplicado: duas cromátides-irmãs unidas pelo centrômero. Nos dois casos conta-se <strong>um</strong> cromossomo.</div>
+  </div>
+  <h3>G2: últimos preparativos</h3>
+  <p>A célula continua crescendo, produz proteínas necessárias à divisão, como as que formam os <strong>microtúbulos do fuso</strong>, e verifica se o DNA foi copiado corretamente.</p>
+  <table><thead><tr><th style="width:14%">Período</th><th style="width:44%">Principal acontecimento</th><th style="width:20%">Cromátides por cromossomo</th><th>DNA (célula 2n)</th></tr></thead><tbody>
+      <tr><td>G1</td><td>Crescimento, síntese de RNA e proteínas</td><td>1</td><td>2C</td></tr>
+      <tr><td>S</td><td>Duplicação do DNA</td><td>passa de 1 para 2</td><td>de 2C para 4C</td></tr>
+      <tr><td>G2</td><td>Preparação para a divisão</td><td>2</td><td>4C</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Duplicar o DNA não duplica o número de cromossomos.</strong> Uma célula humana em G2 continua com <strong>46 cromossomos</strong>. O que dobrou foi a quantidade de DNA: agora são 46 cromossomos com <strong>92 cromátides</strong>. Para contar cromossomos, conte centrômeros.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>G0: células fora do ciclo</h2></div>
+  <p>Muitas células não estão se preparando para dividir. Elas saem do ciclo ainda em G1 e entram em um estado chamado <strong>G0</strong>, no qual continuam vivas e ativas, cumprindo suas funções.</p>
+  <div class="ciclos">
+    <div class="ciclo"><h4>G0 temporário</h4><ol><li>Células do <strong>fígado</strong> normalmente não se dividem.</li><li>Se parte do órgão é retirada ou lesada, elas <strong>voltam ao ciclo</strong> e o tecido se regenera.</li><li>Certos linfócitos também ficam em G0 até serem estimulados.</li></ol></div>
+    <div class="ciclo g"><h4>G0 permanente</h4><ol><li>A maioria dos <strong>neurônios</strong> e as <strong>fibras musculares esqueléticas</strong> não volta a se dividir.</li><li>Por isso lesões nesses tecidos são difíceis de reparar.</li><li>Quanto mais especializada a célula, em geral, menor a capacidade de se dividir.</li></ol></div>
+  </div>
+  <p>Podemos comparar as células pela frequência com que se dividem:</p>
+  <ul class="marcadores">
+    <li><strong>Divisão constante</strong>: células da camada mais profunda da epiderme, do revestimento do intestino e da <strong>medula óssea vermelha</strong>.</li>
+    <li><strong>Divisão apenas quando há estímulo</strong>: células do fígado.</li>
+    <li><strong>Sem divisão após a especialização</strong>: maioria dos neurônios e fibras musculares esqueléticas.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Células em <strong>G0 não estão mortas nem paradas</strong>. Um neurônio passa décadas em G0 trabalhando sem descanso. A frase "a célula em interfase não tem atividade metabólica" é <strong>falsa</strong> e aparece muito em provas.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>A duplicação do DNA</h2></div>
+  <p>A duplicação (ou <strong>replicação</strong>) do DNA acontece no período <strong>S</strong>. Ela garante que cada célula-filha receba uma cópia completa das informações genéticas.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:replicacao}}</div>
+    <div class="leg"><strong>Duplicação semiconservativa.</strong> A dupla-hélice se abre e cada fita antiga (branca) serve de molde para uma fita nova (verde). Cada molécula-filha tem uma fita antiga e uma nova.</div>
+  </div>
+  <h3>Passo a passo</h3>
+  <ol class="etapas">
+    <li>A enzima <strong>helicase</strong> separa as duas fitas do DNA, rompendo as <strong>ligações de hidrogênio</strong> entre as bases.</li>
+    <li>Cada fita antiga passa a servir de <strong>molde</strong>.</li>
+    <li>A enzima <strong>DNA-polimerase</strong> encaixa nucleotídeos novos, seguindo o emparelhamento <strong>A com T</strong> e <strong>C com G</strong>.</li>
+    <li>Formam-se <strong>duas moléculas</strong> de DNA iguais entre si e iguais à original.</li>
+  </ol>
+  <p>A duplicação é chamada de <strong>semiconservativa</strong> porque cada molécula nova <strong>conserva uma das fitas</strong> da molécula original. Essa ideia, sugerida por <strong>Watson e Crick</strong> quando descreveram a dupla-hélice em 1953, foi confirmada por <strong>Meselson e Stahl</strong> em 1958, com bactérias cultivadas em nitrogênio pesado (<sup>15</sup>N) e depois em nitrogênio comum (<sup>14</sup>N).</p>
+  <table><thead><tr><th style="width:42%">Exemplo de emparelhamento</th><th>Sequência</th></tr></thead><tbody>
+      <tr><td>Fita-molde (antiga)</td><td>A T C G G A T</td></tr>
+      <tr><td>Fita nova</td><td>T A G C C T A</td></tr>
+    </tbody></table>
+  <p>A DNA-polimerase também <strong>revisa</strong> o que copiou e corrige quase todos os erros. Os poucos que escapam são <strong>mutações</strong>. Elas podem ser neutras, prejudiciais ou vantajosas, e são a fonte inicial das diferenças genéticas entre os seres vivos.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Se uma molécula de DNA com as duas fitas marcadas se duplica <strong>uma vez</strong> em meio sem marcação, as duas moléculas-filhas têm <strong>uma fita marcada e uma não marcada</strong>. Após a <strong>segunda</strong> duplicação, metade das moléculas tem uma fita marcada e metade não tem nenhuma.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Lendo o gráfico da quantidade de DNA</h2></div>
+  <p>Uma forma muito cobrada de representar o ciclo é o gráfico da <strong>quantidade de DNA por célula</strong> ao longo do tempo. Chamamos de <strong>C</strong> a quantidade de DNA de um conjunto haploide de cromossomos não duplicados. Uma célula diploide em G1 tem <strong>2C</strong>.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:grafico}}</div>
+    <div class="leg"><strong>DNA no ciclo celular.</strong> Patamar baixo: G1. Subida: período S. Patamar alto: G2 e início da mitose. Queda: separação das células-filhas.</div>
+  </div>
+  <ol class="etapas">
+    <li><strong>G1</strong>: linha horizontal em 2C.</li>
+    <li><strong>S</strong>: a linha <strong>sobe</strong> de 2C para 4C, pois o DNA está sendo duplicado.</li>
+    <li><strong>G2 e mitose (prófase, metáfase e anáfase)</strong>: linha horizontal em 4C.</li>
+    <li><strong>Fim da divisão</strong>: a linha <strong>cai</strong> para 2C, pois o DNA é repartido entre duas células.</li>
+  </ol>
+  <p>Repare na diferença: a <strong>subida é inclinada</strong>, porque copiar todo o DNA leva horas, e a <strong>queda é brusca</strong>, porque a separação é rápida. Quando o gráfico mostra <strong>duas quedas seguidas</strong>, sem nova duplicação entre elas, trata-se de uma <strong>meiose</strong>.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Leia sempre o título do eixo vertical. "Quantidade de DNA por <strong>célula</strong>" cai na citocinese. "Quantidade de DNA por <strong>núcleo</strong>" cai quando os dois núcleos se formam, na telófase. E o "<strong>número de cromossomos</strong>" não muda no período S.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>O controle do ciclo</h2></div>
+  <p>Uma célula não pode se dividir a qualquer hora. Sinais químicos, como os <strong>fatores de crescimento</strong>, estimulam a divisão, e o contato com células vizinhas costuma freá-la. Dentro da célula, proteínas chamadas <strong>ciclinas</strong> e enzimas associadas a elas, as <strong>quinases dependentes de ciclinas (CDK)</strong>, fazem o ciclo avançar.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:checagem}}</div>
+    <div class="leg"><strong>Pontos de checagem.</strong> Funcionam como semáforos: a célula só passa para a etapa seguinte se as condições estiverem corretas.</div>
+  </div>
+  <p>Ao longo do ciclo existem <strong>pontos de checagem</strong>:</p>
+  <table><thead><tr><th style="width:28%">Ponto</th><th>O que é verificado</th></tr></thead><tbody>
+      <tr><td>Fim de G1</td><td>A célula tem tamanho e nutrientes suficientes? O DNA está íntegro? Há sinal para dividir?</td></tr>
+      <tr><td>Fim de G2</td><td>O DNA foi todo duplicado? Existem danos a reparar?</td></tr>
+      <tr><td>Metáfase</td><td>Todos os cromossomos estão presos às fibras do fuso?</td></tr>
+    </tbody></table>
+  <p>Se algo está errado, o ciclo para e a célula tenta fazer o reparo. A proteína <strong>p53</strong> participa desse controle: diante de um dano grave no DNA, ela pode bloquear o ciclo ou encaminhar a célula para a <strong>apoptose</strong>.</p>
+  <h3>Apoptose: a morte celular programada</h3>
+  <p>A <strong>apoptose</strong> é um processo organizado e controlado por genes, no qual a célula se fragmenta e é fagocitada, sem inflamar o tecido. Ela elimina células danificadas ou desnecessárias. Um exemplo clássico é a separação dos dedos no embrião humano: as células que ficam entre eles morrem por apoptose.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>As pontas dos cromossomos, os <strong>telômeros</strong>, encurtam um pouco a cada divisão na maioria das células do corpo. Depois de muitas divisões, a célula deixa de se dividir. Gametas em formação e muitas células cancerosas têm a enzima <strong>telomerase</strong>, que reconstrói os telômeros.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Quando o controle falha: o câncer</h2></div>
+  <p>O <strong>câncer</strong> é um conjunto de doenças em que células com alterações no DNA <strong>se dividem sem controle</strong> e podem <strong>invadir outros tecidos</strong>. Ele surge quando mutações se acumulam em genes que regulam o ciclo.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:tumor}}</div>
+    <div class="leg"><strong>Tumor maligno.</strong> As divisões descontroladas formam uma massa de células. Algumas podem se soltar e formar novos tumores em outros locais do corpo.</div>
+  </div>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Tumor benigno</h4><ol><li>Cresce, em geral, devagar.</li><li>Fica <strong>localizado</strong>, com limites bem definidos.</li><li><strong>Não</strong> invade tecidos vizinhos nem se espalha.</li></ol></div>
+    <div class="ciclo g"><h4>Tumor maligno (câncer)</h4><ol><li>Pode crescer rápido.</li><li><strong>Invade</strong> os tecidos vizinhos.</li><li>Pode se espalhar pelo sangue ou pela linfa: é a <strong>metástase</strong>.</li></ol></div>
+  </div>
+  <h3>Genes envolvidos</h3>
+  <ul class="marcadores">
+    <li><strong>Proto-oncogenes</strong>: estimulam a divisão na medida certa. Quando sofrem certas mutações, viram <strong>oncogenes</strong> e funcionam como um acelerador preso.</li>
+    <li><strong>Genes supressores de tumor</strong>: freiam o ciclo ou promovem o reparo e a apoptose, como o gene da <strong>p53</strong>. Quando perdem a função, a célula fica sem freio.</li>
+  </ul>
+  <h3>Fatores de risco e prevenção</h3>
+  <ul class="marcadores">
+    <li><strong>Fumo</strong>, inclusive o passivo: principal fator de risco do câncer de pulmão.</li>
+    <li><strong>Radiação ultravioleta</strong> do sol: ligada ao câncer de pele. Use chapéu, roupas e protetor solar, principalmente perto do meio-dia.</li>
+    <li><strong>Alguns vírus</strong>, como o <strong>HPV</strong> (câncer do colo do útero) e o da <strong>hepatite B</strong> (câncer de fígado). Há vacina contra os dois no SUS.</li>
+    <li><strong>Álcool</strong>, alimentação inadequada, obesidade e falta de atividade física.</li>
+  </ul>
+  <p>O <strong>diagnóstico precoce</strong> aumenta muito as chances de cura. O tratamento pode combinar <strong>cirurgia, radioterapia e quimioterapia</strong>, entre outros recursos. Muitos quimioterápicos atacam células em divisão. É o caso da <strong>vimblastina</strong>, que impede a formação dos microtúbulos do fuso.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Por que a quimioterapia pode causar queda de cabelo, anemia e enjoo? Porque atinge também <strong>células normais que se dividem muito</strong>, como as da raiz do cabelo, da medula óssea e do revestimento do intestino. Em geral esses efeitos passam com o fim do tratamento.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Ciclo celular</strong> = <strong>interfase</strong> + <strong>divisão</strong> (mitose e citocinese).</li>
+      <li>A interfase <strong>não é repouso</strong>: há crescimento, produção de proteínas e duplicação do DNA.</li>
+      <li><strong>G1</strong>: crescimento. <strong>S</strong>: duplicação do DNA. <strong>G2</strong>: preparação para dividir.</li>
+      <li><strong>G0</strong>: célula fora do ciclo, viva e ativa (neurônios, por exemplo).</li>
+      <li>Depois do S, cada cromossomo tem <strong>2 cromátides-irmãs</strong>; o <strong>número de cromossomos não muda</strong>.</li>
+      <li>Duplicação <strong>semiconservativa</strong>: cada molécula-filha tem <strong>uma fita antiga e uma nova</strong>. Enzimas: <strong>helicase</strong> e <strong>DNA-polimerase</strong>.</li>
+      <li>No gráfico: sobe no <strong>S</strong>, cai no <strong>fim da divisão</strong>. Duas quedas seguidas indicam <strong>meiose</strong>.</li>
+      <li><strong>Pontos de checagem</strong> em G1, G2 e metáfase; danos graves podem levar à <strong>apoptose</strong>.</li>
+      <li><strong>Câncer</strong>: divisões descontroladas; tumor maligno invade tecidos e pode causar <strong>metástase</strong>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Sobre a interfase, é correto afirmar que</p>
+    <ol class="longas"><li>a) é um período de repouso, sem atividade metabólica.</li><li>b) é a etapa em que as cromátides-irmãs se separam.</li><li>c) é o período em que a célula cresce, produz proteínas e duplica seu DNA.</li><li>d) é a menor parte do ciclo celular.</li><li>e) é o período em que a carioteca desaparece.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span><span class="fonte">(UFRGS, adaptada)</span> Em relação à interfase de uma célula eucariótica, assinale a alternativa correta.</p>
+    <ol class="longas"><li>a) A célula permanece sem atividade metabólica.</li><li>b) As células que não se dividem são normalmente mantidas em G0.</li><li>c) O nucléolo desaparece durante o G1.</li><li>d) A quantidade de DNA permanece constante durante o período S.</li><li>e) Em G2, os cromossomos são constituídos por uma única cromátide.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Uma célula humana com 46 cromossomos terminou o período S. Nesse momento, ela tem</p>
+    <ol><li>a) 23 cromossomos e 46 cromátides.</li><li>b) 46 cromossomos e 46 cromátides.</li><li>c) 92 cromossomos e 92 cromátides.</li><li>d) 46 cromossomos e 92 cromátides.</li><li>e) 92 cromossomos e 184 cromátides.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>A duplicação do DNA é chamada de semiconservativa porque</p>
+    <ol class="longas"><li>a) apenas metade do DNA da célula é copiada.</li><li>b) cada molécula-filha conserva uma fita da molécula original.</li><li>c) uma molécula-filha é toda nova e a outra é toda antiga.</li><li>d) só os genes ativos são copiados.</li><li>e) o RNA substitui uma das fitas do DNA.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Um trecho de uma fita de DNA tem a sequência ATTCGCTAA. A fita complementar, produzida na duplicação, será</p>
+    <ol><li>a) TAAGCGATT.</li><li>b) UAAGCGAUU.</li><li>c) ATTCGCTAA.</li><li>d) TAAGCCATT.</li><li>e) GCCTATCGG.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span><span class="fonte">(FUVEST, adaptada)</span> Considere que o conjunto haploide de cromossomos corresponde à quantidade N de DNA. Uma célula diploide em G1, a mesma célula na prófase, a mesma célula na anáfase da mitose e cada célula-filha recém-formada têm, respectivamente,</p>
+    <ol><li>a) N, 2N, 2N e N.</li><li>b) N, 2N, N e N/2.</li><li>c) 2N, 4N, 2N e N.</li><li>d) 2N, 4N, 4N e 2N.</li><li>e) 2N, 2N, 4N e 2N.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>No gráfico da quantidade de DNA por célula ao longo do ciclo, o trecho em que a linha sobe de 2C para 4C corresponde</p>
+    <ol><li>a) ao período G1.</li><li>b) ao período S.</li><li>c) ao período G2.</li><li>d) à metáfase.</li><li>e) à citocinese.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span><span class="fonte">(IFSP, adaptada)</span> A vimblastina é um alcaloide que impede a formação dos microtúbulos, presentes nas fibras do fuso. Por isso, ela pode</p>
+    <ol class="longas"><li>a) inibir divisões mitóticas e, assim, o crescimento de um tumor.</li><li>b) estimular a citocinese e, assim, o crescimento celular.</li><li>c) aumentar a duplicação do DNA nas células do tumor.</li><li>d) reduzir a digestão de lipídios e favorecer o emagrecimento.</li><li>e) impedir a respiração celular nas mitocôndrias.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Sobre os tumores, assinale a alternativa correta.</p>
+    <ol class="longas"><li>a) Todo tumor é maligno.</li><li>b) Os tumores benignos formam metástases.</li><li>c) O câncer resulta de meioses descontroladas nos tecidos.</li><li>d) Células cancerosas têm falhas no controle do ciclo celular e podem invadir outros tecidos.</li><li>e) A exposição ao sol não tem relação com o câncer.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Após uma cirurgia que retira parte do fígado, o órgão volta a crescer. Já uma lesão que destrói neurônios raramente é reparada. Isso acontece porque</p>
+    <ol class="longas"><li>a) o fígado é formado por células-tronco embrionárias.</li><li>b) os neurônios se dividem por meiose.</li><li>c) as células do fígado podem sair de G0 e voltar ao ciclo celular, e a maioria dos neurônios não.</li><li>d) os neurônios não têm DNA.</li><li>e) as células do fígado nunca entram em interfase.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Explique por que a quantidade de DNA dobra no período S, mas o número de cromossomos continua igual.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Pessoas em quimioterapia podem ter queda de cabelo e anemia. Relacione esses efeitos com o ciclo celular.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. C.</strong> A interfase é a etapa mais longa e tem intensa atividade metabólica. A separação das cromátides e o desaparecimento da carioteca ocorrem na divisão.</div>
+  <div class="item"><strong>2. B.</strong> G0 é o estado das células fora do ciclo. O nucléolo só desaparece na divisão, o DNA dobra em S e, em G2, cada cromossomo já tem duas cromátides.</div>
+  <div class="item"><strong>3. D.</strong> A duplicação do DNA dobra o número de cromátides (92), mas o número de centrômeros e, portanto, de cromossomos continua 46.</div>
+  <div class="item"><strong>4. B.</strong> Cada fita antiga serve de molde. As duas moléculas formadas têm uma fita antiga e uma recém-produzida.</div>
+  <div class="item"><strong>5. A.</strong> A se liga a T e C se liga a G. A alternativa B tem uracila, base do RNA: seria o produto da transcrição.</div>
+  <div class="item"><strong>6. D.</strong> Em G1 há 2N. Após o S, a célula tem 4N e mantém esse valor até as células-filhas se separarem. Na anáfase, todo o DNA ainda está na mesma célula.</div>
+  <div class="item"><strong>7. B.</strong> É no período S que o DNA é duplicado. A queda, de 4C para 2C, ocorre no fim da divisão.</div>
+  <div class="item"><strong>8. A.</strong> Sem fuso, os cromossomos não são distribuídos e a divisão não se completa. Por isso a vimblastina é usada como quimioterápico.</div>
+  <div class="item"><strong>9. D.</strong> Mutações em genes de controle levam a mitoses descontroladas. Só os tumores malignos invadem tecidos e formam metástases. A radiação ultravioleta é fator de risco para o câncer de pele.</div>
+  <div class="item"><strong>10. C.</strong> As células do fígado ficam em G0, mas respondem a estímulos e voltam a se dividir. A maioria dos neurônios fica fora do ciclo de forma permanente.</div>
+  <div class="item"><strong>11.</strong> No período S cada molécula de DNA é copiada, e as duas cópias (cromátides-irmãs) continuam unidas pelo centrômero, formando um único cromossomo duplicado. Como os cromossomos são contados pelos centrômeros, o número não muda. Ele só dobra, por pouco tempo, quando as cromátides se separam na anáfase.</div>
+  <div class="item"><strong>12.</strong> Muitos quimioterápicos agem sobre células em divisão, sem distinguir totalmente as doentes das normais. As células da raiz do cabelo e da medula óssea vermelha se dividem com muita frequência e também são atingidas. Com isso, o cabelo cai e a produção de hemácias diminui, o que causa anemia.</div>
+  </div>
+</section>
+
+</body>
+</html>
