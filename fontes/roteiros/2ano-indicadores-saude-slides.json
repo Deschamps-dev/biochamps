@@ -1,0 +1,245 @@
+{
+ "nome": "2ano-indicadores-saude-slides",
+ "titulo": "IDH e indicadores de saúde",
+ "serie": "2º ano",
+ "tema": "indicadores-saude",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Indicadores",
+   "sub": "Medir para cuidar",
+   "svg": "idh",
+   "tam": 90,
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Epidemiologia, curso UFPE 2026 (Drive); PNUD, Relatório de Desenvolvimento Humano 2026; IBGE, Tábuas de Mortalidade 2025; DATASUS."
+  },
+  {
+   "tipo": "l1",
+   "rot": "IDH",
+   "titulo": "Desenvolvimento humano",
+   "svg": "idh",
+   "legenda": "De 0 a 1",
+   "itens": [
+    "**Saúde**: expectativa de vida",
+    "**Educação**: anos de estudo",
+    "**Renda**: renda por pessoa",
+    "Hospitais e emprego **não entram**"
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Epidemiologia, curso UFPE 2026 (Drive); PNUD, Relatório de Desenvolvimento Humano 2026; IBGE, Tábuas de Mortalidade 2025; DATASUS."
+  },
+  {
+   "tipo": "grade",
+   "rot": "IDH",
+   "titulo": "O Brasil em números",
+   "minis": [
+    [
+     "0,798",
+     "IDH, 83º entre 193 países"
+    ],
+    [
+     "0,642",
+     "IDH ajustado à desigualdade"
+    ],
+    [
+     "76,2 anos",
+     "Expectativa de vida usada no IDH"
+    ],
+    [
+     "8,7 anos",
+     "Média de estudo dos adultos"
+    ]
+   ],
+   "nota": "Relatório de Desenvolvimento Humano 2026, dados de 2025.",
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Epidemiologia, curso UFPE 2026 (Drive); PNUD, Relatório de Desenvolvimento Humano 2026; IBGE, Tábuas de Mortalidade 2025; DATASUS."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Taxas",
+   "titulo": "Por que usar taxas?",
+   "cab": [
+    "Cidade",
+    "População",
+    "Casos",
+    "Por 100 mil"
+   ],
+   "linhas": [
+    [
+     "A",
+     "10.000",
+     "100",
+     "1.000"
+    ],
+    [
+     "B",
+     "1.000.000",
+     "100",
+     "10"
+    ]
+   ],
+   "larg": [
+    0.22,
+    0.26,
+    0.2,
+    0.32
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Epidemiologia, curso UFPE 2026 (Drive); PNUD, Relatório de Desenvolvimento Humano 2026; IBGE, Tábuas de Mortalidade 2025; DATASUS."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Mortalidade",
+   "titulo": "De que se morre",
+   "cab": [
+    "Indicador",
+    "Cálculo"
+   ],
+   "linhas": [
+    [
+     "Geral",
+     "Óbitos ÷ população × 1.000"
+    ],
+    [
+     "Infantil",
+     "Menores de 1 ano ÷ nascidos vivos × 1.000"
+    ],
+    [
+     "Materna",
+     "Óbitos maternos ÷ nascidos vivos × 100.000"
+    ],
+    [
+     "Letalidade",
+     "Óbitos ÷ casos da doença × 100"
+    ]
+   ],
+   "larg": [
+    0.28,
+    0.72
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Epidemiologia, curso UFPE 2026 (Drive); PNUD, Relatório de Desenvolvimento Humano 2026; IBGE, Tábuas de Mortalidade 2025; DATASUS."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Morbidade",
+   "titulo": "A caixa-d'água",
+   "svg": "caixa",
+   "legenda": "Incidência e prevalência",
+   "itens": [
+    "**Incidência**: a torneira, casos novos",
+    "**Prevalência**: o nível, todos os casos",
+    "**Ralo**: curas e mortes",
+    "Evitar mortes sem curar **aumenta** a prevalência"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Epidemiologia, curso UFPE 2026 (Drive); PNUD, Relatório de Desenvolvimento Humano 2026; IBGE, Tábuas de Mortalidade 2025; DATASUS."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Exemplo",
+   "titulo": "Uma cidade de 200 mil habitantes",
+   "passos": [
+    [
+     "Geral",
+     "1.400 óbitos: 7 por mil"
+    ],
+    [
+     "Infantil",
+     "30 em 2.500 nascidos: 12 por mil"
+    ],
+    [
+     "Incidência",
+     "500 casos: 250 por 100 mil"
+    ],
+    [
+     "Letalidade",
+     "2 em 500: 0,4%"
+    ]
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Epidemiologia, curso UFPE 2026 (Drive); PNUD, Relatório de Desenvolvimento Humano 2026; IBGE, Tábuas de Mortalidade 2025; DATASUS."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Risco",
+   "titulo": "Fatores de risco",
+   "cards": [
+    {
+     "t": "Não modificáveis",
+     "txt": "Idade, sexo e histórico familiar.",
+     "svg": "lupa"
+    },
+    {
+     "t": "Modificáveis",
+     "txt": "Fumo, álcool, sedentarismo e alimentação.",
+     "svg": "taxa",
+     "dest": true
+    },
+    {
+     "t": "Sociais",
+     "txt": "Falta de esgoto, moradia precária e poluição.",
+     "svg": "bebe"
+    }
+   ],
+   "cols": 3,
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Epidemiologia, curso UFPE 2026 (Drive); PNUD, Relatório de Desenvolvimento Humano 2026; IBGE, Tábuas de Mortalidade 2025; DATASUS."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Espalhamento",
+   "titulo": "Endemia, surto, epidemia, pandemia",
+   "cab": [
+    "Termo",
+    "Significado"
+   ],
+   "linhas": [
+    [
+     "Endemia",
+     "Casos constantes e esperados"
+    ],
+    [
+     "Surto",
+     "Aumento em local restrito"
+    ],
+    [
+     "Epidemia",
+     "Acima do esperado em uma ou mais regiões"
+    ],
+    [
+     "Pandemia",
+     "Vários países, mais de um continente"
+    ]
+   ],
+   "larg": [
+    0.22,
+    0.78
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Epidemiologia, curso UFPE 2026 (Drive); PNUD, Relatório de Desenvolvimento Humano 2026; IBGE, Tábuas de Mortalidade 2025; DATASUS."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Leitura",
+   "titulo": "Como ler um gráfico",
+   "svg": "taxa",
+   "legenda": "Título, eixos e tendência",
+   "itens": [
+    "Título, período e **fonte**",
+    "Casos ou **taxas**?",
+    "Qual é a **tendência**?",
+    "Duas curvas parecidas **não provam** causa"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Epidemiologia, curso UFPE 2026 (Drive); PNUD, Relatório de Desenvolvimento Humano 2026; IBGE, Tábuas de Mortalidade 2025; DATASUS."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "IDH: **saúde, educação e renda**",
+    "Infantil: divide por **nascidos vivos**",
+    "Letalidade: divide pelos **doentes**",
+    "Incidência: **novos**. Prevalência: **todos**",
+    "Pandemia é **espalhamento**"
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Epidemiologia, curso UFPE 2026 (Drive); PNUD, Relatório de Desenvolvimento Humano 2026; IBGE, Tábuas de Mortalidade 2025; DATASUS."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

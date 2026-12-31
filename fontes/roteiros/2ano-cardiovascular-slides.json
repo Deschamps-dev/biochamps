@@ -1,0 +1,235 @@
+{
+ "nome": "2ano-cardiovascular-slides",
+ "titulo": "Sistema cardiovascular",
+ "serie": "2º ano",
+ "tema": "cardiovascular",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Coração",
+   "sub": "Bomba, vasos e pressão",
+   "svg": "coracao",
+   "tam": 90,
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Coração",
+   "titulo": "Quatro câmaras",
+   "svg": "coracao",
+   "legenda": "Visto de frente",
+   "itens": [
+    "**Átrios** recebem o sangue",
+    "**Ventrículos** bombeiam o sangue",
+    "Lado **direito**: pobre em O₂",
+    "Lado **esquerdo**: rico em O₂"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Circulação",
+   "titulo": "Duas voltas",
+   "cards": [
+    {
+     "t": "Pequena",
+     "txt": "Ventrículo direito, artéria pulmonar, pulmões, veias pulmonares, átrio esquerdo.",
+     "svg": "circulacao"
+    },
+    {
+     "t": "Grande",
+     "txt": "Ventrículo esquerdo, aorta, corpo, veias cavas, átrio direito.",
+     "svg": "coracao",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Circulação",
+   "titulo": "Cuidado com os nomes",
+   "paragrafos": [
+    "**Artéria** sai do coração. **Veia** chega ao coração.",
+    "A **artéria pulmonar** leva sangue pobre em O₂, e as **veias pulmonares** trazem sangue rico em O₂."
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Vasos",
+   "titulo": "Artérias, capilares e veias",
+   "cab": [
+    "Vaso",
+    "Estrutura",
+    "Função"
+   ],
+   "linhas": [
+    [
+     "Artérias",
+     "Parede grossa e elástica",
+     "Alta pressão"
+    ],
+    [
+     "Capilares",
+     "Uma camada de células",
+     "Trocas"
+    ],
+    [
+     "Veias",
+     "Parede fina, com válvulas",
+     "Retorno ao coração"
+    ]
+   ],
+   "larg": [
+    0.2,
+    0.4,
+    0.4
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Batimentos",
+   "titulo": "Sístole e diástole",
+   "svg": "pressao",
+   "legenda": "120 por 80 mmHg",
+   "itens": [
+    "**Sístole**: contração",
+    "**Diástole**: relaxamento",
+    "**Nó sinoatrial** marca o ritmo",
+    "Simpático **acelera**, parassimpático **desacelera**"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Comparada",
+   "titulo": "Dois tipos de circulação",
+   "cards": [
+    {
+     "t": "Aberta",
+     "txt": "Hemolinfa banha os órgãos. Artrópodes e maioria dos moluscos.",
+     "svg": "aberta"
+    },
+    {
+     "t": "Fechada",
+     "txt": "Sangue sempre em vasos. Anelídeos, cefalópodes e vertebrados.",
+     "svg": "vasos",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparada",
+   "titulo": "O coração dos vertebrados",
+   "cab": [
+    "Grupo",
+    "Câmaras",
+    "Circulação"
+   ],
+   "linhas": [
+    [
+     "Peixes",
+     "2",
+     "Simples"
+    ],
+    [
+     "Anfíbios",
+     "3",
+     "Dupla e incompleta"
+    ],
+    [
+     "Maioria dos répteis",
+     "3",
+     "Dupla e incompleta"
+    ],
+    [
+     "Aves e mamíferos",
+     "4",
+     "Dupla e completa"
+    ]
+   ],
+   "larg": [
+    0.3,
+    0.25,
+    0.45
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Saúde",
+   "titulo": "Infarto",
+   "svg": "infarto",
+   "legenda": "Coronária obstruída",
+   "itens": [
+    "Dor ou **aperto no peito**",
+    "Pode ir para braço, costas ou mandíbula",
+    "Suor frio e falta de ar",
+    "Ligue **192**"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Saúde",
+   "titulo": "Suspeita de AVC",
+   "passos": [
+    [
+     "Sorria",
+     "A boca entorta?"
+    ],
+    [
+     "Abrace",
+     "Um braço cai?"
+    ],
+    [
+     "Música",
+     "A fala sai enrolada?"
+    ],
+    [
+     "Urgente",
+     "Ligue 192"
+    ]
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Prevenção",
+   "titulo": "O que protege",
+   "svg": "coracao",
+   "legenda": "Hábitos de todo dia",
+   "itens": [
+    "**Não fumar**",
+    "Atividade física e sono",
+    "Menos **sal** e ultraprocessados",
+    "Medir a **pressão**"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "Direito: **pobre** em O₂. Esquerdo: **rico**",
+    "Artéria **sai**, veia **chega**",
+    "Trocas nos **capilares**",
+    "Peixes: **simples**. Mamíferos: **completa**",
+    "AVC e infarto: **192**"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

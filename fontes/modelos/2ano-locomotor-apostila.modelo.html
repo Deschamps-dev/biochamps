@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Pele, esqueleto e músculos · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:corpo}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:38pt">Locomotor</h1>
+    <div class="barra">Proteger, sustentar e mover</div>
+    <p class="sub">A pele que protege, os ossos que sustentam, as articulações que dobram, os músculos que movem, os esqueletos dos animais e os cuidados com o corpo.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>A pele: nossa fronteira</li>
+    <li>O esqueleto</li>
+    <li>As articulações</li>
+    <li>Os músculos em ação</li>
+    <li>Esqueletos dos animais</li>
+    <li>Lesões, postura e socorro</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Os tecidos epitelial, ósseo e muscular foram vistos no 1º ano. Aqui o foco é como a pele, os ossos e os músculos <strong>trabalham juntos</strong>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>A pele: nossa fronteira</h2></div>
+  <p>A <strong>pele</strong> é o maior órgão do corpo. Junto com pelos, unhas e glândulas, forma o <strong>sistema tegumentar</strong>.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:pele}}</div>
+    <div class="leg"><strong>Pele em corte.</strong> Epiderme, derme e, abaixo delas, a tela subcutânea, com tecido adiposo.</div>
+  </div>
+  <table><thead><tr><th style="width:24%">Camada</th><th>Tecido</th><th>O que tem</th></tr></thead><tbody>
+      <tr><td><strong>Epiderme</strong></td><td>Epitelial, <strong>sem vasos</strong></td><td>Queratinócitos, que produzem <strong>queratina</strong>; melanócitos, que produzem <strong>melanina</strong></td></tr>
+      <tr><td><strong>Derme</strong></td><td>Conjuntivo</td><td>Vasos, nervos, colágeno, folículos pilosos, glândulas</td></tr>
+      <tr><td><strong>Tela subcutânea</strong></td><td>Conjuntivo, rico em tecido <strong>adiposo</strong></td><td>Reserva de energia e isolamento. <strong>Não faz parte</strong> da pele propriamente dita</td></tr>
+    </tbody></table>
+  <h3>Funções</h3>
+  <ul class="marcadores">
+    <li><strong>Proteção</strong> contra microrganismos, atrito e perda de água.</li>
+    <li><strong>Sensibilidade</strong>: toque, pressão, dor e temperatura.</li>
+    <li><strong>Vitamina D</strong>: sua produção começa na pele, com ação da radiação <strong>UVB</strong>.</li>
+    <li><strong>Temperatura</strong>, como mostra a tabela.</li>
+  </ul>
+  <table><thead><tr><th style="width:26%">Situação</th><th>Vasos da pele</th><th>Suor</th><th>Resultado</th></tr></thead><tbody>
+      <tr><td><strong>Calor</strong></td><td><strong>Dilatam</strong></td><td><strong>Aumenta</strong>: a evaporação retira calor</td><td>O corpo perde calor</td></tr>
+      <tr><td><strong>Frio</strong></td><td><strong>Contraem</strong></td><td>Diminui</td><td>O corpo conserva calor; surgem <strong>tremores</strong></td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O que resfria o corpo não é o suor em si, e sim a <strong>evaporação</strong> do suor. Em dias muito úmidos o suor evapora pouco e a sensação de calor aumenta.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Pessoas de todas as cores de pele têm <strong>quantidade parecida de melanócitos</strong>. O que muda é a quantidade e o tipo de <strong>melanina</strong> produzida. A melanina protege o DNA das células contra a radiação ultravioleta.</p>
+  </div>
+  <h3>Sol: amigo e inimigo</h3>
+  <p>O câncer de <strong>pele</strong> é o mais frequente no Brasil. A maioria dos casos é do tipo <strong>não melanoma</strong>, com alta chance de cura. O <strong>melanoma</strong> é mais raro e mais grave.</p>
+  <ul class="marcadores">
+    <li>Evite o sol forte entre <strong>10 h e 16 h</strong>. Use chapéu, camisa e <strong>protetor solar</strong>, e reaplique.</li>
+    <li>Procure avaliação para <strong>feridas que não cicatrizam</strong> e pintas suspeitas.</li>
+    <li>Regra do <strong>ABCDE</strong> das pintas: <strong>A</strong>ssimetria, <strong>B</strong>ordas irregulares, <strong>C</strong>ores variadas, <strong>D</strong>iâmetro maior que 6 mm, <strong>E</strong>volução (mudança).</li>
+  </ul>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>O esqueleto</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:esqueleto}}</div>
+    <div class="leg"><strong>Esqueleto humano.</strong> No adulto, tem 206 ossos.</div>
+  </div>
+  <p>O <strong>esqueleto</strong> humano é um <strong>endoesqueleto</strong>: fica por dentro e cresce com o corpo.</p>
+  <ul class="marcadores">
+    <li><strong>Sustenta</strong> o corpo e dá forma.</li>
+    <li><strong>Protege</strong> órgãos: o crânio protege o encéfalo, e a caixa torácica, o coração e os pulmões.</li>
+    <li><strong>Move</strong> o corpo, junto com os músculos.</li>
+    <li><strong>Guarda</strong> cálcio e fósforo.</li>
+    <li><strong>Produz</strong> as células do sangue, na <strong>medula óssea vermelha</strong>.</li>
+  </ul>
+  <table><thead><tr><th style="width:22%">Divisão</th><th>Ossos</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Axial</strong></td><td>80</td><td>Crânio, coluna vertebral, costelas, esterno</td></tr>
+      <tr><td><strong>Apendicular</strong></td><td>126</td><td>Braços, pernas, cinturas escapular e pélvica</td></tr>
+    </tbody></table>
+  <p>A <strong>coluna vertebral</strong> do adulto tem cinco regiões: <strong>cervical</strong> (7 vértebras), <strong>torácica</strong> (12), <strong>lombar</strong> (5), <strong>sacro</strong> (5 fundidas) e <strong>cóccix</strong> (em geral, 4 fundidas). Entre as vértebras ficam os <strong>discos intervertebrais</strong>, que amortecem impactos.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Quase todos os mamíferos têm <strong>sete</strong> vértebras cervicais. A girafa também: as dela só são muito mais compridas.</p>
+  </div>
+  <h3>Osso vivo</h3>
+  <p>O osso se renova a vida toda. Os <strong>osteoblastos</strong> produzem matriz óssea, os <strong>osteoclastos</strong> a reabsorvem, e os <strong>osteócitos</strong> a mantêm. O exercício com impacto e com carga <strong>fortalece</strong> os ossos.</p>
+  <p>Os ossos longos crescem em comprimento nos <strong>discos epifisários</strong> (cartilagens de crescimento). Sob ação dos hormônios sexuais, esses discos se fecham no fim da adolescência, e a pessoa para de crescer.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Osteoporose</strong>: com a idade, e principalmente após a <strong>menopausa</strong>, a reabsorção supera a formação, e o osso fica frágil. Previna desde cedo: <strong>cálcio</strong>, <strong>vitamina D</strong>, atividade física e não fumar.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>As articulações</h2></div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:articulacao}}</div>
+    <div class="leg"><strong>Articulação sinovial.</strong> As pontas dos ossos são cobertas de cartilagem, e o líquido sinovial reduz o atrito.</div>
+  </div>
+  <p><strong>Articulação</strong> é o encontro entre dois ou mais ossos.</p>
+  <table><thead><tr><th style="width:24%">Tipo</th><th>Movimento</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Fibrosa</strong></td><td>Nenhum ou quase nenhum</td><td><strong>Suturas</strong> do crânio</td></tr>
+      <tr><td><strong>Cartilagínea</strong></td><td>Pouco</td><td>Entre os corpos das vértebras</td></tr>
+      <tr><td><strong>Sinovial</strong></td><td>Amplo</td><td>Ombro, cotovelo, joelho, quadril</td></tr>
+      <tr><td><strong>24% Estrutura</strong></td><td>Liga</td><td>Função</td></tr>
+      <tr><td><strong>Ligamento</strong></td><td><strong>Osso a osso</strong></td><td>Dá estabilidade à articulação</td></tr>
+      <tr><td><strong>Tendão</strong></td><td><strong>Músculo a osso</strong></td><td>Transmite a força do músculo</td></tr>
+      <tr><td><strong>Cartilagem articular</strong></td><td>Cobre a ponta dos ossos</td><td>Reduz atrito e impacto</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Não troque: <strong>ligamento</strong> une <strong>osso com osso</strong>, e <strong>tendão</strong> une <strong>músculo com osso</strong>. A famosa lesão do joelho dos jogadores, no LCA, é do <strong>ligamento</strong> cruzado anterior.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O estalo dos dedos vem de <strong>bolhas de gás</strong> no líquido sinovial. Os estudos disponíveis <strong>não mostram</strong> relação entre estalar os dedos e ter artrose.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Os músculos em ação</h2></div>
+  <table><thead><tr><th style="width:24%">Tipo</th><th>Onde está</th><th>Controle</th></tr></thead><tbody>
+      <tr><td><strong>Estriado esquelético</strong></td><td>Preso aos ossos</td><td><strong>Voluntário</strong></td></tr>
+      <tr><td><strong>Estriado cardíaco</strong></td><td>Coração</td><td>Involuntário</td></tr>
+      <tr><td><strong>Liso</strong></td><td>Estômago, vasos, bexiga</td><td>Involuntário</td></tr>
+    </tbody></table>
+  <div class="fig">
+    <div class="arte ">{{svg:musculo}}</div>
+    <div class="leg"><strong>Bíceps em ação.</strong> Ao contrair, ele encurta e puxa o antebraço para cima.</div>
+  </div>
+  <p>O músculo só sabe <strong>puxar</strong>. Ele não empurra. Por isso os músculos trabalham em pares <strong>antagonistas</strong>:</p>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Dobrar o cotovelo (flexão)</h4><ol><li>O <strong>bíceps</strong> contrai e encurta.</li><li>O <strong>tríceps</strong> relaxa.</li><li>O antebraço <strong>sobe</strong>.</li></ol></div>
+    <div class="ciclo g"><h4>Esticar o cotovelo (extensão)</h4><ol><li>O <strong>tríceps</strong> contrai e encurta.</li><li>O <strong>bíceps</strong> relaxa.</li><li>O antebraço <strong>desce</strong>.</li></ol></div>
+  </div>
+  <h3>Dentro da fibra</h3>
+  <div class="fig">
+    <div class="arte verde">{{svg:sarcomero}}</div>
+    <div class="leg"><strong>Sarcômero.</strong> Em cima, relaxado. Embaixo, contraído: os filamentos deslizam, mas não encurtam.</div>
+  </div>
+  <ol class="etapas">
+    <li>O <strong>neurônio motor</strong> libera <strong>acetilcolina</strong> na junção neuromuscular.</li>
+    <li>O retículo sarcoplasmático libera <strong>cálcio</strong>.</li>
+    <li>O cálcio permite que a <strong>miosina</strong> se ligue à <strong>actina</strong>.</li>
+    <li>Com energia do <strong>ATP</strong>, a miosina puxa a actina, e o <strong>sarcômero encurta</strong>.</li>
+    <li>O cálcio é recolhido, com gasto de ATP, e o músculo <strong>relaxa</strong>.</li>
+  </ol>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O ATP é necessário para contrair <strong>e para relaxar</strong>. Depois da morte, o ATP acaba, a miosina fica presa à actina e o corpo endurece: é o <strong>rigor mortis</strong>.</p>
+  </div>
+  <h3>De onde vem a energia</h3>
+  <table><thead><tr><th style="width:28%">Fonte</th><th>Duração aproximada</th><th>Exemplo</th></tr></thead><tbody>
+      <tr><td><strong>Creatina-fosfato</strong></td><td>Alguns segundos</td><td>Salto, arrancada</td></tr>
+      <tr><td><strong>Fermentação láctica</strong></td><td>De dezenas de segundos a cerca de 2 minutos</td><td>Corrida de 400 metros</td></tr>
+      <tr><td><strong>Respiração aeróbia</strong></td><td>Minutos a horas</td><td>Corrida longa, caminhada</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A <strong>dor do dia seguinte</strong> não é causada pelo ácido láctico, que é removido em pouco tempo. Ela vem de <strong>microlesões</strong> e da inflamação nas fibras, que se recuperam e se adaptam ao treino.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Esqueletos dos animais</h2></div>
+  <table><thead><tr><th style="width:26%">Tipo</th><th>Como é</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Hidrostático</strong></td><td>Líquido sob pressão dentro do corpo</td><td>Minhoca, água-viva</td></tr>
+      <tr><td><strong>Exoesqueleto</strong></td><td>Por <strong>fora</strong></td><td>Artrópodes (<strong>quitina</strong>), conchas de moluscos (<strong>carbonato de cálcio</strong>)</td></tr>
+      <tr><td><strong>Endoesqueleto</strong></td><td>Por <strong>dentro</strong></td><td>Vertebrados e equinodermos</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O exoesqueleto dos artrópodes não cresce com o animal. Por isso ele precisa ser trocado: é a <strong>muda</strong> ou <strong>ecdise</strong>, comandada pela <strong>ecdisona</strong>. O gráfico do crescimento fica em forma de <strong>degraus</strong>.</p>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Tubarões e raias</strong> têm esqueleto de <strong>cartilagem</strong>.</li>
+    <li><strong>Aves</strong> têm ossos leves, muitos com cavidades de ar (<strong>pneumáticos</strong>), e o esterno com uma <strong>quilha</strong>, onde se prendem os músculos do voo.</li>
+  </ul>
+  <table><thead><tr><th style="width:24%">Pele de</th><th>Característica</th></tr></thead><tbody>
+      <tr><td><strong>Peixes</strong></td><td>Escamas e muco</td></tr>
+      <tr><td><strong>Anfíbios</strong></td><td>Fina, úmida e com glândulas; ajuda na respiração</td></tr>
+      <tr><td><strong>Répteis</strong></td><td>Seca, com escamas de queratina; evita a perda de água</td></tr>
+      <tr><td><strong>Aves</strong></td><td>Penas</td></tr>
+      <tr><td><strong>Mamíferos</strong></td><td>Pelos e glândulas (sudoríparas, sebáceas, mamárias)</td></tr>
+    </tbody></table>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Lesões, postura e socorro</h2></div>
+  <table><thead><tr><th style="width:24%">Lesão</th><th>O que é</th></tr></thead><tbody>
+      <tr><td><strong>Fratura</strong></td><td>Quebra do osso</td></tr>
+      <tr><td><strong>Entorse</strong></td><td>Lesão de <strong>ligamentos</strong> por torção</td></tr>
+      <tr><td><strong>Luxação</strong></td><td>Os ossos <strong>saem do lugar</strong> na articulação</td></tr>
+      <tr><td><strong>Distensão</strong></td><td>Lesão das fibras do <strong>músculo</strong></td></tr>
+      <tr><td><strong>Tendinite</strong></td><td>Inflamação ou lesão de um <strong>tendão</strong>, muitas vezes por repetição</td></tr>
+      <tr><td><strong>Artrose</strong></td><td>Desgaste da <strong>cartilagem</strong></td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Suspeita de fratura</strong>: não tente colocar o osso no lugar. <strong>Imobilize</strong> como está, aplique gelo enrolado em um pano e procure atendimento. Se o osso estiver exposto, cubra com pano limpo e ligue <strong>192</strong>.</p>
+  </div>
+  <h3>Queimaduras</h3>
+  <ol class="etapas">
+    <li>Afaste a pessoa da fonte de calor.</li>
+    <li>Resfrie com <strong>água corrente em temperatura ambiente</strong> por vários minutos.</li>
+    <li>Cubra com um pano limpo e úmido e procure atendimento.</li>
+  </ol>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Não</strong> passe pasta de dente, manteiga, café ou gelo na queimadura e <strong>não</strong> estoure as bolhas.</p>
+  </div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:postura}}</div>
+    <div class="leg"><strong>Postura.</strong> Costas apoiadas, pés no chão e tela na altura dos olhos.</div>
+  </div>
+  <h3>Postura e mochila</h3>
+  <ul class="marcadores">
+    <li>Apoie as costas na cadeira e os pés no chão.</li>
+    <li>Levante a tela do celular em vez de baixar a cabeça.</li>
+    <li>Use a mochila nas <strong>duas alças</strong> e leve só o necessário.</li>
+    <li>Levante-se e se alongue ao longo do dia.</li>
+  </ul>
+  <table><thead><tr><th style="width:24%">Desvio</th><th>Como é</th></tr></thead><tbody>
+      <tr><td><strong>Escoliose</strong></td><td>Curva <strong>lateral</strong> da coluna</td></tr>
+      <tr><td><strong>Hipercifose</strong></td><td>Curva torácica aumentada ("corcunda")</td></tr>
+      <tr><td><strong>Hiperlordose</strong></td><td>Curva lombar ou cervical aumentada</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Cifose e lordose são <strong>curvas normais</strong> da coluna. O problema é o <strong>exagero</strong> delas. A escoliose costuma não ter causa conhecida: em geral <strong>não</strong> é provocada pela mochila.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Epiderme</strong>: epitélio sem vasos, com queratina e melanina. <strong>Derme</strong>: conjuntivo com vasos e nervos.</li>
+      <li>No calor, os vasos da pele <strong>dilatam</strong> e o suor <strong>evapora</strong>.</li>
+      <li>Esqueleto: sustenta, protege, move, guarda <strong>cálcio</strong> e produz <strong>sangue</strong>. Adulto: <strong>206 ossos</strong>.</li>
+      <li><strong>Osteoblasto</strong> forma; <strong>osteoclasto</strong> reabsorve.</li>
+      <li><strong>Ligamento</strong>: osso a osso. <strong>Tendão</strong>: músculo a osso.</li>
+      <li>Músculos só <strong>puxam</strong> e trabalham em pares <strong>antagonistas</strong>.</li>
+      <li>Contração: <strong>cálcio</strong>, <strong>ATP</strong>, actina e miosina. Os filamentos <strong>deslizam</strong>.</li>
+      <li>Artrópodes: <strong>exoesqueleto</strong> e muda. Vertebrados: <strong>endoesqueleto</strong>.</li>
+      <li>Fratura: <strong>imobilizar</strong>. Queimadura: <strong>água corrente</strong>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Em um dia quente, a pele de uma pessoa clara fica avermelhada durante o exercício. Isso acontece porque</p>
+    <ol class="longas"><li>a) a epiderme produz novos vasos sanguíneos.</li><li>b) os vasos da pele se dilatam, e o corpo perde mais calor.</li><li>c) a melanina se transforma em hemoglobina.</li><li>d) os vasos da pele se contraem, e o corpo conserva calor.</li><li>e) o suor tinge a pele de vermelho.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Um arranhão muito superficial não sangra porque atingiu apenas a epiderme, que</p>
+    <ol><li>a) é formada por músculo liso.</li><li>b) não tem células vivas em nenhuma camada.</li><li>c) tem coagulação instantânea.</li><li>d) não tem vasos sanguíneos.</li><li>e) é formada por tecido adiposo.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Um jogador rompeu a estrutura que une o fêmur à tíbia e dá estabilidade ao joelho. Ele lesionou um</p>
+    <ol><li>a) músculo.</li><li>b) ligamento.</li><li>c) menisco de osso.</li><li>d) tendão.</li><li>e) disco intervertebral.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Ao dobrar o cotovelo para levantar um copo, ocorre</p>
+    <ol class="longas"><li>a) alongamento ativo do bíceps, que empurra o antebraço.</li><li>b) contração dos ossos do antebraço.</li><li>c) relaxamento dos dois músculos.</li><li>d) contração do tríceps e relaxamento do bíceps.</li><li>e) contração do bíceps e relaxamento do tríceps.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Na contração muscular, o sarcômero encurta porque</p>
+    <ol class="longas"><li>a) a miosina é digerida pelo cálcio.</li><li>b) os filamentos de actina e miosina encolhem.</li><li>c) os filamentos de actina deslizam sobre os de miosina.</li><li>d) a água sai das fibras por osmose.</li><li>e) as células musculares se dividem.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Uma astronauta passou seis meses em ambiente de microgravidade. Ao voltar, exames mostraram perda de massa óssea. A melhor explicação é que</p>
+    <ol class="longas"><li>a) a falta de carga sobre os ossos favoreceu a reabsorção em relação à formação.</li><li>b) os ossos longos continuaram crescendo sem parar.</li><li>c) a radiação transformou osteócitos em neurônios.</li><li>d) a falta de gravidade impediu a digestão do cálcio.</li><li>e) os osteoblastos viraram fibras musculares.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>O crescimento de um besouro, ao longo do tempo, aparece em um gráfico em forma de degraus. Isso se deve</p>
+    <ol class="longas"><li>a) à perda de cartilagem durante a vida.</li><li>b) ao endoesqueleto, que cresce apenas à noite.</li><li>c) à falta de alimento no inverno.</li><li>d) ao exoesqueleto, que só permite crescer após cada muda.</li><li>e) à ausência de músculos nas larvas.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Um adolescente usou anabolizantes e parou de crescer antes do esperado. Isso ocorreu porque os hormônios</p>
+    <ol class="longas"><li>a) destruíram as articulações sinoviais.</li><li>b) transformaram ossos em cartilagem.</li><li>c) aceleraram o fechamento dos discos epifisários.</li><li>d) impediram a contração dos músculos.</li><li>e) aumentaram a produção de queratina.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Uma criança derramou água quente no braço. A primeira conduta correta é</p>
+    <ol class="longas"><li>a) resfriar com água corrente em temperatura ambiente.</li><li>b) passar manteiga e cobrir com algodão.</li><li>c) aplicar gelo direto na pele.</li><li>d) passar pasta de dente.</li><li>e) estourar as bolhas com agulha limpa.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Uma corrida de 100 metros depende muito da creatina-fosfato e da fermentação. Já em uma maratona predomina</p>
+    <ol class="longas"><li>a) a creatina-fosfato, que dura várias horas.</li><li>b) a digestão das proteínas dos ossos.</li><li>c) a fotossíntese das células musculares.</li><li>d) a fermentação láctica, que não usa glicose.</li><li>e) a respiração aeróbia, que produz ATP por muito tempo.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Explique por que uma pessoa sente tanto calor em um dia de 32 °C muito úmido e se sente melhor em um dia de 32 °C seco.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Seu avô acha que não precisa caminhar porque "osso é igual a pedra, não muda". O que você explicaria a ele sobre ossos, exercício e osteoporose?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+      <div class="item"><strong>1. B.</strong> A vasodilatação leva mais sangue para perto da superfície e facilita a perda de calor.</div>
+      <div class="item"><strong>2. D.</strong> A epiderme é um epitélio, sem vasos. Ela é nutrida pela derme, por difusão. Suas camadas profundas têm células vivas.</div>
+      <div class="item"><strong>3. B.</strong> Ligamentos unem osso a osso. Tendões unem músculo a osso.</div>
+      <div class="item"><strong>4. E.</strong> Bíceps e tríceps são antagonistas. O músculo só puxa quando encurta. Ele não empurra.</div>
+      <div class="item"><strong>5. C.</strong> É a teoria dos filamentos deslizantes. O comprimento de cada filamento não muda.</div>
+      <div class="item"><strong>6. A.</strong> O osso se adapta à carga que recebe. Sem peso, os osteoclastos retiram mais matriz do que os osteoblastos formam.</div>
+      <div class="item"><strong>7. D.</strong> O exoesqueleto de quitina é rígido. O tamanho aumenta logo depois da ecdise, enquanto o novo ainda está mole.</div>
+      <div class="item"><strong>8. C.</strong> Os hormônios sexuais fecham as cartilagens de crescimento. Sem elas, o osso não cresce mais em comprimento.</div>
+      <div class="item"><strong>9. A.</strong> A água interrompe a ação do calor. Gelo pode agravar a lesão, e produtos caseiros aumentam o risco de infecção.</div>
+      <div class="item"><strong>10. E.</strong> Em esforços longos e moderados, chega oxigênio suficiente, e a respiração aeróbia mantém o fornecimento de ATP.</div>
+      <div class="item"><strong>11. </strong> O corpo perde calor quando o suor evapora. No ar úmido, a evaporação é lenta, o suor escorre e retira pouco calor. No ar seco, evapora rápido e resfria mais.</div>
+      <div class="item"><strong>12. </strong> O osso é tecido vivo, renovado por osteoblastos e osteoclastos. A carga do exercício estimula a formação de matriz. Com a idade, a reabsorção tende a vencer, e o osso fica frágil. Caminhar, ter cálcio e vitamina D adequados e não fumar reduzem o risco de fraturas.</div>
+  </div>
+</section>
+</body></html>

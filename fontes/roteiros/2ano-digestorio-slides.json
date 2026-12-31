@@ -1,0 +1,243 @@
+{
+ "nome": "2ano-digestorio-slides",
+ "titulo": "Sistema digestório e nutrição",
+ "serie": "2º ano",
+ "tema": "digestorio",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Digestório",
+   "sub": "Do alimento ao nutriente",
+   "svg": "tubo",
+   "tam": 90,
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Biologia Total (Jubilut), Sistema Digestório; IESDE Pré-vestibular, Biologia (Sistema digestório); Guia Alimentar para a População Brasileira (Ministério da Saúde)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Conceito",
+   "titulo": "Por que digerir?",
+   "cards": [
+    {
+     "t": "Digestão mecânica",
+     "txt": "Fragmenta e mistura o alimento. Exemplos: mastigação e peristaltismo.",
+     "svg": "dentes"
+    },
+    {
+     "t": "Digestão química",
+     "txt": "Quebra moléculas por hidrólise, com enzimas.",
+     "svg": "estomago",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Digestório; IESDE Pré-vestibular, Biologia (Sistema digestório); Guia Alimentar para a População Brasileira (Ministério da Saúde)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Nutrição",
+   "titulo": "Os nutrientes",
+   "cab": [
+    "Nutriente",
+    "Função",
+    "Vira, na digestão"
+   ],
+   "linhas": [
+    [
+     "Carboidratos",
+     "Energia",
+     "Monossacarídeos"
+    ],
+    [
+     "Proteínas",
+     "Construção, enzimas e defesa",
+     "Aminoácidos"
+    ],
+    [
+     "Lipídios",
+     "Reserva, membranas e hormônios",
+     "Ácidos graxos e monoglicerídeos"
+    ],
+    [
+     "Vitaminas e minerais",
+     "Regulam reações",
+     "Absorvidos sem digestão química"
+    ]
+   ],
+   "larg": [
+    0.24,
+    0.4,
+    0.36
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Digestório; IESDE Pré-vestibular, Biologia (Sistema digestório); Guia Alimentar para a População Brasileira (Ministério da Saúde)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Boca e esôfago",
+   "titulo": "O início do caminho",
+   "svg": "dentes",
+   "legenda": "Dentes e saliva",
+   "itens": [
+    "**Amilase salivar** quebra o amido",
+    "pH próximo de **7**",
+    "**Epiglote** ajuda a proteger as vias respiratórias",
+    "**Peristaltismo** empurra o bolo alimentar"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Digestório; IESDE Pré-vestibular, Biologia (Sistema digestório); Guia Alimentar para a População Brasileira (Ministério da Saúde)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Estômago",
+   "titulo": "Um banho de ácido",
+   "svg": "estomago",
+   "legenda": "Suco gástrico",
+   "itens": [
+    "**HCl**: pH próximo de 2",
+    "**Pepsinogênio** vira **pepsina**",
+    "Pepsina quebra **proteínas**",
+    "O bolo vira **quimo**"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Digestório; IESDE Pré-vestibular, Biologia (Sistema digestório); Guia Alimentar para a População Brasileira (Ministério da Saúde)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Intestino delgado",
+   "titulo": "Três secreções no duodeno",
+   "cab": [
+    "Secreção",
+    "Origem",
+    "Função"
+   ],
+   "linhas": [
+    [
+     "Bile",
+     "Fígado",
+     "Emulsifica gorduras; não tem enzimas"
+    ],
+    [
+     "Suco pancreático",
+     "Pâncreas",
+     "Bicarbonato e várias enzimas"
+    ],
+    [
+     "Suco entérico",
+     "Intestino",
+     "Termina a digestão"
+    ]
+   ],
+   "larg": [
+    0.24,
+    0.26,
+    0.5
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Digestório; IESDE Pré-vestibular, Biologia (Sistema digestório); Guia Alimentar para a População Brasileira (Ministério da Saúde)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Absorção",
+   "titulo": "Vilosidades",
+   "svg": "vilosidade",
+   "legenda": "Superfície ampliada",
+   "itens": [
+    "**Glicose e aminoácidos**: capilares sanguíneos",
+    "**Lipídios**: vasos linfáticos",
+    "**Intestino grosso**: água, sais e microbiota"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Digestório; IESDE Pré-vestibular, Biologia (Sistema digestório); Guia Alimentar para a População Brasileira (Ministério da Saúde)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Controle",
+   "titulo": "Hormônios da digestão",
+   "passos": [
+    [
+     "Gastrina",
+     "Mais suco gástrico"
+    ],
+    [
+     "Secretina",
+     "Pâncreas libera bicarbonato"
+    ],
+    [
+     "CCK",
+     "Bile, enzimas e saciedade"
+    ]
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Digestório; IESDE Pré-vestibular, Biologia (Sistema digestório); Guia Alimentar para a População Brasileira (Ministério da Saúde)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparada",
+   "titulo": "Digestão nos animais",
+   "cab": [
+    "Grupo",
+    "Tubo",
+    "Digestão"
+   ],
+   "linhas": [
+    [
+     "Poríferos",
+     "Não têm",
+     "Intracelular"
+    ],
+    [
+     "Cnidários e platelmintos",
+     "Incompleto",
+     "Extra e intracelular"
+    ],
+    [
+     "Anelídeos, artrópodes, cordados",
+     "Completo",
+     "Predomina a extracelular"
+    ]
+   ],
+   "larg": [
+    0.34,
+    0.3,
+    0.36
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Digestório; IESDE Pré-vestibular, Biologia (Sistema digestório); Guia Alimentar para a População Brasileira (Ministério da Saúde)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Comparada",
+   "titulo": "O estômago do boi",
+   "svg": "ruminante",
+   "legenda": "Quatro câmaras",
+   "itens": [
+    "**Rúmen**: microrganismos digerem celulose",
+    "**Retículo**: volta à boca",
+    "**Omaso**: absorve água",
+    "**Abomaso**: suco gástrico"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Digestório; IESDE Pré-vestibular, Biologia (Sistema digestório); Guia Alimentar para a População Brasileira (Ministério da Saúde)."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Saúde",
+   "titulo": "Diarreia e desidratação",
+   "paragrafos": [
+    "**Ofereça soro de reidratação oral** e mantenha a alimentação.",
+    "Procure atendimento se houver sangue nas fezes, vômitos repetidos, olhos fundos ou pouca urina."
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Digestório; IESDE Pré-vestibular, Biologia (Sistema digestório); Guia Alimentar para a População Brasileira (Ministério da Saúde)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "Boca: **amido**. Estômago: **proteínas**",
+    "Bile **não tem enzimas**",
+    "Delgado: fim da digestão e **absorção**",
+    "Grosso: **água**, sais e fezes",
+    "Celulose: digerida por **microrganismos**"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Digestório; IESDE Pré-vestibular, Biologia (Sistema digestório); Guia Alimentar para a População Brasileira (Ministério da Saúde)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

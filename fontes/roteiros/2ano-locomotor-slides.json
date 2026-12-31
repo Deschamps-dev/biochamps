@@ -1,0 +1,261 @@
+{
+ "nome": "2ano-locomotor-slides",
+ "titulo": "Pele, esqueleto e músculos",
+ "serie": "2º ano",
+ "tema": "locomotor",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Locomotor",
+   "sub": "Proteger, sustentar e mover",
+   "svg": "corpo",
+   "tam": 90,
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Biologia Total (Jubilut), tecidos epitelial, conjuntivo ósseo e muscular; IESDE Pré-vestibular, Biologia (Sistemas esquelético e muscular); INCA (câncer de pele)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Pele",
+   "titulo": "A nossa fronteira",
+   "svg": "pele",
+   "legenda": "Epiderme e derme",
+   "itens": [
+    "**Epiderme**: queratina, melanina, sem vasos",
+    "**Derme**: vasos, nervos e glândulas",
+    "Produção de **vitamina D** começa na pele",
+    "Protege, sente e regula a temperatura"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), tecidos epitelial, conjuntivo ósseo e muscular; IESDE Pré-vestibular, Biologia (Sistemas esquelético e muscular); INCA (câncer de pele)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Pele",
+   "titulo": "Calor e frio",
+   "cab": [
+    "Situação",
+    "Vasos",
+    "Suor",
+    "Resultado"
+   ],
+   "linhas": [
+    [
+     "Calor",
+     "Dilatam",
+     "Aumenta",
+     "Perde calor"
+    ],
+    [
+     "Frio",
+     "Contraem",
+     "Diminui",
+     "Conserva calor"
+    ]
+   ],
+   "larg": [
+    0.2,
+    0.26,
+    0.26,
+    0.28
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), tecidos epitelial, conjuntivo ósseo e muscular; IESDE Pré-vestibular, Biologia (Sistemas esquelético e muscular); INCA (câncer de pele)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Esqueleto",
+   "titulo": "Muito além da sustentação",
+   "svg": "esqueleto",
+   "legenda": "206 ossos no adulto",
+   "itens": [
+    "**Sustenta** e **protege**",
+    "Permite o **movimento**",
+    "Guarda **cálcio**",
+    "Produz as células do **sangue**"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: Biologia Total (Jubilut), tecidos epitelial, conjuntivo ósseo e muscular; IESDE Pré-vestibular, Biologia (Sistemas esquelético e muscular); INCA (câncer de pele)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Esqueleto",
+   "titulo": "Osso vivo",
+   "cards": [
+    {
+     "t": "Osteoblasto",
+     "txt": "Forma a matriz óssea.",
+     "svg": "esqueleto"
+    },
+    {
+     "t": "Osteoclasto",
+     "txt": "Reabsorve a matriz óssea.",
+     "svg": "articulacao",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "notas": "Fontes: Biologia Total (Jubilut), tecidos epitelial, conjuntivo ósseo e muscular; IESDE Pré-vestibular, Biologia (Sistemas esquelético e muscular); INCA (câncer de pele)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Articulações",
+   "titulo": "Ligamento ou tendão?",
+   "svg": "articulacao",
+   "legenda": "Articulação sinovial",
+   "itens": [
+    "**Ligamento**: osso a osso",
+    "**Tendão**: músculo a osso",
+    "**Cartilagem** reduz atrito",
+    "**Líquido sinovial** lubrifica"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Biologia Total (Jubilut), tecidos epitelial, conjuntivo ósseo e muscular; IESDE Pré-vestibular, Biologia (Sistemas esquelético e muscular); INCA (câncer de pele)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Músculos",
+   "titulo": "Trabalho em dupla",
+   "cards": [
+    {
+     "t": "Flexão",
+     "txt": "O bíceps contrai e o tríceps relaxa. O antebraço sobe.",
+     "svg": "musculo"
+    },
+    {
+     "t": "Extensão",
+     "txt": "O tríceps contrai e o bíceps relaxa. O antebraço desce.",
+     "svg": "corpo",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "notas": "Fontes: Biologia Total (Jubilut), tecidos epitelial, conjuntivo ósseo e muscular; IESDE Pré-vestibular, Biologia (Sistemas esquelético e muscular); INCA (câncer de pele)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Músculos",
+   "titulo": "A contração",
+   "passos": [
+    [
+     "Impulso",
+     "Neurônio libera acetilcolina"
+    ],
+    [
+     "Cálcio",
+     "Sai do retículo"
+    ],
+    [
+     "Miosina",
+     "Liga-se à actina"
+    ],
+    [
+     "ATP",
+     "Fornece a energia"
+    ],
+    [
+     "Sarcômero",
+     "Encurta"
+    ]
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), tecidos epitelial, conjuntivo ósseo e muscular; IESDE Pré-vestibular, Biologia (Sistemas esquelético e muscular); INCA (câncer de pele)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Músculos",
+   "titulo": "De onde vem a energia",
+   "cab": [
+    "Fonte",
+    "Duração",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Creatina-fosfato",
+     "Alguns segundos",
+     "Salto"
+    ],
+    [
+     "Fermentação láctica",
+     "Até cerca de 2 minutos",
+     "Corrida de 400 m"
+    ],
+    [
+     "Respiração aeróbia",
+     "Minutos a horas",
+     "Corrida longa"
+    ]
+   ],
+   "larg": [
+    0.32,
+    0.34,
+    0.34
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), tecidos epitelial, conjuntivo ósseo e muscular; IESDE Pré-vestibular, Biologia (Sistemas esquelético e muscular); INCA (câncer de pele)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparada",
+   "titulo": "Esqueletos dos animais",
+   "cab": [
+    "Tipo",
+    "Como é",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Hidrostático",
+     "Líquido sob pressão",
+     "Minhoca"
+    ],
+    [
+     "Exoesqueleto",
+     "Por fora",
+     "Artrópodes"
+    ],
+    [
+     "Endoesqueleto",
+     "Por dentro",
+     "Vertebrados e equinodermos"
+    ]
+   ],
+   "larg": [
+    0.26,
+    0.36,
+    0.38
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), tecidos epitelial, conjuntivo ósseo e muscular; IESDE Pré-vestibular, Biologia (Sistemas esquelético e muscular); INCA (câncer de pele)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Socorro",
+   "titulo": "Primeiros cuidados",
+   "cards": [
+    {
+     "t": "Fratura",
+     "txt": "Não ponha no lugar. Imobilize e procure atendimento.",
+     "svg": "esqueleto"
+    },
+    {
+     "t": "Queimadura",
+     "txt": "Água corrente em temperatura ambiente. Nada de pasta de dente.",
+     "svg": "pele",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "notas": "Fontes: Biologia Total (Jubilut), tecidos epitelial, conjuntivo ósseo e muscular; IESDE Pré-vestibular, Biologia (Sistemas esquelético e muscular); INCA (câncer de pele)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "**Epiderme** não tem vasos",
+    "**Ligamento**: osso a osso",
+    "Músculo só **puxa**",
+    "Filamentos **deslizam**",
+    "Artrópodes: **exoesqueleto** e muda"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), tecidos epitelial, conjuntivo ósseo e muscular; IESDE Pré-vestibular, Biologia (Sistemas esquelético e muscular); INCA (câncer de pele)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

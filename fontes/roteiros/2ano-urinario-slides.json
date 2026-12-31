@@ -1,0 +1,256 @@
+{
+ "nome": "2ano-urinario-slides",
+ "titulo": "Sistema urinário e equilíbrio hídrico",
+ "serie": "2º ano",
+ "tema": "urinario",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Urinário",
+   "sub": "Filtrar, reabsorver, eliminar",
+   "svg": "rins",
+   "tam": 90,
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Conceito",
+   "titulo": "Excretar, defecar, secretar",
+   "cab": [
+    "Processo",
+    "O que elimina",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Excreção",
+     "Resíduos do metabolismo",
+     "Ureia e CO₂"
+    ],
+    [
+     "Defecação",
+     "Restos não absorvidos",
+     "Fezes"
+    ],
+    [
+     "Secreção",
+     "Substâncias úteis",
+     "Hormônios"
+    ]
+   ],
+   "larg": [
+    0.24,
+    0.44,
+    0.32
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Conceito",
+   "titulo": "De onde vem a ureia",
+   "passos": [
+    [
+     "Proteínas",
+     "Viram aminoácidos"
+    ],
+    [
+     "Amônia",
+     "Muito tóxica"
+    ],
+    [
+     "Fígado",
+     "Produz a ureia"
+    ],
+    [
+     "Rins",
+     "Eliminam a ureia"
+    ]
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Órgãos",
+   "titulo": "O sistema urinário",
+   "svg": "rins",
+   "legenda": "Rins, ureteres e bexiga",
+   "itens": [
+    "**Rins**: filtram o sangue",
+    "**Ureteres**: levam a urina",
+    "**Bexiga**: armazena",
+    "**Uretra**: elimina"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Néfron",
+   "titulo": "A unidade do rim",
+   "svg": "nefron",
+   "legenda": "Cerca de 1 milhão por rim",
+   "itens": [
+    "**Glomérulo**: filtração",
+    "**Túbulo proximal**: volta toda a glicose",
+    "**Alça de Henle**: água e sais",
+    "**Ducto coletor**: ação do ADH"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Urina",
+   "titulo": "As três etapas",
+   "cards": [
+    {
+     "t": "Filtração",
+     "txt": "Água e moléculas pequenas saem do sangue.",
+     "svg": "nefron"
+    },
+    {
+     "t": "Reabsorção",
+     "txt": "O que é útil volta ao sangue.",
+     "svg": "copo",
+     "dest": true
+    },
+    {
+     "t": "Secreção",
+     "txt": "H⁺, potássio e medicamentos vão para o túbulo.",
+     "svg": "bexiga"
+    }
+   ],
+   "cols": 3,
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Hormônios",
+   "titulo": "O equilíbrio da água",
+   "cab": [
+    "Hormônio",
+    "Efeito no rim",
+    "Urina"
+   ],
+   "linhas": [
+    [
+     "ADH",
+     "Reabsorve água",
+     "Menor volume"
+    ],
+    [
+     "Aldosterona",
+     "Reabsorve sódio e água",
+     "Menor volume"
+    ],
+    [
+     "Natriurético atrial",
+     "Elimina sódio e água",
+     "Maior volume"
+    ]
+   ],
+   "larg": [
+    0.24,
+    0.4,
+    0.36
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Hormônios",
+   "titulo": "ADH na prática",
+   "cards": [
+    {
+     "t": "Pouca água",
+     "txt": "Mais ADH. Urina pouca e escura.",
+     "svg": "copo"
+    },
+    {
+     "t": "Muita água",
+     "txt": "Menos ADH. Urina abundante e clara.",
+     "svg": "bexiga",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparada",
+   "titulo": "Excretas nitrogenadas",
+   "cab": [
+    "Excreta",
+    "Água necessária",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Amônia",
+     "Muita",
+     "Peixes ósseos e girinos"
+    ],
+    [
+     "Ureia",
+     "Média",
+     "Mamíferos e anfíbios adultos"
+    ],
+    [
+     "Ácido úrico",
+     "Pouca",
+     "Insetos, aves e maioria dos répteis"
+    ]
+   ],
+   "larg": [
+    0.22,
+    0.34,
+    0.44
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Saúde",
+   "titulo": "Cuidando dos rins",
+   "svg": "rim",
+   "legenda": "Prevenção",
+   "itens": [
+    "Beber **água**",
+    "Controlar **pressão** e **diabetes**",
+    "Menos **sal**",
+    "Evitar **automedicação** com anti-inflamatórios"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Saúde",
+   "titulo": "Hemodiálise",
+   "svg": "dialise",
+   "legenda": "Filtro fora do corpo",
+   "itens": [
+    "Membrana **semipermeável**",
+    "Ureia sai por **difusão**",
+    "Células e proteínas ficam no sangue"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "Ureia: **fígado** produz, **rim** elimina",
+    "**Filtração, reabsorção, secreção**",
+    "Glicose na urina é **alerta**",
+    "**ADH** poupa água",
+    "Aves: **ácido úrico**"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

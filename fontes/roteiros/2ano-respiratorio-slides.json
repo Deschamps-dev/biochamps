@@ -1,0 +1,263 @@
+{
+ "nome": "2ano-respiratorio-slides",
+ "titulo": "Sistema respiratório",
+ "serie": "2º ano",
+ "tema": "respiratorio",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Respiratório",
+   "sub": "Do ar ao sangue",
+   "svg": "pulmoes",
+   "tam": 90,
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Respiração); Anvisa, RDC 855/2024 (Agência Gov)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Conceito",
+   "titulo": "Duas respirações",
+   "cards": [
+    {
+     "t": "Pulmonar",
+     "txt": "Troca de gases entre o ar e o sangue.",
+     "svg": "pulmoes"
+    },
+    {
+     "t": "Celular",
+     "txt": "Usa O₂ e glicose para formar ATP nas células.",
+     "svg": "troca",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Respiração); Anvisa, RDC 855/2024 (Agência Gov)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Anatomia",
+   "titulo": "O caminho do ar",
+   "svg": "pulmoes",
+   "legenda": "Das narinas aos alvéolos",
+   "itens": [
+    "**Cavidade nasal**: filtra, umedece e aquece",
+    "**Laringe**: pregas vocais e epiglote",
+    "**Traqueia e brônquios**: muco e cílios",
+    "**Alvéolos**: troca gasosa"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Respiração); Anvisa, RDC 855/2024 (Agência Gov)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Mecânica",
+   "titulo": "Inspirar e expirar",
+   "cab": [
+    "O que muda",
+    "Inspiração",
+    "Expiração"
+   ],
+   "linhas": [
+    [
+     "Diafragma",
+     "Contrai e desce",
+     "Relaxa e sobe"
+    ],
+    [
+     "Volume do tórax",
+     "Aumenta",
+     "Diminui"
+    ],
+    [
+     "Pressão interna",
+     "Diminui",
+     "Aumenta"
+    ],
+    [
+     "Ar",
+     "Entra",
+     "Sai"
+    ]
+   ],
+   "larg": [
+    0.34,
+    0.33,
+    0.33
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Respiração); Anvisa, RDC 855/2024 (Agência Gov)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Trocas",
+   "titulo": "Hematose",
+   "svg": "alveolo",
+   "legenda": "Alvéolos e capilares",
+   "itens": [
+    "**O₂**: do alvéolo para o sangue",
+    "**CO₂**: do sangue para o alvéolo",
+    "Por **difusão**, sem gasto de ATP",
+    "Parede fina e grande superfície"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Respiração); Anvisa, RDC 855/2024 (Agência Gov)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Transporte",
+   "titulo": "Os gases no sangue",
+   "cards": [
+    {
+     "t": "Oxigênio",
+     "txt": "Cerca de 98% ligado à hemoglobina.",
+     "svg": "troca"
+    },
+    {
+     "t": "Gás carbônico",
+     "txt": "Cerca de 70% como bicarbonato.",
+     "svg": "troca",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Respiração); Anvisa, RDC 855/2024 (Agência Gov)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Controle",
+   "titulo": "O bulbo e o CO₂",
+   "passos": [
+    [
+     "Exercício",
+     "Mais CO₂ no sangue"
+    ],
+    [
+     "Mais H⁺",
+     "O pH tende a cair"
+    ],
+    [
+     "Bulbo",
+     "Percebe a mudança"
+    ],
+    [
+     "Resposta",
+     "Respiração mais rápida e profunda"
+    ]
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Respiração); Anvisa, RDC 855/2024 (Agência Gov)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparada",
+   "titulo": "Respiração nos animais",
+   "cab": [
+    "Tipo",
+    "Como funciona",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Cutânea",
+     "Pele úmida",
+     "Minhoca e anfíbios"
+    ],
+    [
+     "Branquial",
+     "Lâminas com vasos, na água",
+     "Peixes e crustáceos"
+    ],
+    [
+     "Traqueal",
+     "Tubos levam o ar às células",
+     "Insetos"
+    ],
+    [
+     "Pulmonar",
+     "Bolsas internas",
+     "Répteis, aves e mamíferos"
+    ]
+   ],
+   "larg": [
+    0.26,
+    0.42,
+    0.32
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Respiração); Anvisa, RDC 855/2024 (Agência Gov)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Saúde",
+   "titulo": "Doenças respiratórias",
+   "cab": [
+    "Doença",
+    "O que acontece",
+    "Prevenção"
+   ],
+   "linhas": [
+    [
+     "Asma",
+     "Brônquios inflamam e se estreitam",
+     "Controle médico"
+    ],
+    [
+     "Enfisema",
+     "Alvéolos destruídos",
+     "Não fumar"
+    ],
+    [
+     "Pneumonia",
+     "Alvéolos com líquido",
+     "Vacinas"
+    ],
+    [
+     "Tuberculose",
+     "Infecção bacteriana",
+     "BCG e tratamento no SUS"
+    ]
+   ],
+   "larg": [
+    0.24,
+    0.46,
+    0.3
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Respiração); Anvisa, RDC 855/2024 (Agência Gov)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Saúde",
+   "titulo": "Cigarro e vape",
+   "svg": "cigarro",
+   "legenda": "Dependência e câncer",
+   "itens": [
+    "**Nicotina** causa dependência",
+    "**CO** ocupa o lugar do O₂",
+    "**Alcatrão** tem substâncias cancerígenas",
+    "Vape: venda **proibida pela Anvisa**"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Respiração); Anvisa, RDC 855/2024 (Agência Gov)."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Segurança",
+   "titulo": "Monóxido de carbono",
+   "paragrafos": [
+    "**Não tem cor nem cheiro.** Liga-se à hemoglobina com muito mais força que o oxigênio.",
+    "Nunca deixe churrasqueira acesa ou carro ligado em local fechado."
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Respiração); Anvisa, RDC 855/2024 (Agência Gov)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "Diafragma **desce** e o ar **entra**",
+    "Hematose é **difusão**",
+    "CO₂ viaja como **bicarbonato**",
+    "**Bulbo** responde ao CO₂",
+    "Insetos: **traqueias**"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Respiração); Anvisa, RDC 855/2024 (Agência Gov)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

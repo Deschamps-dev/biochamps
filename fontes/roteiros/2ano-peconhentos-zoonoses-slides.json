@@ -1,0 +1,259 @@
+{
+ "nome": "2ano-peconhentos-zoonoses-slides",
+ "titulo": "Animais peçonhentos e zoonoses",
+ "serie": "2º ano",
+ "tema": "peconhentos-zoonoses",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Peçonhentos",
+   "sub": "Acidentes, soros e zoonoses",
+   "svg": "escorpiao",
+   "tam": 90,
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Conceito",
+   "titulo": "Peçonhento ou venenoso?",
+   "cards": [
+    {
+     "t": "Peçonhento",
+     "txt": "Tem veneno e injeta. Jararaca, escorpião e abelha.",
+     "svg": "escorpiao"
+    },
+    {
+     "t": "Venenoso",
+     "txt": "Tem veneno, mas não injeta. Sapo e baiacu.",
+     "svg": "rato",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Dados",
+   "titulo": "Acidentes de 2010 a 2024",
+   "cab": [
+    "Animal",
+    "Parte",
+    "Destaque"
+   ],
+   "linhas": [
+    [
+     "Escorpiões",
+     "55,8%",
+     "Mais acidentes"
+    ],
+    [
+     "Aranhas",
+     "14,4%",
+     "Marrom, armadeira e viúva-negra"
+    ],
+    [
+     "Serpentes",
+     "13,6%",
+     "Mais mortes"
+    ],
+    [
+     "Abelhas",
+     "8,0%",
+     "Risco de alergia grave"
+    ],
+    [
+     "Lagartas",
+     "2,1%",
+     "Lonomia"
+    ]
+   ],
+   "larg": [
+    0.3,
+    0.22,
+    0.48
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Escorpiões",
+   "titulo": "Por que tantos na cidade?",
+   "svg": "escorpiao",
+   "legenda": "Ferrão no télson",
+   "itens": [
+    "Entulho, ralos e **baratas**",
+    "**Partenogênese**: uma fêmea basta",
+    "Mais risco em **crianças**",
+    "Inseticida comum **não resolve**"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Serpentes",
+   "titulo": "Veneno e soro",
+   "cab": [
+    "Serpente",
+    "Efeitos",
+    "Soro"
+   ],
+   "linhas": [
+    [
+     "Jararaca",
+     "Inchaço, sangramento, necrose",
+     "Antibotrópico"
+    ],
+    [
+     "Cascavel",
+     "Pálpebras caídas, urina escura",
+     "Anticrotálico"
+    ],
+    [
+     "Surucucu",
+     "Como jararaca, com queda de pressão",
+     "Antibotrópico-laquético"
+    ],
+    [
+     "Coral-verdadeira",
+     "Paralisia",
+     "Antielapídico"
+    ]
+   ],
+   "larg": [
+    0.26,
+    0.42,
+    0.32
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Soro",
+   "titulo": "Como se produz o soro",
+   "passos": [
+    [
+     "Veneno",
+     "Doses pequenas no cavalo"
+    ],
+    [
+     "Resposta",
+     "O cavalo produz anticorpos"
+    ],
+    [
+     "Coleta",
+     "O plasma é separado"
+    ],
+    [
+     "Soro",
+     "Anticorpos prontos"
+    ]
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Socorro",
+   "titulo": "Em caso de picada",
+   "cards": [
+    {
+     "t": "Faça",
+     "txt": "Água e sabão, repouso, serviço de saúde. CIATox-PE 0800 722 6001.",
+     "svg": "socorro"
+    },
+    {
+     "t": "Não faça",
+     "txt": "Torniquete, corte, sucção, café, pomada ou captura do animal.",
+     "svg": "serpente",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Zoonoses",
+   "titulo": "De onde vêm",
+   "cab": [
+    "Zoonose",
+    "Animal",
+    "Prevenção"
+   ],
+   "linhas": [
+    [
+     "Raiva",
+     "Mamíferos, pela saliva",
+     "Vacinar cães e gatos"
+    ],
+    [
+     "Leptospirose",
+     "Ratos, pela urina",
+     "Evitar enchente"
+    ],
+    [
+     "Toxoplasmose",
+     "Felinos e carne crua",
+     "Cozinhar e lavar"
+    ],
+    [
+     "Febre maculosa",
+     "Carrapato",
+     "Retirar carrapatos"
+    ]
+   ],
+   "larg": [
+    0.26,
+    0.38,
+    0.36
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Raiva",
+   "titulo": "Corra para o posto",
+   "svg": "morcego",
+   "legenda": "Quase sempre fatal",
+   "itens": [
+    "**Lave** com água e sabão",
+    "Procure **logo** o serviço de saúde",
+    "Vacina e, se preciso, **soro**",
+    "**Nunca toque** em morcego caído"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Saúde Única",
+   "titulo": "Tudo ligado",
+   "svg": "saudeunica",
+   "legenda": "Gente, animais e ambiente",
+   "itens": [
+    "**Desmatar** aproxima vetores e pessoas",
+    "Sem predadores, mais **roedores**",
+    "Vacinar cães protege **pessoas**",
+    "**Macaco** é alerta, não vilão"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "Peçonhento **injeta**",
+    "Escorpião: **mais acidentes**",
+    "Serpente: **mais mortes**",
+    "Nada de **torniquete**",
+    "Raiva: **lavar e procurar atendimento**"
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

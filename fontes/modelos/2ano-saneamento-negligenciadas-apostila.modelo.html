@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Saneamento e doenças negligenciadas · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:torneira}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:31pt">Saneamento</h1>
+    <div class="barra">Água, esgoto e justiça</div>
+    <p class="sub">Os quatro serviços do saneamento, o caminho da água, esquistossomose, leishmanioses, doença de Chagas e hanseníase.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que é saneamento básico</li>
+    <li>O caminho da água</li>
+    <li>Quando o saneamento falha</li>
+    <li>Doenças negligenciadas</li>
+    <li>Esquistossomose</li>
+    <li>Leishmanioses e Chagas</li>
+    <li>Hanseníase</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Para rever os protozoários e os vermes, use as apostilas <em>Protistas</em> e <em>Poríferos a vermes</em>, do 2º trimestre. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que é saneamento básico</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:torneira}}</div>
+    <div class="leg"><strong>Água.</strong> Ter água potável em casa é uma das medidas de saúde mais eficazes que existem.</div>
+  </div>
+  <p><strong>Saneamento básico não é só esgoto.</strong> Pela Lei 11.445/2007, atualizada pelo Marco Legal do Saneamento (Lei 14.026/2020), ele reúne <strong>quatro serviços</strong>:</p>
+  <table><thead><tr><th style="width:36%">Serviço</th><th>O que faz</th></tr></thead><tbody>
+      <tr><td><strong>Abastecimento de água potável</strong></td><td>Capta, trata e distribui a água</td></tr>
+      <tr><td><strong>Esgotamento sanitário</strong></td><td><strong>Coleta e trata</strong> o esgoto</td></tr>
+      <tr><td><strong>Limpeza urbana e resíduos sólidos</strong></td><td>Recolhe o lixo e dá destino correto</td></tr>
+      <tr><td><strong>Drenagem da água da chuva</strong></td><td>Evita enchentes e água parada</td></tr>
+    </tbody></table>
+  <h3>O retrato do Brasil e do Recife</h3>
+  <table><thead><tr><th style="width:40%">Indicador (dados de 2024)</th><th>Brasil</th><th>Recife</th></tr></thead><tbody>
+      <tr><td><strong>População com água encanada</strong></td><td>84,1%</td><td>78,9%</td></tr>
+      <tr><td><strong>População com coleta de esgoto</strong></td><td>62,3%</td><td>40,3%</td></tr>
+      <tr><td><strong>Esgoto gerado que é tratado</strong></td><td>51,8%</td><td>70,8%</td></tr>
+      <tr><td><strong>Água perdida na distribuição</strong></td><td>39,5%</td><td>44,2%</td></tr>
+    </tbody></table>
+  <p>A meta do Marco Legal é levar água potável a <strong>99%</strong> da população e coleta e tratamento de esgoto a <strong>90%</strong> até <strong>2033</strong>.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Coletar não é tratar.</strong> Uma cidade pode recolher o esgoto e despejá-lo sem tratamento em um rio. Por isso os dois indicadores aparecem separados.</p>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Repare no Recife: trata boa parte do esgoto que produz, mas <strong>a coleta</strong> só chega a cerca de <strong>4 em cada 10</strong> moradores. Ler os dois números juntos é uma habilidade cobrada no ENEM.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>O caminho da água</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:eta}}</div>
+    <div class="leg"><strong>Estação de tratamento de água.</strong> A água passa por tanques em sequência até ficar potável.</div>
+  </div>
+  <ol class="etapas">
+    <li><strong>Coagulação</strong>: um produto químico, como o sulfato de alumínio, faz as partículas de sujeira se juntarem.</li>
+    <li><strong>Floculação</strong>: a água é agitada devagar, e formam-se <strong>flocos</strong> maiores.</li>
+    <li><strong>Decantação</strong>: os flocos, mais pesados, descem para o fundo.</li>
+    <li><strong>Filtração</strong>: a água atravessa camadas de areia, cascalho e, em alguns casos, carvão.</li>
+    <li><strong>Desinfecção</strong>: o <strong>cloro</strong> elimina microrganismos.</li>
+    <li><strong>Fluoretação</strong>: o <strong>flúor</strong> ajuda a prevenir cáries.</li>
+  </ol>
+  <h3>E o esgoto?</h3>
+  <p>Na estação de tratamento de <strong>esgoto</strong>, primeiro se retiram o lixo e a areia. Depois, <strong>bactérias e outros microrganismos</strong> decompõem a matéria orgânica. O lodo que sobra pode gerar <strong>biogás</strong> e, tratado, virar adubo.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Esgoto lançado em rio leva matéria orgânica e nutrientes. As algas se multiplicam (<strong>eutrofização</strong>), as bactérias decompositoras gastam o <strong>oxigênio</strong> da água, e os peixes morrem.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Sem água tratada em casa? Filtre e <strong>ferva</strong> por 5 minutos, ou use hipoclorito de sódio a 2,5%: <strong>2 gotas por litro</strong>, e espere <strong>30 minutos</strong> antes de beber. O frasco é distribuído em unidades de saúde.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Quando o saneamento falha</h2></div>
+  <table><thead><tr><th style="width:22%">Falha</th><th>O que acontece</th><th>Doenças favorecidas</th></tr></thead><tbody>
+      <tr><td><strong>Sem coleta de esgoto</strong></td><td>Fezes contaminam solo e água</td><td>Esquistossomose, ascaridíase, ancilostomose, hepatite A</td></tr>
+      <tr><td><strong>Água sem tratamento</strong></td><td>A pessoa bebe água contaminada</td><td>Cólera, giardíase, amebíase, febre tifoide, hepatite A</td></tr>
+      <tr><td><strong>Lixo acumulado</strong></td><td>Atrai ratos e baratas e junta água</td><td>Leptospirose, dengue, zika, chikungunya</td></tr>
+      <tr><td><strong>Sem drenagem</strong></td><td>Enchentes espalham urina de rato</td><td>Leptospirose</td></tr>
+    </tbody></table>
+  <div class="fig">
+    <div class="arte laranja">{{svg:esgoto}}</div>
+    <div class="leg"><strong>Esgoto a céu aberto.</strong> Fezes no ambiente mantêm o ciclo de vários parasitas.</div>
+  </div>
+  <p>A água parada também se forma onde o <strong>abastecimento falha</strong>: famílias guardam água em baldes e tonéis, que viram criadouros do <em>Aedes aegypti</em> quando ficam destampados.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Dar remédio sem resolver o esgoto é como <strong>secar o chão com a torneira aberta</strong>: a pessoa é tratada e volta a se infectar.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Doenças negligenciadas</h2></div>
+  <p><strong>Doenças tropicais negligenciadas</strong> atingem principalmente populações <strong>pobres</strong> e recebem <strong>pouco investimento</strong> em pesquisa, remédios e controle. O motivo é econômico: quem mais adoece tem pouco poder de compra.</p>
+  <p>A lista da OMS reúne <strong>21</strong> doenças ou grupos de doenças. O Ministério da Saúde estimou que <strong>28,9 milhões</strong> de brasileiros viviam sob risco de ter ao menos uma delas (2016 a 2020).</p>
+  <table><thead><tr><th style="width:22%">Doença</th><th>Agente</th><th>Transmissão</th></tr></thead><tbody>
+      <tr><td><strong>Doença de Chagas</strong></td><td><em>Trypanosoma cruzi</em> (protozoário)</td><td>Fezes do barbeiro, alimento contaminado, da mãe para o bebê</td></tr>
+      <tr><td><strong>Leishmanioses</strong></td><td><em>Leishmania</em> (protozoário)</td><td>Picada da fêmea do mosquito-palha</td></tr>
+      <tr><td><strong>Esquistossomose</strong></td><td><em>Schistosoma mansoni</em> (verme)</td><td>Larvas na água doce penetram na pele</td></tr>
+      <tr><td><strong>Hanseníase</strong></td><td><em>Mycobacterium leprae</em> (bactéria)</td><td>Vias respiratórias, em contato próximo e prolongado</td></tr>
+      <tr><td><strong>Geo-helmintíases</strong></td><td><em>Ascaris</em>, ancilostomídeos</td><td>Ovos em água e alimentos ou larvas no solo</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Malária e tuberculose</strong> também estão ligadas à pobreza, mas <strong>não</strong> fazem parte da lista de doenças tropicais negligenciadas da OMS. Alguns materiais brasileiros as incluem em listas próprias: leia o que o enunciado pede.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Em <strong>2024</strong>, a OMS certificou o Brasil por eliminar a <strong>filariose linfática</strong> (elefantíase) como problema de saúde pública. Os últimos focos ficavam em Recife, Olinda e Jaboatão dos Guararapes.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Esquistossomose</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:caramujo}}</div>
+    <div class="leg"><strong>Caramujo <em>Biomphalaria</em>.</strong> É o hospedeiro intermediário, onde o verme se multiplica de forma assexuada.</div>
+  </div>
+  <p>Conhecida como <strong>xistose</strong> ou <strong>barriga-d'água</strong>, é <strong>endêmica</strong> na <strong>Zona da Mata</strong> de Pernambuco.</p>
+  <ol class="etapas">
+    <li>Os <strong>ovos</strong> saem nas fezes da pessoa doente e chegam à água doce.</li>
+    <li>Dos ovos saem os <strong>miracídios</strong>, larvas que entram no <strong>caramujo</strong>.</li>
+    <li>O caramujo libera as <strong>cercárias</strong>.</li>
+    <li>As cercárias <strong>penetram na pele</strong> de quem entra na água.</li>
+    <li>Os vermes adultos vivem em <strong>veias do intestino e do fígado</strong>, e o ciclo recomeça.</li>
+  </ol>
+  <table><thead><tr><th style="width:24%">Aspecto</th><th>Resumo</th></tr></thead><tbody>
+      <tr><td><strong>Sinais</strong></td><td>Coceira na pele após o banho, diarreia, dor abdominal. Na forma grave, fígado e baço aumentados e <strong>ascite</strong> (líquido no abdome)</td></tr>
+      <tr><td><strong>Tratamento</strong></td><td><strong>Praziquantel</strong>, pelo SUS</td></tr>
+      <tr><td><strong>Prevenção</strong></td><td><strong>Esgoto tratado</strong>, controle de caramujos, evitar água suspeita, educação em saúde</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O ser humano é o hospedeiro <strong>definitivo</strong> (reprodução <strong>sexuada</strong> do verme). O caramujo é o <strong>intermediário</strong> (reprodução <strong>assexuada</strong>).</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Leishmanioses e Chagas</h2></div>
+  <h3>Leishmanioses</h3>
+  <div class="fig">
+    <div class="arte verde">{{svg:mosquito}}</div>
+    <div class="leg"><strong>Mosquito-palha (flebotomíneo).</strong> Pequeno, de asas em pé, pica mais ao anoitecer. As larvas vivem em solo úmido com matéria orgânica, e não na água.</div>
+  </div>
+  <table><thead><tr><th style="width:22%">Forma</th><th>Sinais</th><th>Em Pernambuco</th></tr></thead><tbody>
+      <tr><td><strong>Tegumentar</strong></td><td><strong>Feridas na pele</strong>, em geral sem dor; pode atingir nariz e boca</td><td>209 casos confirmados em 2024, mais comum no Grande Recife e na Zona da Mata</td></tr>
+      <tr><td><strong>Visceral (calazar)</strong></td><td>Febre longa, fraqueza, emagrecimento, <strong>fígado e baço aumentados</strong>. Pode matar sem tratamento</td><td>44 casos confirmados em 2024, mais comum no Sertão e no Agreste</td></tr>
+    </tbody></table>
+  <p><strong>Prevenção</strong>: limpar quintais (folhas, frutas e fezes de animais), telas nas janelas, repelente e roupas compridas na mata, <strong>coleira repelente</strong> nos cães.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O <strong>cão não transmite</strong> a leishmaniose visceral pela mordida nem pelo contato. Ele é <strong>reservatório</strong>: o mosquito-palha pica o cão infectado e depois pica a pessoa.</p>
+  </div>
+  <h3>Doença de Chagas</h3>
+  <div class="fig">
+    <div class="arte laranja">{{svg:barbeiro}}</div>
+    <div class="leg"><strong>Barbeiro.</strong> Inseto triatomíneo que se alimenta de sangue e elimina o parasita nas fezes.</div>
+  </div>
+  <p>Descoberta por <strong>Carlos Chagas</strong> em 1909. Formas de transmissão:</p>
+  <ul class="marcadores">
+    <li><strong>Vetorial</strong>: o barbeiro pica e <strong>defeca</strong>. O parasita está nas <strong>fezes</strong> e entra pela ferida ou pela mucosa quando a pessoa se coça.</li>
+    <li><strong>Oral</strong>: <strong>alimento contaminado</strong>, como caldo de cana e açaí preparados sem higiene.</li>
+    <li><strong>Da mãe para o bebê</strong>, por transfusão ou transplante e por acidente de laboratório.</li>
+  </ul>
+  <table><thead><tr><th style="width:22%">Fase</th><th>O que acontece</th></tr></thead><tbody>
+      <tr><td><strong>Aguda</strong></td><td>Febre por mais de 7 dias, fraqueza, inchaço no rosto e nas pernas. Pode não ter sintomas</td></tr>
+      <tr><td><strong>Crônica</strong></td><td>Anos sem sintomas. Em parte das pessoas, <strong>coração</strong> aumentado e insuficiente, <strong>esôfago</strong> e <strong>cólon</strong> dilatados</td></tr>
+    </tbody></table>
+  <p>O tratamento usa <strong>benznidazol</strong>, gratuito no SUS, e é mais eficaz na fase aguda. <strong>Prevenção</strong>: casa sem frestas, telas, controle do barbeiro, higiene e <strong>pasteurização</strong> dos alimentos.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A picada em si <strong>não transmite</strong> a doença de Chagas: o <em>T. cruzi</em> está nas <strong>fezes</strong> do barbeiro. Na leishmaniose é diferente: o parasita entra <strong>pela picada</strong>.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Achou um inseto parecido com barbeiro? <strong>Não esmague</strong> nem pegue com a mão. Capture com um pote e leve à unidade de saúde ou ao posto de informação de triatomíneos.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Hanseníase</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:mancha}}</div>
+    <div class="leg"><strong>Sinal de alerta.</strong> Mancha na pele com perda de sensibilidade ao calor, à dor ou ao toque.</div>
+  </div>
+  <p>Causada pela bactéria <em>Mycobacterium leprae</em>, atinge a <strong>pele</strong> e os <strong>nervos periféricos</strong>. Em <strong>2024</strong>, o Brasil registrou <strong>22.129 casos novos</strong>, atrás apenas da Índia em número absoluto. Desses casos, <strong>921</strong> (4,1%) foram em menores de 15 anos.</p>
+  <ul class="marcadores">
+    <li><strong>Transmissão</strong>: pelas vias respiratórias, no contato <strong>próximo e prolongado</strong> com pessoa <strong>sem tratamento</strong>.</li>
+    <li><strong>Sinais</strong>: manchas claras, avermelhadas ou escuras com <strong>perda de sensibilidade</strong>, dormência, perda de força nas mãos e nos pés.</li>
+    <li><strong>Tratamento</strong>: antibióticos combinados (<strong>rifampicina, dapsona e clofazimina</strong>), gratuitos no SUS, por <strong>6 meses</strong> (formas com poucos bacilos) ou <strong>12 meses</strong> (formas com muitos bacilos).</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A hanseníase <strong>tem cura</strong>, e a pessoa <strong>deixa de transmitir</strong> logo no início do tratamento. Casos em <strong>crianças</strong> indicam transmissão ativa: há adultos sem diagnóstico por perto.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Hanseníase <strong>não</strong> se pega com aperto de mão, abraço ou talheres. O preconceito atrasa o diagnóstico e aumenta as sequelas. O Brasil já isolou doentes à força em colônias, uma injustiça hoje reconhecida em lei.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Saneamento</strong>: água, esgoto, resíduos sólidos e drenagem.</li>
+      <li><strong>Coletar</strong> esgoto não é o mesmo que <strong>tratar</strong>.</li>
+      <li>Tratamento da água: coagulação, floculação, decantação, filtração, desinfecção e fluoretação.</li>
+      <li><strong>Doenças negligenciadas</strong> atingem os mais pobres e recebem pouco investimento.</li>
+      <li><strong>Esquistossomose</strong>: verme; <strong>caramujo</strong> é o hospedeiro intermediário; cercárias entram pela <strong>pele</strong>.</li>
+      <li><strong>Leishmanioses</strong>: protozoário; <strong>mosquito-palha</strong>; o cão é reservatório da visceral.</li>
+      <li><strong>Chagas</strong>: protozoário nas <strong>fezes do barbeiro</strong>; também por <strong>via oral</strong>.</li>
+      <li><strong>Hanseníase</strong>: bactéria; mancha <strong>sem sensibilidade</strong>; tem <strong>cura</strong> e tratamento no SUS.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Uma cidade trata toda a sua água, mas lança o esgoto sem tratamento no rio. Sobre o saneamento dessa cidade, é correto afirmar que</p>
+    <ol class="longas"><li>a) está incompleto apenas se não houver hospital.</li><li>b) está completo, pois basta tratar a água.</li><li>c) está completo, pois o rio dilui o esgoto.</li><li>d) está incompleto, pois o esgotamento sanitário inclui coleta e tratamento.</li><li>e) não existe, pois saneamento é apenas esgoto.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Na estação de tratamento, a etapa em que os flocos de sujeira descem para o fundo do tanque é a</p>
+    <ol><li>a) decantação.</li><li>b) fluoretação.</li><li>c) coagulação.</li><li>d) desinfecção.</li><li>e) evaporação.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Depois de tomar banho em uma lagoa com caramujos, várias pessoas sentiram coceira e, semanas depois, algumas adoeceram. A forma do parasita que penetrou na pele é a</p>
+    <ol><li>a) miracídio.</li><li>b) cercária.</li><li>c) trofozoíto.</li><li>d) ovo.</li><li>e) verme adulto.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Em uma comunidade com esquistossomose, todos foram tratados, mas um ano depois os casos voltaram. A medida que ataca a causa do problema é</p>
+    <ol><li>a) proibir o consumo de carne bovina.</li><li>b) vacinar todos os caramujos.</li><li>c) implantar coleta e tratamento de esgoto.</li><li>d) repetir o remédio sem outras ações.</li><li>e) usar mosquiteiro à noite.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Uma família encontrou barbeiros nas paredes da casa. O risco maior de transmissão da doença de Chagas pelo inseto está</p>
+    <ol class="longas"><li>a) na saliva injetada durante a picada.</li><li>b) nas teias que ele produz.</li><li>c) na água acumulada em pneus.</li><li>d) no ar que o inseto respira.</li><li>e) no contato de suas fezes com a ferida da picada ou com mucosas.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Várias pessoas adoeceram de Chagas depois de beber caldo de cana no mesmo local. A explicação mais provável é que</p>
+    <ol class="longas"><li>a) os copos tinham vírus da dengue.</li><li>b) a água usada tinha cercárias.</li><li>c) o açúcar da cana ativou parasitas do intestino.</li><li>d) o caldo foi feito com cana contaminada por barbeiros ou por suas fezes.</li><li>e) o caldo continha ovos de <em>Ascaris</em>.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Para reduzir a leishmaniose visceral em um bairro, uma medida adequada é</p>
+    <ol class="longas"><li>a) limpar os quintais e usar coleiras repelentes nos cães.</li><li>b) usar preservativo.</li><li>c) esvaziar vasos de plantas, pois o mosquito-palha se cria na água.</li><li>d) pasteurizar o leite de vaca.</li><li>e) matar os caramujos dos rios.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Uma pessoa notou uma mancha clara no braço e não sente dor nem calor no local. Ela deve</p>
+    <ol class="longas"><li>a) esperar, pois a mancha não dói.</li><li>b) passar pomada por conta própria.</li><li>c) isolar-se da família por toda a vida.</li><li>d) tomar banho de sol todos os dias.</li><li>e) procurar a unidade de saúde, pois pode ser hanseníase, que tem cura.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>As doenças negligenciadas recebem esse nome porque</p>
+    <ol class="longas"><li>a) ocorrem apenas em países ricos.</li><li>b) são sempre causadas por descuido do doente.</li><li>c) atingem sobretudo populações pobres e recebem pouco investimento.</li><li>d) não têm tratamento conhecido.</li><li>e) são hereditárias e raras.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>A tabela mostra que, no Recife, 40,3% da população tem coleta de esgoto e 70,8% do esgoto gerado é tratado. Para melhorar a saúde da população, a prioridade indicada por esses dados é</p>
+    <ol><li>a) reduzir a rede de água encanada.</li><li>b) ampliar a rede de coleta de esgoto.</li><li>c) aumentar as perdas de água.</li><li>d) aumentar o uso de fossas a céu aberto.</li><li>e) parar de tratar o esgoto.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Compare a esquistossomose e a doença de Chagas quanto ao tipo de agente, ao animal envolvido e à forma de entrada no corpo humano.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Por que a descoberta de hanseníase em uma criança preocupa a vigilância em saúde? O que deve ser feito com a família?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+      <div class="item"><strong>1. D.</strong> O saneamento reúne água, esgoto, resíduos sólidos e drenagem. Coletar sem tratar polui o rio e espalha doenças.</div>
+      <div class="item"><strong>2. A.</strong> A decantação separa os flocos pela gravidade. Antes, a coagulação e a floculação os formam. Depois vem a filtração.</div>
+      <div class="item"><strong>3. B.</strong> O caramujo libera cercárias, que penetram na pele humana. O miracídio é a larva que entra no caramujo.</div>
+      <div class="item"><strong>4. C.</strong> Sem esgoto, os ovos continuam a chegar à água. O tratamento cura a pessoa, mas não impede nova infecção.</div>
+      <div class="item"><strong>5. E.</strong> O <em>Trypanosoma cruzi</em> é eliminado nas fezes. Ao coçar, a pessoa leva o parasita para a ferida ou para os olhos.</div>
+      <div class="item"><strong>6. D.</strong> É a transmissão oral. Higiene no preparo e pasteurização reduzem o risco.</div>
+      <div class="item"><strong>7. A.</strong> O mosquito-palha se desenvolve em matéria orgânica úmida, e não em água parada. A coleira reduz as picadas no cão, que é reservatório.</div>
+      <div class="item"><strong>8. E.</strong> A perda de sensibilidade é o sinal mais característico. Quanto mais cedo o tratamento, menor o risco de sequelas.</div>
+      <div class="item"><strong>9. C.</strong> A negligência é da sociedade e do mercado, e não da pessoa doente. Várias têm tratamento eficaz.</div>
+      <div class="item"><strong>10. B.</strong> A maioria dos moradores ainda não tem coleta. O esgoto não coletado vai para canais, rios e solo.</div>
+      <div class="item"><strong>11. </strong> Esquistossomose: verme (<em>Schistosoma mansoni</em>), caramujo como hospedeiro intermediário, e as cercárias penetram na pele dentro da água. Chagas: protozoário (<em>Trypanosoma cruzi</em>), barbeiro como vetor, e o parasita entra pela ferida ou mucosa, a partir das fezes, ou por alimento contaminado.</div>
+      <div class="item"><strong>12. </strong> A doença costuma levar anos para aparecer e exige contato próximo e prolongado. Um caso em criança indica transmissão recente, provavelmente por um adulto sem diagnóstico. Os contatos devem ser examinados, e os doentes, tratados, sem isolamento nem preconceito.</div>
+  </div>
+</section>
+</body></html>
