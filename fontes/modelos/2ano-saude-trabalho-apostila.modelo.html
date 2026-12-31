@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Saúde e segurança no trabalho e em casa · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:epi}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:41pt">Segurança</h1>
+    <div class="barra">Riscos, EPIs e biossegurança</div>
+    <p class="sub">Doenças ocupacionais e o dano a cada sistema, os cinco grupos de risco, EPI e EPC, biossegurança, acidentes domésticos e primeiros socorros.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Trabalho e saúde</li>
+    <li>O que o trabalho pode fazer com o corpo</li>
+    <li>Os cinco grupos de risco</li>
+    <li>EPI e EPC</li>
+    <li>Biossegurança</li>
+    <li>Acidentes em casa</li>
+    <li>Primeiros socorros</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Este assunto aplica o que você estudou sobre pulmões, ouvidos, pele, ossos e sistema nervoso. Volte às apostilas de fisiologia sempre que precisar. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Trabalho e saúde</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:epi}}</div>
+    <div class="leg"><strong>Proteção.</strong> Capacete, óculos, luvas e protetores só cumprem seu papel junto com treinamento e um ambiente seguro.</div>
+  </div>
+  <p>O trabalho faz parte da vida da maioria das pessoas. Quando é feito em más condições, pode causar acidentes e doenças. Em <strong>2025</strong>, o Brasil registrou <strong>806.011 acidentes de trabalho</strong> e <strong>3.644 mortes</strong>, o maior número de uma série iniciada em 2016.</p>
+  <table><thead><tr><th style="width:30%">Tipo</th><th>O que é</th><th>Exemplo</th></tr></thead><tbody>
+      <tr><td><strong>Acidente típico</strong></td><td>Acontece durante o trabalho</td><td>Queda de um andaime</td></tr>
+      <tr><td><strong>Acidente de trajeto</strong></td><td>No caminho entre a casa e o trabalho</td><td>Batida de moto na ida</td></tr>
+      <tr><td><strong>Doença ocupacional</strong></td><td>Causada ou agravada pelo trabalho</td><td>Perda auditiva em uma fábrica barulhenta</td></tr>
+    </tbody></table>
+  <p>Na década de 2016 a 2025, a área da <strong>saúde</strong> foi a que mais registrou acidentes, com destaque para <strong>técnicos de enfermagem</strong>. Os <strong>motoristas de caminhão</strong> foram o grupo com mais mortes.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Todo acidente ou doença do trabalho de quem tem carteira assinada deve ser comunicado pela <strong>CAT</strong> (Comunicação de Acidente de Trabalho). O registro garante direitos ao trabalhador e mostra onde é preciso agir.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Os números oficiais não mostram tudo. Quem trabalha <strong>sem registro</strong> muitas vezes não aparece nas estatísticas da Previdência.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>O que o trabalho pode fazer com o corpo</h2></div>
+  <table><thead><tr><th style="width:22%">Sistema</th><th>Doença</th><th>Causa no trabalho</th><th>Prevenção</th></tr></thead><tbody>
+      <tr><td><strong>Respiratório</strong></td><td><strong>Silicose</strong> e outras pneumoconioses</td><td>Poeira de <strong>sílica</strong> (mineração, corte de pedra)</td><td>Umidificar o corte, exaustão, respirador</td></tr>
+      <tr><td><strong>Respiratório</strong></td><td>Câncer e asbestose</td><td><strong>Amianto</strong></td><td>Proibição do uso</td></tr>
+      <tr><td><strong>Auditivo</strong></td><td><strong>PAIR</strong> (perda auditiva induzida por ruído)</td><td>Ruído alto por anos</td><td>Reduzir o ruído, protetor auditivo</td></tr>
+      <tr><td><strong>Locomotor</strong></td><td><strong>LER/DORT</strong></td><td>Movimentos repetidos, postura ruim, ritmo intenso</td><td>Pausas, rodízio, mobiliário adequado</td></tr>
+      <tr><td><strong>Pele</strong></td><td><strong>Dermatose</strong> e câncer de pele</td><td>Cimento, solventes, sol</td><td>Luvas, roupa, protetor solar, sombra</td></tr>
+      <tr><td><strong>Nervoso</strong></td><td>Intoxicações</td><td><strong>Agrotóxicos</strong>, chumbo, mercúrio, solventes</td><td>Substituir o produto, EPI, treinamento</td></tr>
+      <tr><td><strong>Saúde mental</strong></td><td><strong>Burnout</strong>, ansiedade, depressão</td><td>Sobrecarga, assédio, metas impossíveis</td><td>Mudar a organização do trabalho</td></tr>
+      <tr><td><strong>Vários</strong></td><td>Hepatite B, HIV, tuberculose</td><td>Contato com sangue e secreções</td><td>Vacina, luvas, descarte correto</td></tr>
+    </tbody></table>
+  <div class="fig">
+    <div class="arte verde">{{svg:ouvido}}</div>
+    <div class="leg"><strong>PAIR.</strong> O ruído destrói células ciliadas da cóclea. A perda é permanente e costuma atingir os dois ouvidos.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Na <strong>silicose</strong>, os macrófagos dos pulmões fagocitam a sílica, mas não conseguem digeri-la. A inflamação constante forma cicatrizes (<strong>fibrose</strong>), e o pulmão perde elasticidade. A doença não tem cura, mas pode ser <strong>evitada</strong>.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O trabalho no corte da <strong>cana-de-açúcar</strong>, comum na Zona da Mata, soma calor intenso, esforço repetido, poeira e risco de cortes e de picadas. Água, sombra e <strong>pausas</strong> são medidas de saúde.</p>
+  </div>
+  <h3>Saúde mental também conta</h3>
+  <p>Desde <strong>26 de maio de 2026</strong>, a NR-1 exige que as empresas incluam os <strong>riscos psicossociais</strong> (sobrecarga, assédio, pressão excessiva) no gerenciamento de riscos. Em 2025, a Previdência concedeu cerca de <strong>546 mil</strong> benefícios por transtornos mentais, com ansiedade e depressão à frente.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Os cinco grupos de risco</h2></div>
+  <table><thead><tr><th style="width:20%">Grupo</th><th>Cor</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Físico</strong></td><td><strong>Verde</strong></td><td>Ruído, calor, frio, vibração, radiação, umidade</td></tr>
+      <tr><td><strong>Químico</strong></td><td><strong>Vermelho</strong></td><td>Poeira, fumo, gases, vapores, produtos químicos</td></tr>
+      <tr><td><strong>Biológico</strong></td><td><strong>Marrom</strong></td><td>Vírus, bactérias, fungos, parasitas</td></tr>
+      <tr><td><strong>Ergonômico</strong></td><td><strong>Amarelo</strong></td><td>Peso, postura inadequada, repetição, jornada longa, estresse</td></tr>
+      <tr><td><strong>De acidente</strong></td><td><strong>Azul</strong></td><td>Máquina sem proteção, eletricidade, incêndio, piso molhado, animais peçonhentos</td></tr>
+    </tbody></table>
+  <div class="fig">
+    <div class="arte laranja">{{svg:mapa}}</div>
+    <div class="leg"><strong>Mapa de risco.</strong> A cor indica o tipo de risco. O tamanho do círculo indica a intensidade.</div>
+  </div>
+  <p>No <strong>mapa de risco</strong>, os trabalhadores marcam os perigos na planta do local. A <strong>cor</strong> mostra o <strong>grupo</strong>, e o <strong>tamanho</strong> do círculo mostra a <strong>intensidade</strong> percebida.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Poeira</strong> é risco <strong>químico</strong>, e não físico. <strong>Animal peçonhento</strong> é risco de <strong>acidente</strong>, e não biológico. São as duas trocas mais comuns.</p>
+  </div>
+  <h3>Perigo ou risco?</h3>
+  <p><strong>Perigo</strong> é a fonte com potencial de causar dano. <strong>Risco</strong> combina a <strong>probabilidade</strong> de o dano acontecer com a sua <strong>gravidade</strong>. Um frasco de ácido é um perigo. O risco é baixo se ele está fechado e guardado, e alto se está aberto na borda da mesa.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>EPI e EPC</h2></div>
+  <table><thead><tr><th style="width:16%">Sigla</th><th>Significado</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>EPI</strong></td><td>Equipamento de proteção <strong>individual</strong></td><td>Luva, óculos, máscara, capacete, bota, protetor auditivo</td></tr>
+      <tr><td><strong>EPC</strong></td><td>Equipamento de proteção <strong>coletiva</strong></td><td>Exaustor, capela, guarda-corpo, extintor, chuveiro de emergência, lava-olhos</td></tr>
+    </tbody></table>
+  <h3>Qual medida vem primeiro?</h3>
+  <ol class="etapas">
+    <li><strong>Eliminar</strong> o perigo ou substituí-lo por algo menos perigoso.</li>
+    <li>Usar proteção <strong>coletiva</strong>: exaustão, barreiras, isolamento da máquina.</li>
+    <li>Mudar a <strong>organização</strong> do trabalho: pausas, rodízio, treinamento.</li>
+    <li>Usar <strong>EPI</strong>, para o risco que sobrou.</li>
+  </ol>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O EPI é a <strong>última</strong> barreira, e não a primeira. Ele não elimina o perigo: apenas reduz o contato da pessoa com ele.</p>
+  </div>
+  <div class="ciclos">
+    <div class="ciclo"><h4>A empresa deve</h4><ol><li>Fornecer o EPI <strong>de graça</strong> e adequado ao risco.</li><li>Treinar e <strong>exigir</strong> o uso.</li><li>Trocar quando estiver danificado.</li><li>Comprar só EPI com <strong>CA</strong> (Certificado de Aprovação).</li></ol></div>
+    <div class="ciclo g"><h4>O trabalhador deve</h4><ol><li>Usar o EPI para a finalidade certa.</li><li>Guardar e conservar.</li><li><strong>Avisar</strong> se estiver danificado.</li><li>Seguir as orientações de uso.</li></ol></div>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Biossegurança</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:biosseguranca}}</div>
+    <div class="leg"><strong>Risco biológico.</strong> O símbolo indica a presença de agentes que podem causar doenças.</div>
+  </div>
+  <p><strong>Biossegurança</strong> é o conjunto de medidas para <strong>prevenir, reduzir ou eliminar riscos</strong> em atividades como pesquisa, ensino e serviços de saúde. Ela protege as pessoas e o ambiente.</p>
+  <h3>Classes de risco e níveis de laboratório</h3>
+  <table><thead><tr><th style="width:14%">Classe</th><th>Risco</th><th>Exemplo de agente</th><th>Laboratório</th></tr></thead><tbody>
+      <tr><td><strong>1</strong></td><td>Baixo para a pessoa e a comunidade</td><td><em>Lactobacillus</em></td><td>NB-1: boas práticas</td></tr>
+      <tr><td><strong>2</strong></td><td>Moderado para a pessoa, limitado para a comunidade</td><td><em>Schistosoma mansoni</em></td><td>NB-2: acesso restrito e cabine de segurança em alguns procedimentos</td></tr>
+      <tr><td><strong>3</strong></td><td>Alto para a pessoa, moderado para a comunidade</td><td><em>Mycobacterium tuberculosis</em></td><td>NB-3: contenção, ar controlado</td></tr>
+      <tr><td><strong>4</strong></td><td>Alto para a pessoa e a comunidade</td><td>Vírus Ebola</td><td>NB-4: contenção máxima</td></tr>
+    </tbody></table>
+  <h3>Limpar, desinfetar, esterilizar</h3>
+  <table><thead><tr><th style="width:22%">Processo</th><th>O que faz</th><th>Exemplo</th></tr></thead><tbody>
+      <tr><td><strong>Limpeza</strong></td><td>Remove a sujeira</td><td>Água e sabão</td></tr>
+      <tr><td><strong>Desinfecção</strong></td><td>Destrói a maioria dos microrganismos, <strong>menos esporos</strong> de bactérias</td><td>Álcool 70%, hipoclorito</td></tr>
+      <tr><td><strong>Esterilização</strong></td><td>Destrói <strong>todas</strong> as formas de vida, inclusive esporos</td><td><strong>Autoclave</strong> (vapor sob pressão)</td></tr>
+      <tr><td><strong>Antissepsia</strong></td><td>Reduz microrganismos na <strong>pele ou mucosa</strong></td><td>Preparar a pele antes de uma injeção</td></tr>
+    </tbody></table>
+  <h3>No laboratório da escola</h3>
+  <ul class="marcadores">
+    <li>Use <strong>jaleco</strong>, calça comprida, sapato fechado e cabelo preso.</li>
+    <li><strong>Não coma, não beba</strong> e não prove nada.</li>
+    <li>Leia o rótulo antes de usar qualquer produto e nunca cheire direto do frasco.</li>
+    <li>Saiba onde estão o extintor, o lava-olhos e a saída.</li>
+    <li><strong>Lave as mãos</strong> ao terminar. A luva <strong>não substitui</strong> a lavagem.</li>
+    <li><strong>Nunca reencape agulhas</strong>. Descarte em caixa rígida para perfurocortantes.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte verde">{{svg:luva}}</div>
+    <div class="leg"><strong>Luvas.</strong> Trocar entre tarefas e retirar sem tocar a parte de fora. Lavar as mãos antes e depois.</div>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Acidentes em casa</h2></div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:casa}}</div>
+    <div class="leg"><strong>Casa segura.</strong> A maior parte dos acidentes domésticos com crianças pode ser evitada.</div>
+  </div>
+  <p>Em 2025, no Brasil, cerca de <strong>162 mil</strong> pessoas de até 14 anos foram internadas por acidentes. Entre os casos analisados por um projeto nacional, <strong>quedas</strong> (43,4%) e <strong>queimaduras</strong> (19,6%) foram as causas mais frequentes.</p>
+  <table><thead><tr><th style="width:24%">Acidente</th><th>Quem corre mais risco</th><th>Prevenção</th></tr></thead><tbody>
+      <tr><td><strong>Queda</strong></td><td>Crianças e idosos</td><td>Tapete antiderrapante, corrimão, grades na janela, boa luz</td></tr>
+      <tr><td><strong>Queimadura</strong></td><td>Crianças na cozinha</td><td>Cabo da panela para dentro, álcool e fósforo guardados</td></tr>
+      <tr><td><strong>Choque elétrico</strong></td><td>Todos</td><td>Protetor de tomada, não usar celular na tomada durante o banho</td></tr>
+      <tr><td><strong>Intoxicação</strong></td><td>Crianças de 1 a 4 anos</td><td>Remédios e produtos de limpeza no alto e trancados</td></tr>
+      <tr><td><strong>Afogamento</strong></td><td>Crianças de 1 a 4 anos</td><td>Nunca deixar sozinha perto de água, nem de balde</td></tr>
+      <tr><td><strong>Engasgo</strong></td><td>Bebês e crianças pequenas</td><td>Cortar uvas e salsichas no comprimento, evitar peças pequenas</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Nunca misture <strong>água sanitária</strong> com <strong>vinagre, ácidos ou amônia</strong>. A mistura libera gases tóxicos. E nunca guarde produto de limpeza em <strong>garrafa de refrigerante</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Primeiros socorros</h2></div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Antes de ajudar, veja se o local é <strong>seguro para você</strong>. Depois, chame ajuda: <strong>SAMU 192</strong>, <strong>Bombeiros 193</strong>.</p>
+  </div>
+  <h3>Engasgo</h3>
+  <div class="fig">
+    <div class="arte ">{{svg:engasgo}}</div>
+    <div class="leg"><strong>Desengasgo.</strong> A orientação atual começa com cinco pancadas firmes nas costas.</div>
+  </div>
+  <p>Se a pessoa <strong>tosse com força</strong>, incentive a tosse. Se <strong>não consegue</strong> tossir, falar nem respirar, peça ajuda e aja:</p>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Adultos e crianças acima de 1 ano</h4><ol><li>Incline a pessoa para a frente.</li><li>Dê <strong>5 pancadas</strong> entre as escápulas, com a base da mão.</li><li>Dê <strong>5 compressões</strong> acima do umbigo, para dentro e para cima.</li><li>Alterne até desengasgar ou a pessoa desmaiar.</li></ol></div>
+    <div class="ciclo g"><h4>Bebês com menos de 1 ano</h4><ol><li>Apoie de bruços no antebraço, com a <strong>cabeça mais baixa</strong>.</li><li>Dê <strong>5 pancadas</strong> entre as escápulas.</li><li>Vire e dê <strong>5 compressões</strong> no centro do <strong>peito</strong>, com a base da mão.</li><li>Alterne. <strong>Não</strong> comprima o abdome.</li></ol></div>
+  </div>
+  <p>Se a pessoa <strong>desmaiar</strong>, ligue 192 e inicie a <strong>reanimação cardiopulmonar</strong>. Só retire da boca um objeto que esteja <strong>visível</strong>.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A orientação mudou em <strong>outubro de 2025</strong>: antes, em adultos, muitos materiais mandavam começar direto pela compressão no abdome (manobra de Heimlich). Agora as <strong>pancadas nas costas</strong> vêm primeiro.</p>
+  </div>
+  <h3>Outras situações</h3>
+  <table><thead><tr><th style="width:24%">Situação</th><th>Faça</th><th>Não faça</th></tr></thead><tbody>
+      <tr><td><strong>Choque elétrico</strong></td><td><strong>Desligue a energia</strong> antes de tocar na pessoa; ligue 192</td><td>Puxar a pessoa com as mãos</td></tr>
+      <tr><td><strong>Intoxicação</strong></td><td>Ligue para o <strong>CIATox-PE: 0800 722 6001</strong> e leve a embalagem</td><td>Provocar vômito ou dar leite</td></tr>
+      <tr><td><strong>Corte com sangramento</strong></td><td><strong>Comprima</strong> com pano limpo e procure atendimento</td><td>Pôr café, pó ou pomada</td></tr>
+      <tr><td><strong>Produto químico no olho</strong></td><td>Lave com <strong>água corrente</strong> por, no mínimo, 15 minutos</td><td>Esfregar</td></tr>
+      <tr><td><strong>Picada com agulha usada</strong></td><td>Lave com água e sabão e procure o serviço de saúde <strong>logo</strong></td><td>Espremer o local</td></tr>
+    </tbody></table>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Acidente de trabalho</strong>: típico, de trajeto e doença ocupacional. Registro pela <strong>CAT</strong>.</li>
+      <li><strong>Silicose</strong>: poeira de sílica. <strong>PAIR</strong>: ruído. <strong>LER/DORT</strong>: esforço repetitivo.</li>
+      <li>Cores: físico <strong>verde</strong>, químico <strong>vermelho</strong>, biológico <strong>marrom</strong>, ergonômico <strong>amarelo</strong>, de acidente <strong>azul</strong>.</li>
+      <li><strong>Poeira</strong> é risco químico. <strong>Animal peçonhento</strong> é risco de acidente.</li>
+      <li>Ordem das medidas: <strong>eliminar</strong>, proteger a todos (<strong>EPC</strong>), organizar, usar <strong>EPI</strong>.</li>
+      <li><strong>Esterilização</strong> destrói também os esporos; <strong>desinfecção</strong>, não.</li>
+      <li>Em casa, crianças: <strong>quedas</strong> e <strong>queimaduras</strong> são as principais causas de internação por acidente.</li>
+      <li>Engasgo: <strong>5 pancadas nas costas</strong> e <strong>5 compressões</strong>, alternando.</li>
+      <li>Emergência: <strong>192</strong>. Bombeiros: <strong>193</strong>. Intoxicação em PE: <strong>0800 722 6001</strong>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Em uma marmoraria, o corte de pedras a seco levanta muita poeira. A doença pulmonar mais associada a essa exposição e o grupo do risco são</p>
+    <ol><li>a) silicose e risco químico.</li><li>b) tuberculose e risco ergonômico.</li><li>c) enfisema e risco de acidente.</li><li>d) asma e risco biológico.</li><li>e) silicose e risco físico.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Na planta de uma fábrica, a sala das máquinas tem um grande círculo verde. Isso indica</p>
+    <ol><li>a) risco químico leve, como vapores.</li><li>b) risco físico intenso, como ruído.</li><li>c) local seguro, sem riscos.</li><li>d) risco biológico intenso, como bactérias.</li><li>e) risco ergonômico leve, como postura.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Uma indústria tem uma máquina muito barulhenta. A medida que deve ser tentada primeiro é</p>
+    <ol class="longas"><li>a) entregar protetor auditivo e manter tudo como está.</li><li>b) afastar os trabalhadores com perda auditiva.</li><li>c) fazer exames a cada dez anos.</li><li>d) trocar a máquina por uma mais silenciosa ou isolar a fonte do ruído.</li><li>e) aumentar a jornada para reduzir o número de expostos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>São, respectivamente, um EPI e um EPC:</p>
+    <ol><li>a) guarda-corpo e capacete.</li><li>b) óculos de proteção e capela de exaustão.</li><li>c) bota e máscara respiratória.</li><li>d) chuveiro de emergência e lava-olhos.</li><li>e) extintor de incêndio e luva.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Uma digitadora sente dor e formigamento nos punhos depois de meses de trabalho sem pausas. A medida que age sobre a causa é</p>
+    <ol class="longas"><li>a) trabalhar mais rápido para terminar antes.</li><li>b) tomar anti-inflamatório todos os dias por conta própria.</li><li>c) usar protetor auditivo.</li><li>d) usar luvas de borracha.</li><li>e) fazer pausas, ajustar a mesa e reduzir o ritmo repetitivo.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Um hospital precisa garantir que os instrumentos cirúrgicos fiquem livres inclusive de esporos bacterianos. O processo correto é a</p>
+    <ol><li>a) desinfecção com álcool 70%.</li><li>b) limpeza com água e sabão.</li><li>c) esterilização em autoclave.</li><li>d) secagem ao sol.</li><li>e) antissepsia com álcool.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Depois de coletar sangue, um profissional reencapou a agulha e se furou. Os erros e a conduta corretos são:</p>
+    <ol class="longas"><li>a) não se deve reencapar; lavar o local e procurar atendimento logo.</li><li>b) não deveria usar luvas; espremer o dedo.</li><li>c) deveria descartar no lixo comum; passar álcool e continuar.</li><li>d) deveria guardar a agulha no bolso; tomar antibiótico.</li><li>e) deveria reencapar com as duas mãos; aguardar os sintomas.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Durante o almoço, um adulto leva as mãos ao pescoço e não consegue falar, tossir nem respirar. A primeira ação de desengasgo recomendada desde 2025 é</p>
+    <ol class="longas"><li>a) dar um copo de água.</li><li>b) esperar que ela desmaie.</li><li>c) dar cinco pancadas firmes nas costas, com a pessoa inclinada para a frente.</li><li>d) deitar a pessoa e levantar suas pernas.</li><li>e) colocar o dedo na garganta para procurar o alimento.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Uma criança de 2 anos bebeu um pouco de produto de limpeza. O responsável deve</p>
+    <ol class="longas"><li>a) esperar 24 horas para ver se há sintomas.</li><li>b) dar bastante água com sal.</li><li>c) dar leite para cortar o efeito.</li><li>d) ligar para o centro de informação toxicológica e levar a embalagem ao serviço de saúde.</li><li>e) provocar vômito imediatamente.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Desde maio de 2026, as empresas devem incluir no gerenciamento de riscos os fatores psicossociais. É um exemplo desse tipo de fator</p>
+    <ol><li>a) a poeira de cimento.</li><li>b) a falta de proteção em uma serra.</li><li>c) a presença de fungos no ar-condicionado.</li><li>d) o ruído acima do limite.</li><li>e) o assédio e a sobrecarga de trabalho.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Uma lavradora aplica agrotóxico de chinelo e sem máscara porque "o EPI é quente". Proponha três medidas, em ordem de prioridade, e justifique a ordem.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Faça uma lista de três riscos de acidente na cozinha da sua casa e escreva uma medida de prevenção para cada um.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+      <div class="item"><strong>1. A.</strong> Poeiras são classificadas como risco químico (vermelho no mapa). A sílica causa fibrose nos pulmões.</div>
+      <div class="item"><strong>2. B.</strong> Verde é risco físico, e círculo grande indica maior intensidade.</div>
+      <div class="item"><strong>3. D.</strong> Primeiro se elimina ou se controla o perigo na fonte. O EPI é a última barreira.</div>
+      <div class="item"><strong>4. B.</strong> EPI protege uma pessoa. EPC protege todos que estão no local.</div>
+      <div class="item"><strong>5. E.</strong> LER/DORT vem da repetição, da postura e do ritmo. O remédio alivia a dor, mas não remove a causa.</div>
+      <div class="item"><strong>6. C.</strong> Só a esterilização destrói todas as formas de vida, inclusive esporos. A antissepsia é feita na pele e nas mucosas.</div>
+      <div class="item"><strong>7. A.</strong> A agulha vai direto para a caixa rígida. O atendimento rápido permite avaliar medidas para prevenir HIV e hepatite B.</div>
+      <div class="item"><strong>8. C.</strong> Depois das cinco pancadas, fazem-se cinco compressões no abdome, alternando. Dedo às cegas pode empurrar o objeto.</div>
+      <div class="item"><strong>9. D.</strong> O vômito pode queimar o esôfago de novo ou levar o produto aos pulmões. Leite não é antídoto.</div>
+      <div class="item"><strong>10. E.</strong> Fatores psicossociais estão ligados à organização do trabalho e às relações. Os demais são risco físico, biológico, de acidente e químico.</div>
+      <div class="item"><strong>11. </strong> Primeiro, eliminar ou substituir o produto por controle biológico ou outro menos tóxico. Depois, medidas coletivas e de organização: aplicar em horários frescos e sem vento, isolar a área, treinar. Por último, EPI adequado ao clima, fornecido pela empresa. As primeiras agem na fonte e protegem todos; o EPI só reduz o contato.</div>
+      <div class="item"><strong>12. </strong> Resposta pessoal. Exemplos: panela com cabo para fora (virar para dentro); produtos de limpeza embaixo da pia (guardar no alto, trancados); piso molhado (secar na hora e usar tapete antiderrapante); botijão com vazamento (trocar mangueira e regulador no prazo).</div>
+  </div>
+</section>
+</body></html>

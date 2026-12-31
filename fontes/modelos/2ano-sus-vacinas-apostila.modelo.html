@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · SUS, vacinas e promoção da saúde · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:escudo}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:41pt">SUS e vacinas</h1>
+    <div class="barra">Direito, prevenção e cuidado</div>
+    <p class="sub">Promoção da saúde, imunidade, vacina e soro, o Programa Nacional de Imunizações, as vacinas do adolescente e como funciona o SUS.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Promover saúde</li>
+    <li>Como a imunidade funciona</li>
+    <li>Vacina e soro</li>
+    <li>O Programa Nacional de Imunizações</li>
+    <li>O que é o SUS</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>O capítulo 2 retoma a <strong>imunologia</strong>. Os leucócitos foram vistos na apostila <em>Sangue e tecido hematopoético</em>, do 1º ano, e a ficha interativa sobre vacina, do tema Vírus, também ajuda. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Promover saúde</h2></div>
+  <p>A Organização Mundial da Saúde (OMS) define <strong>saúde</strong> como um estado de completo <strong>bem-estar físico, mental e social</strong>, e não apenas a ausência de doença. Se é assim, cuidar da saúde começa muito antes do hospital.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:praca}}</div>
+    <div class="leg"><strong>Ambiente saudável.</strong> Uma praça segura e gratuita promove a saúde do bairro inteiro.</div>
+  </div>
+  <p><strong>Promoção da saúde</strong> é o processo que dá às pessoas e às comunidades condições de melhorar a própria saúde. A ideia ganhou força com a <strong>Carta de Ottawa</strong> (1986), que propôs cinco campos de ação:</p>
+  <ul class="marcadores">
+    <li>criar <strong>políticas públicas</strong> saudáveis, como ambientes livres de fumaça de cigarro;</li>
+    <li>criar <strong>ambientes favoráveis</strong>, como praças, ciclovias e escolas seguras;</li>
+    <li>fortalecer a <strong>ação da comunidade</strong>;</li>
+    <li>desenvolver <strong>habilidades pessoais</strong>, com educação em saúde;</li>
+    <li><strong>reorientar os serviços</strong>, para que cuidem da saúde e não só da doença.</li>
+  </ul>
+  <h3>Promover, prevenir, reabilitar</h3>
+  <table><thead><tr><th style="width:28%">Ação</th><th>Objetivo</th><th>Exemplo</th></tr></thead><tbody>
+      <tr><td><strong>Promoção da saúde</strong></td><td>Melhorar as condições de vida, sem mirar uma doença</td><td>Praça com atividade física gratuita</td></tr>
+      <tr><td><strong>Prevenção primária</strong></td><td>Evitar que a doença <strong>apareça</strong></td><td>Vacina, preservativo, mosquiteiro</td></tr>
+      <tr><td><strong>Prevenção secundária</strong></td><td>Descobrir <strong>cedo</strong> e tratar logo</td><td>Exame preventivo, medir a pressão</td></tr>
+      <tr><td><strong>Prevenção terciária</strong></td><td>Reduzir sequelas e <strong>reabilitar</strong></td><td>Fisioterapia depois de um AVC</td></tr>
+    </tbody></table>
+  <p>O conjunto de medidas que evitam uma doença chama-se <strong>profilaxia</strong>.</p>
+  <h3>Determinantes sociais</h3>
+  <p><strong>Renda, escolaridade, moradia, trabalho, alimentação e saneamento</strong> influenciam o adoecimento. São os <strong>determinantes sociais da saúde</strong>. Eles explicam por que duas pessoas com a mesma infecção podem ter finais tão diferentes.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Nas questões do ENEM, a melhor proposta de saúde coletiva costuma agir sobre a <strong>causa</strong> do problema e alcançar <strong>toda a comunidade</strong>, em vez de tratar cada doente isoladamente.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Como a imunidade funciona</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:escudo}}</div>
+    <div class="leg"><strong>Defesa.</strong> Barreiras, respostas rápidas e respostas específicas trabalham juntas.</div>
+  </div>
+  <table><thead><tr><th style="width:24%">Linha de defesa</th><th>O que é</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Barreiras</strong></td><td>Impedem a entrada</td><td>Pele, muco, lágrima, ácido do estômago</td></tr>
+      <tr><td><strong>Imunidade inata</strong></td><td>Rápida, <strong>não específica</strong>, já nasce conosco</td><td>Neutrófilos, macrófagos, inflamação, febre</td></tr>
+      <tr><td><strong>Imunidade adaptativa</strong></td><td>Mais lenta no início, <strong>específica</strong>, com <strong>memória</strong></td><td>Linfócitos B e T</td></tr>
+    </tbody></table>
+  <h3>Passo a passo</h3>
+  <ol class="etapas">
+    <li>Um <strong>antígeno</strong> (parte do vírus ou da bactéria) entra no corpo.</li>
+    <li>Células como os <strong>macrófagos</strong> e as <strong>células dendríticas</strong> o apresentam aos linfócitos.</li>
+    <li>Os <strong>linfócitos T auxiliares (CD4)</strong> coordenam a resposta.</li>
+    <li>Os <strong>linfócitos B</strong> se multiplicam e originam <strong>plasmócitos</strong>, que produzem <strong>anticorpos</strong>.</li>
+    <li>Os <strong>linfócitos T citotóxicos (CD8)</strong> destroem células infectadas.</li>
+    <li>Ficam <strong>células de memória</strong>, prontas para um novo contato.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte laranja">{{svg:anticorpo}}</div>
+    <div class="leg"><strong>Anticorpos.</strong> Proteínas em forma de Y que se ligam a um antígeno específico.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Na <strong>resposta primária</strong> (primeiro contato), os anticorpos demoram dias e atingem um nível menor. Na <strong>resposta secundária</strong>, com células de memória, a produção é <strong>mais rápida, maior e mais duradoura</strong>. Esse gráfico é figurinha repetida em provas.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Antígeno</strong> é o que provoca a resposta. <strong>Anticorpo</strong> é a proteína que o corpo produz contra ele. E <strong>antibiótico</strong> age contra bactérias: não funciona contra vírus.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Vacina e soro</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:vacina}}</div>
+    <div class="leg"><strong>Vacina.</strong> Apresenta o antígeno ao corpo antes do perigo.</div>
+  </div>
+  <p>A <strong>vacina</strong> contém <strong>antígenos</strong>: o agente <strong>atenuado</strong> (enfraquecido), <strong>inativado</strong>, <strong>partes</strong> dele ou a <strong>instrução genética</strong> para produzir uma dessas partes, como nas vacinas de RNA mensageiro. O corpo responde e forma <strong>memória</strong>.</p>
+  <table><thead><tr><th style="width:26%">Comparação</th><th>Vacina</th><th>Soro</th></tr></thead><tbody>
+      <tr><td><strong>O que contém</strong></td><td><strong>Antígenos</strong></td><td><strong>Anticorpos</strong> prontos</td></tr>
+      <tr><td><strong>Imunização</strong></td><td>Artificial <strong>ativa</strong></td><td>Artificial <strong>passiva</strong></td></tr>
+      <tr><td><strong>Início da proteção</strong></td><td>Dias ou semanas</td><td><strong>Imediato</strong></td></tr>
+      <tr><td><strong>Duração</strong></td><td>Longa, com memória</td><td><strong>Curta</strong>, sem memória</td></tr>
+      <tr><td><strong>Uso</strong></td><td><strong>Prevenir</strong></td><td><strong>Tratar</strong> uma emergência</td></tr>
+      <tr><td><strong>Exemplo</strong></td><td>Vacina contra o tétano</td><td>Soro antiofídico</td></tr>
+      <tr><td><strong>24% Tipo</strong></td><td>Ativa (o corpo produz)</td><td>Passiva (o corpo recebe)</td></tr>
+      <tr><td><strong>Natural</strong></td><td>Ter a doença</td><td>Anticorpos da mãe, pela <strong>placenta</strong> e pelo <strong>leite</strong></td></tr>
+      <tr><td><strong>Artificial</strong></td><td><strong>Vacina</strong></td><td><strong>Soro</strong></td></tr>
+    </tbody></table>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>A palavra vacina vem de <em>vacca</em>. Em <strong>1796</strong>, o médico Edward Jenner usou material de lesões de uma doença bovina para proteger contra a <strong>varíola</strong>, a única doença humana erradicada até hoje.</p>
+  </div>
+  <h3>Imunidade coletiva</h3>
+  <div class="fig">
+    <div class="arte verde">{{svg:grupo}}</div>
+    <div class="leg"><strong>Imunidade coletiva.</strong> Quem está no centro não pode se vacinar, mas é protegido por quem está ao redor.</div>
+  </div>
+  <p>Quando a maior parte das pessoas está vacinada, o agente encontra poucos suscetíveis e circula menos. Isso protege também quem <strong>não pode</strong> se vacinar, como bebês muito novos e algumas pessoas com baixa imunidade. Depende de alta <strong>cobertura vacinal</strong>, a porcentagem do público-alvo vacinado.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Nem toda vacina produz imunidade coletiva. A do <strong>tétano</strong> protege só quem a tomou, porque a bactéria vem do ambiente e <strong>não passa</strong> de pessoa a pessoa.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>O Programa Nacional de Imunizações</h2></div>
+  <p>O <strong>PNI</strong> foi criado em <strong>1973</strong>. Ele organiza a vacinação no Brasil e oferece as vacinas <strong>de graça</strong> pelo SUS. A instrução normativa do calendário de 2026 lista <strong>21 vacinas</strong>, para todas as fases da vida.</p>
+  <ul class="marcadores">
+    <li><strong>Varíola</strong>: erradicada no mundo; a OMS declarou em <strong>1980</strong>.</li>
+    <li><strong>Poliomielite</strong>: último caso no Brasil em <strong>1989</strong>.</li>
+    <li><strong>Sarampo</strong>: voltou a circular em <strong>2018</strong>, com a queda da cobertura.</li>
+  </ul>
+  <h3>Vacinas do adolescente no SUS (2026)</h3>
+  <table><thead><tr><th style="width:28%">Vacina</th><th>Protege contra</th><th>Para quem</th></tr></thead><tbody>
+      <tr><td><strong>HPV</strong></td><td>Verrugas genitais e cânceres, como o do colo do útero</td><td><strong>9 a 14 anos</strong>, dose única</td></tr>
+      <tr><td><strong>Meningocócica ACWY</strong></td><td>Meningite e infecção generalizada por meningococo</td><td><strong>11 a 14 anos</strong>, uma dose</td></tr>
+      <tr><td><strong>Dengue</strong></td><td>Os quatro sorotipos do vírus</td><td><strong>10 a 14 anos</strong>, duas doses, com 3 meses de intervalo</td></tr>
+      <tr><td><strong>dT</strong></td><td>Difteria e tétano</td><td>Reforço a cada <strong>10 anos</strong></td></tr>
+      <tr><td><strong>Hepatite B</strong></td><td>Hepatite B</td><td>Completar três doses, se faltar</td></tr>
+      <tr><td><strong>Tríplice viral</strong></td><td>Sarampo, caxumba e rubéola</td><td>Duas doses até os 29 anos, se faltar</td></tr>
+      <tr><td><strong>Febre amarela</strong></td><td>Febre amarela</td><td>Quem não tem o esquema completo</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O calendário <strong>muda com frequência</strong>. Antes de se vacinar, leve a caderneta à unidade de saúde e confirme as doses que faltam.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>A "gotinha" se aposentou. Desde novembro de <strong>2024</strong>, o Brasil usa só a vacina <strong>injetável</strong> contra a poliomielite, feita com vírus inativado. O Zé Gotinha continua como símbolo.</p>
+  </div>
+  <h3>Verdade ou boato?</h3>
+  <table><thead><tr><th style="width:40%">Boato</th><th>O que se sabe</th></tr></thead><tbody>
+      <tr><td><strong>"Vacina causa autismo"</strong></td><td><strong>Falso.</strong> O estudo de 1998 que sugeriu isso era fraudulento e foi retirado. Pesquisas com muitas crianças não encontraram relação</td></tr>
+      <tr><td><strong>"Se a doença sumiu, não preciso da vacina"</strong></td><td><strong>Falso.</strong> A doença volta quando a cobertura cai, como o sarampo</td></tr>
+      <tr><td><strong>"A vacina da gripe dá gripe"</strong></td><td><strong>Falso.</strong> No SUS, ela é feita com vírus inativado</td></tr>
+      <tr><td><strong>"Vacina não tem efeito nenhum no corpo"</strong></td><td><strong>Falso.</strong> Dor no braço e febre baixa são comuns e passageiras. Reações graves são raras e investigadas</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Para checar uma mensagem sobre saúde: quem escreveu, qual é a <strong>fonte</strong>, qual é a <strong>data</strong> e se órgãos como o Ministério da Saúde e a Fiocruz confirmam. Na dúvida, <strong>não repasse</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>O que é o SUS</h2></div>
+  <p>Antes de 1988, o atendimento público era voltado sobretudo a trabalhadores com carteira assinada. A <strong>Constituição de 1988</strong> mudou essa lógica: "a saúde é <strong>direito de todos e dever do Estado</strong>" (art. 196). Dela nasceu o <strong>Sistema Único de Saúde (SUS)</strong>, regulamentado pelas leis <strong>8.080</strong> e <strong>8.142</strong>, de 1990.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:ubs}}</div>
+    <div class="leg"><strong>UBS.</strong> É a porta de entrada preferencial do SUS: acompanha as famílias, vacina e faz o pré-natal.</div>
+  </div>
+  <p>O SUS vai muito além do hospital. Vacinas, SAMU, transplantes, bancos de sangue, controle da água, combate a epidemias e a <strong>Anvisa</strong> fazem parte dele. Quem tem plano de saúde também usa o SUS.</p>
+  <h3>Princípios</h3>
+  <table><thead><tr><th style="width:22%">Princípio</th><th>Ideia central</th><th>Exemplo</th></tr></thead><tbody>
+      <tr><td><strong>Universalidade</strong></td><td>Atender <strong>todas</strong> as pessoas</td><td>Qualquer pessoa pode se vacinar</td></tr>
+      <tr><td><strong>Equidade</strong></td><td>Investir <strong>mais onde a necessidade é maior</strong></td><td>Unidade de saúde fluvial para ribeirinhos</td></tr>
+      <tr><td><strong>Integralidade</strong></td><td>Cuidar da pessoa <strong>por inteiro</strong>: promoção, prevenção, tratamento e reabilitação</td><td>Tratar o diabetes e orientar a alimentação</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Igualdade</strong> é dar o mesmo a todos. <strong>Equidade</strong> é dar mais a quem precisa mais, para reduzir diferenças injustas. É a pegadinha mais comum sobre o SUS.</p>
+  </div>
+  <h3>Organização</h3>
+  <ul class="marcadores">
+    <li><strong>Descentralização</strong>: União, estados e municípios dividem a gestão.</li>
+    <li><strong>Regionalização e hierarquização</strong>: serviços por região e por nível de complexidade.</li>
+    <li><strong>Participação social</strong>: conselhos e conferências de saúde (Lei 8.142/1990).</li>
+  </ul>
+  <table><thead><tr><th style="width:22%">Nível</th><th>Onde</th><th>O que resolve</th></tr></thead><tbody>
+      <tr><td><strong>Atenção primária</strong></td><td>UBS e equipes de Saúde da Família</td><td>Vacinas, pré-natal, consultas, doenças crônicas</td></tr>
+      <tr><td><strong>Média complexidade</strong></td><td>Policlínicas, UPA 24h, centros de especialidades</td><td>Especialistas, exames, urgências</td></tr>
+      <tr><td><strong>Alta complexidade</strong></td><td>Hospitais de referência</td><td>Cirurgias complexas, transplantes, câncer</td></tr>
+    </tbody></table>
+  <p>O dinheiro vem de impostos e contribuições. Por lei, os <strong>estados</strong> aplicam em saúde pelo menos <strong>12%</strong> e os <strong>municípios</strong>, pelo menos <strong>15%</strong> da receita de impostos.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O SUS é gratuito no <strong>atendimento</strong>, mas <strong>não é de graça</strong>: toda a sociedade paga por ele. Por isso faz sentido participar, cobrar e cuidar.</p>
+  </div>
+  <h3>Onde ir?</h3>
+  <table><thead><tr><th style="width:30%">Situação</th><th>Procure</th></tr></thead><tbody>
+      <tr><td><strong>Vacina, pré-natal, pressão alta, dor leve</strong></td><td><strong>UBS</strong></td></tr>
+      <tr><td><strong>Febre alta que não passa, corte, crise de asma</strong></td><td><strong>UPA 24h</strong></td></tr>
+      <tr><td><strong>Infarto, AVC, acidente grave</strong></td><td><strong>SAMU 192</strong></td></tr>
+    </tbody></table>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Saúde</strong>: bem-estar físico, mental e social.</li>
+      <li><strong>Promoção</strong> melhora as condições de vida; <strong>prevenção</strong> evita doenças específicas.</li>
+      <li>Imunidade <strong>inata</strong>: rápida e não específica. <strong>Adaptativa</strong>: específica e com memória.</li>
+      <li><strong>Vacina</strong>: antígenos, imunização <strong>ativa</strong>, previne. <strong>Soro</strong>: anticorpos, <strong>passiva</strong>, trata.</li>
+      <li><strong>Imunidade coletiva</strong> protege quem não pode se vacinar.</li>
+      <li><strong>PNI</strong>: criado em <strong>1973</strong>, vacinas gratuitas.</li>
+      <li>Adolescente: <strong>HPV, meningocócica ACWY, dengue</strong> e reforço da <strong>dT</strong>.</li>
+      <li><strong>SUS</strong>: universalidade, equidade e integralidade. Constituição de <strong>1988</strong>.</li>
+      <li><strong>UBS</strong>: porta de entrada. Emergência: <strong>192</strong>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Uma cidade quer investir em promoção da saúde. A ação que melhor se encaixa é</p>
+    <ol class="longas"><li>a) ampliar o número de leitos de UTI.</li><li>b) comprar aparelhos para cirurgia cardíaca.</li><li>c) contratar fisioterapeutas para quem teve AVC.</li><li>d) construir praças e ciclovias com atividades físicas gratuitas.</li><li>e) distribuir remédios a hipertensos já diagnosticados.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>O exame preventivo do colo do útero, feito em mulheres sem sintomas, é um exemplo de prevenção</p>
+    <ol><li>a) curativa.</li><li>b) terciária.</li><li>c) secundária.</li><li>d) primária.</li><li>e) passiva.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Uma pessoa sofreu um corte profundo com ferro enferrujado e nunca foi vacinada contra o tétano. No hospital, recebeu soro e vacina. O soro foi necessário porque</p>
+    <ol class="longas"><li>a) estimula a memória imunológica por toda a vida.</li><li>b) fornece anticorpos prontos, com ação imediata.</li><li>c) substitui todas as doses da vacina.</li><li>d) é um antibiótico contra vírus.</li><li>e) contém a bactéria atenuada.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>No segundo contato com um mesmo antígeno, a produção de anticorpos é mais rápida e intensa. Isso se deve</p>
+    <ol class="longas"><li>a) aos antibióticos liberados pelo fígado.</li><li>b) à barreira da pele, que ficou mais grossa.</li><li>c) às hemácias, que passam a produzir anticorpos.</li><li>d) às células de memória formadas no primeiro contato.</li><li>e) aos neutrófilos, que guardam os antígenos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>A passagem de anticorpos da mãe para o bebê pelo leite é um caso de imunização</p>
+    <ol><li>a) natural e ativa.</li><li>b) artificial e ativa.</li><li>c) artificial e passiva.</li><li>d) coletiva e ativa.</li><li>e) natural e passiva.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Em uma escola, 97% dos alunos estão vacinados contra o sarampo. Um aluno não pode ser vacinado por causa de um tratamento. Ele está mais protegido porque</p>
+    <ol class="longas"><li>a) seu corpo cria memória ao conviver com vacinados.</li><li>b) recebe anticorpos dos colegas pelo ar.</li><li>c) o vírus encontra poucas pessoas suscetíveis e circula menos.</li><li>d) a vacina dos colegas mata o vírus nos objetos.</li><li>e) o sarampo não atinge crianças.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>A imunidade coletiva não ocorre no caso do tétano porque</p>
+    <ol class="longas"><li>a) a bactéria vem do ambiente e não é transmitida entre pessoas.</li><li>b) a vacina só é dada a bebês.</li><li>c) o tétano é causado por um vírus.</li><li>d) a vacina contra o tétano não funciona.</li><li>e) o tétano foi erradicado.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>O SUS mantém unidades fluviais que atendem comunidades ribeirinhas, com custo por pessoa maior que o de um posto urbano. Essa decisão expressa o princípio da</p>
+    <ol><li>a) gratuidade.</li><li>b) equidade.</li><li>c) hierarquização.</li><li>d) igualdade.</li><li>e) centralização.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Uma estudante de 13 anos quer conferir sua caderneta. Pelo calendário de 2026, são indicadas para a sua idade as vacinas contra</p>
+    <ol><li>a) hepatite C, HIV e dengue.</li><li>b) varíola, malária e hanseníase.</li><li>c) tuberculose (reforço anual) e varíola.</li><li>d) esquistossomose, Chagas e HPV.</li><li>e) HPV, meningococos ACWY e dengue.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>São exemplos de atuação do SUS que beneficiam até quem tem plano de saúde particular:</p>
+    <ol><li>a) vigilância sanitária, vacinação e SAMU.</li><li>b) apenas a distribuição de remédios.</li><li>c) a venda de vacinas em farmácias.</li><li>d) apenas o atendimento em hospitais públicos.</li><li>e) o pagamento da mensalidade do plano.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Compare vacina e soro quanto ao conteúdo, ao tempo de ação e à duração da proteção. Por que o soro, e não a vacina, é usado depois da picada de uma jararaca?</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Um vídeo afirma que "o sarampo acabou, então ninguém precisa mais se vacinar". Escreva uma resposta com dois argumentos científicos.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+      <div class="item"><strong>1. D.</strong> A promoção melhora as condições de vida de todos antes da doença. As demais ações atendem quem já adoeceu.</div>
+      <div class="item"><strong>2. C.</strong> A prevenção secundária busca descobrir a doença cedo, para tratar logo. A vacina contra o HPV é prevenção primária.</div>
+      <div class="item"><strong>3. B.</strong> O soro age na hora, mas sua proteção é curta. A vacina leva mais tempo e cria memória para o futuro.</div>
+      <div class="item"><strong>4. D.</strong> As células de memória reconhecem o antígeno e logo originam plasmócitos. É a base do funcionamento das vacinas.</div>
+      <div class="item"><strong>5. E.</strong> O bebê recebe anticorpos prontos (passiva), por um processo natural.</div>
+      <div class="item"><strong>6. C.</strong> É a imunidade coletiva. Ela reduz a chance de o vírus chegar a quem não pode se vacinar.</div>
+      <div class="item"><strong>7. A.</strong> <em>Clostridium tetani</em> forma esporos no solo e entra por ferimentos. Só está protegido quem tomou a vacina e os reforços.</div>
+      <div class="item"><strong>8. B.</strong> Equidade é investir mais onde a necessidade é maior, para reduzir diferenças injustas.</div>
+      <div class="item"><strong>9. E.</strong> HPV de 9 a 14, ACWY de 11 a 14 e dengue de 10 a 14 anos. Não há vacina disponível contra HIV, hepatite C, Chagas nem esquistossomose na rotina.</div>
+      <div class="item"><strong>10. A.</strong> O SUS cuida da água, dos alimentos, dos medicamentos, das epidemias e do resgate, o que alcança toda a população.</div>
+      <div class="item"><strong>11. </strong> A vacina tem antígenos, age em dias ou semanas e deixa memória. O soro tem anticorpos prontos, age na hora e dura pouco. O veneno age rápido, e não há tempo para o corpo produzir os próprios anticorpos.</div>
+      <div class="item"><strong>12. </strong> O vírus continua circulando em outros países e pode voltar. Quando a cobertura caiu, o sarampo reapareceu no Brasil em 2018. Além disso, com muitos vacinados há imunidade coletiva, que protege bebês e pessoas que não podem receber a vacina.</div>
+  </div>
+</section>
+</body></html>

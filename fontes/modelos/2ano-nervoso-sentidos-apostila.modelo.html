@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Sistema nervoso e sentidos · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:encefalo}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:48pt">Nervoso</h1>
+    <div class="barra">Perceber e responder</div>
+    <p class="sub">Encéfalo e medula, nervos, simpático e parassimpático, ato reflexo, visão, audição, olfato, paladar e tato, evolução do sistema nervoso e saúde.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Como o corpo percebe e responde</li>
+    <li>As partes do encéfalo</li>
+    <li>O ato reflexo</li>
+    <li>Voluntário e autônomo</li>
+    <li>Os sentidos</li>
+    <li>O sistema nervoso nos animais</li>
+    <li>Saúde do sistema nervoso</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>O neurônio, o impulso nervoso e a sinapse estão na apostila <em>Tecidos muscular e nervoso</em>, do 1º ano. Vale uma revisão rápida antes de começar. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Como o corpo percebe e responde</h2></div>
+  <p>O sistema nervoso <strong>recebe</strong> informações do ambiente e do próprio corpo, <strong>interpreta</strong> e <strong>comanda</strong> respostas. Tudo isso em frações de segundo.</p>
+  <ol class="etapas">
+    <li><strong>Receptor</strong> sensorial capta o estímulo (luz, som, calor, toque).</li>
+    <li><strong>Neurônio sensitivo (aferente)</strong> leva o impulso ao sistema nervoso central.</li>
+    <li><strong>Neurônios associativos (interneurônios)</strong> processam a informação.</li>
+    <li><strong>Neurônio motor (eferente)</strong> leva a resposta.</li>
+    <li><strong>Efetor</strong> (músculo ou glândula) age.</li>
+  </ol>
+  <div class="fig">
+    <div class="arte ">{{svg:medula}}</div>
+    <div class="leg"><strong>Central e periférico.</strong> O encéfalo e a medula espinhal formam o sistema nervoso central. Os nervos e gânglios formam o periférico.</div>
+  </div>
+  <table><thead><tr><th style="width:36%">Divisão</th><th>Formada por</th><th>Função</th></tr></thead><tbody>
+      <tr><td><strong>Sistema nervoso central (SNC)</strong></td><td><strong>Encéfalo</strong> e <strong>medula espinhal</strong></td><td>Recebe, integra e decide</td></tr>
+      <tr><td><strong>Sistema nervoso periférico (SNP)</strong></td><td><strong>Nervos</strong> (12 pares cranianos e 31 pares espinhais) e <strong>gânglios</strong></td><td>Liga o SNC ao resto do corpo</td></tr>
+    </tbody></table>
+  <h3>Proteção</h3>
+  <p>O encéfalo fica no <strong>crânio</strong> e a medula espinhal, dentro da <strong>coluna vertebral</strong>. Os dois são envolvidos por três membranas, as <strong>meninges</strong>: <strong>dura-máter</strong> (externa), <strong>aracnoide</strong> (meio) e <strong>pia-máter</strong> (interna). Entre a aracnoide e a pia-máter circula o <strong>líquido cerebrospinal</strong> (líquor), que amortece choques.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Medula espinhal</strong> é tecido nervoso. <strong>Medula óssea</strong> produz as células do sangue. São órgãos diferentes. A doação de medula é de medula <strong>óssea</strong>.</p>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Meningite</strong> é a inflamação das meninges, causada por vírus, bactérias ou fungos. A bacteriana é grave. Sinais: febre alta, dor de cabeça forte, rigidez na nuca, vômitos e manchas na pele. É <strong>urgência</strong>. Há <strong>vacinas</strong> contra várias bactérias que a causam.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>As partes do encéfalo</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:encefalo}}</div>
+    <div class="leg"><strong>Encéfalo.</strong> Cérebro, cerebelo e tronco encefálico. Cérebro não é sinônimo de encéfalo: é uma parte dele.</div>
+  </div>
+  <table><thead><tr><th style="width:28%">Parte</th><th>Funções principais</th></tr></thead><tbody>
+      <tr><td><strong>Telencéfalo (cérebro)</strong></td><td>Pensamento, memória, linguagem, sensações conscientes e <strong>movimentos voluntários</strong></td></tr>
+      <tr><td><strong>Tálamo</strong></td><td>Retransmite ao córtex quase todas as informações dos sentidos (a exceção é o <strong>olfato</strong>)</td></tr>
+      <tr><td><strong>Hipotálamo</strong></td><td>Fome, sede, temperatura, sono e controle da <strong>hipófise</strong></td></tr>
+      <tr><td><strong>Cerebelo</strong></td><td><strong>Equilíbrio</strong>, postura e <strong>coordenação</strong> dos movimentos</td></tr>
+      <tr><td><strong>Bulbo</strong></td><td><strong>Respiração</strong>, batimentos, pressão, deglutição e tosse</td></tr>
+      <tr><td><strong>Mesencéfalo e ponte</strong></td><td>Movimentos dos olhos, vigília, ligação entre as partes</td></tr>
+    </tbody></table>
+  <p>O <strong>córtex cerebral</strong> é a camada externa do cérebro. Ele tem dobras que aumentam sua área e é dividido em lobos.</p>
+  <table><thead><tr><th style="width:28%">Lobo</th><th>Destaque</th></tr></thead><tbody>
+      <tr><td><strong>Frontal</strong></td><td>Planejamento, decisões, movimentos voluntários</td></tr>
+      <tr><td><strong>Parietal</strong></td><td>Tato, dor, temperatura, noção do corpo no espaço</td></tr>
+      <tr><td><strong>Temporal</strong></td><td>Audição, memória, compreensão da linguagem</td></tr>
+      <tr><td><strong>Occipital</strong></td><td><strong>Visão</strong></td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>No <strong>encéfalo</strong>, a substância <strong>cinzenta</strong> (corpos dos neurônios) fica por fora, no córtex, e a <strong>branca</strong> (axônios com mielina), por dentro. Na <strong>medula espinhal</strong> é o contrário: cinzenta por dentro, em forma de H, e branca por fora.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O hemisfério direito controla o lado <strong>esquerdo</strong> do corpo, e o esquerdo controla o <strong>direito</strong>, porque a maioria das vias se cruza. Por isso um AVC no lado esquerdo do cérebro costuma afetar o lado direito do corpo.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>É <strong>mito</strong> que usamos só 10% do cérebro. Exames de imagem mostram atividade em praticamente todo o encéfalo ao longo do dia, até durante o sono.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>O ato reflexo</h2></div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:reflexo}}</div>
+    <div class="leg"><strong>Reflexo de retirada.</strong> O impulso vai da pele à medula espinhal e volta ao músculo, sem esperar a ordem do cérebro.</div>
+  </div>
+  <p>O <strong>reflexo</strong> é uma resposta rápida, automática e involuntária. Ao tocar uma panela quente, o caminho é este:</p>
+  <ol class="etapas">
+    <li>Receptores da pele captam o calor intenso.</li>
+    <li>O <strong>neurônio sensitivo</strong> leva o impulso à medula espinhal, pela raiz <strong>dorsal</strong>.</li>
+    <li>Na medula, um <strong>neurônio associativo</strong> passa o sinal adiante.</li>
+    <li>O <strong>neurônio motor</strong> sai pela raiz <strong>ventral</strong> e chega ao músculo.</li>
+    <li>O braço se afasta. Só <strong>depois</strong> o cérebro percebe a dor.</li>
+  </ol>
+  <p>O caminho percorrido é o <strong>arco reflexo</strong>. O reflexo <strong>patelar</strong>, testado com um martelinho no joelho, é ainda mais simples: o neurônio sensitivo faz sinapse <strong>direta</strong> com o motor.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Se a medula for lesada <strong>acima</strong> do segmento do reflexo, a pessoa pode perder a sensação e o movimento voluntário da perna e, mesmo assim, manter o reflexo. O arco reflexo não passa pelo cérebro.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Voluntário e autônomo</h2></div>
+  <p>O sistema nervoso periférico <strong>somático</strong> comanda os músculos esqueléticos, em geral de forma voluntária. O <strong>autônomo</strong> controla músculo liso, coração e glândulas, sem depender da vontade. Ele tem duas divisões principais, que costumam ter efeitos opostos:</p>
+  <table><thead><tr><th style="width:28%">Órgão</th><th>Simpático ("luta ou fuga")</th><th>Parassimpático ("repouso e digestão")</th></tr></thead><tbody>
+      <tr><td><strong>Pupila</strong></td><td>Dilata</td><td>Contrai</td></tr>
+      <tr><td><strong>Coração</strong></td><td>Acelera</td><td>Desacelera</td></tr>
+      <tr><td><strong>Brônquios</strong></td><td>Dilata</td><td>Contrai</td></tr>
+      <tr><td><strong>Digestão</strong></td><td><strong>Reduz</strong></td><td><strong>Estimula</strong></td></tr>
+      <tr><td><strong>Bexiga</strong></td><td>Relaxa, retém a urina</td><td>Contrai, elimina a urina</td></tr>
+      <tr><td><strong>Fígado</strong></td><td>Libera glicose</td><td>Favorece o armazenamento</td></tr>
+    </tbody></table>
+  <p>O neurotransmissor final do simpático é, na maioria dos casos, a <strong>noradrenalina</strong>. O do parassimpático é a <strong>acetilcolina</strong>.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Simpático <strong>não</strong> quer dizer "estimula tudo". Na digestão, ele <strong>freia</strong>, e quem estimula é o parassimpático. O corpo desvia o sangue para os músculos durante o perigo.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Os sentidos</h2></div>
+  <p>Cada receptor responde melhor a um tipo de estímulo: <strong>fotorreceptores</strong> (luz), <strong>mecanorreceptores</strong> (toque, som, equilíbrio), <strong>quimiorreceptores</strong> (olfato e paladar), <strong>termorreceptores</strong> (temperatura) e <strong>nociceptores</strong> (dor).</p>
+  <h3>Visão</h3>
+  <div class="fig">
+    <div class="arte ">{{svg:visao}}</div>
+    <div class="leg"><strong>Olho.</strong> A luz atravessa a córnea, a pupila e a lente (cristalino) e forma na retina uma imagem invertida.</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Córnea</strong> e <strong>lente (cristalino)</strong>: desviam a luz e focalizam a imagem.</li>
+    <li><strong>Íris</strong>: parte colorida; controla o tamanho da <strong>pupila</strong>.</li>
+    <li><strong>Retina</strong>: tem os fotorreceptores. <strong>Bastonetes</strong> funcionam com pouca luz, sem cores. <strong>Cones</strong> percebem cores e detalhes.</li>
+    <li><strong>Nervo óptico</strong>: leva os impulsos ao lobo <strong>occipital</strong>, onde a imagem é interpretada.</li>
+  </ul>
+  <table><thead><tr><th style="width:24%">Problema</th><th>O que ocorre</th><th>Correção</th></tr></thead><tbody>
+      <tr><td><strong>Miopia</strong></td><td>A imagem se forma <strong>antes</strong> da retina; ver longe é difícil</td><td>Lente <strong>divergente</strong></td></tr>
+      <tr><td><strong>Hipermetropia</strong></td><td>A imagem se formaria <strong>depois</strong> da retina; ver perto é difícil</td><td>Lente <strong>convergente</strong></td></tr>
+      <tr><td><strong>Astigmatismo</strong></td><td>Córnea ou lente com curvatura irregular; imagem distorcida</td><td>Lente <strong>cilíndrica</strong></td></tr>
+      <tr><td><strong>Presbiopia ("vista cansada")</strong></td><td>Com a idade, a lente do olho perde flexibilidade</td><td>Lentes para perto ou multifocais</td></tr>
+      <tr><td><strong>Catarata</strong></td><td>A lente do olho fica opaca</td><td>Cirurgia</td></tr>
+      <tr><td><strong>Daltonismo</strong></td><td>Alteração nos <strong>cones</strong>, em geral hereditária e ligada ao X</td><td>Não tem cura; há adaptações</td></tr>
+    </tbody></table>
+  <h3>Audição e equilíbrio</h3>
+  <div class="fig">
+    <div class="arte verde">{{svg:ouvido}}</div>
+    <div class="leg"><strong>Orelha.</strong> O som entra pela orelha externa, vibra o tímpano e os ossículos e é percebido na cóclea.</div>
+  </div>
+  <ol class="etapas">
+    <li>O som entra pelo <strong>meato acústico</strong> e faz vibrar a <strong>membrana timpânica</strong>.</li>
+    <li>Os ossículos <strong>martelo, bigorna e estribo</strong> ampliam a vibração.</li>
+    <li>Na <strong>cóclea</strong>, células ciliadas transformam a vibração em impulsos nervosos.</li>
+    <li>O <strong>nervo vestibulococlear</strong> leva os impulsos ao encéfalo.</li>
+  </ol>
+  <p>Os <strong>canais semicirculares</strong> e o vestíbulo não percebem som. Eles cuidam do <strong>equilíbrio</strong>. A <strong>tuba auditiva</strong> liga a orelha média à faringe e iguala a pressão, o que explica o "estalo" ao subir a serra.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>As células ciliadas da cóclea humana <strong>não se regeneram</strong>. Fone em volume alto por muito tempo causa perda auditiva <strong>permanente</strong>. Reduza o volume e faça pausas.</p>
+  </div>
+  <h3>Olfato, paladar e tato</h3>
+  <div class="fig">
+    <div class="arte laranja">{{svg:lingua}}</div>
+    <div class="leg"><strong>Língua.</strong> Botões gustativos estão espalhados pela língua. Todas as regiões percebem os cinco gostos básicos.</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Paladar</strong>: cinco gostos básicos: <strong>doce, salgado, azedo, amargo e umami</strong>.</li>
+    <li><strong>Olfato</strong>: moléculas do ar se ligam a receptores no alto da cavidade nasal. Boa parte do "sabor" vem do cheiro. Por isso a comida perde a graça quando o nariz está entupido.</li>
+    <li><strong>Tato</strong>: a pele tem receptores para pressão, vibração, temperatura e dor.</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O "mapa da língua", com uma região para cada gosto, é um <strong>erro</strong> antigo que ainda aparece em livros. Os gostos são percebidos em toda a língua.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>O sistema nervoso nos animais</h2></div>
+  <table><thead><tr><th style="width:32%">Grupo</th><th>Organização</th></tr></thead><tbody>
+      <tr><td><strong>Poríferos</strong></td><td><strong>Não têm</strong> neurônios</td></tr>
+      <tr><td><strong>Cnidários</strong></td><td><strong>Rede difusa</strong>, sem centro de comando</td></tr>
+      <tr><td><strong>Platelmintos</strong></td><td>Gânglios na cabeça e cordões nervosos: início da <strong>cefalização</strong></td></tr>
+      <tr><td><strong>Anelídeos e artrópodes</strong></td><td>Gânglios e cordão nervoso <strong>ventral</strong></td></tr>
+      <tr><td><strong>Moluscos cefalópodes</strong></td><td>Encéfalo grande e olhos complexos</td></tr>
+      <tr><td><strong>Vertebrados</strong></td><td>Tubo nervoso <strong>dorsal</strong>, com encéfalo e medula espinhal</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Invertebrados com cordão nervoso o têm, em geral, em posição <strong>ventral</strong>. Nos cordados, o tubo nervoso é <strong>dorsal</strong>. É uma das características que definem o grupo.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Alguns animais têm sentidos que nós não temos. Tubarões percebem <strong>campos elétricos</strong>, morcegos usam <strong>ecolocalização</strong> e cobras como a cascavel e a jararaca detectam <strong>calor</strong> com a fosseta loreal.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Saúde do sistema nervoso</h2></div>
+  <table><thead><tr><th style="width:24%">Problema</th><th>O que acontece</th></tr></thead><tbody>
+      <tr><td><strong>AVC</strong></td><td>Falta de sangue ou hemorragia em parte do encéfalo. <strong>Emergência: 192</strong></td></tr>
+      <tr><td><strong>Alzheimer</strong></td><td>Perda progressiva de neurônios, com falhas de memória</td></tr>
+      <tr><td><strong>Parkinson</strong></td><td>Perda de neurônios que produzem <strong>dopamina</strong>: tremor, rigidez, lentidão</td></tr>
+      <tr><td><strong>Esclerose múltipla</strong></td><td>O sistema imune ataca a <strong>mielina</strong> do SNC</td></tr>
+      <tr><td><strong>Epilepsia</strong></td><td>Descargas elétricas anormais no encéfalo. Tem tratamento</td></tr>
+      <tr><td><strong>Depressão e ansiedade</strong></td><td>Transtornos reais, com causas biológicas, psicológicas e sociais. Têm tratamento</td></tr>
+    </tbody></table>
+  <h3>Drogas e cérebro</h3>
+  <table><thead><tr><th style="width:26%">Tipo</th><th>Efeito no SNC</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Depressoras</strong></td><td>Reduzem a atividade</td><td>Álcool, opioides, calmantes</td></tr>
+      <tr><td><strong>Estimulantes</strong></td><td>Aumentam a atividade</td><td>Nicotina, cafeína, cocaína, crack</td></tr>
+      <tr><td><strong>Perturbadoras</strong></td><td>Alteram a percepção</td><td>LSD, maconha (THC)</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Suspeita de lesão na coluna</strong> (queda, mergulho em água rasa, acidente de moto): não mova a pessoa, a menos que haja perigo imediato. Ligue <strong>192</strong> ou <strong>193</strong> e peça que ela não mexa a cabeça.</p>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Cuidar da mente também é saúde. Conversar com alguém de confiança ajuda, e a unidade de saúde e os <strong>CAPS</strong> atendem de graça pelo SUS. O <strong>CVV</strong> oferece apoio emocional, 24 horas, pelo telefone <strong>188</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>SNC</strong>: encéfalo e medula espinhal. <strong>SNP</strong>: nervos e gânglios.</li>
+      <li><strong>Cérebro</strong>: pensamento e movimento voluntário. <strong>Cerebelo</strong>: equilíbrio. <strong>Bulbo</strong>: respiração e batimentos. <strong>Hipotálamo</strong>: homeostase.</li>
+      <li><strong>Arco reflexo</strong>: receptor, neurônio sensitivo, medula, neurônio motor, efetor.</li>
+      <li><strong>Simpático</strong>: luta ou fuga. <strong>Parassimpático</strong>: repouso e digestão.</li>
+      <li><strong>Cones</strong>: cores. <strong>Bastonetes</strong>: pouca luz.</li>
+      <li><strong>Miopia</strong>: lente divergente. <strong>Hipermetropia</strong>: lente convergente.</li>
+      <li><strong>Cóclea</strong>: audição. <strong>Canais semicirculares</strong>: equilíbrio.</li>
+      <li>Cinco gostos: <strong>doce, salgado, azedo, amargo e umami</strong>, em toda a língua.</li>
+      <li>Cordados: tubo nervoso <strong>dorsal</strong>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Depois de uma pancada na cabeça, uma pessoa passou a andar de forma desequilibrada e a errar a mira ao pegar objetos. A região mais provavelmente afetada é</p>
+    <ol><li>a) o cerebelo.</li><li>b) o lobo occipital.</li><li>c) a medula óssea.</li><li>d) o hipotálamo.</li><li>e) o bulbo.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Lesões no bulbo costumam ser fatais porque ele controla</p>
+    <ol><li>a) a produção de hemácias.</li><li>b) a respiração e os batimentos cardíacos.</li><li>c) a visão e a audição.</li><li>d) os movimentos voluntários das mãos.</li><li>e) a memória e a linguagem.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Ao encostar a mão em uma panela quente, a pessoa a retira antes de sentir dor. Isso ocorre porque</p>
+    <ol class="longas"><li>a) o neurônio motor capta diretamente o calor da panela.</li><li>b) o cerebelo impede que a dor exista.</li><li>c) o cérebro envia a ordem antes de o estímulo acontecer.</li><li>d) a resposta é organizada na medula espinhal, antes de a informação ser percebida no cérebro.</li><li>e) os músculos do braço têm memória própria.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Em um arco reflexo, o neurônio que leva o impulso do receptor até a medula espinhal é o</p>
+    <ol><li>a) autônomo parassimpático.</li><li>b) associativo (interneurônio).</li><li>c) óptico.</li><li>d) motor (eferente).</li><li>e) sensitivo (aferente).</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Um rapaz é perseguido por um cachorro. Seu sistema nervoso simpático provoca</p>
+    <ol class="longas"><li>a) contração da pupila, desaceleração do coração e aumento da digestão.</li><li>b) dilatação da pupila, aceleração do coração e redução da digestão.</li><li>c) sono profundo e queda da glicose no sangue.</li><li>d) contração da bexiga e salivação abundante.</li><li>e) aumento da digestão e contração dos brônquios.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Uma estudante vê bem o caderno, mas não consegue ler o quadro. O problema mais provável e sua correção são</p>
+    <ol><li>a) catarata e lente cilíndrica.</li><li>b) hipermetropia e lente convergente.</li><li>c) astigmatismo e lente divergente.</li><li>d) presbiopia e lente convergente.</li><li>e) miopia e lente divergente.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>À noite, em um quarto quase escuro, percebemos formas, mas não cores. Isso ocorre porque, com pouca luz, atuam principalmente</p>
+    <ol><li>a) os bastonetes, que não distinguem cores.</li><li>b) os neurônios da medula espinhal.</li><li>c) os cones, que não distinguem formas.</li><li>d) as células ciliadas da cóclea.</li><li>e) os canais semicirculares.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Uma pessoa com inflamação nos canais semicirculares deve sentir principalmente</p>
+    <ol><li>a) dor nas articulações.</li><li>b) perda da visão de cores.</li><li>c) tontura e perda de equilíbrio.</li><li>d) perda do olfato.</li><li>e) dificuldade para engolir.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Durante um resfriado, a comida parece sem sabor. A melhor explicação é que</p>
+    <ol class="longas"><li>a) a saliva deixa de ter amilase.</li><li>b) a língua perde a região responsável pelo doce.</li><li>c) o cérebro deixa de receber impulsos da retina.</li><li>d) o muco dificulta a chegada das moléculas aos receptores do olfato.</li><li>e) os botões gustativos são destruídos pelo vírus para sempre.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Um animal tem uma rede de neurônios espalhada pelo corpo, sem gânglios nem encéfalo. Ele pode ser</p>
+    <ol><li>a) um gafanhoto.</li><li>b) um sapo.</li><li>c) uma água-viva.</li><li>d) uma esponja.</li><li>e) uma minhoca.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Uma pessoa sofreu lesão completa da medula espinhal na altura do tórax. O médico bateu com o martelinho abaixo do joelho, e a perna se moveu, mas ela não sentiu nada. Explique.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Seu amigo usa fones de ouvido no volume máximo durante horas. Que estrutura pode ser lesada e por que o dano é permanente? Sugira um cuidado.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+      <div class="item"><strong>1. A.</strong> O cerebelo coordena os movimentos e o equilíbrio. O lobo occipital está ligado à visão, e o bulbo, às funções vitais.</div>
+      <div class="item"><strong>2. B.</strong> O bulbo reúne centros de funções vitais. A medula óssea, e não o bulbo, produz hemácias.</div>
+      <div class="item"><strong>3. D.</strong> É um reflexo medular. O impulso também segue ao cérebro, mas chega depois de a resposta já ter começado.</div>
+      <div class="item"><strong>4. E.</strong> Aferente leva ao SNC, e eferente sai dele em direção ao músculo ou à glândula.</div>
+      <div class="item"><strong>5. B.</strong> O simpático prepara para luta ou fuga: mais luz no olho, mais sangue para os músculos, menos digestão.</div>
+      <div class="item"><strong>6. E.</strong> Na miopia, a imagem de objetos distantes se forma antes da retina. A lente divergente a leva para trás, até a retina.</div>
+      <div class="item"><strong>7. A.</strong> Bastonetes são muito sensíveis à luz, mas não distinguem cores. Os cones precisam de mais luz.</div>
+      <div class="item"><strong>8. C.</strong> Os canais semicirculares detectam rotações da cabeça. A audição depende da cóclea.</div>
+      <div class="item"><strong>9. D.</strong> Boa parte do que chamamos de sabor vem do cheiro. Com o nariz entupido, sobram os gostos básicos.</div>
+      <div class="item"><strong>10. C.</strong> Cnidários têm rede nervosa difusa. Esponjas não têm neurônios. Os demais têm gânglios ou encéfalo.</div>
+      <div class="item"><strong>11. </strong> O arco do reflexo patelar passa por um segmento da medula abaixo da lesão, que continua funcionando. A sensação consciente exige que o impulso suba até o cérebro, e essa via foi interrompida.</div>
+      <div class="item"><strong>12. </strong> As células ciliadas da cóclea podem ser destruídas. Nos seres humanos elas não se regeneram, e a perda auditiva é permanente. Cuidados: reduzir o volume, fazer pausas e preferir locais silenciosos.</div>
+  </div>
+</section>
+</body></html>

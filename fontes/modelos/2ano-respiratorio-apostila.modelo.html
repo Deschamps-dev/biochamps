@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Sistema respiratório · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:pulmoes}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:34pt">Respiratório</h1>
+    <div class="barra">Do ar ao sangue</div>
+    <p class="sub">O caminho do ar, a mecânica da respiração, as trocas gasosas, o controle pelo bulbo, a respiração nos outros animais e a saúde dos pulmões.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Duas respirações</li>
+    <li>A mecânica da respiração</li>
+    <li>As trocas gasosas</li>
+    <li>Quem controla o ritmo</li>
+    <li>Respiração nos outros animais</li>
+    <li>Saúde respiratória</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>A respiração pulmonar leva oxigênio até o sangue. A respiração celular, vista no 1º ano, usa esse oxigênio dentro das mitocôndrias. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Duas respirações</h2></div>
+  <p>A palavra "respiração" tem dois sentidos em Biologia, e a prova gosta de misturá-los.</p>
+  <table><thead><tr><th style="width:28%">Tipo</th><th>Onde ocorre</th><th>O que é</th></tr></thead><tbody>
+      <tr><td><strong>Respiração pulmonar</strong></td><td>Pulmões</td><td><strong>Ventilação</strong> e troca de gases entre o ar e o sangue</td></tr>
+      <tr><td><strong>Respiração celular</strong></td><td>Citosol e mitocôndrias</td><td>Reações que usam <strong>glicose</strong> e <strong>O₂</strong> e liberam energia para formar <strong>ATP</strong></td></tr>
+    </tbody></table>
+  <p>A primeira existe para servir à segunda. As células gastam <strong>oxigênio (O₂)</strong> e produzem <strong>gás carbônico (CO₂)</strong> o tempo todo. O sistema respiratório traz um e elimina o outro, e o sangue faz o transporte.</p>
+  <h3>O caminho do ar</h3>
+  <div class="fig">
+    <div class="arte ">{{svg:pulmoes}}</div>
+    <div class="leg"><strong>Pulmões.</strong> A traqueia se divide em dois brônquios, que se ramificam em bronquíolos e terminam nos alvéolos.</div>
+  </div>
+  <ol class="etapas">
+    <li><strong>Cavidade nasal</strong>: filtra, umedece e aquece o ar. Pelos e muco retêm partículas.</li>
+    <li><strong>Faringe</strong>: passagem comum ao ar e ao alimento.</li>
+    <li><strong>Laringe</strong>: contém as <strong>pregas vocais</strong>. A <strong>epiglote</strong> ajuda a impedir a entrada de alimento.</li>
+    <li><strong>Traqueia</strong>: tubo mantido aberto por anéis de cartilagem em forma de C.</li>
+    <li><strong>Brônquios</strong> e <strong>bronquíolos</strong>: ramos cada vez mais finos.</li>
+    <li><strong>Alvéolos</strong>: pequenas bolsas onde ocorre a <strong>troca gasosa</strong>.</li>
+  </ol>
+  <p>O pulmão <strong>direito</strong> tem três lobos. O <strong>esquerdo</strong> tem dois e é um pouco menor, por causa da posição do coração. Cada pulmão é envolvido por uma membrana dupla, a <strong>pleura</strong>.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A traqueia e os brônquios são revestidos por <strong>epitélio pseudoestratificado ciliado</strong> com células que produzem <strong>muco</strong>. O muco prende poeira e microrganismos, e os <strong>cílios</strong> empurram tudo em direção à faringe. A fumaça do cigarro prejudica esses cílios.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Respirar pelo nariz é melhor do que pela boca, porque só o nariz filtra, aquece e umedece bem o ar. No alto da cavidade nasal também estão as células do <strong>olfato</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>A mecânica da respiração</h2></div>
+  <p>O pulmão <strong>não tem músculo</strong> que o encha de ar. Quem trabalha é o <strong>diafragma</strong>, com os <strong>músculos intercostais</strong>, que ficam entre as costelas. O ar se move sempre do local de <strong>maior pressão</strong> para o de <strong>menor pressão</strong>.</p>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Inspiração: o ar entra</h4><ol><li>Diafragma <strong>contrai e desce</strong>.</li><li>Intercostais externos contraem, e as costelas sobem.</li><li>O volume do tórax <strong>aumenta</strong>.</li><li>A pressão nos pulmões <strong>diminui</strong> e o ar entra.</li></ol></div>
+    <div class="ciclo g"><h4>Expiração: o ar sai</h4><ol><li>Diafragma <strong>relaxa e sobe</strong>.</li><li>Intercostais externos relaxam, e as costelas descem.</li><li>O volume do tórax <strong>diminui</strong>.</li><li>A pressão nos pulmões <strong>aumenta</strong> e o ar sai.</li></ol></div>
+  </div>
+  <div class="fig">
+    <div class="arte verde">{{svg:diafragma}}</div>
+    <div class="leg"><strong>Diafragma.</strong> Músculo em forma de cúpula que separa o tórax do abdome. Ao contrair, ele desce e aumenta o espaço dos pulmões.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Em repouso, a <strong>inspiração é ativa</strong> (gasta energia com a contração) e a <strong>expiração é passiva</strong>: basta relaxar os músculos, e os pulmões voltam por elasticidade. Na expiração <strong>forçada</strong>, como ao soprar uma vela, músculos do abdome e intercostais internos também contraem.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A ordem é: o tórax aumenta <strong>e por isso</strong> o ar entra. Não é o ar que entra e "empurra" o tórax.</p>
+  </div>
+  <h3>Quanto ar cabe nos pulmões?</h3>
+  <table><thead><tr><th style="width:32%">Medida</th><th>O que é</th><th>Valor aproximado em um adulto</th></tr></thead><tbody>
+      <tr><td><strong>Volume corrente</strong></td><td>Ar que entra ou sai em cada respiração tranquila</td><td>0,5 litro</td></tr>
+      <tr><td><strong>Capacidade vital</strong></td><td>Máximo de ar que se consegue expirar depois de uma inspiração máxima</td><td>4 a 5 litros</td></tr>
+      <tr><td><strong>Volume residual</strong></td><td>Ar que sempre fica nos pulmões</td><td>Pouco mais de 1 litro</td></tr>
+    </tbody></table>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O <strong>soluço</strong> é uma contração involuntária e repentina do diafragma. O som vem do fechamento brusco das pregas vocais.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>As trocas gasosas</h2></div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:alveolo}}</div>
+    <div class="leg"><strong>Alvéolos.</strong> Paredes finíssimas cercadas de capilares. Somados, os alvéolos têm dezenas de metros quadrados de superfície.</div>
+  </div>
+  <p>A troca de gases no alvéolo chama-se <strong>hematose</strong>: o sangue rico em CO₂ torna-se rico em O₂. Ela ocorre por <strong>difusão simples</strong>, sem gasto de ATP: cada gás passa de onde sua concentração (pressão parcial) é <strong>maior</strong> para onde é <strong>menor</strong>.</p>
+  <table><thead><tr><th style="width:24%">Local</th><th>O₂ vai</th><th>CO₂ vai</th></tr></thead><tbody>
+      <tr><td><strong>Pulmões</strong></td><td>do alvéolo para o <strong>sangue</strong></td><td>do sangue para o <strong>alvéolo</strong></td></tr>
+      <tr><td><strong>Tecidos</strong></td><td>do sangue para as <strong>células</strong></td><td>das células para o <strong>sangue</strong></td></tr>
+    </tbody></table>
+  <p>Os alvéolos são eficientes porque têm <strong>parede muito fina</strong> (epitélio simples pavimentoso), <strong>grande superfície</strong>, <strong>umidade</strong> e <strong>muitos capilares</strong>.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:troca}}</div>
+    <div class="leg"><strong>Hematose.</strong> O O₂ passa do ar do alvéolo para o sangue. O CO₂ faz o caminho contrário.</div>
+  </div>
+  <h3>Como os gases viajam no sangue</h3>
+  <table><thead><tr><th style="width:20%">Gás</th><th>Forma principal</th><th>Outras formas</th></tr></thead><tbody>
+      <tr><td><strong>O₂</strong></td><td>Cerca de <strong>98%</strong> ligado à <strong>hemoglobina</strong> (oxiemoglobina)</td><td>Uma pequena parte dissolvida no plasma</td></tr>
+      <tr><td><strong>CO₂</strong></td><td>Cerca de <strong>70%</strong> como <strong>íon bicarbonato</strong> (HCO₃⁻)</td><td>Ligado à hemoglobina (carboemoglobina) e dissolvido no plasma</td></tr>
+    </tbody></table>
+  <p>Dentro das hemácias, a enzima <strong>anidrase carbônica</strong> acelera a reação do CO₂ com a água: CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Não confunda os nomes. <strong>Carboemoglobina</strong> é a hemoglobina com <strong>CO₂</strong>, situação normal. <strong>Carboxiemoglobina</strong> é a hemoglobina com <strong>monóxido de carbono (CO)</strong>, ligação muito mais forte que a do O₂ e que pode matar. O CO não tem cheiro nem cor: nunca deixe carro ligado em garagem fechada nem churrasqueira acesa dentro de casa.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Quem controla o ritmo</h2></div>
+  <p>O ritmo respiratório é controlado pelo <strong>bulbo</strong>, parte do <strong>tronco encefálico</strong>. Ele funciona sem que a gente pense, mas podemos alterá-lo por algum tempo, como ao falar ou mergulhar.</p>
+  <p>O principal sinal para respirar mais <strong>não é a falta de O₂</strong>, e sim o <strong>excesso de CO₂</strong>:</p>
+  <ol class="etapas">
+    <li>No exercício, os músculos produzem mais <strong>CO₂</strong>.</li>
+    <li>Mais CO₂ forma mais <strong>H⁺</strong>, e o pH do sangue tende a <strong>cair</strong>.</li>
+    <li>O <strong>bulbo</strong> percebe a mudança e aumenta a frequência e a profundidade da respiração.</li>
+    <li>O CO₂ é eliminado, e o pH volta ao normal.</li>
+  </ol>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Prender a respiração acumula CO₂ e deixa o sangue mais <strong>ácido</strong> (acidose respiratória). Respirar rápido demais (<strong>hiperventilar</strong>) elimina CO₂ em excesso e deixa o sangue mais <strong>alcalino</strong> (alcalose respiratória). É uma pergunta frequente no ENEM.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Nunca hiperventile antes de mergulhar. Com pouco CO₂, o corpo demora a dar o alerta de respirar, e a pessoa pode <strong>desmaiar debaixo d'água</strong>.</p>
+  </div>
+  <h3>E na altitude?</h3>
+  <p>No alto das montanhas o ar tem a mesma <strong>proporção</strong> de oxigênio (cerca de 21%), mas a <strong>pressão</strong> é menor. Por isso entra menos O₂ no sangue. No início, a pessoa respira mais rápido e o coração acelera. Depois de dias ou semanas, os rins liberam mais <strong>eritropoetina</strong> e o número de hemácias aumenta.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Respiração nos outros animais</h2></div>
+  <table><thead><tr><th style="width:22%">Tipo</th><th>Como funciona</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Por difusão direta</strong></td><td>Gases passam pela superfície do corpo, sem sistema especializado</td><td>Poríferos, cnidários, platelmintos</td></tr>
+      <tr><td><strong>Cutânea</strong></td><td>Troca pela <strong>pele úmida</strong>, com ajuda do sangue</td><td>Minhoca, anfíbios (como complemento)</td></tr>
+      <tr><td><strong>Branquial</strong></td><td>Lâminas finas com muitos vasos, na água</td><td>Peixes, crustáceos, muitos moluscos, girinos</td></tr>
+      <tr><td><strong>Traqueal</strong></td><td>Tubos levam o ar <strong>direto às células</strong></td><td>Insetos</td></tr>
+      <tr><td><strong>Filotraqueal</strong></td><td>Lâminas em forma de folhas, em uma cavidade</td><td>Escorpiões e muitas aranhas</td></tr>
+      <tr><td><strong>Pulmonar</strong></td><td>Bolsas internas com muitos vasos</td><td>Anfíbios adultos, répteis, aves e mamíferos</td></tr>
+    </tbody></table>
+  <div class="fig">
+    <div class="arte verde">{{svg:branquia}}</div>
+    <div class="leg"><strong>Brânquias.</strong> A água entra pela boca, passa pelas brânquias e sai. Os filamentos finos retiram o oxigênio dissolvido.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Nos <strong>insetos</strong>, a hemolinfa praticamente <strong>não transporta oxigênio</strong>: as traqueias levam o ar até as células. Por isso o sistema respiratório deles é independente do circulatório.</p>
+  </div>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Peixes: contracorrente</h4><ol><li>Água e sangue correm em <strong>sentidos opostos</strong> nas brânquias.</li><li>O sangue sempre encontra água com mais O₂.</li><li>A captação de oxigênio fica muito eficiente.</li></ol></div>
+    <div class="ciclo g"><h4>Aves: sacos aéreos</h4><ol><li>Bolsas de ar ligadas aos pulmões.</li><li>O ar passa pelos pulmões em <strong>um só sentido</strong>.</li><li>Há oxigênio suficiente para o voo, e o corpo fica mais leve.</li></ol></div>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Saúde respiratória</h2></div>
+  <table><thead><tr><th style="width:24%">Problema</th><th>O que acontece</th><th>Causa ou prevenção</th></tr></thead><tbody>
+      <tr><td><strong>Asma</strong></td><td>Os brônquios inflamam e se estreitam em crises</td><td>Alérgenos, fumaça, infecções. Tem controle com medicamentos</td></tr>
+      <tr><td><strong>Bronquite</strong></td><td>Inflamação dos brônquios, com tosse e muco</td><td>Vírus (aguda) ou tabagismo (crônica)</td></tr>
+      <tr><td><strong>Enfisema</strong></td><td>Paredes dos alvéolos são destruídas, e a superfície de troca <strong>diminui</strong></td><td>Principalmente <strong>tabagismo</strong></td></tr>
+      <tr><td><strong>Pneumonia</strong></td><td>Alvéolos inflamados, com líquido</td><td>Bactérias, vírus ou fungos. Há <strong>vacinas</strong> contra vários agentes</td></tr>
+      <tr><td><strong>Tuberculose</strong></td><td>Infecção que atinge sobretudo os pulmões</td><td>Bactéria <em>Mycobacterium tuberculosis</em>. <strong>BCG</strong> ao nascer; tratamento gratuito no SUS</td></tr>
+      <tr><td><strong>Gripe e covid-19</strong></td><td>Infecções virais</td><td>Vacinação, ventilar ambientes, etiqueta da tosse</td></tr>
+    </tbody></table>
+  <p>A bronquite crônica e o enfisema fazem parte da <strong>DPOC</strong> (doença pulmonar obstrutiva crônica).</p>
+  <h3>Cigarro e vape</h3>
+  <div class="fig">
+    <div class="arte laranja">{{svg:cigarro}}</div>
+    <div class="leg"><strong>Tabagismo.</strong> A fumaça paralisa os cílios, destrói alvéolos e contém substâncias que causam câncer.</div>
+  </div>
+  <ul class="marcadores">
+    <li>A <strong>nicotina</strong> causa <strong>dependência</strong>.</li>
+    <li>O <strong>monóxido de carbono</strong> ocupa o lugar do O₂ na hemoglobina.</li>
+    <li>O <strong>alcatrão</strong> reúne substâncias <strong>cancerígenas</strong>. O tabagismo é o principal fator de risco para o câncer de pulmão.</li>
+    <li>O <strong>cigarro eletrônico</strong> (vape) também costuma ter nicotina e substâncias tóxicas. A venda, a importação e a propaganda são <strong>proibidas pela Anvisa</strong> no Brasil.</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Vape <strong>não é vapor de água</strong>. O líquido aquecido forma um aerossol com partículas finas e várias substâncias tóxicas. Quem quer parar de fumar encontra <strong>tratamento gratuito</strong> no SUS.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Respiração pulmonar</strong> troca gases; <strong>respiração celular</strong> forma ATP.</li>
+      <li>Caminho do ar: <strong>cavidade nasal, faringe, laringe, traqueia, brônquios, bronquíolos, alvéolos</strong>.</li>
+      <li><strong>Inspiração</strong>: diafragma contrai e <strong>desce</strong>, volume aumenta, pressão cai, ar entra.</li>
+      <li><strong>Expiração</strong> em repouso é <strong>passiva</strong>.</li>
+      <li><strong>Hematose</strong>: troca por <strong>difusão</strong> nos alvéolos, sem gasto de ATP.</li>
+      <li>O₂ viaja na <strong>hemoglobina</strong>; CO₂ viaja principalmente como <strong>bicarbonato</strong>.</li>
+      <li>O <strong>bulbo</strong> controla o ritmo e responde sobretudo ao aumento de <strong>CO₂</strong> e à queda do pH.</li>
+      <li>Insetos: <strong>traqueias</strong> levam o ar direto às células. Peixes: <strong>brânquias</strong>.</li>
+      <li><strong>Enfisema</strong> destrói alvéolos e reduz a superfície de troca; a principal causa é o cigarro.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Na inspiração, o ar entra nos pulmões porque</p>
+    <ol class="longas"><li>a) o diafragma relaxa e sobe, e a pressão interna aumenta.</li><li>b) o ar empurra as costelas e força o tórax a crescer.</li><li>c) o diafragma contrai e desce, o volume do tórax aumenta e a pressão interna diminui.</li><li>d) o coração bombeia o ar para dentro dos alvéolos.</li><li>e) os pulmões têm músculos próprios que se esticam.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>A passagem de O₂ do alvéolo para o sangue ocorre por</p>
+    <ol class="longas"><li>a) osmose, junto com a água.</li><li>b) difusão simples, a favor do gradiente de concentração.</li><li>c) fagocitose das moléculas de gás.</li><li>d) bombeamento feito pelos cílios.</li><li>e) transporte ativo, com gasto de ATP.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Durante uma corrida, a frequência respiratória aumenta. O principal estímulo para o bulbo é</p>
+    <ol class="longas"><li>a) a falta de nitrogênio no ar.</li><li>b) a redução da temperatura do corpo.</li><li>c) o aumento do pH do sangue.</li><li>d) o aumento de CO₂, que tende a reduzir o pH do sangue.</li><li>e) o aumento de O₂ no sangue arterial.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>A maior parte do gás carbônico é transportada no sangue como</p>
+    <ol><li>a) bolhas de gás, no plasma.</li><li>b) carboxiemoglobina, nas hemácias.</li><li>c) glicose, nos leucócitos.</li><li>d) oxiemoglobina, nas hemácias.</li><li>e) íon bicarbonato, no plasma.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>No enfisema, as paredes de muitos alvéolos são destruídas. A consequência direta é</p>
+    <ol class="longas"><li>a) a redução da superfície de troca gasosa.</li><li>b) o aumento da superfície de troca gasosa.</li><li>c) o aumento da produção de hemoglobina nos alvéolos.</li><li>d) a paralisia do diafragma.</li><li>e) a perda das pregas vocais.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Uma família dormiu com uma churrasqueira acesa no quarto fechado e foi encontrada desacordada. O gás mais perigoso nesse caso</p>
+    <ol class="longas"><li>a) é o oxigênio em excesso, que paralisa o bulbo.</li><li>b) se dissolve nos ossos e impede a produção de sangue.</li><li>c) se liga fortemente à hemoglobina e reduz o transporte de oxigênio.</li><li>d) é o vapor de água, que enche os alvéolos.</li><li>e) é o nitrogênio, que destrói as hemácias.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Um inseto continua levando oxigênio às células mesmo tendo hemolinfa sem pigmento transportador. Isso é possível porque</p>
+    <ol class="longas"><li>a) ele respira apenas pela boca.</li><li>b) a hemolinfa tem muitas hemácias.</li><li>c) suas brânquias ficam dentro das asas.</li><li>d) as traqueias conduzem o ar diretamente aos tecidos.</li><li>e) ele não precisa de oxigênio.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>O sapo pode morrer se sua pele ressecar. Uma razão é que a pele seca</p>
+    <ol class="longas"><li>a) transforma os pulmões em brânquias.</li><li>b) prejudica a respiração cutânea, pois os gases precisam de superfície úmida.</li><li>c) impede a contração do coração.</li><li>d) aumenta demais a entrada de oxigênio.</li><li>e) impede a digestão dos insetos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Os cílios da traqueia e dos brônquios de um fumante ficam prejudicados. Uma consequência esperada é</p>
+    <ol class="longas"><li>a) o acúmulo de muco, com tosse e maior risco de infecções.</li><li>b) a digestão do muco pelos pulmões.</li><li>c) o aumento da força do diafragma.</li><li>d) a melhora da filtração do ar.</li><li>e) a produção de mais alvéolos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Ao subir para uma cidade a 3 600 metros de altitude, um visitante sente falta de ar porque</p>
+    <ol class="longas"><li>a) não existe oxigênio nessa altitude.</li><li>b) o CO₂ do ar substitui todo o oxigênio.</li><li>c) o ar tem mais oxigênio, o que irrita os alvéolos.</li><li>d) o diafragma para de funcionar.</li><li>e) a pressão do ar é menor, e menos O₂ passa para o sangue.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Explique por que se diz que a expiração em repouso é passiva e a inspiração é ativa. O que muda quando alguém sopra uma vela?</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Um colega afirma que o vape é seguro porque "é só vapor de água". Escreva dois argumentos que mostrem que ele está errado.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+      <div class="item"><strong>1. C.</strong> O aumento do volume do tórax reduz a pressão nos pulmões. O ar vai da maior para a menor pressão.</div>
+      <div class="item"><strong>2. B.</strong> O O₂ está em maior concentração no ar do alvéolo que no sangue que chega. Ele atravessa a parede por difusão, sem gasto de energia.</div>
+      <div class="item"><strong>3. D.</strong> Os músculos liberam mais CO₂, que forma H⁺ e tende a acidificar o sangue. O bulbo responde aumentando a ventilação.</div>
+      <div class="item"><strong>4. E.</strong> Cerca de 70% do CO₂ vira bicarbonato. Carboxiemoglobina é a hemoglobina ligada ao monóxido de carbono.</div>
+      <div class="item"><strong>5. A.</strong> Sem as paredes, vários alvéolos pequenos viram espaços grandes, com menos área de troca. O sangue recebe menos O₂.</div>
+      <div class="item"><strong>6. C.</strong> A queima incompleta produz monóxido de carbono (CO), que forma carboxiemoglobina. O local deve ser ventilado e o socorro chamado pelo 192 ou 193.</div>
+      <div class="item"><strong>7. D.</strong> No sistema traqueal, tubos ramificados levam o ar até perto das células, sem depender da circulação.</div>
+      <div class="item"><strong>8. B.</strong> Os gases se dissolvem na umidade da pele antes de atravessá-la. Nos anfíbios, a respiração cutânea complementa a pulmonar.</div>
+      <div class="item"><strong>9. A.</strong> Os cílios removem o muco com partículas e microrganismos. Sem esse movimento, o muco se acumula.</div>
+      <div class="item"><strong>10. E.</strong> A proporção de O₂ continua perto de 21%, mas a pressão menor reduz a difusão para o sangue.</div>
+      <div class="item"><strong>11. </strong> A inspiração depende da contração do diafragma e dos intercostais externos, com gasto de ATP. Na expiração tranquila, esses músculos relaxam e os pulmões voltam por elasticidade. Ao soprar uma vela, a expiração é forçada e usa também os músculos do abdome e os intercostais internos.</div>
+      <div class="item"><strong>12. </strong> Exemplos: o aerossol do vape contém partículas finas e substâncias tóxicas, e não apenas água; a maioria dos líquidos tem nicotina, que causa dependência; a Anvisa proíbe a venda no Brasil.</div>
+  </div>
+</section>
+</body></html>

@@ -1,0 +1,237 @@
+{
+ "nome": "2ano-saneamento-negligenciadas-slides",
+ "titulo": "Saneamento e doenças negligenciadas",
+ "serie": "2º ano",
+ "tema": "saneamento-negligenciadas",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Saneamento",
+   "sub": "Água, esgoto e justiça",
+   "svg": "torneira",
+   "tam": 90,
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Conceito",
+   "titulo": "Saneamento são quatro serviços",
+   "minis": [
+    [
+     "Água potável",
+     "Captar, tratar e distribuir"
+    ],
+    [
+     "Esgoto",
+     "Coletar e tratar"
+    ],
+    [
+     "Resíduos sólidos",
+     "Recolher e dar destino"
+    ],
+    [
+     "Drenagem",
+     "Escoar a água da chuva"
+    ]
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Dados",
+   "titulo": "Brasil e Recife em 2024",
+   "cab": [
+    "Indicador",
+    "Brasil",
+    "Recife"
+   ],
+   "linhas": [
+    [
+     "Água encanada",
+     "84,1%",
+     "78,9%"
+    ],
+    [
+     "Coleta de esgoto",
+     "62,3%",
+     "40,3%"
+    ],
+    [
+     "Esgoto tratado",
+     "51,8%",
+     "70,8%"
+    ],
+    [
+     "Água perdida",
+     "39,5%",
+     "44,2%"
+    ]
+   ],
+   "larg": [
+    0.5,
+    0.25,
+    0.25
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Água",
+   "titulo": "O tratamento da água",
+   "passos": [
+    [
+     "Coagular e flocular",
+     "Formar flocos"
+    ],
+    [
+     "Decantar",
+     "Os flocos descem"
+    ],
+    [
+     "Filtrar",
+     "Areia e cascalho"
+    ],
+    [
+     "Desinfetar",
+     "Cloro"
+    ],
+    [
+     "Fluoretar",
+     "Prevenir cáries"
+    ]
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Negligenciadas",
+   "titulo": "Quem é quem",
+   "cab": [
+    "Doença",
+    "Agente",
+    "Transmissão"
+   ],
+   "linhas": [
+    [
+     "Esquistossomose",
+     "Verme",
+     "Cercárias na pele"
+    ],
+    [
+     "Leishmanioses",
+     "Protozoário",
+     "Mosquito-palha"
+    ],
+    [
+     "Chagas",
+     "Protozoário",
+     "Fezes do barbeiro e via oral"
+    ],
+    [
+     "Hanseníase",
+     "Bactéria",
+     "Contato próximo e prolongado"
+    ]
+   ],
+   "larg": [
+    0.24,
+    0.38,
+    0.38
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Esquistossomose",
+   "titulo": "O ciclo na Zona da Mata",
+   "passos": [
+    [
+     "Ovos",
+     "Saem nas fezes"
+    ],
+    [
+     "Miracídio",
+     "Entra no caramujo"
+    ],
+    [
+     "Cercária",
+     "Sai do caramujo"
+    ],
+    [
+     "Pele",
+     "Entra na pessoa"
+    ]
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Leishmanioses",
+   "titulo": "Mosquito-palha",
+   "svg": "mosquito",
+   "legenda": "Pica ao anoitecer",
+   "itens": [
+    "**Tegumentar**: feridas na pele",
+    "**Visceral**: febre, fígado e baço aumentados",
+    "**Cão** é reservatório, não transmissor",
+    "Limpar quintais e usar **coleira** no cão"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Chagas",
+   "titulo": "Cuidado com o barbeiro",
+   "svg": "barbeiro",
+   "legenda": "O parasita está nas fezes",
+   "itens": [
+    "Fezes na **ferida** ou na **mucosa**",
+    "**Via oral**: caldo de cana, açaí",
+    "Crônica: **coração**, esôfago e cólon",
+    "Tratamento: **benznidazol**"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Hanseníase",
+   "titulo": "Tem cura",
+   "svg": "mancha",
+   "legenda": "Mancha sem sensibilidade",
+   "itens": [
+    "**22.129** casos novos no Brasil em 2024",
+    "Atinge **pele e nervos**",
+    "Tratamento no SUS: **6 ou 12 meses**",
+    "Deixa de transmitir no **início** do tratamento"
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Reflexão",
+   "titulo": "Remédio sem esgoto não resolve",
+   "paragrafos": [
+    "A pessoa tratada volta para a mesma água e se infecta de novo.",
+    "A **causa** está no ambiente: por isso, saneamento é saúde."
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "Saneamento: **quatro** serviços",
+    "**Coletar** não é tratar",
+    "Caramujo: hospedeiro **intermediário**",
+    "Chagas: **fezes** do barbeiro",
+    "Hanseníase tem **cura**"
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

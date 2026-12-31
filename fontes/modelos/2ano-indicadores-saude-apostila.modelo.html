@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · IDH e indicadores de saúde · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:idh}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:38pt">Indicadores</h1>
+    <div class="barra">Medir para cuidar</div>
+    <p class="sub">O IDH, a mortalidade, a morbidade, incidência e prevalência, os fatores de risco, epidemias e a leitura de gráficos e tabelas de saúde.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Desenvolvimento humano</li>
+    <li>Por que usar taxas</li>
+    <li>Mortalidade: de que se morre</li>
+    <li>Morbidade: de que se adoece</li>
+    <li>Exemplo resolvido</li>
+    <li>Fatores de risco</li>
+    <li>Endemia, surto, epidemia, pandemia</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Os cálculos deste assunto usam só regra de três e porcentagem. Tenha papel por perto e refaça os exemplos resolvidos. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Desenvolvimento humano</h2></div>
+  <p>Como saber se a vida das pessoas melhora em um país? Olhar só para o dinheiro engana. Um país pode ser rico e ter gente sem escola e sem médico. Por isso, o Programa das Nações Unidas para o Desenvolvimento (<strong>PNUD</strong>) usa o <strong>Índice de Desenvolvimento Humano (IDH)</strong>.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:idh}}</div>
+    <div class="leg"><strong>IDH.</strong> Reúne saúde, educação e renda em um número de 0 a 1.</div>
+  </div>
+  <table><thead><tr><th style="width:20%">Dimensão</th><th>O que se mede</th><th>Brasil (dados de 2025)</th></tr></thead><tbody>
+      <tr><td><strong>Saúde</strong></td><td>Expectativa de vida ao nascer</td><td>76,2 anos</td></tr>
+      <tr><td><strong>Educação</strong></td><td>Média de anos de estudo dos adultos e anos de estudo esperados para as crianças</td><td>8,7 anos e 16,1 anos</td></tr>
+      <tr><td><strong>Renda</strong></td><td>Renda nacional bruta por pessoa, ajustada pelo poder de compra</td><td>US$ 19.226 por ano</td></tr>
+    </tbody></table>
+  <p>Quanto mais perto de <strong>1</strong>, maior o desenvolvimento humano.</p>
+  <table><thead><tr><th style="width:34%">Faixa</th><th>Valor do IDH</th></tr></thead><tbody>
+      <tr><td><strong>Muito alto</strong></td><td>A partir de 0,800</td></tr>
+      <tr><td><strong>Alto</strong></td><td>De 0,700 a 0,799</td></tr>
+      <tr><td><strong>Médio</strong></td><td>De 0,550 a 0,699</td></tr>
+      <tr><td><strong>Baixo</strong></td><td>Abaixo de 0,550</td></tr>
+    </tbody></table>
+  <h3>O Brasil no ranking</h3>
+  <p>No relatório de 2026, o Brasil tem IDH de <strong>0,798</strong>, em <strong>83º lugar</strong> entre 193 países, na faixa de desenvolvimento <strong>alto</strong>. Quando o índice é ajustado à <strong>desigualdade</strong>, cai 19,5% e fica em <strong>0,642</strong>. Saúde, estudo e renda não chegam do mesmo jeito a todos.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>IDH <strong>não é</strong> PIB. O PIB soma o que a economia produz. O número de hospitais, a taxa de emprego e a segurança <strong>não entram</strong> no cálculo do IDH.</p>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O IDH é uma <strong>média</strong>. Ele permite comparar países e anos, mas <strong>esconde</strong> diferenças entre regiões, bairros e grupos sociais. É a crítica mais cobrada em prova.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O IBGE estimou a expectativa de vida do brasileiro em <strong>76,9 anos</strong> em 2025 (73,5 para homens e 80,1 para mulheres). O PNUD usou 76,2. Cada instituição tem seu método de cálculo, e por isso os números podem ser um pouco diferentes.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Por que usar taxas</h2></div>
+  <p>A <strong>epidemiologia</strong> estuda como as doenças se distribuem na população: quem adoece, onde, quando e por quê. Ela trabalha com <strong>indicadores</strong>, quase sempre em forma de <strong>taxas</strong>.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:lupa}}</div>
+    <div class="leg"><strong>Epidemiologia.</strong> Procura padrões: que grupos adoecem mais e o que eles têm em comum.</div>
+  </div>
+  <p>Imagine 100 casos de dengue em duas cidades:</p>
+  <table><thead><tr><th style="width:28%">Cidade</th><th>População</th><th>Casos</th><th>Taxa por 100 mil habitantes</th></tr></thead><tbody>
+      <tr><td><strong>A</strong></td><td>10.000</td><td>100</td><td><strong>1.000</strong></td></tr>
+      <tr><td><strong>B</strong></td><td>1.000.000</td><td>100</td><td><strong>10</strong></td></tr>
+    </tbody></table>
+  <p>O número de casos é igual, mas o risco em A é <strong>cem vezes maior</strong>. A taxa permite comparar populações de tamanhos diferentes.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Para calcular uma taxa: divida os casos pela população e multiplique por mil ou por 100 mil. Sempre confira qual <strong>base</strong> a questão usa.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Mortalidade: de que se morre</h2></div>
+  <table><thead><tr><th style="width:24%">Indicador</th><th>O que mede</th><th>Cálculo</th></tr></thead><tbody>
+      <tr><td><strong>Mortalidade geral</strong></td><td>Mortes na população toda</td><td>Óbitos ÷ população × 1.000</td></tr>
+      <tr><td><strong>Mortalidade infantil</strong></td><td>Mortes de menores de <strong>1 ano</strong></td><td>Óbitos de menores de 1 ano ÷ <strong>nascidos vivos</strong> × 1.000</td></tr>
+      <tr><td><strong>Mortalidade materna</strong></td><td>Mortes ligadas à gravidez, ao parto e ao puerpério</td><td>Óbitos maternos ÷ <strong>nascidos vivos</strong> × 100.000</td></tr>
+      <tr><td><strong>Letalidade</strong></td><td><strong>Gravidade</strong> de uma doença</td><td>Óbitos pela doença ÷ <strong>casos</strong> da doença × 100</td></tr>
+    </tbody></table>
+  <div class="fig">
+    <div class="arte laranja">{{svg:bebe}}</div>
+    <div class="leg"><strong>Mortalidade infantil.</strong> Depende de pré-natal, parto seguro, vacinas, alimentação, água tratada e esgoto.</div>
+  </div>
+  <p>A <strong>mortalidade infantil</strong> é um dos indicadores mais sensíveis às condições de vida. No Brasil, segundo o IBGE, ela caiu de <strong>146,6 por mil</strong> nascidos vivos em 1940 para cerca de <strong>12 por mil</strong> em 2025.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Mortalidade</strong> divide as mortes pela <strong>população</strong>. <strong>Letalidade</strong> divide as mortes pelos <strong>doentes</strong>. A raiva tem letalidade próxima de 100%, mas mortalidade baixíssima no Brasil, porque há poucos casos.</p>
+  </div>
+  <h3>De que os brasileiros morrem</h3>
+  <p>As doenças do <strong>aparelho circulatório</strong> são a principal causa de morte no país, com cerca de <strong>399 mil</strong> óbitos em 2024. Entre jovens, porém, ganham peso as <strong>causas externas</strong>: acidentes de trânsito e violências.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Morbidade: de que se adoece</h2></div>
+  <p><strong>Morbidade</strong> é a ocorrência de doenças em uma população. Há duas medidas principais:</p>
+  <table><thead><tr><th style="width:22%">Medida</th><th>O que conta</th><th>O que mostra</th></tr></thead><tbody>
+      <tr><td><strong>Incidência</strong></td><td>Casos <strong>novos</strong> em um período</td><td>A velocidade com que a doença aparece</td></tr>
+      <tr><td><strong>Prevalência</strong></td><td><strong>Todos</strong> os casos existentes, novos e antigos</td><td>O tamanho do problema naquele momento</td></tr>
+    </tbody></table>
+  <div class="fig">
+    <div class="arte ">{{svg:caixa}}</div>
+    <div class="leg"><strong>A caixa-d'água.</strong> A torneira é a incidência. O nível da água é a prevalência. O ralo representa as curas e as mortes.</div>
+  </div>
+  <p>Doenças <strong>crônicas</strong>, como o diabetes, tendem a ter prevalência alta, porque cada pessoa convive com elas por muitos anos. Já o resfriado tem <strong>incidência alta</strong> e prevalência baixa, porque dura poucos dias.</p>
+  <table><thead><tr><th style="width:40%">O que muda</th><th>Incidência</th><th>Prevalência</th></tr></thead><tbody>
+      <tr><td><strong>Vacina que evita a doença</strong></td><td>Diminui</td><td>Diminui com o tempo</td></tr>
+      <tr><td><strong>Tratamento que cura rápido</strong></td><td>Não muda diretamente</td><td><strong>Diminui</strong></td></tr>
+      <tr><td><strong>Tratamento que evita a morte, mas não cura</strong></td><td>Não muda diretamente</td><td><strong>Aumenta</strong></td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Quando um tratamento novo aumenta a prevalência, isso pode ser uma <strong>boa notícia</strong>: as pessoas estão vivendo mais. Foi o que aconteceu com o HIV depois da terapia antirretroviral.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Exemplo resolvido</h2></div>
+  <p>Um município fictício tem <strong>200.000 habitantes</strong>. Em um ano, houve 1.400 óbitos, 2.500 nascidos vivos, 30 mortes de menores de 1 ano e 500 casos novos de dengue, com 2 mortes.</p>
+  <ol class="etapas">
+    <li><strong>Mortalidade geral</strong>: 1.400 ÷ 200.000 × 1.000 = <strong>7 por mil habitantes</strong>.</li>
+    <li><strong>Mortalidade infantil</strong>: 30 ÷ 2.500 × 1.000 = <strong>12 por mil nascidos vivos</strong>.</li>
+    <li><strong>Incidência de dengue</strong>: 500 ÷ 200.000 × 100.000 = <strong>250 por 100 mil habitantes</strong>.</li>
+    <li><strong>Letalidade da dengue</strong>: 2 ÷ 500 × 100 = <strong>0,4%</strong>.</li>
+  </ol>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O erro mais comum é usar o <strong>denominador</strong> errado. Na mortalidade infantil, divida pelos <strong>nascidos vivos</strong>, e não pela população nem pelo total de óbitos.</p>
+  </div>
+  <h3>Como ler um gráfico de saúde</h3>
+  <div class="fig">
+    <div class="arte verde">{{svg:taxa}}</div>
+    <div class="leg"><strong>Gráfico de linha.</strong> Mostra a mudança ao longo do tempo. Antes de concluir, veja título, eixos e unidade.</div>
+  </div>
+  <ol class="etapas">
+    <li>Leia o <strong>título</strong> e a <strong>fonte</strong>: que doença, que lugar, que período.</li>
+    <li>Veja os <strong>eixos</strong> e a <strong>unidade</strong>: são casos ou taxas?</li>
+    <li>Procure a <strong>tendência</strong>: sobe, desce, tem picos?</li>
+    <li>Só então pense nas <strong>causas</strong>. Duas curvas parecidas <strong>não provam</strong> que uma causa a outra.</li>
+  </ol>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Se uma cidade passa a testar mais, o número de casos registrados sobe mesmo que a doença não tenha aumentado. Doença não registrada é <strong>subnotificação</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Fatores de risco</h2></div>
+  <p><strong>Fator de risco</strong> é toda condição que aumenta a <strong>probabilidade</strong> de adoecer.</p>
+  <table><thead><tr><th style="width:28%">Tipo</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Não modificáveis</strong></td><td>Idade, sexo, histórico familiar</td></tr>
+      <tr><td><strong>Modificáveis</strong></td><td>Fumar, beber álcool, sedentarismo, ultraprocessados, pressão alta sem controle</td></tr>
+      <tr><td><strong>Do ambiente e da sociedade</strong></td><td>Falta de esgoto, moradia precária, poluição do ar, trabalho sem proteção</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Fator de risco <strong>não é</strong> sentença. Quem tem o fator pode não adoecer, e quem não tem pode adoecer. Ele muda a <strong>chance</strong>.</p>
+  </div>
+  <p>As <strong>doenças crônicas não transmissíveis</strong> (hipertensão, diabetes tipo 2, câncer, doenças do coração) somam vários fatores modificáveis. Muitos deles não dependem só de vontade: comer bem e se exercitar exige <strong>renda, tempo e lugar seguro</strong>.</p>
+  <h3>O perfil muda com o tempo</h3>
+  <p>Com água tratada, vacinas e antibióticos, as mortes por <strong>infecções</strong> caíram e a população passou a viver mais. As <strong>doenças crônicas</strong> ganharam espaço. Essa mudança chama-se <strong>transição epidemiológica</strong>. No Brasil, os dois problemas convivem: crônicas, infecções e causas externas ao mesmo tempo.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Endemia, surto, epidemia, pandemia</h2></div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:mundo}}</div>
+    <div class="leg"><strong>Pandemia.</strong> Epidemia que se espalha por vários países, em mais de um continente.</div>
+  </div>
+  <table><thead><tr><th style="width:20%">Termo</th><th>Significado</th><th>Exemplo</th></tr></thead><tbody>
+      <tr><td><strong>Endemia</strong></td><td>Casos constantes e <strong>esperados</strong> em uma região</td><td>Esquistossomose na Zona da Mata de Pernambuco</td></tr>
+      <tr><td><strong>Surto</strong></td><td>Aumento de casos em um <strong>local restrito</strong></td><td>Diarreia em uma escola</td></tr>
+      <tr><td><strong>Epidemia</strong></td><td>Casos <strong>acima do esperado</strong>, em uma ou mais regiões</td><td>Dengue em vários municípios</td></tr>
+      <tr><td><strong>Pandemia</strong></td><td>Epidemia em <strong>vários países</strong>, em mais de um continente</td><td>Covid-19</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Pandemia fala de <strong>espalhamento</strong>, não de gravidade. E endemia <strong>não</strong> quer dizer "pouca doença": quer dizer que os casos são esperados ali.</p>
+  </div>
+  <h3>Notificar é proteger</h3>
+  <p>Algumas doenças são de <strong>notificação compulsória</strong>: o serviço de saúde é obrigado a avisar a vigilância. É o caso de dengue, sarampo, raiva, hanseníase, tuberculose e acidentes com animais peçonhentos. Com os dados, a vigilância encontra surtos cedo e decide onde agir.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>IDH</strong>: saúde, educação e renda, de 0 a 1. É uma média e esconde desigualdades.</li>
+      <li>Brasil: <strong>0,798</strong>, desenvolvimento <strong>alto</strong>; ajustado à desigualdade, <strong>0,642</strong>.</li>
+      <li><strong>Taxas</strong> permitem comparar populações de tamanhos diferentes.</li>
+      <li><strong>Mortalidade infantil</strong>: menores de 1 ano ÷ <strong>nascidos vivos</strong> × 1.000.</li>
+      <li><strong>Letalidade</strong>: mortes ÷ <strong>casos</strong> da doença.</li>
+      <li><strong>Incidência</strong>: casos novos. <strong>Prevalência</strong>: todos os casos.</li>
+      <li>Tratamento que evita a morte, mas não cura, <strong>aumenta</strong> a prevalência.</li>
+      <li><strong>Fator de risco</strong> aumenta a probabilidade e não determina a doença.</li>
+      <li><strong>Endemia</strong>: esperado. <strong>Surto</strong>: local. <strong>Epidemia</strong>: acima do esperado. <strong>Pandemia</strong>: vários continentes.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Dois países têm a mesma renda por pessoa, mas o IDH do primeiro é bem maior. A explicação é que o primeiro tem melhores resultados em</p>
+    <ol><li>a) número de hospitais e de médicos.</li><li>b) exportações e PIB total.</li><li>c) emprego e segurança pública.</li><li>d) tamanho da população e do território.</li><li>e) expectativa de vida e escolaridade.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>O IDH do Brasil cai de 0,798 para 0,642 quando é ajustado à desigualdade. Isso mostra que</p>
+    <ol class="longas"><li>a) a expectativa de vida não entra no cálculo.</li><li>b) o Brasil saiu do ranking mundial.</li><li>c) os ganhos em saúde, educação e renda são mal distribuídos.</li><li>d) o país ficou mais pobre em um ano.</li><li>e) a população diminuiu.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Em um ano, uma cidade teve 5.000 nascidos vivos e 70 mortes de menores de 1 ano. A mortalidade infantil, por mil nascidos vivos, foi</p>
+    <ol><li>a) 70.</li><li>b) 140.</li><li>c) 7.</li><li>d) 14.</li><li>e) 1,4.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Uma doença causou 40 mortes entre 200 doentes, em uma cidade de 100.000 habitantes. A letalidade foi de</p>
+    <ol><li>a) 5%.</li><li>b) 40%.</li><li>c) 20%.</li><li>d) 0,2%.</li><li>e) 0,04%.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Um novo remédio não cura nem evita a transmissão de uma doença crônica, mas reduz muito as mortes. Se a incidência continuar igual, espera-se que a prevalência</p>
+    <ol class="longas"><li>a) chegue a zero em poucos anos.</li><li>b) diminua, porque o remédio previne novos casos.</li><li>c) fique igual, porque a incidência não mudou.</li><li>d) aumente, porque os doentes vivem mais.</li><li>e) diminua, porque há menos mortes.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>A cidade X teve 300 casos de dengue em 30.000 habitantes. A cidade Y teve 600 casos em 600.000 habitantes. É correto afirmar que</p>
+    <ol class="longas"><li>a) não é possível comparar cidades de tamanhos diferentes.</li><li>b) a taxa em Y foi de 1.000 casos por 100 mil habitantes.</li><li>c) o risco foi igual nas duas cidades.</li><li>d) o risco foi maior em Y, porque teve mais casos.</li><li>e) o risco de adoecer foi maior em X, com 1.000 casos por 100 mil habitantes.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Em uma região, a esquistossomose tem um número constante e esperado de casos todos os anos. Essa situação é uma</p>
+    <ol><li>a) incidência.</li><li>b) endemia.</li><li>c) epidemia.</li><li>d) letalidade.</li><li>e) pandemia.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>É um fator de risco modificável para doenças do coração:</p>
+    <ol><li>a) o tabagismo.</li><li>b) o sexo biológico.</li><li>c) o tipo sanguíneo.</li><li>d) a idade.</li><li>e) o histórico familiar.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>A queda da mortalidade infantil no Brasil entre 1940 e 2025 está relacionada principalmente</p>
+    <ol class="longas"><li>a) ao aumento das doenças crônicas em idosos.</li><li>b) à vacinação, ao saneamento, ao pré-natal e à melhor nutrição.</li><li>c) à redução da expectativa de vida.</li><li>d) à diminuição do número de unidades de saúde.</li><li>e) ao aumento do número de nascimentos por mulher.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Uma cidade dobrou o número de testes de uma doença e, no mesmo mês, os casos registrados aumentaram. A conclusão mais cuidadosa é que</p>
+    <ol class="longas"><li>a) parte do aumento pode vir da maior testagem, e é preciso analisar outros dados.</li><li>b) a doença certamente dobrou de tamanho.</li><li>c) não existia subnotificação antes.</li><li>d) os testes causaram a doença.</li><li>e) a letalidade aumentou na mesma proporção.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Explique a diferença entre mortalidade e letalidade usando como exemplo a raiva, que quase sempre leva à morte, mas é rara no Brasil.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Um município tem prevalência alta e incidência baixa de diabetes tipo 2. O que isso indica? Sugira uma ação para cada situação: pessoas já doentes e pessoas com risco.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+      <div class="item"><strong>1. E.</strong> O IDH reúne expectativa de vida, escolaridade e renda. Com rendas iguais, a diferença vem das outras duas dimensões.</div>
+      <div class="item"><strong>2. C.</strong> O ajuste reduz o índice quando há diferenças grandes entre as pessoas. Quanto maior a desigualdade, maior a queda.</div>
+      <div class="item"><strong>3. D.</strong> 70 ÷ 5.000 × 1.000 = 14 por mil nascidos vivos.</div>
+      <div class="item"><strong>4. C.</strong> 40 ÷ 200 × 100 = 20%. A letalidade usa os doentes no denominador, e não a população.</div>
+      <div class="item"><strong>5. D.</strong> Continuam entrando casos novos, e menos pessoas saem por morte. O total de casos existentes cresce.</div>
+      <div class="item"><strong>6. E.</strong> X: 300 ÷ 30.000 × 100.000 = 1.000. Y: 600 ÷ 600.000 × 100.000 = 100. A taxa permite a comparação.</div>
+      <div class="item"><strong>7. B.</strong> Endemia é a presença constante e esperada em uma área. Se os casos subissem acima do esperado, haveria uma epidemia.</div>
+      <div class="item"><strong>8. A.</strong> Parar de fumar reduz o risco. Idade e histórico familiar não podem ser mudados, mas ajudam a decidir quem precisa de mais acompanhamento.</div>
+      <div class="item"><strong>9. B.</strong> São medidas que evitam infecções, desnutrição e problemas no parto, as principais causas de morte no primeiro ano de vida.</div>
+      <div class="item"><strong>10. A.</strong> Testar mais encontra casos que antes não eram vistos. A proporção de testes positivos e as internações ajudam a interpretar.</div>
+      <div class="item"><strong>11. </strong> A letalidade da raiva é próxima de 100%, porque quase todos os doentes morrem. A mortalidade é muito baixa, porque divide as poucas mortes por toda a população. A letalidade mede a gravidade, e a mortalidade, o impacto na população.</div>
+      <div class="item"><strong>12. </strong> Muitas pessoas vivem com a doença, mas surgem poucos casos novos no período. Para os doentes: acompanhamento, medicamentos e exames na unidade de saúde. Para quem tem risco: espaços de atividade física, alimentação saudável na escola e controle do peso e da glicemia.</div>
+  </div>
+</section>
+</body></html>

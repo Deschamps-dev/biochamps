@@ -1,0 +1,262 @@
+{
+ "nome": "2ano-endocrino-slides",
+ "titulo": "Sistema endócrino",
+ "serie": "2º ano",
+ "tema": "endocrino",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Endócrino",
+   "sub": "Mensagens no sangue",
+   "svg": "corpo",
+   "tam": 90,
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Conceito",
+   "titulo": "O que é um hormônio?",
+   "svg": "alvo",
+   "legenda": "Célula-alvo e receptor",
+   "itens": [
+    "Mensageiro químico levado pelo **sangue**",
+    "Age em **pequena quantidade**",
+    "Só age na **célula-alvo**, com receptor"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Hipófise",
+   "titulo": "Hormônios da hipófise",
+   "cab": [
+    "Hormônio",
+    "Liberado por",
+    "Efeito"
+   ],
+   "linhas": [
+    [
+     "GH",
+     "Adeno-hipófise",
+     "Crescimento"
+    ],
+    [
+     "TSH e ACTH",
+     "Adeno-hipófise",
+     "Estimulam tireoide e suprarrenais"
+    ],
+    [
+     "FSH e LH",
+     "Adeno-hipófise",
+     "Estimulam as gônadas"
+    ],
+    [
+     "ADH",
+     "Neuro-hipófise",
+     "Reabsorção de água"
+    ],
+    [
+     "Ocitocina",
+     "Neuro-hipófise",
+     "Parto e saída do leite"
+    ]
+   ],
+   "larg": [
+    0.24,
+    0.3,
+    0.46
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Hipófise",
+   "titulo": "Quem produz o ADH?",
+   "paragrafos": [
+    "O **hipotálamo** produz ADH e ocitocina.",
+    "A **neuro-hipófise** só armazena e libera."
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Glândulas",
+   "titulo": "Outras glândulas",
+   "cab": [
+    "Glândula",
+    "Hormônio",
+    "Efeito"
+   ],
+   "linhas": [
+    [
+     "Pineal",
+     "Melatonina",
+     "Sono e vigília"
+    ],
+    [
+     "Tireoide",
+     "T3 e T4",
+     "Metabolismo"
+    ],
+    [
+     "Paratireoides",
+     "PTH",
+     "Aumenta o cálcio do sangue"
+    ],
+    [
+     "Suprarrenais",
+     "Adrenalina, cortisol, aldosterona",
+     "Luta ou fuga, estresse, sódio"
+    ],
+    [
+     "Pâncreas",
+     "Insulina e glucagon",
+     "Glicemia"
+    ]
+   ],
+   "larg": [
+    0.26,
+    0.32,
+    0.42
+   ],
+   "peq": true,
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Tireoide",
+   "titulo": "Iodo e bócio",
+   "svg": "tireoide",
+   "legenda": "Na frente da traqueia",
+   "itens": [
+    "T3 e T4 dependem de **iodo**",
+    "**Hipo**: cansaço, frio, ganho de peso",
+    "**Hiper**: agitação, calor, perda de peso",
+    "Sal iodado previne o **bócio endêmico**"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Controle",
+   "titulo": "Feedback negativo da tireoide",
+   "passos": [
+    [
+     "Hipotálamo",
+     "Libera TRH"
+    ],
+    [
+     "Hipófise",
+     "Libera TSH"
+    ],
+    [
+     "Tireoide",
+     "Libera T3 e T4"
+    ],
+    [
+     "Freio",
+     "T3 e T4 reduzem TRH e TSH"
+    ]
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Glicemia",
+   "titulo": "Insulina e glucagon",
+   "cards": [
+    {
+     "t": "Insulina",
+     "txt": "Depois de comer. Baixa a glicemia.",
+     "svg": "glicose"
+    },
+    {
+     "t": "Glucagon",
+     "txt": "Em jejum. Aumenta a glicemia.",
+     "svg": "feedback",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Glicemia",
+   "titulo": "Diabetes mellitus",
+   "cab": [
+    "Tipo",
+    "O que acontece",
+    "Tratamento"
+   ],
+   "linhas": [
+    [
+     "1",
+     "Células beta destruídas: falta insulina",
+     "Insulina sempre"
+    ],
+    [
+     "2",
+     "Resistência à insulina",
+     "Hábitos, medicamentos e, às vezes, insulina"
+    ]
+   ],
+   "larg": [
+    0.16,
+    0.46,
+    0.38
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Comparada",
+   "titulo": "Hormônios nos animais",
+   "minis": [
+    [
+     "Insetos",
+     "Ecdisona: muda"
+    ],
+    [
+     "Insetos",
+     "Hormônio juvenil: mantém a larva"
+    ],
+    [
+     "Anfíbios",
+     "Tireoide: metamorfose"
+    ],
+    [
+     "Mamíferos",
+     "Melatonina: época de reprodução"
+    ]
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Saúde",
+   "titulo": "Anabolizantes",
+   "paragrafos": [
+    "Reduzem **FSH e LH**: os testículos podem diminuir e produzir menos espermatozoides.",
+    "Podem lesar **fígado** e **coração** e parar o crescimento. Uso estético é proibido pelo CFM."
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "Hormônio age na **célula-alvo**",
+    "**Hipotálamo** comanda a hipófise",
+    "**Insulina** baixa, **glucagon** aumenta",
+    "T3 e T4 precisam de **iodo**",
+    "Feedback **negativo** freia"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "nome": "2ano-nervoso-sentidos-slides",
+ "titulo": "Sistema nervoso e sentidos",
+ "serie": "2º ano",
+ "tema": "nervoso-sentidos",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Nervoso",
+   "sub": "Perceber e responder",
+   "svg": "encefalo",
+   "tam": 90,
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Biologia Total (Jubilut), Sistema Nervoso e Órgãos dos Sentidos; IESDE Pré-vestibular, Biologia; Ministério da Saúde."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Visão geral",
+   "titulo": "Do estímulo à resposta",
+   "passos": [
+    [
+     "Receptor",
+     "Capta o estímulo"
+    ],
+    [
+     "Sensitivo",
+     "Leva ao SNC"
+    ],
+    [
+     "SNC",
+     "Interpreta"
+    ],
+    [
+     "Motor",
+     "Leva a resposta"
+    ],
+    [
+     "Efetor",
+     "Músculo ou glândula"
+    ]
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Nervoso e Órgãos dos Sentidos; IESDE Pré-vestibular, Biologia; Ministério da Saúde."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Organização",
+   "titulo": "Central e periférico",
+   "cards": [
+    {
+     "t": "Central",
+     "txt": "Encéfalo e medula espinhal. Recebe, integra e decide.",
+     "svg": "encefalo"
+    },
+    {
+     "t": "Periférico",
+     "txt": "Nervos e gânglios. Liga o SNC ao corpo.",
+     "svg": "medula",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Nervoso e Órgãos dos Sentidos; IESDE Pré-vestibular, Biologia; Ministério da Saúde."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Encéfalo",
+   "titulo": "Quem faz o quê",
+   "cab": [
+    "Parte",
+    "Funções"
+   ],
+   "linhas": [
+    [
+     "Cérebro",
+     "Pensamento, memória, linguagem e movimento voluntário"
+    ],
+    [
+     "Hipotálamo",
+     "Fome, sede, temperatura e controle da hipófise"
+    ],
+    [
+     "Cerebelo",
+     "Equilíbrio e coordenação"
+    ],
+    [
+     "Bulbo",
+     "Respiração, batimentos e pressão"
+    ]
+   ],
+   "larg": [
+    0.28,
+    0.72
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Nervoso e Órgãos dos Sentidos; IESDE Pré-vestibular, Biologia; Ministério da Saúde."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Reflexo",
+   "titulo": "Antes de pensar",
+   "svg": "reflexo",
+   "legenda": "Reflexo de retirada",
+   "itens": [
+    "**Neurônio sensitivo** leva o impulso à medula",
+    "**Medula** organiza a resposta",
+    "**Neurônio motor** aciona o músculo",
+    "O cérebro sente a dor **depois**"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Nervoso e Órgãos dos Sentidos; IESDE Pré-vestibular, Biologia; Ministério da Saúde."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Autônomo",
+   "titulo": "Simpático e parassimpático",
+   "cab": [
+    "Órgão",
+    "Simpático",
+    "Parassimpático"
+   ],
+   "linhas": [
+    [
+     "Pupila",
+     "Dilata",
+     "Contrai"
+    ],
+    [
+     "Coração",
+     "Acelera",
+     "Desacelera"
+    ],
+    [
+     "Brônquios",
+     "Dilata",
+     "Contrai"
+    ],
+    [
+     "Digestão",
+     "Reduz",
+     "Estimula"
+    ]
+   ],
+   "larg": [
+    0.24,
+    0.38,
+    0.38
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Nervoso e Órgãos dos Sentidos; IESDE Pré-vestibular, Biologia; Ministério da Saúde."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Visão",
+   "titulo": "Como enxergamos",
+   "svg": "visao",
+   "legenda": "Imagem na retina",
+   "itens": [
+    "**Córnea e lente** focalizam",
+    "**Íris** controla a pupila",
+    "**Cones**: cores",
+    "**Bastonetes**: pouca luz"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Nervoso e Órgãos dos Sentidos; IESDE Pré-vestibular, Biologia; Ministério da Saúde."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Visão",
+   "titulo": "Problemas e correção",
+   "cab": [
+    "Problema",
+    "O que ocorre",
+    "Correção"
+   ],
+   "linhas": [
+    [
+     "Miopia",
+     "Imagem antes da retina",
+     "Divergente"
+    ],
+    [
+     "Hipermetropia",
+     "Imagem depois da retina",
+     "Convergente"
+    ],
+    [
+     "Astigmatismo",
+     "Curvatura irregular",
+     "Cilíndrica"
+    ],
+    [
+     "Presbiopia",
+     "Lente perde flexibilidade",
+     "Para perto"
+    ]
+   ],
+   "larg": [
+    0.26,
+    0.48,
+    0.26
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Nervoso e Órgãos dos Sentidos; IESDE Pré-vestibular, Biologia; Ministério da Saúde."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Audição",
+   "titulo": "Som e equilíbrio",
+   "svg": "ouvido",
+   "legenda": "Orelha",
+   "itens": [
+    "**Tímpano e ossículos** vibram",
+    "**Cóclea** percebe o som",
+    "**Canais semicirculares**: equilíbrio",
+    "Volume alto causa perda **permanente**"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Nervoso e Órgãos dos Sentidos; IESDE Pré-vestibular, Biologia; Ministério da Saúde."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Paladar e olfato",
+   "titulo": "O mapa da língua é mito",
+   "svg": "lingua",
+   "legenda": "Cinco gostos em toda a língua",
+   "itens": [
+    "Doce, salgado, azedo, amargo e **umami**",
+    "Percebidos em **toda a língua**",
+    "O **olfato** dá boa parte do sabor"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Nervoso e Órgãos dos Sentidos; IESDE Pré-vestibular, Biologia; Ministério da Saúde."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Comparada",
+   "titulo": "O sistema nervoso nos animais",
+   "cab": [
+    "Grupo",
+    "Organização"
+   ],
+   "linhas": [
+    [
+     "Cnidários",
+     "Rede difusa"
+    ],
+    [
+     "Platelmintos",
+     "Gânglios na cabeça"
+    ],
+    [
+     "Anelídeos e artrópodes",
+     "Cordão ventral com gânglios"
+    ],
+    [
+     "Vertebrados",
+     "Tubo nervoso dorsal"
+    ]
+   ],
+   "larg": [
+    0.36,
+    0.64
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Nervoso e Órgãos dos Sentidos; IESDE Pré-vestibular, Biologia; Ministério da Saúde."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Saúde",
+   "titulo": "Cuidar da mente",
+   "paragrafos": [
+    "Depressão e ansiedade são reais e têm tratamento. A unidade de saúde e os **CAPS** atendem pelo SUS.",
+    "**CVV**: apoio emocional 24 horas pelo telefone **188**."
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Nervoso e Órgãos dos Sentidos; IESDE Pré-vestibular, Biologia; Ministério da Saúde."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "**Cerebelo**: equilíbrio. **Bulbo**: respiração",
+    "Reflexo passa pela **medula**",
+    "**Simpático**: luta ou fuga",
+    "Miopia: lente **divergente**",
+    "**Cóclea**: audição"
+   ],
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Nervoso e Órgãos dos Sentidos; IESDE Pré-vestibular, Biologia; Ministério da Saúde."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

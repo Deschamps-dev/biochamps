@@ -1,0 +1,256 @@
+{
+ "nome": "2ano-saude-trabalho-slides",
+ "titulo": "Saúde e segurança no trabalho e em casa",
+ "serie": "2º ano",
+ "tema": "saude-trabalho",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Segurança",
+   "sub": "Riscos, EPIs e biossegurança",
+   "svg": "epi",
+   "tam": 90,
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Curso de Biossegurança UFPE 2026 (Drive); Portaria SSST 25/1994; NR-1, NR-6 e NR-32; Ministério do Trabalho e Emprego (acidentes 2016 a 2025); Agência Brasil (NR-1, internações de crianças, desengasgo); American Heart Association 2025."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Panorama",
+   "titulo": "Trabalho e saúde",
+   "svg": "epi",
+   "legenda": "Dados de 2025",
+   "itens": [
+    "**806.011** acidentes de trabalho",
+    "**3.644** mortes",
+    "Área da **saúde**: mais acidentes na década",
+    "**Caminhoneiros**: mais mortes na década"
+   ],
+   "notas": "Fontes: Curso de Biossegurança UFPE 2026 (Drive); Portaria SSST 25/1994; NR-1, NR-6 e NR-32; Ministério do Trabalho e Emprego (acidentes 2016 a 2025); Agência Brasil (NR-1, internações de crianças, desengasgo); American Heart Association 2025."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Doenças",
+   "titulo": "O dano a cada sistema",
+   "cab": [
+    "Sistema",
+    "Doença",
+    "Causa"
+   ],
+   "linhas": [
+    [
+     "Respiratório",
+     "Silicose",
+     "Poeira de sílica"
+    ],
+    [
+     "Auditivo",
+     "PAIR",
+     "Ruído"
+    ],
+    [
+     "Locomotor",
+     "LER/DORT",
+     "Repetição e postura"
+    ],
+    [
+     "Nervoso",
+     "Intoxicação",
+     "Agrotóxicos e metais"
+    ],
+    [
+     "Mental",
+     "Burnout",
+     "Sobrecarga e assédio"
+    ]
+   ],
+   "larg": [
+    0.22,
+    0.38,
+    0.4
+   ],
+   "notas": "Fontes: Curso de Biossegurança UFPE 2026 (Drive); Portaria SSST 25/1994; NR-1, NR-6 e NR-32; Ministério do Trabalho e Emprego (acidentes 2016 a 2025); Agência Brasil (NR-1, internações de crianças, desengasgo); American Heart Association 2025."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Riscos",
+   "titulo": "Os cinco grupos",
+   "cab": [
+    "Grupo",
+    "Cor",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Físico",
+     "Verde",
+     "Ruído, calor, radiação"
+    ],
+    [
+     "Químico",
+     "Vermelho",
+     "Poeira, gases, vapores"
+    ],
+    [
+     "Biológico",
+     "Marrom",
+     "Vírus, bactérias, fungos"
+    ],
+    [
+     "Ergonômico",
+     "Amarelo",
+     "Peso, postura, repetição"
+    ],
+    [
+     "De acidente",
+     "Azul",
+     "Máquina sem proteção, eletricidade"
+    ]
+   ],
+   "larg": [
+    0.22,
+    0.2,
+    0.58
+   ],
+   "notas": "Fontes: Curso de Biossegurança UFPE 2026 (Drive); Portaria SSST 25/1994; NR-1, NR-6 e NR-32; Ministério do Trabalho e Emprego (acidentes 2016 a 2025); Agência Brasil (NR-1, internações de crianças, desengasgo); American Heart Association 2025."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Riscos",
+   "titulo": "Mapa de risco",
+   "svg": "mapa",
+   "legenda": "Cor e tamanho",
+   "itens": [
+    "**Cor**: tipo de risco",
+    "**Tamanho**: intensidade",
+    "Feito com os **trabalhadores**",
+    "**Poeira** é risco químico"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Curso de Biossegurança UFPE 2026 (Drive); Portaria SSST 25/1994; NR-1, NR-6 e NR-32; Ministério do Trabalho e Emprego (acidentes 2016 a 2025); Agência Brasil (NR-1, internações de crianças, desengasgo); American Heart Association 2025."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Proteção",
+   "titulo": "O que vem primeiro",
+   "passos": [
+    [
+     "Eliminar",
+     "Tirar ou trocar o perigo"
+    ],
+    [
+     "EPC",
+     "Proteger todos"
+    ],
+    [
+     "Organizar",
+     "Pausas e treinamento"
+    ],
+    [
+     "EPI",
+     "Última barreira"
+    ]
+   ],
+   "notas": "Fontes: Curso de Biossegurança UFPE 2026 (Drive); Portaria SSST 25/1994; NR-1, NR-6 e NR-32; Ministério do Trabalho e Emprego (acidentes 2016 a 2025); Agência Brasil (NR-1, internações de crianças, desengasgo); American Heart Association 2025."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Biossegurança",
+   "titulo": "Três processos",
+   "cards": [
+    {
+     "t": "Limpeza",
+     "txt": "Remove a sujeira.",
+     "svg": "luva"
+    },
+    {
+     "t": "Desinfecção",
+     "txt": "Destrói a maioria dos microrganismos, menos esporos.",
+     "svg": "biosseguranca"
+    },
+    {
+     "t": "Esterilização",
+     "txt": "Destrói tudo, inclusive esporos.",
+     "svg": "mapa",
+     "dest": true
+    }
+   ],
+   "cols": 3,
+   "notas": "Fontes: Curso de Biossegurança UFPE 2026 (Drive); Portaria SSST 25/1994; NR-1, NR-6 e NR-32; Ministério do Trabalho e Emprego (acidentes 2016 a 2025); Agência Brasil (NR-1, internações de crianças, desengasgo); American Heart Association 2025."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Laboratório",
+   "titulo": "Regras da escola",
+   "svg": "luva",
+   "legenda": "Mãos sempre limpas",
+   "itens": [
+    "Jaleco, sapato fechado, cabelo preso",
+    "**Não comer** nem provar nada",
+    "**Nunca reencapar** agulhas",
+    "Lavar as **mãos** ao terminar"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: Curso de Biossegurança UFPE 2026 (Drive); Portaria SSST 25/1994; NR-1, NR-6 e NR-32; Ministério do Trabalho e Emprego (acidentes 2016 a 2025); Agência Brasil (NR-1, internações de crianças, desengasgo); American Heart Association 2025."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Em casa",
+   "titulo": "Acidentes domésticos",
+   "svg": "casa",
+   "legenda": "Quase sempre evitáveis",
+   "itens": [
+    "**Quedas** e **queimaduras** lideram",
+    "Remédios e limpeza no **alto e trancados**",
+    "Cabo da panela para dentro",
+    "Nunca misturar água sanitária com vinagre"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: Curso de Biossegurança UFPE 2026 (Drive); Portaria SSST 25/1994; NR-1, NR-6 e NR-32; Ministério do Trabalho e Emprego (acidentes 2016 a 2025); Agência Brasil (NR-1, internações de crianças, desengasgo); American Heart Association 2025."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Socorro",
+   "titulo": "Engasgo",
+   "cards": [
+    {
+     "t": "Acima de 1 ano",
+     "txt": "5 pancadas nas costas e 5 compressões no abdome, alternando.",
+     "svg": "engasgo"
+    },
+    {
+     "t": "Bebês",
+     "txt": "5 pancadas nas costas e 5 compressões no peito. Cabeça mais baixa.",
+     "svg": "casa",
+     "dest": true
+    }
+   ],
+   "cols": 2,
+   "nota": "Desmaiou? Ligue 192 e inicie a reanimação.",
+   "notas": "Fontes: Curso de Biossegurança UFPE 2026 (Drive); Portaria SSST 25/1994; NR-1, NR-6 e NR-32; Ministério do Trabalho e Emprego (acidentes 2016 a 2025); Agência Brasil (NR-1, internações de crianças, desengasgo); American Heart Association 2025."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Socorro",
+   "titulo": "Telefones que salvam",
+   "paragrafos": [
+    "**SAMU 192 · Bombeiros 193**",
+    "**CIATox-PE 0800 722 6001**, para intoxicações e animais peçonhentos"
+   ],
+   "notas": "Fontes: Curso de Biossegurança UFPE 2026 (Drive); Portaria SSST 25/1994; NR-1, NR-6 e NR-32; Ministério do Trabalho e Emprego (acidentes 2016 a 2025); Agência Brasil (NR-1, internações de crianças, desengasgo); American Heart Association 2025."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "Silicose: **sílica**. PAIR: **ruído**",
+    "Verde: **físico**. Vermelho: **químico**",
+    "EPI é a **última** barreira",
+    "Esterilizar elimina **esporos**",
+    "Engasgo: **5 e 5**"
+   ],
+   "notas": "Fontes: Curso de Biossegurança UFPE 2026 (Drive); Portaria SSST 25/1994; NR-1, NR-6 e NR-32; Ministério do Trabalho e Emprego (acidentes 2016 a 2025); Agência Brasil (NR-1, internações de crianças, desengasgo); American Heart Association 2025."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

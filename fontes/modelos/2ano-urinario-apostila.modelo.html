@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Sistema urinário e equilíbrio hídrico · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:rins}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:46pt">Urinário</h1>
+    <div class="barra">Filtrar, reabsorver, eliminar</div>
+    <p class="sub">Os rins e o néfron, a formação da urina, os hormônios que controlam a água, a excreção nos outros animais e a saúde dos rins.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que é excretar?</li>
+    <li>Os órgãos do sistema</li>
+    <li>O néfron</li>
+    <li>O equilíbrio da água</li>
+    <li>Excreção nos outros animais</li>
+    <li>Saúde dos rins</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Osmose, difusão e transporte ativo, vistos em Membrana plasmática no 1º ano, explicam quase tudo o que acontece no néfron. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que é excretar?</h2></div>
+  <p>As células produzem resíduos o tempo todo. <strong>Excreção</strong> é a eliminação dos resíduos do <strong>metabolismo</strong> e das substâncias em excesso. Ela mantém o meio interno estável, ou seja, a <strong>homeostase</strong>.</p>
+  <table><thead><tr><th style="width:24%">Processo</th><th>O que elimina</th><th>Exemplo</th></tr></thead><tbody>
+      <tr><td><strong>Excreção</strong></td><td>Resíduos produzidos pelas <strong>células</strong></td><td>Ureia, CO₂, excesso de sais</td></tr>
+      <tr><td><strong>Defecação (egestão)</strong></td><td>Restos de alimento <strong>não absorvidos</strong>, com bactérias</td><td>Fezes</td></tr>
+      <tr><td><strong>Secreção</strong></td><td>Substâncias <strong>úteis</strong>, produzidas para uma função</td><td>Hormônios, suor, saliva</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Fezes <strong>não são</strong> excreção no sentido estrito: a maior parte delas nunca entrou nas células. A exceção são alguns resíduos que vão junto, como os pigmentos da <strong>bile</strong>.</p>
+  </div>
+  <p>Os principais órgãos de excreção são os <strong>rins</strong> (ureia, sais, água), os <strong>pulmões</strong> (CO₂) e, com papel menor, a <strong>pele</strong> (o suor tem um pouco de ureia e sais, mas sua função principal é <strong>resfriar</strong> o corpo).</p>
+  <h3>De onde vem a ureia</h3>
+  <ol class="etapas">
+    <li>As proteínas são digeridas em <strong>aminoácidos</strong>.</li>
+    <li>O excesso de aminoácidos é usado como fonte de energia e perde o grupo <strong>amina</strong>.</li>
+    <li>O grupo amina vira <strong>amônia</strong>, muito <strong>tóxica</strong>.</li>
+    <li>O <strong>fígado</strong> transforma a amônia em <strong>ureia</strong>, menos tóxica.</li>
+    <li>Os <strong>rins</strong> retiram a ureia do sangue e a eliminam na urina.</li>
+  </ol>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Pergunta clássica: a ureia é produzida no <strong>fígado</strong> e eliminada pelos <strong>rins</strong>. Os rins não produzem a ureia da urina.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Os órgãos do sistema</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:rins}}</div>
+    <div class="leg"><strong>Sistema urinário.</strong> Dois rins, dois ureteres, a bexiga e a uretra.</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Rins</strong>: ficam na parte de trás do abdome, na região <strong>lombar</strong>, um de cada lado da coluna. Filtram o sangue e formam a urina.</li>
+    <li><strong>Ureteres</strong>: levam a urina dos rins à bexiga, por <strong>peristaltismo</strong>.</li>
+    <li><strong>Bexiga urinária</strong>: bolsa muscular que armazena a urina.</li>
+    <li><strong>Uretra</strong>: conduz a urina para fora do corpo.</li>
+  </ul>
+  <p>O sangue chega ao rim pela <strong>artéria renal</strong> e sai pela <strong>veia renal</strong>. Os rins filtram cerca de <strong>180 litros</strong> de líquido por dia, mas eliminam só <strong>1 a 2 litros</strong> de urina. Quase tudo volta ao sangue.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:rim}}</div>
+    <div class="leg"><strong>Rim em corte.</strong> O córtex fica na parte externa, e a medula, na interna. A urina é recolhida na pelve renal e segue pelo ureter.</div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>A uretra feminina é bem mais curta que a masculina e fica mais perto do ânus. Por isso as <strong>infecções urinárias</strong> são mais comuns em mulheres.</p>
+  </div>
+  <h3>Os rins não só eliminam</h3>
+  <ul class="marcadores">
+    <li>Controlam a <strong>água</strong> e os <strong>sais</strong> do corpo e, com isso, a <strong>pressão arterial</strong>.</li>
+    <li>Ajudam a manter o <strong>pH</strong> do sangue.</li>
+    <li>Produzem <strong>eritropoetina</strong>, que estimula a formação de hemácias.</li>
+    <li>Ativam a <strong>vitamina D</strong>, importante para o cálcio dos ossos.</li>
+  </ul>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>O néfron</h2></div>
+  <p>Cada rim tem cerca de <strong>um milhão</strong> de <strong>néfrons</strong>, que são as unidades que filtram o sangue.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:nefron}}</div>
+    <div class="leg"><strong>Néfron.</strong> O glomérulo filtra o sangue. O filtrado percorre os túbulos e vira urina.</div>
+  </div>
+  <table><thead><tr><th style="width:34%">Parte</th><th>O que acontece</th></tr></thead><tbody>
+      <tr><td><strong>Glomérulo e cápsula renal (de Bowman)</strong></td><td><strong>Filtração</strong> do sangue</td></tr>
+      <tr><td><strong>Túbulo contorcido proximal</strong></td><td>Volta ao sangue <strong>toda a glicose</strong>, os aminoácidos e a maior parte da água e dos sais</td></tr>
+      <tr><td><strong>Alça de Henle (néfrica)</strong></td><td>Reabsorção de água e de sais, que cria um meio concentrado na medula do rim</td></tr>
+      <tr><td><strong>Túbulo contorcido distal</strong></td><td>Ajuste fino de sais e <strong>secreção</strong> de substâncias</td></tr>
+      <tr><td><strong>Ducto coletor</strong></td><td>Reabsorção de água controlada pelo <strong>ADH</strong></td></tr>
+    </tbody></table>
+  <h3>As três etapas</h3>
+  <ol class="etapas">
+    <li><strong>Filtração</strong>: a pressão do sangue empurra água e moléculas pequenas (glicose, aminoácidos, ureia, sais) do glomérulo para a cápsula. <strong>Células e proteínas grandes ficam no sangue.</strong></li>
+    <li><strong>Reabsorção</strong>: o que é útil volta para o sangue. Glicose, aminoácidos e sódio usam <strong>transporte ativo</strong> ou dependem dele. A água volta por <strong>osmose</strong>.</li>
+    <li><strong>Secreção</strong>: o túbulo retira do sangue substâncias que ainda precisam sair, como H⁺, potássio, amônia e alguns medicamentos.</li>
+  </ol>
+  <table><thead><tr><th style="width:34%">Substância</th><th>Está no plasma?</th><th>Está no filtrado?</th><th>Está na urina normal?</th></tr></thead><tbody>
+      <tr><td><strong>Células do sangue</strong></td><td>Sim, no sangue</td><td>Não</td><td>Não</td></tr>
+      <tr><td><strong>Proteínas grandes</strong></td><td>Sim</td><td>Quase nada</td><td>Não</td></tr>
+      <tr><td><strong>Glicose</strong></td><td>Sim</td><td>Sim</td><td><strong>Não</strong></td></tr>
+      <tr><td><strong>Ureia</strong></td><td>Sim</td><td>Sim</td><td><strong>Sim, concentrada</strong></td></tr>
+      <tr><td><strong>Água e sais</strong></td><td>Sim</td><td>Sim</td><td>Sim, em quantidade variável</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Glicose na urina</strong> é sinal de alerta. No <strong>diabetes mellitus</strong>, há tanta glicose no sangue que o túbulo não consegue reabsorver tudo. A glicose que sobra retém água, e a pessoa urina muito e sente sede. <strong>Proteína</strong> ou <strong>sangue</strong> na urina também precisam de avaliação.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>O equilíbrio da água</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:copo}}</div>
+    <div class="leg"><strong>Água.</strong> Entra pela bebida, pelos alimentos e pelo metabolismo. Sai pela urina, pelo suor, pela respiração e pelas fezes.</div>
+  </div>
+  <h3>ADH: o hormônio que poupa água</h3>
+  <p>O <strong>ADH</strong> (hormônio antidiurético ou vasopressina) é produzido no <strong>hipotálamo</strong> e liberado pela <strong>neuro-hipófise</strong>. Ele deixa os ductos coletores mais <strong>permeáveis à água</strong>.</p>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Pouca água no corpo</h4><ol><li>O sangue fica mais <strong>concentrado</strong>.</li><li>O hipotálamo percebe e surge a <strong>sede</strong>.</li><li><strong>Mais ADH</strong> é liberado.</li><li>Mais água volta ao sangue.</li><li>Urina <strong>pouca e escura</strong>.</li></ol></div>
+    <div class="ciclo g"><h4>Muita água no corpo</h4><ol><li>O sangue fica mais <strong>diluído</strong>.</li><li>O hipotálamo reduz o sinal.</li><li><strong>Menos ADH</strong> é liberado.</li><li>Menos água volta ao sangue.</li><li>Urina <strong>abundante e clara</strong>.</li></ol></div>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O <strong>álcool</strong> reduz a liberação de ADH. A pessoa urina mais do que bebeu e se <strong>desidrata</strong>, o que contribui para o mal-estar do dia seguinte.</p>
+  </div>
+  <h3>Aldosterona e pressão arterial</h3>
+  <p>Quando a pressão cai, os rins liberam <strong>renina</strong>. Ela inicia reações que levam as <strong>suprarrenais</strong> a produzir <strong>aldosterona</strong>. Esse hormônio aumenta a <strong>reabsorção de sódio</strong>, e a água acompanha o sódio. O volume de sangue e a pressão sobem.</p>
+  <table><thead><tr><th style="width:22%">Hormônio</th><th>Origem</th><th>Efeito no rim</th><th>Urina</th></tr></thead><tbody>
+      <tr><td><strong>ADH</strong></td><td>Hipotálamo, liberado pela neuro-hipófise</td><td>Reabsorve <strong>água</strong></td><td>Menor volume</td></tr>
+      <tr><td><strong>Aldosterona</strong></td><td>Córtex das suprarrenais</td><td>Reabsorve <strong>sódio</strong>, e a água acompanha</td><td>Menor volume</td></tr>
+      <tr><td><strong>Peptídeo natriurético atrial</strong></td><td>Coração</td><td>Elimina <strong>sódio</strong> e água</td><td>Maior volume</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Diabetes insípido</strong> não tem relação com açúcar. É a falta de ADH ou a falta de resposta do rim a ele. A pessoa elimina muitos litros de urina bem diluída, <strong>sem glicose</strong>.</p>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Beber <strong>água do mar</strong> desidrata. Ela é mais concentrada do que a urina que o nosso rim consegue produzir. Para eliminar o sal, o corpo gasta mais água do que bebeu.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Excreção nos outros animais</h2></div>
+  <p>O resíduo nitrogenado depende da <strong>água disponível</strong> no ambiente.</p>
+  <table><thead><tr><th style="width:20%">Excreta</th><th>Toxicidade</th><th>Gasto de água</th><th>Quem elimina</th></tr></thead><tbody>
+      <tr><td><strong>Amônia</strong></td><td>Muito alta</td><td>Muito alto</td><td><strong>Amoniotélicos</strong>: maioria dos peixes ósseos, girinos, muitos invertebrados aquáticos</td></tr>
+      <tr><td><strong>Ureia</strong></td><td>Média</td><td>Médio</td><td><strong>Ureotélicos</strong>: mamíferos, anfíbios adultos, tubarões e raias</td></tr>
+      <tr><td><strong>Ácido úrico</strong></td><td>Baixa</td><td>Muito baixo</td><td><strong>Uricotélicos</strong>: insetos, aves e maioria dos répteis</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O <strong>ácido úrico</strong> é pouco solúvel e sai quase sólido. Foi uma vantagem para animais que põem <strong>ovo com casca</strong>: o embrião guarda o resíduo no <strong>alantoide</strong> sem se intoxicar. A parte branca do cocô das aves é ácido úrico.</p>
+  </div>
+  <table><thead><tr><th style="width:34%">Estrutura excretora</th><th>Grupo</th></tr></thead><tbody>
+      <tr><td><strong>Células-flama (protonefrídios)</strong></td><td>Platelmintos</td></tr>
+      <tr><td><strong>Nefrídios (metanefrídios)</strong></td><td>Anelídeos e moluscos</td></tr>
+      <tr><td><strong>Túbulos de Malpighi</strong></td><td>Insetos</td></tr>
+      <tr><td><strong>Glândulas verdes (antenais)</strong></td><td>Crustáceos</td></tr>
+      <tr><td><strong>Rins</strong></td><td>Vertebrados</td></tr>
+    </tbody></table>
+  <h3>Peixes: água doce e água salgada</h3>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Peixe ósseo de água doce</h4><ol><li>Corpo mais concentrado que a água.</li><li>A água <strong>entra</strong> por osmose.</li><li>Quase não bebe água.</li><li>Urina <strong>muito e diluída</strong>.</li><li>As brânquias <strong>absorvem</strong> sais.</li></ol></div>
+    <div class="ciclo g"><h4>Peixe ósseo marinho</h4><ol><li>Corpo menos concentrado que o mar.</li><li>A água <strong>sai</strong> por osmose.</li><li><strong>Bebe</strong> água do mar.</li><li>Urina <strong>pouco</strong>.</li><li>As brânquias <strong>eliminam</strong> sais.</li></ol></div>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Saúde dos rins</h2></div>
+  <table><thead><tr><th style="width:24%">Problema</th><th>O que acontece</th><th>Prevenção ou tratamento</th></tr></thead><tbody>
+      <tr><td><strong>Infecção urinária</strong></td><td>Bactérias, em geral <em>Escherichia coli</em> do intestino, chegam às vias urinárias</td><td>Beber água, não segurar a urina, higiene da frente para trás. Tratamento com prescrição</td></tr>
+      <tr><td><strong>Cálculo renal</strong></td><td>Cristais de sais formam "pedras" e causam dor forte</td><td>Beber água, reduzir o sal, avaliação médica</td></tr>
+      <tr><td><strong>Doença renal crônica</strong></td><td>Os néfrons são perdidos aos poucos</td><td>Controlar <strong>hipertensão</strong> e <strong>diabetes</strong>, as principais causas</td></tr>
+      <tr><td><strong>Insuficiência renal</strong></td><td>O rim não consegue mais filtrar o necessário</td><td>Diálise ou transplante</td></tr>
+    </tbody></table>
+  <h3>Hemodiálise</h3>
+  <div class="fig">
+    <div class="arte ">{{svg:dialise}}</div>
+    <div class="leg"><strong>Hemodiálise.</strong> O sangue passa por um filtro com membrana semipermeável. Ureia e excesso de sais saem por difusão.</div>
+  </div>
+  <p>Na <strong>hemodiálise</strong>, o sangue circula por um filtro banhado por um líquido (dialisato) com a concentração certa de sais e <strong>sem ureia</strong>. A ureia passa do sangue para o líquido por <strong>difusão</strong>. Células e proteínas não atravessam a membrana. Em geral, são três sessões por semana.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Muitos <strong>anti-inflamatórios</strong> podem prejudicar os rins, sobretudo com uso frequente e sem orientação. Evite a automedicação. E cuidado com <strong>suplementos</strong> em doses altas sem acompanhamento.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Uma forma simples de acompanhar a hidratação é olhar a cor da urina: <strong>amarelo-claro</strong> costuma indicar boa hidratação, e <strong>amarelo-escuro</strong>, falta de água. Alguns alimentos e vitaminas também mudam a cor.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Excreção</strong> elimina resíduos do <strong>metabolismo</strong>. Fezes são restos <strong>não absorvidos</strong>.</li>
+      <li><strong>Fígado</strong> produz a ureia; <strong>rins</strong> a eliminam.</li>
+      <li><strong>Néfron</strong>: glomérulo e cápsula, túbulo proximal, alça de Henle, túbulo distal e ducto coletor.</li>
+      <li>Etapas: <strong>filtração</strong>, <strong>reabsorção</strong> e <strong>secreção</strong>.</li>
+      <li><strong>Glicose e proteínas</strong> não aparecem na urina normal.</li>
+      <li><strong>ADH</strong>: reabsorve <strong>água</strong>. <strong>Aldosterona</strong>: reabsorve <strong>sódio</strong>.</li>
+      <li>Pouca água: mais ADH, urina pouca e escura.</li>
+      <li><strong>Amônia</strong>: peixes ósseos. <strong>Ureia</strong>: mamíferos. <strong>Ácido úrico</strong>: insetos, aves e maioria dos répteis.</li>
+      <li><strong>Hipertensão</strong> e <strong>diabetes</strong> são as principais causas de doença renal crônica.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>A ureia presente na urina humana é produzida</p>
+    <ol><li>a) nos rins, a partir da glicose.</li><li>b) no intestino, a partir das fibras.</li><li>c) na bexiga, a partir do sal.</li><li>d) no fígado, a partir da amônia.</li><li>e) nos pulmões, a partir do CO₂.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Em uma pessoa saudável, o componente que está no filtrado do glomérulo, mas não na urina, é</p>
+    <ol><li>a) a ureia.</li><li>b) a glicose.</li><li>c) a água.</li><li>d) a hemácia.</li><li>e) o sódio.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Um exame mostrou grande quantidade de proteínas na urina. O problema mais provável está</p>
+    <ol class="longas"><li>a) na uretra, que deveria reabsorver proteínas.</li><li>b) no ureter, que produz proteínas em excesso.</li><li>c) na bexiga, que deveria digerir as proteínas.</li><li>d) no glomérulo, que deveria reter as proteínas no sangue.</li><li>e) no ducto coletor, que filtra o sangue.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Depois de jogar bola por duas horas ao sol e beber pouca água, é esperado que uma pessoa tenha</p>
+    <ol class="longas"><li>a) menos ADH no sangue e urina com glicose.</li><li>b) mais ADH no sangue e urina abundante e clara.</li><li>c) mais ADH no sangue e urina em pequeno volume e concentrada.</li><li>d) nenhuma mudança no ADH ou na urina.</li><li>e) menos ADH no sangue e urina em grande volume.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>O consumo de bebida alcoólica aumenta o volume de urina porque o álcool</p>
+    <ol class="longas"><li>a) aumenta a produção de aldosterona.</li><li>b) reduz a liberação de ADH e, com isso, a reabsorção de água.</li><li>c) transforma a ureia em água.</li><li>d) bloqueia a filtração no glomérulo.</li><li>e) aumenta a reabsorção de água no ducto coletor.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Um náufrago não deve beber água do mar porque</p>
+    <ol class="longas"><li>a) a água do mar destrói o ADH.</li><li>b) a água do mar não é absorvida pelo intestino em nenhuma situação.</li><li>c) o corpo gasta mais água para eliminar o sal do que a quantidade ingerida.</li><li>d) o sal impede a filtração do sangue no fígado.</li><li>e) o sal transforma a ureia em amônia.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>As aves eliminam ácido úrico. Uma vantagem dessa excreta para animais terrestres que põem ovos com casca é</p>
+    <ol class="longas"><li>a) o uso como fonte de oxigênio.</li><li>b) a alta solubilidade, que exige muita água.</li><li>c) a produção de energia para o embrião.</li><li>d) a toxicidade maior que a da amônia.</li><li>e) a baixa toxicidade e a pouca água necessária para eliminá-la.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Um peixe ósseo de água doce vive em um meio menos concentrado do que o seu corpo. Para manter o equilíbrio, ele</p>
+    <ol class="longas"><li>a) elimina muita urina diluída e absorve sais pelas brânquias.</li><li>b) bebe muita água e elimina pouca urina.</li><li>c) perde água por osmose e elimina sais pelas brânquias.</li><li>d) elimina ácido úrico sólido.</li><li>e) não produz urina.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Na hemodiálise, a ureia passa do sangue para o líquido do aparelho porque</p>
+    <ol class="longas"><li>a) o líquido do aparelho tem mais ureia que o sangue.</li><li>b) o aparelho destrói a ureia dentro do sangue.</li><li>c) a membrana a transporta com gasto de ATP.</li><li>d) as hemácias empurram a ureia para fora.</li><li>e) sua concentração é maior no sangue, e ela se difunde pela membrana.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Uma pessoa urina muitos litros por dia. A urina é muito diluída e não tem glicose. A hipótese mais coerente é</p>
+    <ol class="longas"><li>a) falta de ADH ou falta de resposta dos rins a ele.</li><li>b) excesso de aldosterona no sangue.</li><li>c) excesso de proteínas na alimentação.</li><li>d) falta de insulina, com glicose alta no sangue.</li><li>e) excesso de ADH no sangue.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Descreva as três etapas da formação da urina e indique uma substância envolvida em cada uma.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Por que uma pessoa com hipertensão costuma ser orientada a reduzir o sal? Relacione sódio, água e volume de sangue.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+      <div class="item"><strong>1. D.</strong> O fígado converte a amônia, que vem dos aminoácidos, em ureia. Os rins apenas a eliminam.</div>
+      <div class="item"><strong>2. B.</strong> A glicose é filtrada e totalmente reabsorvida no túbulo proximal. Hemácias nem chegam a ser filtradas.</div>
+      <div class="item"><strong>3. D.</strong> O filtro do glomérulo normalmente impede a passagem de proteínas grandes. Se elas aparecem na urina, ele pode estar lesado.</div>
+      <div class="item"><strong>4. C.</strong> A perda de água concentra o sangue. O hipotálamo aumenta o ADH, e o rim poupa água.</div>
+      <div class="item"><strong>5. B.</strong> Com menos ADH, os ductos coletores ficam menos permeáveis, e mais água sai na urina.</div>
+      <div class="item"><strong>6. C.</strong> A água do mar é mais concentrada do que a urina humana. O resultado é a desidratação.</div>
+      <div class="item"><strong>7. E.</strong> O ácido úrico é pouco solúvel e pouco tóxico. O embrião pode armazená-lo dentro do ovo.</div>
+      <div class="item"><strong>8. A.</strong> A água entra por osmose. Ele elimina o excesso em urina diluída e recupera sais pelas brânquias.</div>
+      <div class="item"><strong>9. E.</strong> É difusão: do meio mais concentrado (sangue) para o menos concentrado (dialisato, sem ureia).</div>
+      <div class="item"><strong>10. A.</strong> É o quadro do diabetes insípido. No diabetes mellitus descompensado, haveria glicose na urina.</div>
+      <div class="item"><strong>11. </strong> Filtração: água, glicose, ureia e sais passam do glomérulo para a cápsula. Reabsorção: glicose, aminoácidos, água e sais voltam ao sangue. Secreção: o túbulo retira do sangue substâncias como H⁺, potássio ou restos de medicamentos.</div>
+      <div class="item"><strong>12. </strong> O excesso de sódio faz o corpo reter água, o que aumenta o volume de sangue e a pressão nas artérias. A pressão alta lesa os vasos, inclusive os glomérulos, e pode levar à doença renal crônica.</div>
+  </div>
+</section>
+</body></html>

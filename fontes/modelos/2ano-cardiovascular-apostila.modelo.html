@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Sistema cardiovascular · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:coracao}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:46pt">Coração</h1>
+    <div class="barra">Bomba, vasos e pressão</div>
+    <p class="sub">As câmaras do coração, a pequena e a grande circulação, os vasos, os batimentos, a pressão arterial, a circulação nos animais e a prevenção de doenças.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O coração por dentro</li>
+    <li>A circulação dupla</li>
+    <li>Os vasos sanguíneos</li>
+    <li>Batimentos e pressão arterial</li>
+    <li>Circulação nos outros animais</li>
+    <li>Coração saudável</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>A composição do sangue (plasma, hemácias, leucócitos e plaquetas) está na apostila <em>Sangue e tecido hematopoético</em>, do 1º ano. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O coração por dentro</h2></div>
+  <p>O sistema cardiovascular leva a todas as células oxigênio, nutrientes, hormônios e células de defesa, recolhe gás carbônico e outras excretas e distribui calor. Ele é formado pelo <strong>coração</strong>, pelos <strong>vasos</strong> e pelo <strong>sangue</strong>.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:coracao}}</div>
+    <div class="leg"><strong>Coração.</strong> Quatro câmaras. Nas figuras, o lado direito do corpo aparece à esquerda de quem olha, porque a pessoa está de frente para nós.</div>
+  </div>
+  <p>O coração é feito principalmente de <strong>músculo estriado cardíaco</strong>, o <strong>miocárdio</strong>, e tem quatro câmaras:</p>
+  <table><thead><tr><th style="width:28%">Câmara</th><th>Recebe sangue de</th><th>Manda sangue para</th></tr></thead><tbody>
+      <tr><td><strong>Átrio direito</strong></td><td><strong>Veias cavas</strong> (corpo)</td><td>Ventrículo direito</td></tr>
+      <tr><td><strong>Ventrículo direito</strong></td><td>Átrio direito</td><td><strong>Artéria pulmonar</strong> (pulmões)</td></tr>
+      <tr><td><strong>Átrio esquerdo</strong></td><td><strong>Veias pulmonares</strong> (pulmões)</td><td>Ventrículo esquerdo</td></tr>
+      <tr><td><strong>Ventrículo esquerdo</strong></td><td>Átrio esquerdo</td><td><strong>Artéria aorta</strong> (corpo)</td></tr>
+    </tbody></table>
+  <p>O lado <strong>direito</strong> trabalha com sangue <strong>pobre em O₂</strong>. O lado <strong>esquerdo</strong>, com sangue <strong>rico em O₂</strong>. Um septo separa os dois lados, e o sangue não se mistura.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A parede do <strong>ventrículo esquerdo</strong> é a mais grossa. Ele precisa bombear o sangue para o corpo inteiro, enquanto o direito bombeia só até os pulmões, que ficam ao lado.</p>
+  </div>
+  <h3>Valvas: portas de sentido único</h3>
+  <p>As <strong>valvas</strong> impedem que o sangue volte. Entre átrio e ventrículo direitos fica a <strong>tricúspide</strong>. Entre átrio e ventrículo esquerdos fica a <strong>mitral</strong> (bicúspide). Na saída dos ventrículos ficam a <strong>pulmonar</strong> e a <strong>aórtica</strong>.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O som do coração, "tum-tá", vem do <strong>fechamento das valvas</strong>. O "tum" é o fechamento da tricúspide e da mitral. O "tá" é o fechamento da pulmonar e da aórtica. Um ruído extra chama-se <strong>sopro</strong>, e muitos sopros são inofensivos.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>A circulação dupla</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:circulacao}}</div>
+    <div class="leg"><strong>Circulação dupla.</strong> O sangue passa duas vezes pelo coração em cada volta completa.</div>
+  </div>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Pequena circulação (pulmonar)</h4><ol><li>Sai do <strong>ventrículo direito</strong>.</li><li>Vai pela <strong>artéria pulmonar</strong>, pobre em O₂.</li><li>Nos pulmões ocorre a <strong>hematose</strong>.</li><li>Volta pelas <strong>veias pulmonares</strong>, rico em O₂.</li><li>Chega ao <strong>átrio esquerdo</strong>.</li></ol></div>
+    <div class="ciclo g"><h4>Grande circulação (sistêmica)</h4><ol><li>Sai do <strong>ventrículo esquerdo</strong>.</li><li>Vai pela <strong>aorta</strong>, rico em O₂.</li><li>Nos tecidos, entrega O₂ e recebe CO₂.</li><li>Volta pelas <strong>veias cavas</strong>, pobre em O₂.</li><li>Chega ao <strong>átrio direito</strong>.</li></ol></div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>"Artéria leva sangue arterial" está <strong>errado</strong>. <strong>Artéria</strong> é o vaso que <strong>sai</strong> do coração, e <strong>veia</strong> é o que <strong>chega</strong>. A <strong>artéria pulmonar</strong> leva sangue <strong>venoso</strong> (pobre em O₂), e as <strong>veias pulmonares</strong> trazem sangue <strong>arterial</strong> (rico em O₂).</p>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Sangue venoso <strong>não é azul</strong>. É vermelho mais escuro. As veias parecem azuladas por causa da forma como a luz atravessa a pele.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Os vasos sanguíneos</h2></div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:vasos}}</div>
+    <div class="leg"><strong>Artéria, veia e capilares.</strong> A artéria tem parede grossa. A veia tem parede fina e luz mais larga. O capilar liga as duas.</div>
+  </div>
+  <table><thead><tr><th style="width:22%">Vaso</th><th>Estrutura</th><th>Função</th></tr></thead><tbody>
+      <tr><td><strong>Artérias</strong></td><td>Parede grossa, com músculo liso e fibras elásticas</td><td>Levam o sangue sob <strong>alta pressão</strong></td></tr>
+      <tr><td><strong>Capilares</strong></td><td>Uma só camada de células, o endotélio</td><td><strong>Trocas</strong> de gases, nutrientes e excretas</td></tr>
+      <tr><td><strong>Veias</strong></td><td>Parede mais fina, com <strong>válvulas</strong> em muitas delas</td><td>Trazem o sangue sob baixa pressão</td></tr>
+    </tbody></table>
+  <h3>Como o sangue sobe pelas pernas?</h3>
+  <p>As <strong>válvulas</strong> das veias impedem que o sangue desça, e a <strong>contração dos músculos</strong> da perna aperta as veias e empurra o sangue para cima. Por isso a panturrilha é chamada de "segundo coração". Quando as válvulas falham, o sangue se acumula e surgem as <strong>varizes</strong>.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Em viagens longas, levantar e mexer as pernas ajuda a circulação e reduz o risco de <strong>trombose</strong>.</p>
+  </div>
+  <h3>Sistema linfático</h3>
+  <p>Parte do líquido do sangue sai dos capilares e banha as células. O que não volta aos capilares entra nos <strong>vasos linfáticos</strong> e passa a se chamar <strong>linfa</strong>. Ela atravessa os <strong>linfonodos</strong>, onde há muitas células de defesa, e retorna ao sangue perto do coração.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O acúmulo de líquido nos tecidos chama-se <strong>edema</strong> (inchaço). Na <strong>filariose linfática</strong>, vermes nos vasos linfáticos podem causar um edema crônico, a <strong>elefantíase</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Batimentos e pressão arterial</h2></div>
+  <p>O coração bate sozinho. Um grupo de células do átrio direito, o <strong>nó sinoatrial</strong> (marca-passo natural), gera o impulso elétrico que se espalha pelo músculo.</p>
+  <table><thead><tr><th style="width:22%">Fase</th><th>O que acontece</th></tr></thead><tbody>
+      <tr><td><strong>Sístole</strong></td><td><strong>Contração</strong>: o sangue é expulso da câmara</td></tr>
+      <tr><td><strong>Diástole</strong></td><td><strong>Relaxamento</strong>: a câmara se enche de sangue</td></tr>
+    </tbody></table>
+  <p>O <strong>sistema nervoso autônomo</strong> ajusta o ritmo. A divisão <strong>simpática</strong> (e a adrenalina) <strong>acelera</strong> o coração. A <strong>parassimpática</strong> o <strong>desacelera</strong>. Em repouso, um adulto costuma ter de <strong>60 a 100</strong> batimentos por minuto. Atletas podem ter menos.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:pressao}}</div>
+    <div class="leg"><strong>Pressão arterial.</strong> O valor maior é medido na sístole, e o menor, na diástole.</div>
+  </div>
+  <p>A <strong>pressão arterial</strong> é a força do sangue contra a parede das artérias. Ela é medida em milímetros de mercúrio (mmHg). O valor <strong>120 por 80</strong> significa pressão máxima (<strong>sistólica</strong>) de 120 e mínima (<strong>diastólica</strong>) de 80. No dia a dia, diz-se "12 por 8".</p>
+  <table><thead><tr><th style="width:34%">Situação</th><th>Efeito sobre a pressão</th></tr></thead><tbody>
+      <tr><td><strong>Mais volume de sangue (excesso de sal, retenção de água)</strong></td><td>Aumenta</td></tr>
+      <tr><td><strong>Vasos contraídos (vasoconstrição)</strong></td><td>Aumenta</td></tr>
+      <tr><td><strong>Vasos dilatados (vasodilatação)</strong></td><td>Diminui</td></tr>
+      <tr><td><strong>Perda de sangue ou desidratação</strong></td><td>Diminui</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Pressão igual ou maior que <strong>140 por 90 mmHg</strong>, medida mais de uma vez e em condições corretas, é o valor usado para o diagnóstico de <strong>hipertensão</strong>. Na maioria das vezes ela <strong>não dá sintomas</strong>. Por isso é preciso medir.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Circulação nos outros animais</h2></div>
+  <p>Poríferos, cnidários e platelmintos <strong>não têm</strong> sistema circulatório. As substâncias se distribuem por difusão. Nos demais grupos, há dois modelos:</p>
+  <table><thead><tr><th style="width:22%">Tipo</th><th>Como é</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Aberta (lacunar)</strong></td><td>O líquido (hemolinfa) sai dos vasos e banha os órgãos. É mais lenta</td><td>Artrópodes e a maioria dos moluscos</td></tr>
+      <tr><td><strong>Fechada</strong></td><td>O sangue circula sempre dentro de vasos. É mais rápida</td><td>Anelídeos, cefalópodes (polvo, lula) e vertebrados</td></tr>
+    </tbody></table>
+  <div class="fig">
+    <div class="arte verde">{{svg:aberta}}</div>
+    <div class="leg"><strong>Circulação aberta.</strong> O coração do inseto lança a hemolinfa em cavidades do corpo, as lacunas.</div>
+  </div>
+  <table><thead><tr><th style="width:22%">Vertebrado</th><th>Câmaras do coração</th><th>Tipo de circulação</th></tr></thead><tbody>
+      <tr><td><strong>Peixes</strong></td><td>2 (um átrio, um ventrículo)</td><td><strong>Simples</strong>: o sangue passa uma vez pelo coração</td></tr>
+      <tr><td><strong>Anfíbios</strong></td><td>3 (dois átrios, um ventrículo)</td><td>Dupla e <strong>incompleta</strong>: há alguma mistura</td></tr>
+      <tr><td><strong>Maioria dos répteis</strong></td><td>3, com ventrículo parcialmente dividido</td><td>Dupla e <strong>incompleta</strong></td></tr>
+      <tr><td><strong>Crocodilianos</strong></td><td>4</td><td>Dupla. Pode haver mistura fora do coração</td></tr>
+      <tr><td><strong>Aves e mamíferos</strong></td><td>4</td><td>Dupla e <strong>completa</strong>: sem mistura</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A circulação dupla e completa entrega muito oxigênio aos tecidos. Isso permite um metabolismo alto e ajuda a explicar por que aves e mamíferos são <strong>endotérmicos</strong>: produzem calor suficiente para manter a temperatura do corpo.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Coração saudável</h2></div>
+  <p>As doenças do aparelho circulatório são a <strong>principal causa de morte</strong> no Brasil. Foram cerca de <strong>399 mil</strong> mortes em 2024.</p>
+  <table><thead><tr><th style="width:24%">Problema</th><th>O que acontece</th><th>Sinais</th></tr></thead><tbody>
+      <tr><td><strong>Aterosclerose</strong></td><td>Placas de gordura e células endurecem e estreitam as artérias</td><td>Silenciosa por anos</td></tr>
+      <tr><td><strong>Infarto</strong></td><td>Uma artéria <strong>coronária</strong> é obstruída e parte do músculo cardíaco morre</td><td>Dor ou aperto no peito, que pode ir para braço, costas ou mandíbula, suor frio, falta de ar</td></tr>
+      <tr><td><strong>AVC</strong></td><td>Um vaso do <strong>encéfalo</strong> entope (isquêmico) ou se rompe (hemorrágico)</td><td>Boca torta, fraqueza de um lado do corpo, fala enrolada</td></tr>
+      <tr><td><strong>Hipertensão</strong></td><td>Pressão alta constante, que lesa vasos, coração e rins</td><td>Em geral, nenhum</td></tr>
+    </tbody></table>
+  <div class="fig">
+    <div class="arte laranja">{{svg:infarto}}</div>
+    <div class="leg"><strong>Infarto.</strong> A obstrução de uma artéria coronária deixa uma área do miocárdio sem oxigênio.</div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Suspeita de AVC? Use <strong>SAMU</strong>: <strong>S</strong>orria (a boca entorta?), <strong>A</strong>brace (um braço cai?), <strong>M</strong>úsica (a fala sai enrolada?), <strong>U</strong>rgente: ligue <strong>192</strong>. Cada minuto conta, tanto no AVC quanto no infarto.</p>
+  </div>
+  <h3>Parada cardíaca</h3>
+  <ol class="etapas">
+    <li>Verifique se o local é seguro e se a pessoa <strong>não responde e não respira</strong> normalmente.</li>
+    <li>Ligue <strong>192</strong> e peça um <strong>desfibrilador</strong> (DEA).</li>
+    <li>Comprima <strong>forte e rápido</strong> o centro do peito, de <strong>100 a 120</strong> vezes por minuto, a cerca de <strong>5 centímetros</strong> de profundidade no adulto.</li>
+    <li>Não pare até o socorro chegar ou a pessoa reagir.</li>
+  </ol>
+  <h3>O que protege</h3>
+  <ul class="marcadores">
+    <li>Não fumar e evitar bebidas alcoólicas.</li>
+    <li>Atividade física regular e sono adequado.</li>
+    <li>Menos sal e menos ultraprocessados; mais frutas, verduras e feijão.</li>
+    <li>Medir a pressão, a glicose e o colesterol conforme a orientação da unidade de saúde.</li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O corpo precisa de <strong>colesterol</strong> para formar membranas e hormônios. O problema é o excesso de <strong>LDL</strong>, que favorece as placas nas artérias. O <strong>HDL</strong> ajuda a levar o colesterol de volta ao fígado.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li>Lado <strong>direito</strong>: sangue pobre em O₂. Lado <strong>esquerdo</strong>: sangue rico em O₂.</li>
+      <li><strong>Pequena circulação</strong>: coração, pulmões, coração. <strong>Grande</strong>: coração, corpo, coração.</li>
+      <li><strong>Artéria sai</strong> do coração, <strong>veia chega</strong>. A artéria pulmonar leva sangue pobre em O₂.</li>
+      <li><strong>Capilares</strong> fazem as trocas. <strong>Válvulas</strong> ajudam o retorno pelas veias.</li>
+      <li><strong>Sístole</strong>: contração. <strong>Diástole</strong>: relaxamento.</li>
+      <li>O <strong>nó sinoatrial</strong> marca o ritmo. Simpático acelera, parassimpático desacelera.</li>
+      <li>Circulação <strong>aberta</strong>: artrópodes e maioria dos moluscos. <strong>Fechada</strong>: anelídeos, cefalópodes e vertebrados.</li>
+      <li>Peixes: circulação <strong>simples</strong>. Aves e mamíferos: <strong>dupla e completa</strong>.</li>
+      <li>Infarto e AVC são emergências: ligue <strong>192</strong>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>O sangue que chega ao átrio direito pelas veias cavas segue, em ordem, para</p>
+    <ol class="longas"><li>a) artéria aorta, pulmões, ventrículo direito e corpo.</li><li>b) veias pulmonares, pulmões, artéria pulmonar e átrio direito.</li><li>c) ventrículo direito, artéria pulmonar, pulmões e veias pulmonares.</li><li>d) átrio esquerdo, ventrículo direito, aorta e pulmões.</li><li>e) ventrículo esquerdo, aorta, corpo e veias cavas.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>A artéria pulmonar é diferente da maioria das artérias porque transporta sangue</p>
+    <ol class="longas"><li>a) pobre em oxigênio, do coração para os pulmões.</li><li>b) rico em oxigênio, do coração para o corpo.</li><li>c) rico em oxigênio, dos pulmões para o coração.</li><li>d) misturado, do fígado para o coração.</li><li>e) pobre em oxigênio, do corpo para o coração.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>A parede do ventrículo esquerdo é mais espessa que a do direito porque o esquerdo</p>
+    <ol class="longas"><li>a) bombeia o sangue apenas para os pulmões.</li><li>b) produz as hemácias do sangue.</li><li>c) armazena o oxigênio usado pelo coração.</li><li>d) bombeia o sangue para todo o corpo, sob maior pressão.</li><li>e) recebe sangue diretamente das veias cavas.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Em um capilar, a parede formada por uma única camada de células é uma vantagem porque</p>
+    <ol class="longas"><li>a) produz hormônios digestivos.</li><li>b) impede a passagem de oxigênio.</li><li>c) bombeia o sangue de volta ao coração.</li><li>d) suporta a pressão mais alta do corpo.</li><li>e) facilita as trocas entre o sangue e os tecidos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Uma pessoa que trabalha muitas horas em pé, parada, pode ter as pernas inchadas. Caminhar ajuda porque</p>
+    <ol class="longas"><li>a) a contração dos músculos comprime as veias e empurra o sangue para cima.</li><li>b) os músculos passam a produzir sangue novo.</li><li>c) as válvulas das veias deixam de funcionar.</li><li>d) o coração para de receber sangue das pernas.</li><li>e) as artérias das pernas se transformam em veias.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Quando se diz que a pressão de alguém é "12 por 8", os números indicam, respectivamente, a pressão nas artérias durante</p>
+    <ol><li>a) a pequena e a grande circulação.</li><li>b) a sístole e a diástole dos ventrículos.</li><li>c) a inspiração e a expiração.</li><li>d) a diástole e a sístole dos ventrículos.</li><li>e) o sono e a atividade física.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Antes de uma prova, um estudante percebe o coração acelerado. Isso se deve à ação</p>
+    <ol class="longas"><li>a) da insulina liberada pelo pâncreas.</li><li>b) do sistema nervoso parassimpático.</li><li>c) da bile lançada no sangue.</li><li>d) da melatonina liberada à noite.</li><li>e) do sistema nervoso simpático e da adrenalina.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Um coração com dois átrios e um ventrículo, em que ocorre alguma mistura de sangue, é típico de</p>
+    <ol><li>a) aves.</li><li>b) insetos.</li><li>c) anfíbios.</li><li>d) mamíferos.</li><li>e) peixes.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Na circulação aberta dos insetos,</p>
+    <ol class="longas"><li>a) não existe coração nem líquido circulante.</li><li>b) o coração tem quatro câmaras.</li><li>c) a hemolinfa transporta a maior parte do oxigênio.</li><li>d) a hemolinfa sai dos vasos e banha diretamente os órgãos.</li><li>e) o sangue nunca sai de dentro dos vasos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Durante uma aula, a professora percebe que um colega está com a boca torta, fala enrolada e sem força em um braço. A conduta correta é</p>
+    <ol class="longas"><li>a) dar aspirina e água com açúcar.</li><li>b) ligar imediatamente para o 192, pois pode ser um AVC.</li><li>c) fazer compressões no peito, mesmo com a pessoa acordada.</li><li>d) esperar uma hora para ver se melhora.</li><li>e) levar a pessoa para casa para dormir.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Explique por que a circulação dupla e completa favorece o metabolismo alto de aves e mamíferos.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Uma pessoa de 40 anos, fumante e sedentária, descobriu que tem pressão de 150 por 95 mmHg em várias medições, mas diz que não vai se tratar porque "não sente nada". Que argumentos você usaria para convencê-la?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+      <div class="item"><strong>1. C.</strong> É o início da pequena circulação. Depois dos pulmões, o sangue volta pelas veias pulmonares ao átrio esquerdo.</div>
+      <div class="item"><strong>2. A.</strong> Ela é artéria porque sai do coração. O sangue que leva é venoso, pois ainda passará pela hematose.</div>
+      <div class="item"><strong>3. D.</strong> A grande circulação é mais longa e oferece mais resistência. É preciso mais força e, portanto, mais músculo.</div>
+      <div class="item"><strong>4. E.</strong> A distância pequena favorece a difusão. Quem suporta a pressão alta são as artérias.</div>
+      <div class="item"><strong>5. A.</strong> A bomba muscular, junto com as válvulas, favorece o retorno do sangue ao coração.</div>
+      <div class="item"><strong>6. B.</strong> 120 mmHg é a pressão sistólica (contração), e 80 mmHg, a diastólica (relaxamento).</div>
+      <div class="item"><strong>7. E.</strong> Em situações de estresse, o simpático e a adrenalina aceleram os batimentos. O parassimpático faz o contrário.</div>
+      <div class="item"><strong>8. C.</strong> Peixes têm duas câmaras. Aves e mamíferos têm quatro. Insetos têm circulação aberta.</div>
+      <div class="item"><strong>9. D.</strong> A hemolinfa circula pelas lacunas. O oxigênio chega às células pelas traqueias.</div>
+      <div class="item"><strong>10. B.</strong> Os três sinais sugerem AVC. O tratamento depende da rapidez. Não se deve dar aspirina, porque o AVC pode ser hemorrágico.</div>
+      <div class="item"><strong>11. </strong> O sangue rico em O₂ não se mistura com o pobre em O₂ e é bombeado duas vezes, chegando aos tecidos com alta pressão. As células recebem muito oxigênio, fazem mais respiração celular e liberam mais calor, o que ajuda a manter a temperatura do corpo.</div>
+      <div class="item"><strong>12. </strong> A hipertensão costuma ser silenciosa, mas lesa artérias, coração, encéfalo e rins e aumenta o risco de infarto, AVC e doença renal. Parar de fumar, reduzir o sal, praticar atividade física e seguir o tratamento indicado diminuem esse risco.</div>
+  </div>
+</section>
+</body></html>

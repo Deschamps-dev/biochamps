@@ -1,0 +1,281 @@
+{
+ "nome": "2ano-sus-vacinas-slides",
+ "titulo": "SUS, vacinas e promoção da saúde",
+ "serie": "2º ano",
+ "tema": "sus-vacinas",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "SUS e vacinas",
+   "sub": "Direito, prevenção e cuidado",
+   "svg": "escudo",
+   "tam": 90,
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Biologia Total (Jubilut); Ministério da Saúde, Calendário Nacional de Vacinação 2026 (adolescentes e jovens); Constituição Federal; leis 8.080 e 8.142/1990; Lei Complementar 141/2012."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Conceito",
+   "titulo": "O que é saúde?",
+   "svg": "praca",
+   "legenda": "Ambiente saudável",
+   "itens": [
+    "Bem-estar **físico, mental e social**",
+    "**Promoção**: melhora as condições de vida",
+    "**Prevenção**: evita doenças específicas",
+    "Renda, moradia e estudo também contam"
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Biologia Total (Jubilut); Ministério da Saúde, Calendário Nacional de Vacinação 2026 (adolescentes e jovens); Constituição Federal; leis 8.080 e 8.142/1990; Lei Complementar 141/2012."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Prevenção",
+   "titulo": "Três níveis",
+   "cab": [
+    "Nível",
+    "Objetivo",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Primária",
+     "Evitar a doença",
+     "Vacina"
+    ],
+    [
+     "Secundária",
+     "Descobrir cedo",
+     "Exame preventivo"
+    ],
+    [
+     "Terciária",
+     "Reabilitar",
+     "Fisioterapia após AVC"
+    ]
+   ],
+   "larg": [
+    0.24,
+    0.4,
+    0.36
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Biologia Total (Jubilut); Ministério da Saúde, Calendário Nacional de Vacinação 2026 (adolescentes e jovens); Constituição Federal; leis 8.080 e 8.142/1990; Lei Complementar 141/2012."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Imunidade",
+   "titulo": "As linhas de defesa",
+   "cards": [
+    {
+     "t": "Barreiras",
+     "txt": "Pele, muco e ácido do estômago.",
+     "svg": "escudo"
+    },
+    {
+     "t": "Inata",
+     "txt": "Rápida e não específica. Neutrófilos e macrófagos.",
+     "svg": "grupo"
+    },
+    {
+     "t": "Adaptativa",
+     "txt": "Específica e com memória. Linfócitos B e T.",
+     "svg": "anticorpo",
+     "dest": true
+    }
+   ],
+   "cols": 3,
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Biologia Total (Jubilut); Ministério da Saúde, Calendário Nacional de Vacinação 2026 (adolescentes e jovens); Constituição Federal; leis 8.080 e 8.142/1990; Lei Complementar 141/2012."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Imunidade",
+   "titulo": "Como surge a memória",
+   "passos": [
+    [
+     "Antígeno",
+     "Entra no corpo"
+    ],
+    [
+     "Linfócito T",
+     "Coordena a resposta"
+    ],
+    [
+     "Linfócito B",
+     "Origina plasmócitos"
+    ],
+    [
+     "Anticorpos",
+     "Ligam-se ao antígeno"
+    ],
+    [
+     "Memória",
+     "Pronta para a próxima vez"
+    ]
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Biologia Total (Jubilut); Ministério da Saúde, Calendário Nacional de Vacinação 2026 (adolescentes e jovens); Constituição Federal; leis 8.080 e 8.142/1990; Lei Complementar 141/2012."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Imunização",
+   "titulo": "Vacina ou soro?",
+   "cab": [
+    "Comparação",
+    "Vacina",
+    "Soro"
+   ],
+   "linhas": [
+    [
+     "Contém",
+     "Antígenos",
+     "Anticorpos"
+    ],
+    [
+     "Imunização",
+     "Ativa",
+     "Passiva"
+    ],
+    [
+     "Ação",
+     "Dias ou semanas",
+     "Imediata"
+    ],
+    [
+     "Duração",
+     "Longa, com memória",
+     "Curta"
+    ],
+    [
+     "Uso",
+     "Prevenir",
+     "Tratar"
+    ]
+   ],
+   "larg": [
+    0.26,
+    0.37,
+    0.37
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Biologia Total (Jubilut); Ministério da Saúde, Calendário Nacional de Vacinação 2026 (adolescentes e jovens); Constituição Federal; leis 8.080 e 8.142/1990; Lei Complementar 141/2012."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Imunidade coletiva",
+   "titulo": "Proteger quem não pode",
+   "svg": "grupo",
+   "legenda": "Cadeia interrompida",
+   "itens": [
+    "O agente encontra **poucos suscetíveis**",
+    "Depende da **cobertura vacinal**",
+    "Não vale para o **tétano**",
+    "Sarampo voltou em **2018**"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Biologia Total (Jubilut); Ministério da Saúde, Calendário Nacional de Vacinação 2026 (adolescentes e jovens); Constituição Federal; leis 8.080 e 8.142/1990; Lei Complementar 141/2012."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "PNI",
+   "titulo": "Vacinas do adolescente",
+   "cab": [
+    "Vacina",
+    "Para quem",
+    "Esquema"
+   ],
+   "linhas": [
+    [
+     "HPV",
+     "9 a 14 anos",
+     "Dose única"
+    ],
+    [
+     "Meningocócica ACWY",
+     "11 a 14 anos",
+     "Uma dose"
+    ],
+    [
+     "Dengue",
+     "10 a 14 anos",
+     "Duas doses, 3 meses"
+    ],
+    [
+     "dT",
+     "Todos",
+     "Reforço a cada 10 anos"
+    ]
+   ],
+   "larg": [
+    0.3,
+    0.34,
+    0.36
+   ],
+   "nota": "Calendário Nacional de 2026. Confira a caderneta na unidade de saúde.",
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Biologia Total (Jubilut); Ministério da Saúde, Calendário Nacional de Vacinação 2026 (adolescentes e jovens); Constituição Federal; leis 8.080 e 8.142/1990; Lei Complementar 141/2012."
+  },
+  {
+   "tipo": "cards",
+   "rot": "SUS",
+   "titulo": "Princípios",
+   "cards": [
+    {
+     "t": "Universalidade",
+     "txt": "Atender todas as pessoas.",
+     "svg": "ubs"
+    },
+    {
+     "t": "Equidade",
+     "txt": "Investir mais onde a necessidade é maior.",
+     "svg": "grupo",
+     "dest": true
+    },
+    {
+     "t": "Integralidade",
+     "txt": "Cuidar da pessoa por inteiro.",
+     "svg": "praca"
+    }
+   ],
+   "cols": 3,
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Biologia Total (Jubilut); Ministério da Saúde, Calendário Nacional de Vacinação 2026 (adolescentes e jovens); Constituição Federal; leis 8.080 e 8.142/1990; Lei Complementar 141/2012."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "SUS",
+   "titulo": "Onde ir?",
+   "cab": [
+    "Situação",
+    "Procure"
+   ],
+   "linhas": [
+    [
+     "Vacina, pré-natal, pressão alta",
+     "UBS"
+    ],
+    [
+     "Febre que não passa, corte, crise de asma",
+     "UPA 24h"
+    ],
+    [
+     "Infarto, AVC, acidente grave",
+     "SAMU 192"
+    ]
+   ],
+   "larg": [
+    0.5,
+    0.5
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Biologia Total (Jubilut); Ministério da Saúde, Calendário Nacional de Vacinação 2026 (adolescentes e jovens); Constituição Federal; leis 8.080 e 8.142/1990; Lei Complementar 141/2012."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "**Vacina** previne, **soro** trata",
+    "Memória: resposta **mais rápida**",
+    "Imunidade **coletiva** protege todos",
+    "**Equidade**: mais a quem precisa mais",
+    "**UBS** é a porta de entrada"
+   ],
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Biologia Total (Jubilut); Ministério da Saúde, Calendário Nacional de Vacinação 2026 (adolescentes e jovens); Constituição Federal; leis 8.080 e 8.142/1990; Lei Complementar 141/2012."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

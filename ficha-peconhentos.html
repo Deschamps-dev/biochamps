@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Peçonhentos em 3D · Fichas interativas · Biochamps | Deschamps Biologia</title>
+  <meta name="description" content="Materiais de Biologia para o ensino médio: apostilas, flashcards, mapas mentais e fichas interativas, de graça. Deschamps Biologia.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#3815E8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css?v=202612181345">
+</head>
+<body data-pagina="ficha" data-secao="fichas.html">
+  <main>
+    <section class="secao ficha">
+      <div class="container">
+        <a href="fichas.html" class="voltar">‹ Fichas</a>
+        <div class="ficha-topo">
+          <span class="deck-chip ficha-chip">2º ano · Saúde coletiva</span>
+          <h1>Peçonhentos em 3D</h1>
+          <p>Observe um escorpião e uma jararaca em 3D, veja como o veneno é injetado, como o soro o neutraliza e o que fazer.</p>
+        </div>
+
+        <div class="f3d">
+          <div class="f3d-palco" id="f3d-palco">
+            <p class="f3d-carregando" id="f3d-carregando">Carregando o modelo 3D...</p>
+            <div class="f3d-info" id="f3d-info" hidden><strong></strong><span></span><button aria-label="Fechar">×</button></div>
+            <span class="f3d-dica">☝ arraste para girar · dois dedos para zoom</span>
+          </div>
+          <div class="f3d-partes" id="f3d-partes" aria-label="Partes do modelo"></div>
+          <div class="f3d-passos">
+            <div class="f3d-pontos" id="f3d-pontos"></div>
+            <h2 id="f3d-passo-titulo"></h2>
+            <p id="f3d-passo-texto"></p>
+            <div class="f3d-nav">
+              <button class="botao secundario" id="f3d-ant">‹ Voltar</button>
+              <button class="botao" id="f3d-prox">Próximo ›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ficha-bloco">
+          <h2><span class="faixa">Pratique</span></h2>
+          <div id="atividades-area"></div>
+        </div>
+
+        <div class="botoes ficha-links">
+          <a class="botao" href="flashcards.html?b=2ano-peconhentos-zoonoses">Flashcards: Animais peçonhentos e zoonoses</a>
+          <a class="botao secundario" href="mapas.html?m=2ano-peconhentos-zoonoses">Mapa mental: Animais peçonhentos e zoonoses</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="application/json" id="atividades">
+  {
+    "ordenar": {
+      "titulo": "Picada de escorpião",
+      "instrucao": "Ordene a conduta correta.",
+      "etapas": [
+        "Afastar a pessoa do animal",
+        "Lavar o local com água e sabão",
+        "Pôr compressa morna para aliviar a dor",
+        "Levar logo ao serviço de saúde",
+        "A equipe avalia se o soro é necessário"
+      ]
+    },
+    "perguntas": [
+      {
+        "p": "Um animal peçonhento",
+        "opcoes": [
+          "injeta o veneno",
+          "só tem veneno na pele",
+          "nunca tem veneno",
+          "é sempre um réptil"
+        ],
+        "certa": 0,
+        "explica": "Presas, ferrões e cerdas injetam o veneno."
+      },
+      {
+        "p": "No acidente com serpente, não se deve",
+        "opcoes": [
+          "fazer torniquete",
+          "lavar com água e sabão",
+          "manter repouso",
+          "procurar o hospital"
+        ],
+        "certa": 0,
+        "explica": "O torniquete aumenta a lesão."
+      },
+      {
+        "p": "O soro antiofídico contém",
+        "opcoes": [
+          "anticorpos prontos",
+          "veneno atenuado",
+          "antibióticos",
+          "células de memória"
+        ],
+        "certa": 0,
+        "explica": "Eles são produzidos por cavalos."
+      },
+      {
+        "p": "O soro para jararaca é o",
+        "opcoes": [
+          "antibotrópico",
+          "anticrotálico",
+          "antielapídico",
+          "antiescorpiônico"
+        ],
+        "certa": 0,
+        "explica": "Bothrops é o gênero das jararacas."
+      }
+    ]
+  }
+  </script>
+  <script type="importmap">
+  { "imports": { "three": "./assets/vendor/three/three.module.min.js", "three/addons/": "./assets/vendor/three/" } }
+  </script>
+  <script src="assets/js/site.js?v=202612181345"></script>
+  <script src="assets/js/fichas/atividades.js?v=202612181345"></script>
+  <script type="module" src="assets/js/fichas/peconhentos.js?v=202612181345"></script>
+</body>
+</html>

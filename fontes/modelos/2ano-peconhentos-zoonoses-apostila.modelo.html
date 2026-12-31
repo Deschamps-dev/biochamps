@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Animais peçonhentos e zoonoses · 2º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:escorpiao}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 2º ano</div>
+    <h1 style="font-size:36pt">Peçonhentos</h1>
+    <div class="barra">Acidentes, soros e zoonoses</div>
+    <p class="sub">Escorpiões, serpentes, aranhas e lagartas, o soro certo, os primeiros socorros, a raiva, a leptospirose e a ideia de Saúde Única.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Peçonhento ou venenoso?</li>
+    <li>Escorpiões e outros artrópodes</li>
+    <li>Serpentes</li>
+    <li>Primeiros socorros e prevenção</li>
+    <li>Zoonoses</li>
+    <li>Saúde Única</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Os grupos de animais foram vistos em <em>Invertebrados</em> e <em>Cordados</em>, no 2º trimestre. A diferença entre vacina e soro está na apostila <em>SUS, vacinas e promoção da saúde</em>. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Peçonhento ou venenoso?</h2></div>
+  <table><thead><tr><th style="width:22%">Tipo</th><th>Tem veneno?</th><th>Injeta?</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Peçonhento</strong></td><td>Sim</td><td><strong>Sim</strong>, com presas, ferrão ou cerdas</td><td>Jararaca, escorpião, abelha, lagarta</td></tr>
+      <tr><td><strong>Venenoso</strong></td><td>Sim</td><td><strong>Não</strong>. O envenenamento é por contato, compressão ou ingestão</td><td>Sapo, baiacu</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Todo animal peçonhento tem veneno, mas nem todo animal com veneno é peçonhento. A diferença está na estrutura que <strong>injeta</strong>.</p>
+  </div>
+  <h3>Quem causa os acidentes no Brasil</h3>
+  <p>De <strong>2010 a 2024</strong>, foram registrados cerca de <strong>3,35 milhões</strong> de acidentes com animais peçonhentos no país.</p>
+  <table><thead><tr><th style="width:24%">Animal</th><th>Parte dos acidentes</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Escorpiões</strong></td><td><strong>55,8%</strong></td><td><em>Tityus serrulatus</em> (amarelo) e <em>Tityus stigmurus</em> (do Nordeste)</td></tr>
+      <tr><td><strong>Aranhas</strong></td><td>14,4%</td><td>Aranha-marrom, armadeira, viúva-negra</td></tr>
+      <tr><td><strong>Serpentes</strong></td><td>13,6%</td><td>Jararaca, cascavel, surucucu, coral-verdadeira</td></tr>
+      <tr><td><strong>Abelhas</strong></td><td>8,0%</td><td>Abelha-africanizada</td></tr>
+      <tr><td><strong>Lagartas</strong></td><td>2,1%</td><td>Taturana do gênero <em>Lonomia</em></td></tr>
+      <tr><td><strong>Outros</strong></td><td>6,1%</td><td>Vespas, formigas, animais aquáticos, não informados</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Quantidade não é gravidade.</strong> Os escorpiões causam mais acidentes, mas as <strong>serpentes</strong> foram o grupo com <strong>mais mortes</strong> no período. O indicador que mostra a gravidade é a <strong>letalidade</strong>.</p>
+  </div>
+  <p>Esses animais <strong>não atacam por maldade</strong>: picam para se defender ou capturar alimento. Eles têm papel ecológico, como o controle de insetos e roedores, e seus venenos já deram origem a <strong>medicamentos</strong>.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O remédio <strong>captopril</strong>, usado contra a pressão alta, foi desenvolvido a partir de estudos com o veneno da <strong>jararaca</strong>, iniciados por pesquisadores brasileiros, como <strong>Sérgio Ferreira</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Escorpiões e outros artrópodes</h2></div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:escorpiao}}</div>
+    <div class="leg"><strong>Escorpião.</strong> O veneno sai pelo ferrão, na ponta da cauda, chamado télson.</div>
+  </div>
+  <p>Os escorpiões são <strong>aracnídeos</strong>: quatro pares de patas, um par de pinças (pedipalpos) e, na ponta da cauda, o <strong>télson</strong>, com o ferrão. Por que há tantos nas cidades?</p>
+  <ul class="marcadores">
+    <li>Escondem-se em <strong>entulho, ralos, esgotos e frestas</strong>.</li>
+    <li>Comem <strong>baratas</strong>, abundantes onde há lixo.</li>
+    <li>As fêmeas de <em>T. serrulatus</em> e <em>T. stigmurus</em> podem se reproduzir <strong>sozinhas</strong>, por <strong>partenogênese</strong>. <strong>Um</strong> animal pode iniciar uma infestação.</li>
+  </ul>
+  <p>Na maioria dos casos, há <strong>dor intensa</strong> e formigamento no local. Em <strong>crianças de até 10 anos</strong> o risco é maior. Sinais de alerta: <strong>vômitos</strong>, suor intenso, agitação, falta de ar.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Inseticida comum não resolve</strong> escorpião e pode fazê-lo sair do esconderijo e aumentar o risco de acidente. O que funciona é tirar abrigo e alimento: limpar, vedar e controlar baratas.</p>
+  </div>
+  <div class="fig">
+    <div class="arte ">{{svg:aranha}}</div>
+    <div class="leg"><strong>Aranhas.</strong> Injetam veneno pelas quelíceras. A maioria das espécies não causa acidentes graves em pessoas.</div>
+  </div>
+  <table><thead><tr><th style="width:24%">Animal</th><th>Onde costuma estar</th><th>O que o veneno provoca</th></tr></thead><tbody>
+      <tr><td><strong>Aranha-marrom (<em>Loxosceles</em>)</strong></td><td>Atrás de quadros, móveis e roupas</td><td>Pouca dor no início; depois, <strong>ferida com necrose</strong></td></tr>
+      <tr><td><strong>Armadeira (<em>Phoneutria</em>)</strong></td><td>Bananeiras, calçados, entulho</td><td><strong>Dor imediata</strong> e forte</td></tr>
+      <tr><td><strong>Viúva-negra (<em>Latrodectus</em>)</strong></td><td>Vegetação, locais secos, objetos parados</td><td>Dor, contrações musculares</td></tr>
+      <tr><td><strong>Lagarta <em>Lonomia</em></strong></td><td>Troncos de árvores, em grupos</td><td>Queimação e, depois, <strong>hemorragias</strong></td></tr>
+      <tr><td><strong>Abelha-africanizada</strong></td><td>Colmeias</td><td><strong>Alergia grave</strong> ou intoxicação por muitas ferroadas</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Falta de ar, inchaço no rosto ou desmaio depois de <strong>uma</strong> ferroada indicam <strong>anafilaxia</strong>, uma alergia grave. Ligue <strong>192</strong> imediatamente.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Serpentes</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:serpente}}</div>
+    <div class="leg"><strong>Fosseta loreal.</strong> Orifício entre o olho e a narina que percebe o calor da presa.</div>
+  </div>
+  <p>A <strong>fosseta loreal</strong> está presente em jararacas, cascavéis e surucucus. A <strong>coral-verdadeira não tem</strong> fosseta e, mesmo assim, é peçonhenta.</p>
+  <table><thead><tr><th style="width:22%">Serpente</th><th>Efeitos do veneno</th><th>Soro</th></tr></thead><tbody>
+      <tr><td><strong>Jararaca (<em>Bothrops</em>)</strong></td><td>Dor, inchaço, sangramento e necrose no local</td><td><strong>Antibotrópico</strong></td></tr>
+      <tr><td><strong>Cascavel (<em>Crotalus</em>)</strong></td><td>Pouca dor local, pálpebras caídas, visão turva, <strong>urina escura</strong></td><td><strong>Anticrotálico</strong></td></tr>
+      <tr><td><strong>Surucucu (<em>Lachesis</em>)</strong></td><td>Parecidos com os da jararaca, com queda de pressão, vômito e diarreia</td><td><strong>Antibotrópico-laquético</strong></td></tr>
+      <tr><td><strong>Coral-verdadeira (<em>Micrurus</em>)</strong></td><td>Pálpebras caídas e <strong>paralisia</strong>, que pode atingir a respiração</td><td><strong>Antielapídico</strong></td></tr>
+    </tbody></table>
+  <p>A <strong>jararaca</strong> é a que mais causa acidentes no Brasil. A <strong>cascavel</strong> tem um <strong>chocalho</strong> na ponta da cauda.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Regras como "cabeça triangular é peçonhenta" <strong>falham</strong>. A coral-verdadeira tem a cabeça arredondada, e a jiboia, que não é peçonhenta, tem a cabeça triangular. Não tente identificar de perto: <strong>afaste-se</strong>.</p>
+  </div>
+  <h3>Como o soro é produzido</h3>
+  <ol class="etapas">
+    <li>Pequenas doses do veneno são aplicadas em um <strong>cavalo</strong>.</li>
+    <li>O sistema imune do cavalo produz <strong>anticorpos</strong>.</li>
+    <li>Parte do sangue é retirada, e o <strong>plasma</strong> com os anticorpos é separado.</li>
+    <li>O plasma é purificado e vira o <strong>soro</strong>.</li>
+  </ol>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O soro é imunização <strong>passiva</strong>: anticorpos prontos, ação rápida, <strong>sem memória</strong>. Quem for picado de novo pode precisar de soro outra vez. Cada soro é <strong>específico</strong> para um grupo de veneno.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Primeiros socorros e prevenção</h2></div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:socorro}}</div>
+    <div class="leg"><strong>Em caso de picada.</strong> Água e sabão, repouso e serviço de saúde. O tempo é importante.</div>
+  </div>
+  <table><thead><tr><th style="width:50%">Faça</th><th>Não faça</th></tr></thead><tbody>
+      <tr><td><strong>Lave o local com água e sabão</strong></td><td><strong>Não amarre</strong> nem faça torniquete</td></tr>
+      <tr><td><strong>Mantenha a pessoa calma, em repouso, com o membro elevado</strong></td><td><strong>Não corte</strong>, não fure e <strong>não chupe</strong> o local</td></tr>
+      <tr><td><strong>Leve logo ao serviço de saúde ou ligue 192</strong></td><td>Não passe café, folhas, pomada, álcool ou querosene</td></tr>
+      <tr><td><strong>Se for seguro, fotografe o animal de longe</strong></td><td>Não tente <strong>capturar</strong> o animal</td></tr>
+      <tr><td><strong>Em picada de escorpião, use compressa morna para aliviar a dor</strong></td><td>Não dê bebida alcoólica nem remédio por conta própria</td></tr>
+    </tbody></table>
+  <p>Em Pernambuco, o <strong>CIATox-PE</strong> orienta de graça, 24 horas por dia: <strong>0800 722 6001</strong>.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Por que não fazer <strong>torniquete</strong>? Ele prende o veneno em um só lugar e corta a circulação. Nos venenos que destroem tecidos, como o da jararaca, isso aumenta a <strong>necrose</strong> e o risco de amputação.</p>
+  </div>
+  <h3>Como prevenir</h3>
+  <ul class="marcadores">
+    <li>Manter quintais e terrenos <strong>limpos</strong>, sem entulho nem lixo.</li>
+    <li><strong>Vedar</strong> ralos, frestas e soleiras de portas e controlar baratas.</li>
+    <li><strong>Sacudir</strong> roupas, toalhas e sapatos antes de usar.</li>
+    <li>Afastar a cama da parede e evitar que lençóis toquem o chão.</li>
+    <li>Usar <strong>botas, perneiras e luvas de couro</strong> no campo e em jardins.</li>
+    <li><strong>Não colocar a mão</strong> em buracos, cupinzeiros e troncos ocos.</li>
+  </ul>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Zoonoses</h2></div>
+  <p><strong>Zoonoses</strong> são doenças ou infecções transmitidas naturalmente entre <strong>animais vertebrados e seres humanos</strong>. A OMS estima que cerca de <strong>60%</strong> das doenças infecciosas humanas conhecidas têm origem animal.</p>
+  <table><thead><tr><th style="width:20%">Zoonose</th><th>Agente</th><th>Animal envolvido</th><th>Prevenção</th></tr></thead><tbody>
+      <tr><td><strong>Raiva</strong></td><td>Vírus</td><td>Cães, gatos, morcegos e outros mamíferos</td><td>Vacinar cães e gatos; vacina após exposição</td></tr>
+      <tr><td><strong>Leptospirose</strong></td><td>Bactéria (<em>Leptospira</em>)</td><td>Ratos, pela <strong>urina</strong></td><td>Evitar água de enchente; controlar ratos</td></tr>
+      <tr><td><strong>Toxoplasmose</strong></td><td>Protozoário (<em>Toxoplasma gondii</em>)</td><td>Gatos e outros felinos, pelas <strong>fezes</strong></td><td>Lavar verduras; cozinhar bem a carne</td></tr>
+      <tr><td><strong>Leishmaniose visceral</strong></td><td>Protozoário (<em>Leishmania</em>)</td><td>Cão, com o <strong>mosquito-palha</strong></td><td>Combater o vetor; limpar quintais</td></tr>
+      <tr><td><strong>Febre amarela silvestre</strong></td><td>Vírus</td><td>Macacos, com <strong>mosquitos</strong></td><td>Vacina</td></tr>
+      <tr><td><strong>Esporotricose</strong></td><td>Fungo (<em>Sporothrix</em>)</td><td>Gatos, por arranhões e mordidas</td><td>Tratar o gato; usar luvas</td></tr>
+      <tr><td><strong>Febre maculosa</strong></td><td>Bactéria (<em>Rickettsia</em>)</td><td>Capivaras e cavalos, com o <strong>carrapato</strong></td><td>Evitar áreas infestadas; retirar carrapatos</td></tr>
+    </tbody></table>
+  <h3>Raiva</h3>
+  <div class="fig">
+    <div class="arte ">{{svg:morcego}}</div>
+    <div class="leg"><strong>Raiva.</strong> Transmitida pela saliva de mamíferos infectados, em geral por mordida, arranhão ou lambida em ferida.</div>
+  </div>
+  <p>O vírus atinge o <strong>sistema nervoso</strong>. Depois dos primeiros sintomas, a doença é <strong>quase sempre fatal</strong>.</p>
+  <ol class="etapas">
+    <li><strong>Lave</strong> o ferimento com água corrente e sabão.</li>
+    <li>Procure <strong>logo</strong> um serviço de saúde, mesmo que o ferimento seja pequeno.</li>
+    <li>A equipe avalia se há indicação de <strong>vacina</strong> e de <strong>soro</strong> antirrábico.</li>
+    <li>Não mate o animal. Se for cão ou gato, ele pode precisar ser <strong>observado por 10 dias</strong>.</li>
+  </ol>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Morcego caído no chão ou voando de dia pode estar doente. <strong>Nunca toque.</strong> Isole o local e avise o serviço de vigilância do município. E não mate morcegos: eles são protegidos por lei, polinizam plantas e comem insetos.</p>
+  </div>
+  <h3>Leptospirose</h3>
+  <div class="fig">
+    <div class="arte verde">{{svg:rato}}</div>
+    <div class="leg"><strong>Leptospirose.</strong> A bactéria sai na urina do rato e se espalha na água da enchente.</div>
+  </div>
+  <p>A bactéria entra pela pele, sobretudo se houver <strong>feridas</strong>, e pelas mucosas. Sinais: <strong>febre</strong>, dor de cabeça e <strong>dor forte nas panturrilhas</strong>; nos casos graves, pele amarelada e problemas nos <strong>rins</strong>. Depois de contato com enchente, procure atendimento se tiver febre e <strong>conte</strong> que esteve na água.</p>
+  <h3>Toxoplasmose sem pânico</h3>
+  <p>O gato elimina o parasita nas fezes por pouco tempo, em geral <strong>uma vez</strong> na vida. A infecção vem mais de <strong>carne malcozida</strong>, verduras mal lavadas e água contaminada. Na <strong>gravidez</strong> é preciso cuidado maior, porque o parasita pode atingir o bebê. Isso <strong>não</strong> é motivo para abandonar o gato.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Macaco não transmite febre amarela para gente.</strong> Ele adoece como nós e serve de <strong>alerta</strong> de que o vírus circula. Quem transmite é o <strong>mosquito</strong>. Matar macacos é crime ambiental e atrapalha a vigilância.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Saúde Única</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:saudeunica}}</div>
+    <div class="leg"><strong>Saúde Única (<em>One Health</em>).</strong> Gente, animais e ambiente: a saúde de um depende da dos outros.</div>
+  </div>
+  <p><strong>Desmatamento</strong>, perda de predadores e mudanças do <strong>clima</strong> aproximam pessoas, animais silvestres e vetores. Exemplos:</p>
+  <ul class="marcadores">
+    <li>Sem serpentes e aves de rapina, aumentam os <strong>roedores</strong>, reservatórios da leptospirose e da hantavirose.</li>
+    <li>Cidades quentes, com lixo e esgoto, favorecem <strong>escorpiões</strong> e baratas.</li>
+    <li>O uso errado de <strong>antibióticos</strong> em pessoas e animais seleciona bactérias resistentes.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Preservar a natureza também é uma medida de <strong>saúde pública</strong>. O ENEM costuma ligar zoonoses a desequilíbrio ecológico.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Vacinar cães e gatos contra a raiva protege as <strong>pessoas</strong>. É a Saúde Única na prática: cuida-se do animal, e toda a comunidade ganha.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Peçonhento</strong> injeta o veneno; <strong>venenoso</strong> não.</li>
+      <li><strong>Escorpiões</strong> causam mais acidentes; <strong>serpentes</strong>, mais mortes.</li>
+      <li><em>Tityus serrulatus</em> e <em>T. stigmurus</em>: reprodução por <strong>partenogênese</strong>.</li>
+      <li>Soros: jararaca <strong>antibotrópico</strong>, cascavel <strong>anticrotálico</strong>, coral <strong>antielapídico</strong>.</li>
+      <li>Picada: <strong>água e sabão, repouso e serviço de saúde</strong>. Sem torniquete, corte ou sucção.</li>
+      <li><strong>CIATox-PE</strong>: 0800 722 6001.</li>
+      <li><strong>Raiva</strong>: saliva de mamíferos; lavar e procurar atendimento <strong>logo</strong>.</li>
+      <li><strong>Leptospirose</strong>: urina de rato na água de enchente.</li>
+      <li><strong>Macaco</strong> é sentinela da febre amarela; o vetor é o <strong>mosquito</strong>.</li>
+      <li><strong>Saúde Única</strong>: gente, animais e ambiente.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>O sapo tem glândulas com veneno na pele, mas não é considerado peçonhento porque</p>
+    <ol><li>a) só produz veneno quando adulto.</li><li>b) não tem estrutura para injetar o veneno.</li><li>c) seu veneno nunca faz mal.</li><li>d) seu veneno vem da alimentação.</li><li>e) é um anfíbio, e não um réptil.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Uma única fêmea de <em>Tityus stigmurus</em> levada em uma caixa pode iniciar uma infestação em outro bairro. Isso é possível porque a espécie</p>
+    <ol><li>a) pode se reproduzir por partenogênese.</li><li>b) é hermafrodita e faz autofecundação.</li><li>c) põe milhares de ovos na água.</li><li>d) sofre metamorfose completa.</li><li>e) se divide ao meio, como a planária.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>De 2010 a 2024, os escorpiões causaram 55,8% dos acidentes, e as serpentes, 13,6%. Mesmo assim, as serpentes causaram mais mortes. Conclui-se que os acidentes com serpentes têm</p>
+    <ol><li>a) maior incidência.</li><li>b) maior prevalência.</li><li>c) mesma letalidade que os de escorpião.</li><li>d) maior letalidade.</li><li>e) menor gravidade.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Um agricultor picado por serpente apresenta inchaço, dor forte e sangramento no local. O animal mais provável e o soro indicado são</p>
+    <ol><li>a) cascavel e soro antibotrópico.</li><li>b) coral-verdadeira e soro anticrotálico.</li><li>c) jararaca e soro antibotrópico.</li><li>d) jiboia e soro antibotrópico.</li><li>e) cascavel e soro antielapídico.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Em um acidente com serpente, amarrar a perna acima da picada é um erro porque</p>
+    <ol class="longas"><li>a) transforma o veneno em outra substância.</li><li>b) impede que o soro seja produzido.</li><li>c) faz o veneno chegar mais rápido ao cérebro.</li><li>d) concentra o veneno e reduz a circulação, o que aumenta a lesão.</li><li>e) aumenta a pressão arterial em todo o corpo.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Uma pessoa que recebeu soro antiescorpiônico há dois anos foi picada de novo. Sobre a proteção, é correto dizer que</p>
+    <ol class="longas"><li>a) ela não tem proteção do primeiro soro, pois os anticorpos já foram eliminados.</li><li>b) o soro anterior vai agir com mais força.</li><li>c) está imune, pois o soro cria memória.</li><li>d) ela não pode mais receber soro.</li><li>e) está imune só contra escorpiões da mesma espécie.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Depois de uma enchente, um morador que limpou a casa descalço teve febre e dor forte nas panturrilhas. A suspeita principal é</p>
+    <ol><li>a) esporotricose.</li><li>b) raiva.</li><li>c) febre amarela.</li><li>d) toxoplasmose.</li><li>e) leptospirose.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Um cachorro desconhecido mordeu uma estudante na rua. A primeira conduta é</p>
+    <ol class="longas"><li>a) matar o cachorro para evitar outros casos.</li><li>b) lavar com água corrente e sabão e procurar logo um serviço de saúde.</li><li>c) fechar bem o ferimento com fita e observar em casa.</li><li>d) esperar surgirem os sintomas da raiva.</li><li>e) passar pó de café no local.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Moradores querem matar macacos após casos de febre amarela na mata. A ideia está errada porque os macacos</p>
+    <ol class="longas"><li>a) produzem a vacina naturalmente.</li><li>b) são os hospedeiros da leptospirose.</li><li>c) transmitem o vírus só pela mordida.</li><li>d) são imunes e destroem o vírus.</li><li>e) adoecem e servem de alerta, enquanto a transmissão é feita por mosquitos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>O desmatamento e a perda de predadores podem aumentar os casos de doenças transmitidas por roedores. A ideia de que saúde humana, animal e ambiental estão ligadas chama-se</p>
+    <ol><li>a) saúde ocupacional.</li><li>b) imunidade coletiva.</li><li>c) Saúde Única.</li><li>d) seleção artificial.</li><li>e) transição demográfica.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Seu bairro teve aumento de acidentes com escorpiões. Proponha três ações para a comunidade e explique por que cada uma funciona.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Explique por que a vacinação de cães e gatos contra a raiva é considerada uma medida de saúde humana.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+      <div class="item"><strong>1. B.</strong> Peçonhentos injetam o veneno com presas, ferrões ou cerdas. No sapo, o envenenamento é passivo.</div>
+      <div class="item"><strong>2. A.</strong> Na partenogênese, óvulos não fecundados originam novos indivíduos. Uma fêmea sozinha basta.</div>
+      <div class="item"><strong>3. D.</strong> Com menos acidentes e mais mortes, a proporção de mortes por acidente é maior. Essa proporção é a letalidade.</div>
+      <div class="item"><strong>4. C.</strong> O veneno da jararaca causa forte reação local. No da cascavel, há pouca dor local e efeitos nos nervos e músculos.</div>
+      <div class="item"><strong>5. D.</strong> Sem circulação, o tecido recebe menos oxigênio e fica em contato prolongado com o veneno, o que favorece a necrose.</div>
+      <div class="item"><strong>6. A.</strong> O soro é imunização passiva. A equipe de saúde avaliará se é necessário aplicá-lo de novo.</div>
+      <div class="item"><strong>7. E.</strong> A urina de ratos contamina a água da enchente. A bactéria entra pela pele, principalmente se houver feridas.</div>
+      <div class="item"><strong>8. B.</strong> Depois dos sintomas, a raiva é quase sempre fatal. A vacina, com ou sem soro, precisa ser avaliada antes.</div>
+      <div class="item"><strong>9. E.</strong> Os macacos são sentinelas. Matá-los é crime e atrasa a descoberta de áreas com o vírus.</div>
+      <div class="item"><strong>10. C.</strong> <em>One Health</em>, ou Saúde Única, orienta ações conjuntas de saúde, meio ambiente e agricultura.</div>
+      <div class="item"><strong>11. </strong> Exemplos: retirar entulho e lixo (elimina abrigo e baratas); vedar ralos e frestas (impede a entrada nas casas); controlar baratas (reduz o alimento); mutirão com a prefeitura e informação sobre primeiros socorros (reduz casos graves). Inseticida comum não é boa solução, pois pode desalojar os animais.</div>
+      <div class="item"><strong>12. </strong> Cães e gatos vivem perto das pessoas e podem transmitir o vírus pela saliva. Vacinados, eles não adoecem e a cadeia de transmissão se interrompe. É um exemplo de Saúde Única.</div>
+  </div>
+</section>
+</body></html>
