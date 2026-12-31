@@ -4526,6 +4526,1168 @@
           "img": "muscular-nervoso/coracao.svg"
         }
       ]
+    },
+    {
+      "id": "2ano-digestorio",
+      "titulo": "Sistema digestório e nutrição",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-digestorio-apostila",
+      "capa": "digestorio/tubo.svg",
+      "descricao": "Nutrientes, órgãos do tubo digestório, enzimas, absorção, hormônios da digestão, digestão comparada e doenças.",
+      "cartoes": [
+        {
+          "f": "Qual é o caminho do alimento no corpo?",
+          "v": "Boca, faringe, esôfago, estômago, intestino delgado, intestino grosso e ânus.",
+          "img": "digestorio/tubo.svg"
+        },
+        {
+          "f": "Qual é a diferença entre digestão mecânica e química?",
+          "v": "A mecânica fragmenta o alimento. A química quebra as moléculas com enzimas.",
+          "img": "digestorio/dentes.svg"
+        },
+        {
+          "f": "O que faz a amilase salivar?",
+          "v": "Inicia a digestão do amido, em pH próximo de 7.",
+          "img": "digestorio/dentes.svg"
+        },
+        {
+          "f": "O que é peristaltismo?",
+          "v": "Ondas de contração do músculo liso que empurram o alimento.",
+          "img": "digestorio/tubo.svg"
+        },
+        {
+          "f": "Para que serve o HCl do estômago?",
+          "v": "Ativa o pepsinogênio, desnatura proteínas e elimina microrganismos.",
+          "img": "digestorio/estomago.svg"
+        },
+        {
+          "f": "O que a pepsina digere?",
+          "v": "Proteínas, em pH próximo de 2.",
+          "img": "digestorio/estomago.svg"
+        },
+        {
+          "f": "Onde a bile é produzida e onde é armazenada?",
+          "v": "Produzida no fígado e armazenada na vesícula biliar.",
+          "img": "digestorio/figado.svg"
+        },
+        {
+          "f": "A bile tem enzimas?",
+          "v": "Não. Ela emulsifica as gorduras e facilita a ação da lipase.",
+          "img": "digestorio/figado.svg"
+        },
+        {
+          "f": "O que há no suco pancreático?",
+          "v": "Bicarbonato, amilase, lipase, tripsina, quimiotripsina e nucleases.",
+          "img": "digestorio/figado.svg"
+        },
+        {
+          "f": "Onde ocorre quase toda a absorção de nutrientes?",
+          "v": "No intestino delgado, pelas vilosidades e microvilosidades.",
+          "img": "digestorio/vilosidade.svg"
+        },
+        {
+          "f": "Por onde os lipídios são absorvidos?",
+          "v": "A maior parte entra nos vasos linfáticos e depois cai no sangue.",
+          "img": "digestorio/vilosidade.svg"
+        },
+        {
+          "f": "O que faz o intestino grosso?",
+          "v": "Absorve água e sais, abriga a microbiota e forma as fezes.",
+          "img": "digestorio/tubo.svg"
+        },
+        {
+          "f": "O que fazem a secretina e a CCK?",
+          "v": "A secretina libera bicarbonato. A CCK libera bile e enzimas do pâncreas.",
+          "img": "digestorio/figado.svg"
+        },
+        {
+          "f": "Intolerância à lactose é alergia?",
+          "v": "Não. Na intolerância falta a enzima lactase. A alergia é uma reação imune às proteínas do leite.",
+          "img": "digestorio/vilosidade.svg"
+        },
+        {
+          "f": "Quais são as quatro câmaras do estômago do boi?",
+          "v": "Rúmen, retículo, omaso e abomaso.",
+          "img": "digestorio/ruminante.svg"
+        },
+        {
+          "f": "Quem digere a celulose no boi?",
+          "v": "Microrganismos que vivem no rúmen.",
+          "img": "digestorio/ruminante.svg"
+        },
+        {
+          "f": "O que o Guia Alimentar recomenda como base da dieta?",
+          "v": "Alimentos in natura ou minimamente processados.",
+          "img": "digestorio/prato.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-respiratorio",
+      "titulo": "Sistema respiratório",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-respiratorio-apostila",
+      "capa": "respiratorio/pulmoes.svg",
+      "descricao": "Caminho do ar, diafragma, alvéolos, transporte de gases, controle bulbar, respiração comparada e doenças.",
+      "cartoes": [
+        {
+          "f": "Qual é o caminho do ar até os alvéolos?",
+          "v": "Cavidade nasal, faringe, laringe, traqueia, brônquios, bronquíolos e alvéolos.",
+          "img": "respiratorio/pulmoes.svg"
+        },
+        {
+          "f": "Qual é a diferença entre respiração pulmonar e celular?",
+          "v": "A pulmonar troca gases com o ar. A celular usa O₂ e forma ATP nas células.",
+          "img": "respiratorio/pulmoes.svg"
+        },
+        {
+          "f": "O que faz o diafragma na inspiração?",
+          "v": "Contrai e desce, aumentando o volume do tórax.",
+          "img": "respiratorio/diafragma.svg"
+        },
+        {
+          "f": "Por que o ar entra nos pulmões?",
+          "v": "Porque a pressão interna fica menor que a do ar de fora.",
+          "img": "respiratorio/diafragma.svg"
+        },
+        {
+          "f": "A expiração em repouso gasta energia?",
+          "v": "Não. Ela é passiva: os músculos relaxam.",
+          "img": "respiratorio/diafragma.svg"
+        },
+        {
+          "f": "O que é hematose?",
+          "v": "A troca gasosa nos alvéolos: o sangue recebe O₂ e perde CO₂.",
+          "img": "respiratorio/alveolo.svg"
+        },
+        {
+          "f": "Como os gases atravessam o alvéolo?",
+          "v": "Por difusão simples, sem gasto de ATP.",
+          "img": "respiratorio/troca.svg"
+        },
+        {
+          "f": "O que torna o alvéolo eficiente?",
+          "v": "Parede fina, grande superfície, umidade e muitos capilares.",
+          "img": "respiratorio/alveolo.svg"
+        },
+        {
+          "f": "Como o O₂ é transportado?",
+          "v": "Principalmente ligado à hemoglobina.",
+          "img": "respiratorio/troca.svg"
+        },
+        {
+          "f": "Como o CO₂ é transportado?",
+          "v": "Principalmente como bicarbonato, no plasma.",
+          "img": "respiratorio/troca.svg"
+        },
+        {
+          "f": "Quem controla o ritmo respiratório?",
+          "v": "O bulbo, que responde ao aumento de CO₂ e à queda do pH.",
+          "img": "respiratorio/pulmoes.svg"
+        },
+        {
+          "f": "Carboemoglobina ou carboxiemoglobina?",
+          "v": "Carboemoglobina tem CO₂. Carboxiemoglobina tem monóxido de carbono, que é tóxico.",
+          "img": "respiratorio/troca.svg"
+        },
+        {
+          "f": "Quais animais respiram por brânquias?",
+          "v": "Peixes, crustáceos, muitos moluscos e girinos.",
+          "img": "respiratorio/branquia.svg"
+        },
+        {
+          "f": "O que há de especial na respiração dos insetos?",
+          "v": "As traqueias levam o ar direto às células, sem depender da hemolinfa.",
+          "img": "respiratorio/branquia.svg"
+        },
+        {
+          "f": "O que é enfisema?",
+          "v": "Destruição das paredes dos alvéolos, que reduz a superfície de troca.",
+          "img": "respiratorio/alveolo.svg"
+        },
+        {
+          "f": "Por que a nicotina é perigosa?",
+          "v": "Porque causa dependência.",
+          "img": "respiratorio/cigarro.svg"
+        },
+        {
+          "f": "O cigarro eletrônico é liberado no Brasil?",
+          "v": "Não. A Anvisa proíbe a venda, a importação e a propaganda.",
+          "img": "respiratorio/cigarro.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-cardiovascular",
+      "titulo": "Sistema cardiovascular",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-cardiovascular-apostila",
+      "capa": "cardiovascular/coracao.svg",
+      "descricao": "Coração, circulação dupla, vasos, batimentos, pressão arterial, circulação comparada e prevenção de doenças.",
+      "cartoes": [
+        {
+          "f": "Quais são as quatro câmaras do coração?",
+          "v": "Átrio direito, ventrículo direito, átrio esquerdo e ventrículo esquerdo.",
+          "img": "cardiovascular/coracao.svg"
+        },
+        {
+          "f": "Que tipo de sangue passa no lado direito do coração?",
+          "v": "Sangue pobre em O₂, que vem do corpo.",
+          "img": "cardiovascular/coracao.svg"
+        },
+        {
+          "f": "Por que o ventrículo esquerdo é mais grosso?",
+          "v": "Porque bombeia o sangue para o corpo todo.",
+          "img": "cardiovascular/coracao.svg"
+        },
+        {
+          "f": "Qual é o trajeto da pequena circulação?",
+          "v": "Ventrículo direito, artéria pulmonar, pulmões, veias pulmonares e átrio esquerdo.",
+          "img": "cardiovascular/circulacao.svg"
+        },
+        {
+          "f": "Qual é o trajeto da grande circulação?",
+          "v": "Ventrículo esquerdo, aorta, corpo, veias cavas e átrio direito.",
+          "img": "cardiovascular/circulacao.svg"
+        },
+        {
+          "f": "Toda artéria leva sangue rico em O₂?",
+          "v": "Não. A artéria pulmonar leva sangue pobre em O₂.",
+          "img": "cardiovascular/circulacao.svg"
+        },
+        {
+          "f": "O que diferencia artéria de veia?",
+          "v": "A artéria sai do coração. A veia chega ao coração.",
+          "img": "cardiovascular/vasos.svg"
+        },
+        {
+          "f": "Onde ocorrem as trocas entre sangue e tecidos?",
+          "v": "Nos capilares.",
+          "img": "cardiovascular/vasos.svg"
+        },
+        {
+          "f": "O que faz o sangue subir pelas pernas?",
+          "v": "As válvulas das veias e a contração dos músculos.",
+          "img": "cardiovascular/vasos.svg"
+        },
+        {
+          "f": "O que são sístole e diástole?",
+          "v": "Sístole é a contração. Diástole é o relaxamento.",
+          "img": "cardiovascular/pressao.svg"
+        },
+        {
+          "f": "O que significa 12 por 8?",
+          "v": "Pressão sistólica de 120 e diastólica de 80 mmHg.",
+          "img": "cardiovascular/pressao.svg"
+        },
+        {
+          "f": "Quem é o marca-passo natural?",
+          "v": "O nó sinoatrial, no átrio direito.",
+          "img": "cardiovascular/coracao.svg"
+        },
+        {
+          "f": "O que acelera e o que desacelera o coração?",
+          "v": "O simpático acelera. O parassimpático desacelera.",
+          "img": "cardiovascular/coracao.svg"
+        },
+        {
+          "f": "O que é circulação aberta?",
+          "v": "A hemolinfa sai dos vasos e banha os órgãos, como nos artrópodes.",
+          "img": "cardiovascular/aberta.svg"
+        },
+        {
+          "f": "Quantas câmaras tem o coração dos peixes?",
+          "v": "Duas: um átrio e um ventrículo.",
+          "img": "cardiovascular/aberta.svg"
+        },
+        {
+          "f": "O que é um infarto?",
+          "v": "Morte de parte do músculo cardíaco por obstrução de uma artéria coronária.",
+          "img": "cardiovascular/infarto.svg"
+        },
+        {
+          "f": "Como reconhecer um AVC?",
+          "v": "Boca torta, braço sem força e fala enrolada. Ligue 192.",
+          "img": "cardiovascular/infarto.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-urinario",
+      "titulo": "Sistema urinário e equilíbrio hídrico",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-urinario-apostila",
+      "capa": "urinario/rins.svg",
+      "descricao": "Excreção, rins, néfron, formação da urina, ADH, aldosterona, excretas nitrogenadas e saúde dos rins.",
+      "cartoes": [
+        {
+          "f": "O que é excreção?",
+          "v": "Eliminação de resíduos do metabolismo e de substâncias em excesso.",
+          "img": "urinario/rins.svg"
+        },
+        {
+          "f": "Fezes são excreção?",
+          "v": "Não, no sentido estrito. São restos que não foram absorvidos.",
+          "img": "urinario/rins.svg"
+        },
+        {
+          "f": "Onde a ureia é produzida?",
+          "v": "No fígado, a partir da amônia.",
+          "img": "urinario/rins.svg"
+        },
+        {
+          "f": "Qual é o caminho da urina?",
+          "v": "Rins, ureteres, bexiga e uretra.",
+          "img": "urinario/rins.svg"
+        },
+        {
+          "f": "O que é o néfron?",
+          "v": "A unidade do rim que filtra o sangue e forma a urina.",
+          "img": "urinario/nefron.svg"
+        },
+        {
+          "f": "O que acontece no glomérulo?",
+          "v": "Filtração: água e moléculas pequenas passam para a cápsula.",
+          "img": "urinario/nefron.svg"
+        },
+        {
+          "f": "O que fica no sangue durante a filtração?",
+          "v": "Células e proteínas grandes.",
+          "img": "urinario/nefron.svg"
+        },
+        {
+          "f": "Onde a glicose é reabsorvida?",
+          "v": "No túbulo contorcido proximal.",
+          "img": "urinario/nefron.svg"
+        },
+        {
+          "f": "O que é secreção tubular?",
+          "v": "Passagem de substâncias do sangue para o túbulo, como H⁺ e potássio.",
+          "img": "urinario/nefron.svg"
+        },
+        {
+          "f": "O que faz o ADH?",
+          "v": "Aumenta a reabsorção de água nos ductos coletores.",
+          "img": "urinario/copo.svg"
+        },
+        {
+          "f": "Onde o ADH é produzido e liberado?",
+          "v": "Produzido no hipotálamo e liberado pela neuro-hipófise.",
+          "img": "urinario/copo.svg"
+        },
+        {
+          "f": "O que faz a aldosterona?",
+          "v": "Aumenta a reabsorção de sódio, e a água acompanha.",
+          "img": "urinario/copo.svg"
+        },
+        {
+          "f": "Por que o álcool aumenta a urina?",
+          "v": "Porque reduz a liberação de ADH.",
+          "img": "urinario/copo.svg"
+        },
+        {
+          "f": "O que indica glicose na urina?",
+          "v": "Pode indicar diabetes mellitus. É preciso avaliação médica.",
+          "img": "urinario/bexiga.svg"
+        },
+        {
+          "f": "Quem elimina amônia, ureia e ácido úrico?",
+          "v": "Amônia: peixes ósseos. Ureia: mamíferos. Ácido úrico: aves, insetos e maioria dos répteis.",
+          "img": "urinario/rins.svg"
+        },
+        {
+          "f": "Quais são as principais causas de doença renal crônica?",
+          "v": "Hipertensão e diabetes.",
+          "img": "urinario/rim.svg"
+        },
+        {
+          "f": "Como funciona a hemodiálise?",
+          "v": "A ureia passa do sangue para um líquido, por difusão, através de uma membrana.",
+          "img": "urinario/dialise.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-nervoso-sentidos",
+      "titulo": "Sistema nervoso e sentidos",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-nervoso-sentidos-apostila",
+      "capa": "nervoso-sentidos/encefalo.svg",
+      "descricao": "Encéfalo, medula, reflexo, simpático e parassimpático, visão, audição, olfato, paladar, tato e saúde.",
+      "cartoes": [
+        {
+          "f": "O que forma o sistema nervoso central?",
+          "v": "O encéfalo e a medula espinhal.",
+          "img": "nervoso-sentidos/medula.svg"
+        },
+        {
+          "f": "O que forma o sistema nervoso periférico?",
+          "v": "Os nervos e os gânglios.",
+          "img": "nervoso-sentidos/medula.svg"
+        },
+        {
+          "f": "O que faz o cerebelo?",
+          "v": "Coordena os movimentos e mantém o equilíbrio e a postura.",
+          "img": "nervoso-sentidos/encefalo.svg"
+        },
+        {
+          "f": "O que faz o bulbo?",
+          "v": "Controla a respiração, os batimentos e a pressão.",
+          "img": "nervoso-sentidos/encefalo.svg"
+        },
+        {
+          "f": "O que faz o hipotálamo?",
+          "v": "Controla fome, sede, temperatura e a hipófise.",
+          "img": "nervoso-sentidos/encefalo.svg"
+        },
+        {
+          "f": "Qual lobo interpreta a visão?",
+          "v": "O occipital.",
+          "img": "nervoso-sentidos/encefalo.svg"
+        },
+        {
+          "f": "O que são as meninges?",
+          "v": "Três membranas que protegem o SNC: dura-máter, aracnoide e pia-máter.",
+          "img": "nervoso-sentidos/medula.svg"
+        },
+        {
+          "f": "O que é um ato reflexo?",
+          "v": "Uma resposta rápida, automática e involuntária a um estímulo.",
+          "img": "nervoso-sentidos/reflexo.svg"
+        },
+        {
+          "f": "Qual é o caminho do arco reflexo?",
+          "v": "Receptor, neurônio sensitivo, medula, neurônio motor e efetor.",
+          "img": "nervoso-sentidos/reflexo.svg"
+        },
+        {
+          "f": "O que faz o simpático?",
+          "v": "Prepara para luta ou fuga: acelera o coração e reduz a digestão.",
+          "img": "nervoso-sentidos/medula.svg"
+        },
+        {
+          "f": "O que faz o parassimpático?",
+          "v": "Favorece o repouso e a digestão.",
+          "img": "nervoso-sentidos/medula.svg"
+        },
+        {
+          "f": "Cones ou bastonetes?",
+          "v": "Cones percebem cores. Bastonetes funcionam com pouca luz.",
+          "img": "nervoso-sentidos/visao.svg"
+        },
+        {
+          "f": "Como se corrige a miopia?",
+          "v": "Com lente divergente.",
+          "img": "nervoso-sentidos/visao.svg"
+        },
+        {
+          "f": "Como se corrige a hipermetropia?",
+          "v": "Com lente convergente.",
+          "img": "nervoso-sentidos/visao.svg"
+        },
+        {
+          "f": "Quem percebe o som na orelha?",
+          "v": "As células ciliadas da cóclea.",
+          "img": "nervoso-sentidos/ouvido.svg"
+        },
+        {
+          "f": "Para que servem os canais semicirculares?",
+          "v": "Para o equilíbrio.",
+          "img": "nervoso-sentidos/ouvido.svg"
+        },
+        {
+          "f": "Quais são os cinco gostos básicos?",
+          "v": "Doce, salgado, azedo, amargo e umami, percebidos em toda a língua.",
+          "img": "nervoso-sentidos/lingua.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-endocrino",
+      "titulo": "Sistema endócrino",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-endocrino-apostila",
+      "capa": "endocrino/corpo.svg",
+      "descricao": "Hormônios, glândulas, feedback negativo, insulina e glucagon, diabetes, tireoide, suprarrenais e saúde.",
+      "cartoes": [
+        {
+          "f": "O que é um hormônio?",
+          "v": "Um mensageiro químico liberado no sangue que age em células-alvo.",
+          "img": "endocrino/alvo.svg"
+        },
+        {
+          "f": "Por que um hormônio só age em algumas células?",
+          "v": "Porque só elas têm o receptor específico.",
+          "img": "endocrino/alvo.svg"
+        },
+        {
+          "f": "O que é uma glândula mista?",
+          "v": "A que tem parte endócrina e exócrina, como o pâncreas.",
+          "img": "endocrino/corpo.svg"
+        },
+        {
+          "f": "Quem controla a hipófise?",
+          "v": "O hipotálamo.",
+          "img": "endocrino/hipofise.svg"
+        },
+        {
+          "f": "O que a neuro-hipófise libera?",
+          "v": "ADH e ocitocina, produzidos no hipotálamo.",
+          "img": "endocrino/hipofise.svg"
+        },
+        {
+          "f": "O que faz o GH?",
+          "v": "Estimula o crescimento de ossos e tecidos.",
+          "img": "endocrino/hipofise.svg"
+        },
+        {
+          "f": "O que fazem T3 e T4?",
+          "v": "Aceleram o metabolismo. Precisam de iodo.",
+          "img": "endocrino/tireoide.svg"
+        },
+        {
+          "f": "O que é bócio?",
+          "v": "Aumento da tireoide. Uma das causas é a falta de iodo.",
+          "img": "endocrino/tireoide.svg"
+        },
+        {
+          "f": "O que faz o paratormônio?",
+          "v": "Aumenta o cálcio do sangue.",
+          "img": "endocrino/tireoide.svg"
+        },
+        {
+          "f": "O que faz a insulina?",
+          "v": "Baixa a glicemia: favorece a captação de glicose pelas células.",
+          "img": "endocrino/glicose.svg"
+        },
+        {
+          "f": "O que faz o glucagon?",
+          "v": "Aumenta a glicemia: o fígado quebra glicogênio.",
+          "img": "endocrino/glicose.svg"
+        },
+        {
+          "f": "Diabetes tipo 1 ou tipo 2?",
+          "v": "Tipo 1: falta insulina. Tipo 2: resistência à insulina.",
+          "img": "endocrino/glicose.svg"
+        },
+        {
+          "f": "O que faz a adrenalina?",
+          "v": "Prepara o corpo para luta ou fuga.",
+          "img": "endocrino/corpo.svg"
+        },
+        {
+          "f": "Qual glândula produz melatonina?",
+          "v": "A pineal. Ela regula o sono e age no escuro.",
+          "img": "endocrino/corpo.svg"
+        },
+        {
+          "f": "O que é feedback negativo?",
+          "v": "O resultado freia o processo que o originou.",
+          "img": "endocrino/feedback.svg"
+        },
+        {
+          "f": "Onde há feedback positivo?",
+          "v": "No parto: contrações e ocitocina se reforçam.",
+          "img": "endocrino/feedback.svg"
+        },
+        {
+          "f": "O que é ecdisona?",
+          "v": "O hormônio da muda dos insetos.",
+          "img": "endocrino/corpo.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-locomotor",
+      "titulo": "Pele, esqueleto e músculos",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-locomotor-apostila",
+      "capa": "locomotor/corpo.svg",
+      "descricao": "Pele, ossos, articulações, músculos, contração, energia, esqueletos dos animais, lesões e postura.",
+      "cartoes": [
+        {
+          "f": "Quais são as camadas da pele?",
+          "v": "Epiderme e derme. A tela subcutânea fica abaixo.",
+          "img": "locomotor/pele.svg"
+        },
+        {
+          "f": "A epiderme tem vasos sanguíneos?",
+          "v": "Não. Ela é nutrida pela derme, por difusão.",
+          "img": "locomotor/pele.svg"
+        },
+        {
+          "f": "Para que serve a melanina?",
+          "v": "Protege o DNA das células contra a radiação ultravioleta.",
+          "img": "locomotor/pele.svg"
+        },
+        {
+          "f": "O que acontece com a pele no calor?",
+          "v": "Os vasos dilatam e o suor aumenta. A evaporação resfria o corpo.",
+          "img": "locomotor/pele.svg"
+        },
+        {
+          "f": "Quantos ossos tem o adulto?",
+          "v": "206.",
+          "img": "locomotor/esqueleto.svg"
+        },
+        {
+          "f": "Quais são as funções do esqueleto?",
+          "v": "Sustentar, proteger, mover, guardar cálcio e produzir células do sangue.",
+          "img": "locomotor/esqueleto.svg"
+        },
+        {
+          "f": "O que são os esqueletos axial e apendicular?",
+          "v": "Axial: crânio, coluna, costelas e esterno. Apendicular: membros e cinturas.",
+          "img": "locomotor/esqueleto.svg"
+        },
+        {
+          "f": "O que fazem osteoblastos e osteoclastos?",
+          "v": "Osteoblastos formam osso. Osteoclastos o reabsorvem.",
+          "img": "locomotor/esqueleto.svg"
+        },
+        {
+          "f": "Ligamento ou tendão?",
+          "v": "Ligamento une osso a osso. Tendão une músculo a osso.",
+          "img": "locomotor/articulacao.svg"
+        },
+        {
+          "f": "Para que serve o líquido sinovial?",
+          "v": "Reduz o atrito na articulação.",
+          "img": "locomotor/articulacao.svg"
+        },
+        {
+          "f": "O que são músculos antagonistas?",
+          "v": "Pares com ações opostas, como bíceps e tríceps.",
+          "img": "locomotor/musculo.svg"
+        },
+        {
+          "f": "O músculo empurra?",
+          "v": "Não. Ele só puxa, ao contrair.",
+          "img": "locomotor/musculo.svg"
+        },
+        {
+          "f": "O que é preciso para a contração?",
+          "v": "Cálcio e ATP, com actina e miosina.",
+          "img": "locomotor/sarcomero.svg"
+        },
+        {
+          "f": "Os filamentos encurtam na contração?",
+          "v": "Não. Eles deslizam, e o sarcômero encurta.",
+          "img": "locomotor/sarcomero.svg"
+        },
+        {
+          "f": "O que é exoesqueleto?",
+          "v": "Esqueleto externo, como o dos artrópodes, que é trocado na muda.",
+          "img": "locomotor/corpo.svg"
+        },
+        {
+          "f": "O que fazer em uma suspeita de fratura?",
+          "v": "Imobilizar como está, sem pôr no lugar, e buscar atendimento.",
+          "img": "locomotor/articulacao.svg"
+        },
+        {
+          "f": "O que fazer em uma queimadura?",
+          "v": "Água corrente em temperatura ambiente e pano limpo. Nada de pasta de dente.",
+          "img": "locomotor/pele.svg"
+        },
+        {
+          "f": "O que é escoliose?",
+          "v": "Uma curva lateral da coluna.",
+          "img": "locomotor/postura.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-saude-trabalho",
+      "titulo": "Saúde e segurança no trabalho e em casa",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "material": "2ano-saude-trabalho-apostila",
+      "capa": "saude-trabalho/epi.svg",
+      "descricao": "Doenças ocupacionais, grupos de risco, EPI e EPC, biossegurança, acidentes domésticos e primeiros socorros.",
+      "cartoes": [
+        {
+          "f": "Quais são os três tipos de acidente de trabalho?",
+          "v": "Típico, de trajeto e doença ocupacional.",
+          "img": "saude-trabalho/epi.svg"
+        },
+        {
+          "f": "O que é a CAT?",
+          "v": "A Comunicação de Acidente de Trabalho.",
+          "img": "saude-trabalho/epi.svg"
+        },
+        {
+          "f": "O que é PAIR?",
+          "v": "Perda auditiva induzida por ruído. É permanente.",
+          "img": "saude-trabalho/ouvido.svg"
+        },
+        {
+          "f": "O que causa a silicose?",
+          "v": "A poeira de sílica, que provoca fibrose nos pulmões.",
+          "img": "saude-trabalho/mapa.svg"
+        },
+        {
+          "f": "O que é LER/DORT?",
+          "v": "Lesão ligada a movimentos repetidos, postura ruim e ritmo intenso.",
+          "img": "saude-trabalho/mapa.svg"
+        },
+        {
+          "f": "Quais são as cores dos riscos?",
+          "v": "Físico verde, químico vermelho, biológico marrom, ergonômico amarelo, de acidente azul.",
+          "img": "saude-trabalho/mapa.svg"
+        },
+        {
+          "f": "O que indica o tamanho do círculo no mapa de risco?",
+          "v": "A intensidade do risco.",
+          "img": "saude-trabalho/mapa.svg"
+        },
+        {
+          "f": "Poeira é risco de que tipo?",
+          "v": "Químico.",
+          "img": "saude-trabalho/mapa.svg"
+        },
+        {
+          "f": "EPI ou EPC?",
+          "v": "EPI protege uma pessoa. EPC protege todos no local.",
+          "img": "saude-trabalho/epi.svg"
+        },
+        {
+          "f": "Qual é a última medida de proteção?",
+          "v": "O EPI. Antes vêm eliminar o perigo, a proteção coletiva e a organização.",
+          "img": "saude-trabalho/epi.svg"
+        },
+        {
+          "f": "O que é biossegurança?",
+          "v": "Medidas para prevenir, reduzir ou eliminar riscos em pesquisa, ensino e saúde.",
+          "img": "saude-trabalho/biosseguranca.svg"
+        },
+        {
+          "f": "Desinfecção ou esterilização?",
+          "v": "A desinfecção não elimina esporos. A esterilização elimina tudo.",
+          "img": "saude-trabalho/biosseguranca.svg"
+        },
+        {
+          "f": "A luva substitui a lavagem das mãos?",
+          "v": "Não. Lave antes e depois de usá-la.",
+          "img": "saude-trabalho/luva.svg"
+        },
+        {
+          "f": "Pode reencapar agulha?",
+          "v": "Não. Descarte na caixa rígida para perfurocortantes.",
+          "img": "saude-trabalho/luva.svg"
+        },
+        {
+          "f": "Quais acidentes mais internam crianças?",
+          "v": "Quedas e queimaduras.",
+          "img": "saude-trabalho/casa.svg"
+        },
+        {
+          "f": "O que fazer no engasgo de adultos?",
+          "v": "5 pancadas nas costas e 5 compressões no abdome, alternando.",
+          "img": "saude-trabalho/engasgo.svg"
+        },
+        {
+          "f": "E no engasgo de bebês?",
+          "v": "5 pancadas nas costas e 5 compressões no peito, com a cabeça mais baixa.",
+          "img": "saude-trabalho/engasgo.svg"
+        },
+        {
+          "f": "O que fazer no choque elétrico?",
+          "v": "Desligar a energia antes de tocar na pessoa e ligar 192.",
+          "img": "saude-trabalho/casa.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-indicadores-saude",
+      "titulo": "IDH e indicadores de saúde",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "material": "2ano-indicadores-saude-apostila",
+      "capa": "indicadores-saude/idh.svg",
+      "descricao": "IDH, mortalidade, letalidade, incidência, prevalência, fatores de risco, surto, epidemia e pandemia.",
+      "cartoes": [
+        {
+          "f": "Quais são as três dimensões do IDH?",
+          "v": "Saúde, educação e renda.",
+          "img": "indicadores-saude/idh.svg"
+        },
+        {
+          "f": "Qual é o IDH do Brasil no relatório de 2026?",
+          "v": "0,798, na faixa de desenvolvimento alto.",
+          "img": "indicadores-saude/idh.svg"
+        },
+        {
+          "f": "Qual é a principal crítica ao IDH?",
+          "v": "É uma média e esconde desigualdades.",
+          "img": "indicadores-saude/idh.svg"
+        },
+        {
+          "f": "IDH é o mesmo que PIB?",
+          "v": "Não. O PIB mede só o que a economia produz.",
+          "img": "indicadores-saude/idh.svg"
+        },
+        {
+          "f": "Por que usar taxas em vez de números absolutos?",
+          "v": "Para comparar populações de tamanhos diferentes.",
+          "img": "indicadores-saude/taxa.svg"
+        },
+        {
+          "f": "Como se calcula a mortalidade infantil?",
+          "v": "Óbitos de menores de 1 ano ÷ nascidos vivos × 1.000.",
+          "img": "indicadores-saude/bebe.svg"
+        },
+        {
+          "f": "O que a mortalidade infantil revela?",
+          "v": "As condições de vida: pré-natal, vacinas, comida, água e esgoto.",
+          "img": "indicadores-saude/bebe.svg"
+        },
+        {
+          "f": "O que é letalidade?",
+          "v": "Mortes pela doença ÷ casos da doença × 100. Mede a gravidade.",
+          "img": "indicadores-saude/taxa.svg"
+        },
+        {
+          "f": "O que é incidência?",
+          "v": "O número de casos novos em um período.",
+          "img": "indicadores-saude/caixa.svg"
+        },
+        {
+          "f": "O que é prevalência?",
+          "v": "O total de casos existentes, novos e antigos.",
+          "img": "indicadores-saude/caixa.svg"
+        },
+        {
+          "f": "O que acontece se um remédio evita mortes, mas não cura?",
+          "v": "A prevalência aumenta.",
+          "img": "indicadores-saude/caixa.svg"
+        },
+        {
+          "f": "O que é morbidade?",
+          "v": "A ocorrência de doenças em uma população.",
+          "img": "indicadores-saude/lupa.svg"
+        },
+        {
+          "f": "O que é fator de risco?",
+          "v": "Condição que aumenta a probabilidade de adoecer.",
+          "img": "indicadores-saude/lupa.svg"
+        },
+        {
+          "f": "O que é notificação compulsória?",
+          "v": "O aviso obrigatório de certas doenças à vigilância.",
+          "img": "indicadores-saude/lupa.svg"
+        },
+        {
+          "f": "O que é endemia?",
+          "v": "Casos constantes e esperados em uma região.",
+          "img": "indicadores-saude/mundo.svg"
+        },
+        {
+          "f": "O que é surto?",
+          "v": "Aumento de casos em um local restrito.",
+          "img": "indicadores-saude/mundo.svg"
+        },
+        {
+          "f": "Epidemia ou pandemia?",
+          "v": "Epidemia: acima do esperado. Pandemia: em vários países de mais de um continente.",
+          "img": "indicadores-saude/mundo.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-sus-vacinas",
+      "titulo": "SUS, vacinas e promoção da saúde",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "material": "2ano-sus-vacinas-apostila",
+      "capa": "sus-vacinas/escudo.svg",
+      "descricao": "Promoção e prevenção, imunidade, vacina e soro, imunidade coletiva, PNI, princípios e níveis de atenção do SUS.",
+      "cartoes": [
+        {
+          "f": "Qual é a definição de saúde da OMS?",
+          "v": "Bem-estar físico, mental e social, e não só ausência de doença.",
+          "img": "sus-vacinas/praca.svg"
+        },
+        {
+          "f": "Promoção ou prevenção?",
+          "v": "Promoção melhora as condições de vida. Prevenção evita doenças específicas.",
+          "img": "sus-vacinas/praca.svg"
+        },
+        {
+          "f": "Dê exemplos dos três níveis de prevenção.",
+          "v": "Primária: vacina. Secundária: exame preventivo. Terciária: reabilitação.",
+          "img": "sus-vacinas/praca.svg"
+        },
+        {
+          "f": "O que são determinantes sociais da saúde?",
+          "v": "Renda, estudo, moradia, trabalho, alimentação e saneamento.",
+          "img": "sus-vacinas/praca.svg"
+        },
+        {
+          "f": "O que é imunidade inata?",
+          "v": "A defesa rápida e não específica, como neutrófilos e macrófagos.",
+          "img": "sus-vacinas/escudo.svg"
+        },
+        {
+          "f": "O que é imunidade adaptativa?",
+          "v": "A defesa específica e com memória, feita pelos linfócitos B e T.",
+          "img": "sus-vacinas/escudo.svg"
+        },
+        {
+          "f": "Quem produz os anticorpos?",
+          "v": "Os plasmócitos, que vêm dos linfócitos B.",
+          "img": "sus-vacinas/anticorpo.svg"
+        },
+        {
+          "f": "Antígeno ou anticorpo?",
+          "v": "Antígeno provoca a resposta. Anticorpo é a proteína produzida contra ele.",
+          "img": "sus-vacinas/anticorpo.svg"
+        },
+        {
+          "f": "Por que a resposta secundária é mais forte?",
+          "v": "Porque já existem células de memória.",
+          "img": "sus-vacinas/anticorpo.svg"
+        },
+        {
+          "f": "O que contém a vacina?",
+          "v": "Antígenos, ou a instrução para produzi-los. Gera memória.",
+          "img": "sus-vacinas/vacina.svg"
+        },
+        {
+          "f": "O que contém o soro?",
+          "v": "Anticorpos prontos. Age na hora, mas dura pouco.",
+          "img": "sus-vacinas/vacina.svg"
+        },
+        {
+          "f": "O que é imunidade coletiva?",
+          "v": "Muitos vacinados reduzem a circulação do agente e protegem quem não pode se vacinar.",
+          "img": "sus-vacinas/grupo.svg"
+        },
+        {
+          "f": "Quando foi criado o PNI?",
+          "v": "Em 1973.",
+          "img": "sus-vacinas/vacina.svg"
+        },
+        {
+          "f": "Quais vacinas o adolescente encontra no SUS?",
+          "v": "HPV, meningocócica ACWY, dengue e reforço da dT, além das atrasadas.",
+          "img": "sus-vacinas/vacina.svg"
+        },
+        {
+          "f": "Quais são os princípios doutrinários do SUS?",
+          "v": "Universalidade, equidade e integralidade.",
+          "img": "sus-vacinas/ubs.svg"
+        },
+        {
+          "f": "Igualdade ou equidade?",
+          "v": "Igualdade dá o mesmo a todos. Equidade dá mais a quem precisa mais.",
+          "img": "sus-vacinas/ubs.svg"
+        },
+        {
+          "f": "Qual é a porta de entrada do SUS?",
+          "v": "A Unidade Básica de Saúde.",
+          "img": "sus-vacinas/ubs.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-saneamento-negligenciadas",
+      "titulo": "Saneamento e doenças negligenciadas",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "material": "2ano-saneamento-negligenciadas-apostila",
+      "capa": "saneamento-negligenciadas/torneira.svg",
+      "descricao": "Saneamento básico, tratamento da água, esquistossomose, leishmanioses, doença de Chagas e hanseníase.",
+      "cartoes": [
+        {
+          "f": "Quais são os quatro serviços do saneamento?",
+          "v": "Água potável, esgoto, resíduos sólidos e drenagem.",
+          "img": "saneamento-negligenciadas/torneira.svg"
+        },
+        {
+          "f": "Coletar esgoto é tratar?",
+          "v": "Não. O esgoto coletado pode ser jogado no rio sem tratamento.",
+          "img": "saneamento-negligenciadas/esgoto.svg"
+        },
+        {
+          "f": "Quais são as etapas do tratamento da água?",
+          "v": "Coagulação, floculação, decantação, filtração, desinfecção e fluoretação.",
+          "img": "saneamento-negligenciadas/eta.svg"
+        },
+        {
+          "f": "Para que serve o cloro?",
+          "v": "Para eliminar microrganismos da água.",
+          "img": "saneamento-negligenciadas/eta.svg"
+        },
+        {
+          "f": "O que é uma doença negligenciada?",
+          "v": "Doença ligada à pobreza que recebe pouco investimento.",
+          "img": "saneamento-negligenciadas/esgoto.svg"
+        },
+        {
+          "f": "Quem causa a esquistossomose?",
+          "v": "O verme Schistosoma mansoni.",
+          "img": "saneamento-negligenciadas/caramujo.svg"
+        },
+        {
+          "f": "Qual é o papel do caramujo Biomphalaria?",
+          "v": "É o hospedeiro intermediário.",
+          "img": "saneamento-negligenciadas/caramujo.svg"
+        },
+        {
+          "f": "Miracídio ou cercária?",
+          "v": "O miracídio entra no caramujo. A cercária penetra na pele humana.",
+          "img": "saneamento-negligenciadas/caramujo.svg"
+        },
+        {
+          "f": "Qual é o tratamento da esquistossomose?",
+          "v": "Praziquantel, junto com saneamento para evitar nova infecção.",
+          "img": "saneamento-negligenciadas/caramujo.svg"
+        },
+        {
+          "f": "Quem transmite as leishmanioses?",
+          "v": "A fêmea do mosquito-palha (flebotomíneo).",
+          "img": "saneamento-negligenciadas/mosquito.svg"
+        },
+        {
+          "f": "Quais são as duas formas de leishmaniose?",
+          "v": "Tegumentar (feridas na pele) e visceral (fígado e baço aumentados).",
+          "img": "saneamento-negligenciadas/mosquito.svg"
+        },
+        {
+          "f": "O cão transmite leishmaniose pela mordida?",
+          "v": "Não. Ele é reservatório. O mosquito-palha transmite.",
+          "img": "saneamento-negligenciadas/mosquito.svg"
+        },
+        {
+          "f": "Como o barbeiro transmite Chagas?",
+          "v": "Pelas fezes, que entram na ferida ou na mucosa.",
+          "img": "saneamento-negligenciadas/barbeiro.svg"
+        },
+        {
+          "f": "Existe Chagas transmitida por alimento?",
+          "v": "Sim, por alimentos contaminados, como caldo de cana e açaí mal preparados.",
+          "img": "saneamento-negligenciadas/barbeiro.svg"
+        },
+        {
+          "f": "Que órgãos a fase crônica de Chagas pode atingir?",
+          "v": "Coração, esôfago e cólon.",
+          "img": "saneamento-negligenciadas/barbeiro.svg"
+        },
+        {
+          "f": "Qual é o sinal típico da hanseníase?",
+          "v": "Mancha com perda de sensibilidade.",
+          "img": "saneamento-negligenciadas/mancha.svg"
+        },
+        {
+          "f": "A hanseníase tem cura?",
+          "v": "Sim, com antibióticos gratuitos no SUS por 6 ou 12 meses.",
+          "img": "saneamento-negligenciadas/mancha.svg"
+        }
+      ]
+    },
+    {
+      "id": "2ano-peconhentos-zoonoses",
+      "titulo": "Animais peçonhentos e zoonoses",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "material": "2ano-peconhentos-zoonoses-apostila",
+      "capa": "peconhentos-zoonoses/escorpiao.svg",
+      "descricao": "Peçonhentos e venenosos, escorpiões, serpentes, soros, primeiros socorros, raiva, leptospirose e Saúde Única.",
+      "cartoes": [
+        {
+          "f": "Peçonhento ou venenoso?",
+          "v": "O peçonhento injeta o veneno. O venenoso, não.",
+          "img": "peconhentos-zoonoses/escorpiao.svg"
+        },
+        {
+          "f": "Qual animal causa mais acidentes no Brasil?",
+          "v": "O escorpião, com 55,8% dos casos de 2010 a 2024.",
+          "img": "peconhentos-zoonoses/escorpiao.svg"
+        },
+        {
+          "f": "Qual grupo causou mais mortes no período?",
+          "v": "As serpentes.",
+          "img": "peconhentos-zoonoses/serpente.svg"
+        },
+        {
+          "f": "Como o Tityus serrulatus se reproduz?",
+          "v": "Por partenogênese: a fêmea se reproduz sozinha.",
+          "img": "peconhentos-zoonoses/escorpiao.svg"
+        },
+        {
+          "f": "Quem corre mais risco na picada de escorpião?",
+          "v": "Crianças de até 10 anos.",
+          "img": "peconhentos-zoonoses/escorpiao.svg"
+        },
+        {
+          "f": "O que é a fosseta loreal?",
+          "v": "Órgão que percebe calor, presente em jararacas, cascavéis e surucucus.",
+          "img": "peconhentos-zoonoses/serpente.svg"
+        },
+        {
+          "f": "Qual é o soro para jararaca?",
+          "v": "Antibotrópico.",
+          "img": "peconhentos-zoonoses/serpente.svg"
+        },
+        {
+          "f": "Qual é o soro para cascavel?",
+          "v": "Anticrotálico.",
+          "img": "peconhentos-zoonoses/serpente.svg"
+        },
+        {
+          "f": "Qual é o soro para coral-verdadeira?",
+          "v": "Antielapídico.",
+          "img": "peconhentos-zoonoses/serpente.svg"
+        },
+        {
+          "f": "O que causa a picada da aranha-marrom?",
+          "v": "Pouca dor no início e, depois, ferida com necrose.",
+          "img": "peconhentos-zoonoses/aranha.svg"
+        },
+        {
+          "f": "O que fazer depois de uma picada?",
+          "v": "Lavar com água e sabão, manter em repouso e ir ao serviço de saúde.",
+          "img": "peconhentos-zoonoses/socorro.svg"
+        },
+        {
+          "f": "O que nunca fazer?",
+          "v": "Torniquete, corte, sucção ou passar produtos no local.",
+          "img": "peconhentos-zoonoses/socorro.svg"
+        },
+        {
+          "f": "Qual é o telefone do CIATox-PE?",
+          "v": "0800 722 6001, 24 horas.",
+          "img": "peconhentos-zoonoses/socorro.svg"
+        },
+        {
+          "f": "Como se transmite a raiva?",
+          "v": "Pela saliva de mamíferos infectados, em geral por mordida.",
+          "img": "peconhentos-zoonoses/morcego.svg"
+        },
+        {
+          "f": "Como se pega leptospirose?",
+          "v": "No contato com água ou lama com urina de rato.",
+          "img": "peconhentos-zoonoses/rato.svg"
+        },
+        {
+          "f": "Macaco transmite febre amarela?",
+          "v": "Não. O mosquito transmite. O macaco serve de alerta.",
+          "img": "peconhentos-zoonoses/morcego.svg"
+        },
+        {
+          "f": "O que é Saúde Única?",
+          "v": "A ideia de que a saúde de pessoas, animais e ambiente está ligada.",
+          "img": "peconhentos-zoonoses/saudeunica.svg"
+        }
+      ]
     }
   ]
 }

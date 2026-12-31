@@ -727,6 +727,174 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "digestorio",
+      "titulo": "Uma viagem pelo tubo digestório",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "pagina": "ficha-digestorio.html",
+      "capa": "digestorio/tubo.svg",
+      "descricao": "Acompanhe em 3D um alimento da boca ao intestino: peristaltismo, suco gástrico, bile, suco pancreático e absorção nas vilosidades.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "respiratorio",
+      "titulo": "Respire em 3D",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "pagina": "ficha-respiratorio.html",
+      "capa": "respiratorio/pulmoes.svg",
+      "descricao": "Abra o tórax em 3D: veja o diafragma se mover, o ar entrar e sair e os gases atravessarem a parede do alvéolo.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "coracao",
+      "titulo": "O coração em 3D",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "pagina": "ficha-coracao.html",
+      "capa": "cardiovascular/coracao.svg",
+      "descricao": "Veja o coração bater em 3D, siga o sangue pela pequena e pela grande circulação e descubra o que acontece em um infarto.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "nefron",
+      "titulo": "Dentro do néfron",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "pagina": "ficha-nefron.html",
+      "capa": "urinario/nefron.svg",
+      "descricao": "Entre no néfron em 3D: veja o sangue ser filtrado, a glicose e a água voltarem ao corpo e o ADH controlar a urina.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "encefalo",
+      "titulo": "Encéfalo e reflexo em 3D",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "pagina": "ficha-encefalo.html",
+      "capa": "nervoso-sentidos/encefalo.svg",
+      "descricao": "Explore as partes do encéfalo em 3D e siga o impulso de um reflexo: a mão no calor, a medula e a resposta do músculo.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "glicemia",
+      "titulo": "O controle da glicemia",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "pagina": "ficha-glicemia.html",
+      "capa": "endocrino/glicose.svg",
+      "descricao": "Depois do almoço e em jejum: veja em 3D a insulina e o glucagon regularem a glicose do sangue e o que muda no diabetes.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "locomotor",
+      "titulo": "Como o braço se move",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "pagina": "ficha-locomotor.html",
+      "capa": "locomotor/musculo.svg",
+      "descricao": "Dobre um braço em 3D: veja bíceps e tríceps trabalharem em dupla, a articulação girar e os filamentos deslizarem no sarcômero.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "laboratorio",
+      "titulo": "Laboratório seguro em 3D",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "pagina": "ficha-laboratorio.html",
+      "capa": "saude-trabalho/epi.svg",
+      "descricao": "Vista os EPIs, encontre os cinco grupos de risco e resolva um acidente em um laboratório em 3D.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "epidemia",
+      "titulo": "A epidemia em 3D",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "pagina": "ficha-epidemia.html",
+      "capa": "indicadores-saude/lupa.svg",
+      "descricao": "Veja uma cidade em 3D adoecer e se recuperar: acompanhe casos novos, casos ativos e o efeito da vacinação.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "imunidade-coletiva",
+      "titulo": "Imunidade coletiva em 3D",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "pagina": "ficha-imunidade-coletiva.html",
+      "capa": "sus-vacinas/escudo.svg",
+      "descricao": "Vacine uma comunidade em 3D e veja como a cadeia de transmissão se quebra e protege até quem não pode se vacinar.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "esquistossomose",
+      "titulo": "O ciclo da esquistossomose",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "pagina": "ficha-esquistossomose.html",
+      "capa": "saneamento-negligenciadas/caramujo.svg",
+      "descricao": "Siga o verme em 3D: da casa sem esgoto ao rio, do caramujo à pele, e descubra onde interromper o ciclo.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "peconhentos",
+      "titulo": "Peçonhentos em 3D",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "pagina": "ficha-peconhentos.html",
+      "capa": "peconhentos-zoonoses/escorpiao.svg",
+      "descricao": "Observe em 3D um escorpião e uma serpente, veja como o veneno é injetado, como o soro age e o que fazer em um acidente.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

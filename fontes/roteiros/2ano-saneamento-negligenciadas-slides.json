@@ -10,7 +10,7 @@
    "sub": "Água, esgoto e justiça",
    "svg": "torneira",
    "tam": 90,
-   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); SES-MG (tratamento da água em casa); SINISA 2025; Instituto Trata Brasil 2026."
   },
   {
    "tipo": "grade",
@@ -34,7 +34,7 @@
      "Escoar a água da chuva"
     ]
    ],
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); SES-MG (tratamento da água em casa); SINISA 2025; Instituto Trata Brasil 2026."
   },
   {
    "tipo": "tabela",
@@ -72,7 +72,7 @@
     0.25,
     0.25
    ],
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); SES-MG (tratamento da água em casa); SINISA 2025; Instituto Trata Brasil 2026."
   },
   {
    "tipo": "fluxo",
@@ -100,7 +100,7 @@
      "Prevenir cáries"
     ]
    ],
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); SES-MG (tratamento da água em casa); SINISA 2025; Instituto Trata Brasil 2026."
   },
   {
    "tipo": "tabela",
@@ -138,7 +138,7 @@
     0.38,
     0.38
    ],
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); SES-MG (tratamento da água em casa); SINISA 2025; Instituto Trata Brasil 2026."
   },
   {
    "tipo": "fluxo",
@@ -162,7 +162,7 @@
      "Entra na pessoa"
     ]
    ],
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); SES-MG (tratamento da água em casa); SINISA 2025; Instituto Trata Brasil 2026."
   },
   {
    "tipo": "l1",
@@ -177,7 +177,7 @@
     "Limpar quintais e usar **coleira** no cão"
    ],
    "cor": "verde",
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); SES-MG (tratamento da água em casa); SINISA 2025; Instituto Trata Brasil 2026."
   },
   {
    "tipo": "l1",
@@ -192,7 +192,7 @@
     "Tratamento: **benznidazol**"
    ],
    "cor": "laranja",
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); SES-MG (tratamento da água em casa); SINISA 2025; Instituto Trata Brasil 2026."
   },
   {
    "tipo": "l1",
@@ -206,7 +206,7 @@
     "Tratamento no SUS: **6 ou 12 meses**",
     "Deixa de transmitir no **início** do tratamento"
    ],
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); SES-MG (tratamento da água em casa); SINISA 2025; Instituto Trata Brasil 2026."
   },
   {
    "tipo": "alerta",
@@ -216,7 +216,7 @@
     "A pessoa tratada volta para a mesma água e se infecta de novo.",
     "A **causa** está no ambiente: por isso, saneamento é saúde."
    ],
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); SES-MG (tratamento da água em casa); SINISA 2025; Instituto Trata Brasil 2026."
   },
   {
    "tipo": "revisao",
@@ -228,7 +228,7 @@
     "Chagas: **fezes** do barbeiro",
     "Hanseníase tem **cura**"
    ],
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); OMS; SINISA 2025; Instituto Trata Brasil 2026."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde (doença de Chagas, tratamento da hanseníase, Boletim Hanseníase 2026); SES-PE/Conass e Diario de Pernambuco (leishmanioses, 2025); SES-MG (tratamento da água em casa); SINISA 2025; Instituto Trata Brasil 2026."
   },
   {
    "tipo": "final"

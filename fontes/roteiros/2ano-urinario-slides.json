@@ -10,7 +10,7 @@
    "sub": "Filtrar, reabsorver, eliminar",
    "svg": "rins",
    "tam": 90,
-   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Nefrologia; Ministério da Saúde."
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
   },
   {
    "tipo": "tabela",
@@ -43,7 +43,7 @@
     0.44,
     0.32
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Nefrologia; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
   },
   {
    "tipo": "fluxo",
@@ -67,7 +67,7 @@
      "Eliminam a ureia"
     ]
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Nefrologia; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
   },
   {
    "tipo": "l1",
@@ -81,7 +81,7 @@
     "**Bexiga**: armazena",
     "**Uretra**: elimina"
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Nefrologia; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
   },
   {
    "tipo": "l1",
@@ -96,7 +96,7 @@
     "**Ducto coletor**: ação do ADH"
    ],
    "cor": "laranja",
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Nefrologia; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
   },
   {
    "tipo": "cards",
@@ -121,7 +121,7 @@
     }
    ],
    "cols": 3,
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Nefrologia; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
   },
   {
    "tipo": "tabela",
@@ -154,7 +154,7 @@
     0.4,
     0.36
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Nefrologia; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
   },
   {
    "tipo": "cards",
@@ -174,7 +174,7 @@
     }
    ],
    "cols": 2,
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Nefrologia; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
   },
   {
    "tipo": "tabela",
@@ -207,7 +207,7 @@
     0.34,
     0.44
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Nefrologia; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
   },
   {
    "tipo": "l1",
@@ -222,7 +222,7 @@
     "Evitar **automedicação** com anti-inflamatórios"
    ],
    "cor": "verde",
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Nefrologia; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
   },
   {
    "tipo": "l1",
@@ -235,7 +235,7 @@
     "Ureia sai por **difusão**",
     "Células e proteínas ficam no sangue"
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Nefrologia; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
   },
   {
    "tipo": "revisao",
@@ -247,7 +247,7 @@
     "**ADH** poupa água",
     "Aves: **ácido úrico**"
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Nefrologia; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Excretor; IESDE Pré-vestibular, Biologia; Conselho Federal de Medicina (Dia Mundial do Rim)."
   },
   {
    "tipo": "final"

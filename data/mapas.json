@@ -6620,6 +6620,1570 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2ano-digestorio",
+      "titulo": "Sistema digestório e nutrição",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-digestorio-apostila",
+      "baralho": "2ano-digestorio",
+      "capa": "digestorio/tubo.svg",
+      "descricao": "Nutrientes, órgãos do tubo digestório, enzimas, absorção, hormônios da digestão, digestão comparada e doenças.",
+      "ramos": [
+        {
+          "t": "Nutrientes",
+          "img": "digestorio/prato.svg",
+          "filhos": [
+            {
+              "t": "Carboidratos",
+              "n": "Energia. Viram monossacarídeos."
+            },
+            {
+              "t": "Proteínas",
+              "n": "Construção. Viram aminoácidos."
+            },
+            {
+              "t": "Lipídios",
+              "n": "Reserva. Viram ácidos graxos e monoglicerídeos."
+            },
+            {
+              "t": "Fibras",
+              "n": "Não são digeridas, mas ajudam o intestino."
+            }
+          ]
+        },
+        {
+          "t": "Boca e esôfago",
+          "img": "digestorio/dentes.svg",
+          "filhos": [
+            {
+              "t": "Mastigação",
+              "n": "Digestão mecânica."
+            },
+            {
+              "t": "Amilase salivar",
+              "n": "Quebra o amido."
+            },
+            {
+              "t": "Peristaltismo",
+              "n": "Empurra o bolo alimentar."
+            }
+          ]
+        },
+        {
+          "t": "Estômago",
+          "img": "digestorio/estomago.svg",
+          "filhos": [
+            {
+              "t": "HCl",
+              "n": "pH próximo de 2."
+            },
+            {
+              "t": "Pepsina",
+              "n": "Quebra proteínas."
+            },
+            {
+              "t": "Quimo",
+              "n": "Pasta ácida que vai ao duodeno."
+            }
+          ]
+        },
+        {
+          "t": "Fígado e pâncreas",
+          "img": "digestorio/figado.svg",
+          "filhos": [
+            {
+              "t": "Bile",
+              "n": "Emulsifica gorduras. Sem enzimas."
+            },
+            {
+              "t": "Suco pancreático",
+              "n": "Bicarbonato e enzimas."
+            },
+            {
+              "t": "Hormônios",
+              "n": "Secretina e CCK."
+            }
+          ]
+        },
+        {
+          "t": "Intestinos",
+          "img": "digestorio/vilosidade.svg",
+          "filhos": [
+            {
+              "t": "Delgado",
+              "n": "Fim da digestão e absorção."
+            },
+            {
+              "t": "Vilosidades",
+              "n": "Aumentam a superfície."
+            },
+            {
+              "t": "Grosso",
+              "n": "Água, sais, microbiota e fezes."
+            }
+          ]
+        },
+        {
+          "t": "Outros animais",
+          "img": "digestorio/ruminante.svg",
+          "filhos": [
+            {
+              "t": "Incompleto",
+              "n": "Cnidários e platelmintos."
+            },
+            {
+              "t": "Aves",
+              "n": "Papo, proventrículo e moela."
+            },
+            {
+              "t": "Ruminantes",
+              "n": "Microrganismos digerem a celulose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-respiratorio",
+      "titulo": "Sistema respiratório",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-respiratorio-apostila",
+      "baralho": "2ano-respiratorio",
+      "capa": "respiratorio/pulmoes.svg",
+      "descricao": "Caminho do ar, diafragma, alvéolos, transporte de gases, controle bulbar, respiração comparada e doenças.",
+      "ramos": [
+        {
+          "t": "Caminho do ar",
+          "img": "respiratorio/pulmoes.svg",
+          "filhos": [
+            {
+              "t": "Cavidade nasal",
+              "n": "Filtra, umedece e aquece."
+            },
+            {
+              "t": "Laringe",
+              "n": "Pregas vocais e epiglote."
+            },
+            {
+              "t": "Traqueia e brônquios",
+              "n": "Muco e cílios."
+            },
+            {
+              "t": "Alvéolos",
+              "n": "Local da troca gasosa."
+            }
+          ]
+        },
+        {
+          "t": "Mecânica",
+          "img": "respiratorio/diafragma.svg",
+          "filhos": [
+            {
+              "t": "Inspiração",
+              "n": "Diafragma desce, ar entra."
+            },
+            {
+              "t": "Expiração",
+              "n": "Diafragma sobe, ar sai."
+            },
+            {
+              "t": "Em repouso",
+              "n": "Só a inspiração é ativa."
+            }
+          ]
+        },
+        {
+          "t": "Trocas",
+          "img": "respiratorio/alveolo.svg",
+          "filhos": [
+            {
+              "t": "Hematose",
+              "n": "Entra O₂ e sai CO₂."
+            },
+            {
+              "t": "Difusão",
+              "n": "Sem gasto de ATP."
+            },
+            {
+              "t": "O₂",
+              "n": "Vai na hemoglobina."
+            },
+            {
+              "t": "CO₂",
+              "n": "Vai como bicarbonato."
+            }
+          ]
+        },
+        {
+          "t": "Controle",
+          "img": "respiratorio/troca.svg",
+          "filhos": [
+            {
+              "t": "Bulbo",
+              "n": "Comanda o ritmo."
+            },
+            {
+              "t": "Mais CO₂",
+              "n": "pH cai e a respiração acelera."
+            },
+            {
+              "t": "Altitude",
+              "n": "Menor pressão de O₂."
+            }
+          ]
+        },
+        {
+          "t": "Outros animais",
+          "img": "respiratorio/branquia.svg",
+          "filhos": [
+            {
+              "t": "Cutânea",
+              "n": "Minhoca e anfíbios."
+            },
+            {
+              "t": "Branquial",
+              "n": "Peixes e crustáceos."
+            },
+            {
+              "t": "Traqueal",
+              "n": "Insetos."
+            },
+            {
+              "t": "Pulmonar",
+              "n": "Répteis, aves e mamíferos."
+            }
+          ]
+        },
+        {
+          "t": "Saúde",
+          "img": "respiratorio/cigarro.svg",
+          "filhos": [
+            {
+              "t": "Asma",
+              "n": "Brônquios se estreitam."
+            },
+            {
+              "t": "Enfisema",
+              "n": "Alvéolos destruídos."
+            },
+            {
+              "t": "Tuberculose",
+              "n": "Bactéria. BCG e tratamento no SUS."
+            },
+            {
+              "t": "Vape",
+              "n": "Tem nicotina e é proibido pela Anvisa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-cardiovascular",
+      "titulo": "Sistema cardiovascular",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-cardiovascular-apostila",
+      "baralho": "2ano-cardiovascular",
+      "capa": "cardiovascular/coracao.svg",
+      "descricao": "Coração, circulação dupla, vasos, batimentos, pressão arterial, circulação comparada e prevenção de doenças.",
+      "ramos": [
+        {
+          "t": "Coração",
+          "img": "cardiovascular/coracao.svg",
+          "filhos": [
+            {
+              "t": "Lado direito",
+              "n": "Sangue pobre em O₂."
+            },
+            {
+              "t": "Lado esquerdo",
+              "n": "Sangue rico em O₂."
+            },
+            {
+              "t": "Valvas",
+              "n": "Impedem o refluxo."
+            },
+            {
+              "t": "Nó sinoatrial",
+              "n": "Marca o ritmo."
+            }
+          ]
+        },
+        {
+          "t": "Circulação dupla",
+          "img": "cardiovascular/circulacao.svg",
+          "filhos": [
+            {
+              "t": "Pequena",
+              "n": "Coração, pulmões, coração."
+            },
+            {
+              "t": "Grande",
+              "n": "Coração, corpo, coração."
+            },
+            {
+              "t": "Artéria pulmonar",
+              "n": "Leva sangue pobre em O₂."
+            }
+          ]
+        },
+        {
+          "t": "Vasos",
+          "img": "cardiovascular/vasos.svg",
+          "filhos": [
+            {
+              "t": "Artérias",
+              "n": "Saem do coração, parede grossa."
+            },
+            {
+              "t": "Capilares",
+              "n": "Fazem as trocas."
+            },
+            {
+              "t": "Veias",
+              "n": "Voltam ao coração, têm válvulas."
+            },
+            {
+              "t": "Linfáticos",
+              "n": "Recolhem a linfa."
+            }
+          ]
+        },
+        {
+          "t": "Pressão arterial",
+          "img": "cardiovascular/pressao.svg",
+          "filhos": [
+            {
+              "t": "Sístole",
+              "n": "Contração, valor maior."
+            },
+            {
+              "t": "Diástole",
+              "n": "Relaxamento, valor menor."
+            },
+            {
+              "t": "Hipertensão",
+              "n": "Em geral, sem sintomas."
+            }
+          ]
+        },
+        {
+          "t": "Outros animais",
+          "img": "cardiovascular/aberta.svg",
+          "filhos": [
+            {
+              "t": "Aberta",
+              "n": "Artrópodes e maioria dos moluscos."
+            },
+            {
+              "t": "Peixes",
+              "n": "Duas câmaras, simples."
+            },
+            {
+              "t": "Anfíbios",
+              "n": "Três câmaras."
+            },
+            {
+              "t": "Aves e mamíferos",
+              "n": "Quatro câmaras, completa."
+            }
+          ]
+        },
+        {
+          "t": "Saúde",
+          "img": "cardiovascular/infarto.svg",
+          "filhos": [
+            {
+              "t": "Infarto",
+              "n": "Coronária obstruída."
+            },
+            {
+              "t": "AVC",
+              "n": "Vaso do encéfalo entope ou se rompe."
+            },
+            {
+              "t": "Socorro",
+              "n": "Ligue 192."
+            },
+            {
+              "t": "Prevenção",
+              "n": "Não fumar, mover-se e comer bem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-urinario",
+      "titulo": "Sistema urinário e equilíbrio hídrico",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-urinario-apostila",
+      "baralho": "2ano-urinario",
+      "capa": "urinario/rins.svg",
+      "descricao": "Excreção, rins, néfron, formação da urina, ADH, aldosterona, excretas nitrogenadas e saúde dos rins.",
+      "ramos": [
+        {
+          "t": "Excreção",
+          "img": "urinario/rins.svg",
+          "filhos": [
+            {
+              "t": "O que é",
+              "n": "Eliminar resíduos do metabolismo."
+            },
+            {
+              "t": "Ureia",
+              "n": "Feita no fígado, sai pelos rins."
+            },
+            {
+              "t": "Fezes",
+              "n": "Restos não absorvidos."
+            }
+          ]
+        },
+        {
+          "t": "Órgãos",
+          "img": "urinario/rim.svg",
+          "filhos": [
+            {
+              "t": "Rins",
+              "n": "Filtram o sangue."
+            },
+            {
+              "t": "Ureteres",
+              "n": "Levam a urina à bexiga."
+            },
+            {
+              "t": "Bexiga",
+              "n": "Armazena."
+            },
+            {
+              "t": "Uretra",
+              "n": "Elimina."
+            }
+          ]
+        },
+        {
+          "t": "Néfron",
+          "img": "urinario/nefron.svg",
+          "filhos": [
+            {
+              "t": "Filtração",
+              "n": "No glomérulo."
+            },
+            {
+              "t": "Reabsorção",
+              "n": "Glicose, água e sais voltam."
+            },
+            {
+              "t": "Secreção",
+              "n": "H⁺ e potássio saem do sangue."
+            }
+          ]
+        },
+        {
+          "t": "Controle da água",
+          "img": "urinario/copo.svg",
+          "filhos": [
+            {
+              "t": "ADH",
+              "n": "Reabsorve água."
+            },
+            {
+              "t": "Aldosterona",
+              "n": "Reabsorve sódio."
+            },
+            {
+              "t": "Pouca água",
+              "n": "Urina pouca e escura."
+            }
+          ]
+        },
+        {
+          "t": "Outros animais",
+          "img": "urinario/bexiga.svg",
+          "filhos": [
+            {
+              "t": "Amônia",
+              "n": "Peixes ósseos."
+            },
+            {
+              "t": "Ureia",
+              "n": "Mamíferos e anfíbios adultos."
+            },
+            {
+              "t": "Ácido úrico",
+              "n": "Insetos, aves e maioria dos répteis."
+            }
+          ]
+        },
+        {
+          "t": "Saúde",
+          "img": "urinario/dialise.svg",
+          "filhos": [
+            {
+              "t": "Infecção urinária",
+              "n": "Em geral, bactéria do intestino."
+            },
+            {
+              "t": "Cálculo renal",
+              "n": "Beber água ajuda a prevenir."
+            },
+            {
+              "t": "Doença renal crônica",
+              "n": "Controlar pressão e diabetes."
+            },
+            {
+              "t": "Hemodiálise",
+              "n": "Filtra o sangue por difusão."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-nervoso-sentidos",
+      "titulo": "Sistema nervoso e sentidos",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-nervoso-sentidos-apostila",
+      "baralho": "2ano-nervoso-sentidos",
+      "capa": "nervoso-sentidos/encefalo.svg",
+      "descricao": "Encéfalo, medula, reflexo, simpático e parassimpático, visão, audição, olfato, paladar, tato e saúde.",
+      "ramos": [
+        {
+          "t": "SNC",
+          "img": "nervoso-sentidos/encefalo.svg",
+          "filhos": [
+            {
+              "t": "Cérebro",
+              "n": "Pensamento e movimento voluntário."
+            },
+            {
+              "t": "Cerebelo",
+              "n": "Equilíbrio e coordenação."
+            },
+            {
+              "t": "Bulbo",
+              "n": "Respiração e batimentos."
+            },
+            {
+              "t": "Hipotálamo",
+              "n": "Fome, sede e temperatura."
+            }
+          ]
+        },
+        {
+          "t": "SNP",
+          "img": "nervoso-sentidos/medula.svg",
+          "filhos": [
+            {
+              "t": "Somático",
+              "n": "Músculos esqueléticos."
+            },
+            {
+              "t": "Simpático",
+              "n": "Luta ou fuga."
+            },
+            {
+              "t": "Parassimpático",
+              "n": "Repouso e digestão."
+            }
+          ]
+        },
+        {
+          "t": "Reflexo",
+          "img": "nervoso-sentidos/reflexo.svg",
+          "filhos": [
+            {
+              "t": "Sensitivo",
+              "n": "Leva o impulso à medula."
+            },
+            {
+              "t": "Medula",
+              "n": "Organiza a resposta."
+            },
+            {
+              "t": "Motor",
+              "n": "Leva a ordem ao músculo."
+            }
+          ]
+        },
+        {
+          "t": "Visão",
+          "img": "nervoso-sentidos/visao.svg",
+          "filhos": [
+            {
+              "t": "Cones",
+              "n": "Cores."
+            },
+            {
+              "t": "Bastonetes",
+              "n": "Pouca luz."
+            },
+            {
+              "t": "Miopia",
+              "n": "Lente divergente."
+            },
+            {
+              "t": "Hipermetropia",
+              "n": "Lente convergente."
+            }
+          ]
+        },
+        {
+          "t": "Audição e equilíbrio",
+          "img": "nervoso-sentidos/ouvido.svg",
+          "filhos": [
+            {
+              "t": "Tímpano e ossículos",
+              "n": "Vibram."
+            },
+            {
+              "t": "Cóclea",
+              "n": "Percebe o som."
+            },
+            {
+              "t": "Canais semicirculares",
+              "n": "Equilíbrio."
+            }
+          ]
+        },
+        {
+          "t": "Outros sentidos",
+          "img": "nervoso-sentidos/lingua.svg",
+          "filhos": [
+            {
+              "t": "Paladar",
+              "n": "Cinco gostos em toda a língua."
+            },
+            {
+              "t": "Olfato",
+              "n": "Boa parte do sabor."
+            },
+            {
+              "t": "Tato",
+              "n": "Pressão, temperatura e dor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-endocrino",
+      "titulo": "Sistema endócrino",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-endocrino-apostila",
+      "baralho": "2ano-endocrino",
+      "capa": "endocrino/corpo.svg",
+      "descricao": "Hormônios, glândulas, feedback negativo, insulina e glucagon, diabetes, tireoide, suprarrenais e saúde.",
+      "ramos": [
+        {
+          "t": "Hormônios",
+          "img": "endocrino/alvo.svg",
+          "filhos": [
+            {
+              "t": "Transporte",
+              "n": "Pelo sangue."
+            },
+            {
+              "t": "Célula-alvo",
+              "n": "Tem o receptor."
+            },
+            {
+              "t": "Glândula mista",
+              "n": "Pâncreas."
+            }
+          ]
+        },
+        {
+          "t": "Hipófise",
+          "img": "endocrino/hipofise.svg",
+          "filhos": [
+            {
+              "t": "Hipotálamo",
+              "n": "Comanda a hipófise."
+            },
+            {
+              "t": "GH",
+              "n": "Crescimento."
+            },
+            {
+              "t": "TSH, ACTH, FSH e LH",
+              "n": "Estimulam outras glândulas."
+            },
+            {
+              "t": "ADH e ocitocina",
+              "n": "Liberados pela neuro-hipófise."
+            }
+          ]
+        },
+        {
+          "t": "Tireoide e paratireoides",
+          "img": "endocrino/tireoide.svg",
+          "filhos": [
+            {
+              "t": "T3 e T4",
+              "n": "Metabolismo. Precisam de iodo."
+            },
+            {
+              "t": "PTH",
+              "n": "Aumenta o cálcio do sangue."
+            }
+          ]
+        },
+        {
+          "t": "Glicemia",
+          "img": "endocrino/glicose.svg",
+          "filhos": [
+            {
+              "t": "Insulina",
+              "n": "Baixa a glicemia."
+            },
+            {
+              "t": "Glucagon",
+              "n": "Aumenta a glicemia."
+            },
+            {
+              "t": "Diabetes 1",
+              "n": "Falta insulina."
+            },
+            {
+              "t": "Diabetes 2",
+              "n": "Resistência à insulina."
+            }
+          ]
+        },
+        {
+          "t": "Outras glândulas",
+          "img": "endocrino/corpo.svg",
+          "filhos": [
+            {
+              "t": "Suprarrenais",
+              "n": "Adrenalina, cortisol e aldosterona."
+            },
+            {
+              "t": "Pineal",
+              "n": "Melatonina."
+            },
+            {
+              "t": "Gônadas",
+              "n": "Testosterona, estrógenos e progesterona."
+            }
+          ]
+        },
+        {
+          "t": "Controle",
+          "img": "endocrino/feedback.svg",
+          "filhos": [
+            {
+              "t": "Negativo",
+              "n": "Freia o processo."
+            },
+            {
+              "t": "Positivo",
+              "n": "Reforça, como no parto."
+            },
+            {
+              "t": "Anabolizantes",
+              "n": "Reduzem FSH e LH."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-locomotor",
+      "titulo": "Pele, esqueleto e músculos",
+      "serie": "2ano",
+      "tema": "fisiologia",
+      "material": "2ano-locomotor-apostila",
+      "baralho": "2ano-locomotor",
+      "capa": "locomotor/corpo.svg",
+      "descricao": "Pele, ossos, articulações, músculos, contração, energia, esqueletos dos animais, lesões e postura.",
+      "ramos": [
+        {
+          "t": "Pele",
+          "img": "locomotor/pele.svg",
+          "filhos": [
+            {
+              "t": "Epiderme",
+              "n": "Queratina e melanina, sem vasos."
+            },
+            {
+              "t": "Derme",
+              "n": "Vasos, nervos e glândulas."
+            },
+            {
+              "t": "Calor",
+              "n": "Vasos dilatam e o suor evapora."
+            },
+            {
+              "t": "Sol",
+              "n": "Protetor e sombra das 10 h às 16 h."
+            }
+          ]
+        },
+        {
+          "t": "Esqueleto",
+          "img": "locomotor/esqueleto.svg",
+          "filhos": [
+            {
+              "t": "Axial",
+              "n": "Crânio, coluna, costelas e esterno."
+            },
+            {
+              "t": "Apendicular",
+              "n": "Membros e cinturas."
+            },
+            {
+              "t": "Medula vermelha",
+              "n": "Produz as células do sangue."
+            },
+            {
+              "t": "Osteoporose",
+              "n": "Osso frágil."
+            }
+          ]
+        },
+        {
+          "t": "Articulações",
+          "img": "locomotor/articulacao.svg",
+          "filhos": [
+            {
+              "t": "Ligamento",
+              "n": "Osso a osso."
+            },
+            {
+              "t": "Tendão",
+              "n": "Músculo a osso."
+            },
+            {
+              "t": "Sinovial",
+              "n": "Movimento amplo."
+            }
+          ]
+        },
+        {
+          "t": "Músculos",
+          "img": "locomotor/musculo.svg",
+          "filhos": [
+            {
+              "t": "Antagonistas",
+              "n": "Bíceps e tríceps."
+            },
+            {
+              "t": "Só puxam",
+              "n": "Não empurram."
+            },
+            {
+              "t": "Energia",
+              "n": "Creatina-fosfato, fermentação e respiração."
+            }
+          ]
+        },
+        {
+          "t": "Contração",
+          "img": "locomotor/sarcomero.svg",
+          "filhos": [
+            {
+              "t": "Cálcio",
+              "n": "Libera a ligação da miosina."
+            },
+            {
+              "t": "ATP",
+              "n": "Para contrair e relaxar."
+            },
+            {
+              "t": "Filamentos",
+              "n": "Deslizam."
+            }
+          ]
+        },
+        {
+          "t": "Cuidados",
+          "img": "locomotor/postura.svg",
+          "filhos": [
+            {
+              "t": "Fratura",
+              "n": "Imobilizar."
+            },
+            {
+              "t": "Queimadura",
+              "n": "Água corrente."
+            },
+            {
+              "t": "Postura",
+              "n": "Costas apoiadas e pés no chão."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-saude-trabalho",
+      "titulo": "Saúde e segurança no trabalho e em casa",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "material": "2ano-saude-trabalho-apostila",
+      "baralho": "2ano-saude-trabalho",
+      "capa": "saude-trabalho/epi.svg",
+      "descricao": "Doenças ocupacionais, grupos de risco, EPI e EPC, biossegurança, acidentes domésticos e primeiros socorros.",
+      "ramos": [
+        {
+          "t": "Trabalho",
+          "img": "saude-trabalho/epi.svg",
+          "filhos": [
+            {
+              "t": "Típico",
+              "n": "Durante o trabalho."
+            },
+            {
+              "t": "Trajeto",
+              "n": "No caminho."
+            },
+            {
+              "t": "Doença ocupacional",
+              "n": "Causada pelo trabalho."
+            },
+            {
+              "t": "CAT",
+              "n": "Registro do acidente."
+            }
+          ]
+        },
+        {
+          "t": "Doenças",
+          "img": "saude-trabalho/ouvido.svg",
+          "filhos": [
+            {
+              "t": "Silicose",
+              "n": "Poeira de sílica."
+            },
+            {
+              "t": "PAIR",
+              "n": "Ruído."
+            },
+            {
+              "t": "LER/DORT",
+              "n": "Repetição."
+            },
+            {
+              "t": "Burnout",
+              "n": "Sobrecarga."
+            }
+          ]
+        },
+        {
+          "t": "Cinco riscos",
+          "img": "saude-trabalho/mapa.svg",
+          "filhos": [
+            {
+              "t": "Físico",
+              "n": "Verde."
+            },
+            {
+              "t": "Químico",
+              "n": "Vermelho."
+            },
+            {
+              "t": "Biológico",
+              "n": "Marrom."
+            },
+            {
+              "t": "Ergonômico",
+              "n": "Amarelo."
+            },
+            {
+              "t": "De acidente",
+              "n": "Azul."
+            }
+          ]
+        },
+        {
+          "t": "Proteção",
+          "img": "saude-trabalho/luva.svg",
+          "filhos": [
+            {
+              "t": "Eliminar",
+              "n": "Vem primeiro."
+            },
+            {
+              "t": "EPC",
+              "n": "Protege todos."
+            },
+            {
+              "t": "EPI",
+              "n": "Última barreira."
+            }
+          ]
+        },
+        {
+          "t": "Biossegurança",
+          "img": "saude-trabalho/biosseguranca.svg",
+          "filhos": [
+            {
+              "t": "Classes 1 a 4",
+              "n": "Do menor ao maior risco."
+            },
+            {
+              "t": "Desinfecção",
+              "n": "Não elimina esporos."
+            },
+            {
+              "t": "Esterilização",
+              "n": "Elimina tudo."
+            }
+          ]
+        },
+        {
+          "t": "Em casa",
+          "img": "saude-trabalho/casa.svg",
+          "filhos": [
+            {
+              "t": "Quedas e queimaduras",
+              "n": "As mais comuns em crianças."
+            },
+            {
+              "t": "Engasgo",
+              "n": "5 pancadas e 5 compressões."
+            },
+            {
+              "t": "Intoxicação",
+              "n": "CIATox-PE 0800 722 6001."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-indicadores-saude",
+      "titulo": "IDH e indicadores de saúde",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "material": "2ano-indicadores-saude-apostila",
+      "baralho": "2ano-indicadores-saude",
+      "capa": "indicadores-saude/idh.svg",
+      "descricao": "IDH, mortalidade, letalidade, incidência, prevalência, fatores de risco, surto, epidemia e pandemia.",
+      "ramos": [
+        {
+          "t": "IDH",
+          "img": "indicadores-saude/idh.svg",
+          "filhos": [
+            {
+              "t": "Saúde",
+              "n": "Expectativa de vida."
+            },
+            {
+              "t": "Educação",
+              "n": "Anos de estudo."
+            },
+            {
+              "t": "Renda",
+              "n": "Renda por pessoa."
+            },
+            {
+              "t": "Limite",
+              "n": "Esconde desigualdades."
+            }
+          ]
+        },
+        {
+          "t": "Mortalidade",
+          "img": "indicadores-saude/bebe.svg",
+          "filhos": [
+            {
+              "t": "Geral",
+              "n": "Pela população."
+            },
+            {
+              "t": "Infantil",
+              "n": "Pelos nascidos vivos."
+            },
+            {
+              "t": "Materna",
+              "n": "Gravidez, parto e puerpério."
+            },
+            {
+              "t": "Letalidade",
+              "n": "Pelos doentes."
+            }
+          ]
+        },
+        {
+          "t": "Morbidade",
+          "img": "indicadores-saude/caixa.svg",
+          "filhos": [
+            {
+              "t": "Incidência",
+              "n": "Casos novos."
+            },
+            {
+              "t": "Prevalência",
+              "n": "Todos os casos."
+            }
+          ]
+        },
+        {
+          "t": "Taxas e gráficos",
+          "img": "indicadores-saude/taxa.svg",
+          "filhos": [
+            {
+              "t": "Taxa",
+              "n": "Compara populações diferentes."
+            },
+            {
+              "t": "Eixos e unidade",
+              "n": "Leia antes de concluir."
+            },
+            {
+              "t": "Subnotificação",
+              "n": "Casos não registrados."
+            }
+          ]
+        },
+        {
+          "t": "Fatores de risco",
+          "img": "indicadores-saude/lupa.svg",
+          "filhos": [
+            {
+              "t": "Não modificáveis",
+              "n": "Idade e família."
+            },
+            {
+              "t": "Modificáveis",
+              "n": "Fumo, álcool e sedentarismo."
+            },
+            {
+              "t": "Sociais",
+              "n": "Moradia, esgoto e renda."
+            }
+          ]
+        },
+        {
+          "t": "Espalhamento",
+          "img": "indicadores-saude/mundo.svg",
+          "filhos": [
+            {
+              "t": "Endemia",
+              "n": "Esperada."
+            },
+            {
+              "t": "Surto",
+              "n": "Local."
+            },
+            {
+              "t": "Epidemia",
+              "n": "Acima do esperado."
+            },
+            {
+              "t": "Pandemia",
+              "n": "Vários continentes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-sus-vacinas",
+      "titulo": "SUS, vacinas e promoção da saúde",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "material": "2ano-sus-vacinas-apostila",
+      "baralho": "2ano-sus-vacinas",
+      "capa": "sus-vacinas/escudo.svg",
+      "descricao": "Promoção e prevenção, imunidade, vacina e soro, imunidade coletiva, PNI, princípios e níveis de atenção do SUS.",
+      "ramos": [
+        {
+          "t": "Promoção e prevenção",
+          "img": "sus-vacinas/praca.svg",
+          "filhos": [
+            {
+              "t": "Promoção",
+              "n": "Melhora as condições de vida."
+            },
+            {
+              "t": "Primária",
+              "n": "Evita a doença."
+            },
+            {
+              "t": "Secundária",
+              "n": "Descobre cedo."
+            },
+            {
+              "t": "Terciária",
+              "n": "Reabilita."
+            }
+          ]
+        },
+        {
+          "t": "Imunidade",
+          "img": "sus-vacinas/escudo.svg",
+          "filhos": [
+            {
+              "t": "Barreiras",
+              "n": "Pele, muco e ácido."
+            },
+            {
+              "t": "Inata",
+              "n": "Rápida e não específica."
+            },
+            {
+              "t": "Adaptativa",
+              "n": "Específica e com memória."
+            }
+          ]
+        },
+        {
+          "t": "Anticorpos",
+          "img": "sus-vacinas/anticorpo.svg",
+          "filhos": [
+            {
+              "t": "Linfócito B",
+              "n": "Origina plasmócitos."
+            },
+            {
+              "t": "Linfócito T",
+              "n": "Coordena e destrói células infectadas."
+            },
+            {
+              "t": "Memória",
+              "n": "Resposta mais rápida."
+            }
+          ]
+        },
+        {
+          "t": "Vacina e soro",
+          "img": "sus-vacinas/vacina.svg",
+          "filhos": [
+            {
+              "t": "Vacina",
+              "n": "Antígenos. Previne."
+            },
+            {
+              "t": "Soro",
+              "n": "Anticorpos. Trata."
+            },
+            {
+              "t": "Adolescente",
+              "n": "HPV, ACWY, dengue e dT."
+            }
+          ]
+        },
+        {
+          "t": "Imunidade coletiva",
+          "img": "sus-vacinas/grupo.svg",
+          "filhos": [
+            {
+              "t": "Como age",
+              "n": "O agente circula menos."
+            },
+            {
+              "t": "Protege",
+              "n": "Quem não pode se vacinar."
+            },
+            {
+              "t": "Cobertura baixa",
+              "n": "A doença volta."
+            }
+          ]
+        },
+        {
+          "t": "SUS",
+          "img": "sus-vacinas/ubs.svg",
+          "filhos": [
+            {
+              "t": "Universalidade",
+              "n": "Para todos."
+            },
+            {
+              "t": "Equidade",
+              "n": "Mais a quem precisa mais."
+            },
+            {
+              "t": "Integralidade",
+              "n": "Cuidado por inteiro."
+            },
+            {
+              "t": "UBS",
+              "n": "Porta de entrada."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-saneamento-negligenciadas",
+      "titulo": "Saneamento e doenças negligenciadas",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "material": "2ano-saneamento-negligenciadas-apostila",
+      "baralho": "2ano-saneamento-negligenciadas",
+      "capa": "saneamento-negligenciadas/torneira.svg",
+      "descricao": "Saneamento básico, tratamento da água, esquistossomose, leishmanioses, doença de Chagas e hanseníase.",
+      "ramos": [
+        {
+          "t": "Saneamento",
+          "img": "saneamento-negligenciadas/torneira.svg",
+          "filhos": [
+            {
+              "t": "Água",
+              "n": "Tratada e distribuída."
+            },
+            {
+              "t": "Esgoto",
+              "n": "Coleta e tratamento."
+            },
+            {
+              "t": "Lixo",
+              "n": "Destino correto."
+            },
+            {
+              "t": "Drenagem",
+              "n": "Evita enchentes."
+            }
+          ]
+        },
+        {
+          "t": "Tratamento da água",
+          "img": "saneamento-negligenciadas/eta.svg",
+          "filhos": [
+            {
+              "t": "Coagulação e floculação",
+              "n": "Formam flocos."
+            },
+            {
+              "t": "Decantação e filtração",
+              "n": "Retiram a sujeira."
+            },
+            {
+              "t": "Desinfecção",
+              "n": "Cloro."
+            }
+          ]
+        },
+        {
+          "t": "Esquistossomose",
+          "img": "saneamento-negligenciadas/caramujo.svg",
+          "filhos": [
+            {
+              "t": "Agente",
+              "n": "Verme Schistosoma mansoni."
+            },
+            {
+              "t": "Caramujo",
+              "n": "Hospedeiro intermediário."
+            },
+            {
+              "t": "Cercária",
+              "n": "Penetra na pele."
+            },
+            {
+              "t": "Tratamento",
+              "n": "Praziquantel."
+            }
+          ]
+        },
+        {
+          "t": "Leishmanioses",
+          "img": "saneamento-negligenciadas/mosquito.svg",
+          "filhos": [
+            {
+              "t": "Vetor",
+              "n": "Mosquito-palha."
+            },
+            {
+              "t": "Tegumentar",
+              "n": "Feridas na pele."
+            },
+            {
+              "t": "Visceral",
+              "n": "Fígado e baço aumentados."
+            },
+            {
+              "t": "Cão",
+              "n": "Reservatório da visceral."
+            }
+          ]
+        },
+        {
+          "t": "Doença de Chagas",
+          "img": "saneamento-negligenciadas/barbeiro.svg",
+          "filhos": [
+            {
+              "t": "Agente",
+              "n": "Protozoário Trypanosoma cruzi."
+            },
+            {
+              "t": "Vetorial",
+              "n": "Fezes do barbeiro."
+            },
+            {
+              "t": "Oral",
+              "n": "Alimento contaminado."
+            },
+            {
+              "t": "Crônica",
+              "n": "Coração, esôfago e cólon."
+            }
+          ]
+        },
+        {
+          "t": "Hanseníase",
+          "img": "saneamento-negligenciadas/mancha.svg",
+          "filhos": [
+            {
+              "t": "Agente",
+              "n": "Bactéria Mycobacterium leprae."
+            },
+            {
+              "t": "Sinal",
+              "n": "Mancha sem sensibilidade."
+            },
+            {
+              "t": "Cura",
+              "n": "Tratamento no SUS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ano-peconhentos-zoonoses",
+      "titulo": "Animais peçonhentos e zoonoses",
+      "serie": "2ano",
+      "tema": "saude-coletiva",
+      "material": "2ano-peconhentos-zoonoses-apostila",
+      "baralho": "2ano-peconhentos-zoonoses",
+      "capa": "peconhentos-zoonoses/escorpiao.svg",
+      "descricao": "Peçonhentos e venenosos, escorpiões, serpentes, soros, primeiros socorros, raiva, leptospirose e Saúde Única.",
+      "ramos": [
+        {
+          "t": "Peçonhentos",
+          "img": "peconhentos-zoonoses/escorpiao.svg",
+          "filhos": [
+            {
+              "t": "Peçonhento",
+              "n": "Injeta o veneno."
+            },
+            {
+              "t": "Venenoso",
+              "n": "Não injeta."
+            },
+            {
+              "t": "Escorpiões",
+              "n": "Mais acidentes. Partenogênese."
+            }
+          ]
+        },
+        {
+          "t": "Serpentes",
+          "img": "peconhentos-zoonoses/serpente.svg",
+          "filhos": [
+            {
+              "t": "Jararaca",
+              "n": "Antibotrópico."
+            },
+            {
+              "t": "Cascavel",
+              "n": "Anticrotálico."
+            },
+            {
+              "t": "Surucucu",
+              "n": "Antibotrópico-laquético."
+            },
+            {
+              "t": "Coral-verdadeira",
+              "n": "Antielapídico."
+            }
+          ]
+        },
+        {
+          "t": "Aranhas e insetos",
+          "img": "peconhentos-zoonoses/aranha.svg",
+          "filhos": [
+            {
+              "t": "Aranha-marrom",
+              "n": "Necrose."
+            },
+            {
+              "t": "Armadeira",
+              "n": "Dor imediata."
+            },
+            {
+              "t": "Lonomia",
+              "n": "Hemorragias."
+            },
+            {
+              "t": "Abelha",
+              "n": "Alergia grave."
+            }
+          ]
+        },
+        {
+          "t": "Primeiros socorros",
+          "img": "peconhentos-zoonoses/socorro.svg",
+          "filhos": [
+            {
+              "t": "Faça",
+              "n": "Água e sabão, repouso, serviço de saúde."
+            },
+            {
+              "t": "Não faça",
+              "n": "Torniquete, corte ou sucção."
+            },
+            {
+              "t": "CIATox-PE",
+              "n": "0800 722 6001."
+            }
+          ]
+        },
+        {
+          "t": "Zoonoses",
+          "img": "peconhentos-zoonoses/morcego.svg",
+          "filhos": [
+            {
+              "t": "Raiva",
+              "n": "Saliva de mamíferos."
+            },
+            {
+              "t": "Leptospirose",
+              "n": "Urina de rato."
+            },
+            {
+              "t": "Toxoplasmose",
+              "n": "Carne crua, água e fezes de felinos."
+            },
+            {
+              "t": "Febre maculosa",
+              "n": "Carrapato."
+            }
+          ]
+        },
+        {
+          "t": "Saúde Única",
+          "img": "peconhentos-zoonoses/saudeunica.svg",
+          "filhos": [
+            {
+              "t": "Ideia",
+              "n": "Gente, animais e ambiente."
+            },
+            {
+              "t": "Desmatamento",
+              "n": "Aproxima vetores e pessoas."
+            },
+            {
+              "t": "Vacinar cães",
+              "n": "Protege as pessoas."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

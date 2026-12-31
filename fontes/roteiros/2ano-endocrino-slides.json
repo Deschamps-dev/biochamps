@@ -10,7 +10,7 @@
    "sub": "Mensagens no sangue",
    "svg": "corpo",
    "tam": 90,
-   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Ministério da Saúde/Conitec, protocolo de diabetes tipo 2 (2024); Conselho Federal de Medicina, Resolução 2.333/2023."
   },
   {
    "tipo": "l1",
@@ -23,7 +23,7 @@
     "Age em **pequena quantidade**",
     "Só age na **célula-alvo**, com receptor"
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Ministério da Saúde/Conitec, protocolo de diabetes tipo 2 (2024); Conselho Federal de Medicina, Resolução 2.333/2023."
   },
   {
    "tipo": "tabela",
@@ -66,7 +66,7 @@
     0.3,
     0.46
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Ministério da Saúde/Conitec, protocolo de diabetes tipo 2 (2024); Conselho Federal de Medicina, Resolução 2.333/2023."
   },
   {
    "tipo": "alerta",
@@ -76,7 +76,7 @@
     "O **hipotálamo** produz ADH e ocitocina.",
     "A **neuro-hipófise** só armazena e libera."
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Ministério da Saúde/Conitec, protocolo de diabetes tipo 2 (2024); Conselho Federal de Medicina, Resolução 2.333/2023."
   },
   {
    "tipo": "tabela",
@@ -120,7 +120,7 @@
     0.42
    ],
    "peq": true,
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Ministério da Saúde/Conitec, protocolo de diabetes tipo 2 (2024); Conselho Federal de Medicina, Resolução 2.333/2023."
   },
   {
    "tipo": "l1",
@@ -135,7 +135,7 @@
     "Sal iodado previne o **bócio endêmico**"
    ],
    "cor": "laranja",
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Ministério da Saúde/Conitec, protocolo de diabetes tipo 2 (2024); Conselho Federal de Medicina, Resolução 2.333/2023."
   },
   {
    "tipo": "fluxo",
@@ -159,7 +159,7 @@
      "T3 e T4 reduzem TRH e TSH"
     ]
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Ministério da Saúde/Conitec, protocolo de diabetes tipo 2 (2024); Conselho Federal de Medicina, Resolução 2.333/2023."
   },
   {
    "tipo": "cards",
@@ -179,7 +179,7 @@
     }
    ],
    "cols": 2,
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Ministério da Saúde/Conitec, protocolo de diabetes tipo 2 (2024); Conselho Federal de Medicina, Resolução 2.333/2023."
   },
   {
    "tipo": "tabela",
@@ -207,7 +207,7 @@
     0.46,
     0.38
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Ministério da Saúde/Conitec, protocolo de diabetes tipo 2 (2024); Conselho Federal de Medicina, Resolução 2.333/2023."
   },
   {
    "tipo": "grade",
@@ -231,7 +231,7 @@
      "Melatonina: época de reprodução"
     ]
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Ministério da Saúde/Conitec, protocolo de diabetes tipo 2 (2024); Conselho Federal de Medicina, Resolução 2.333/2023."
   },
   {
    "tipo": "alerta",
@@ -241,7 +241,7 @@
     "Reduzem **FSH e LH**: os testículos podem diminuir e produzir menos espermatozoides.",
     "Podem lesar **fígado** e **coração** e parar o crescimento. Uso estético é proibido pelo CFM."
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Ministério da Saúde/Conitec, protocolo de diabetes tipo 2 (2024); Conselho Federal de Medicina, Resolução 2.333/2023."
   },
   {
    "tipo": "revisao",
@@ -253,7 +253,7 @@
     "T3 e T4 precisam de **iodo**",
     "Feedback **negativo** freia"
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Sociedade Brasileira de Diabetes; Ministério da Saúde."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistema Endócrino; IESDE Pré-vestibular, Biologia; Ministério da Saúde/Conitec, protocolo de diabetes tipo 2 (2024); Conselho Federal de Medicina, Resolução 2.333/2023."
   },
   {
    "tipo": "final"

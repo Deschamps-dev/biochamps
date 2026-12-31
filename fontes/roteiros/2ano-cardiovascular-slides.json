@@ -10,7 +10,7 @@
    "sub": "Bomba, vasos e pressão",
    "svg": "coracao",
    "tam": 90,
-   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Ministério da Saúde e SAMU."
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
   },
   {
    "tipo": "l1",
@@ -24,7 +24,7 @@
     "Lado **direito**: pobre em O₂",
     "Lado **esquerdo**: rico em O₂"
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Ministério da Saúde e SAMU."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
   },
   {
    "tipo": "cards",
@@ -44,7 +44,7 @@
     }
    ],
    "cols": 2,
-   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Ministério da Saúde e SAMU."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
   },
   {
    "tipo": "alerta",
@@ -54,7 +54,7 @@
     "**Artéria** sai do coração. **Veia** chega ao coração.",
     "A **artéria pulmonar** leva sangue pobre em O₂, e as **veias pulmonares** trazem sangue rico em O₂."
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Ministério da Saúde e SAMU."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
   },
   {
    "tipo": "tabela",
@@ -87,7 +87,7 @@
     0.4,
     0.4
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Ministério da Saúde e SAMU."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
   },
   {
    "tipo": "l1",
@@ -102,7 +102,7 @@
     "Simpático **acelera**, parassimpático **desacelera**"
    ],
    "cor": "verde",
-   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Ministério da Saúde e SAMU."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
   },
   {
    "tipo": "cards",
@@ -122,7 +122,7 @@
     }
    ],
    "cols": 2,
-   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Ministério da Saúde e SAMU."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
   },
   {
    "tipo": "tabela",
@@ -160,7 +160,7 @@
     0.25,
     0.45
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Ministério da Saúde e SAMU."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
   },
   {
    "tipo": "l1",
@@ -175,7 +175,7 @@
     "Ligue **192**"
    ],
    "cor": "laranja",
-   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Ministério da Saúde e SAMU."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
   },
   {
    "tipo": "fluxo",
@@ -199,7 +199,7 @@
      "Ligue 192"
     ]
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Ministério da Saúde e SAMU."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
   },
   {
    "tipo": "l1",
@@ -214,7 +214,7 @@
     "Medir a **pressão**"
    ],
    "cor": "verde",
-   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Ministério da Saúde e SAMU."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
   },
   {
    "tipo": "revisao",
@@ -226,7 +226,7 @@
     "Peixes: **simples**. Mamíferos: **completa**",
     "AVC e infarto: **192**"
    ],
-   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Ministério da Saúde e SAMU."
+   "notas": "Fontes: Biologia Total (Jubilut), Sistemas Respiratório e Circulatório; IESDE Pré-vestibular, Biologia (Sistema circulatório); Diretriz Brasileira de Hipertensão Arterial 2025 (noticiada pela Itatiaia)."
   },
   {
    "tipo": "final"

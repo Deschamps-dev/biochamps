@@ -1,0 +1,66 @@
+// Ficha interativa: escorpião, jararaca, injeção do veneno, soro e primeiros socorros
+import { iniciarFicha, CORES, suave, limitar } from "./palco.js";
+import { esfera, grupo, nome, cilindro, caixa, tubinho, tuboVar, ale } from "./formas.js";
+
+const PARTES = {
+  pincas: { nome: "Pinças (pedipalpos)", curto: "Pinças", texto: "Seguram a presa. Não injetam veneno." },
+  corpoE: { nome: "Corpo do escorpião", curto: "Corpo", texto: "É um aracnídeo: tem quatro pares de patas." },
+  telson: { nome: "Télson e ferrão", curto: "Ferrão", texto: "Fica na ponta da cauda. O télson guarda as glândulas de veneno, e o ferrão o injeta." },
+  corpoS: { nome: "Jararaca", texto: "Serpente do gênero Bothrops, a que mais causa acidentes no Brasil." },
+  presa: { nome: "Presas", texto: "Dentes ocos que injetam o veneno, como agulhas." },
+  fosseta: { nome: "Fosseta loreal", texto: "Orifício entre o olho e a narina. Percebe o calor da presa." },
+  narina: { nome: "Narina", texto: "Entrada de ar. A fosseta loreal fica entre ela e o olho." },
+  olho: { nome: "Olho", texto: "Na jararaca, a pupila é vertical." },
+  glandula: { nome: "Glândula de veneno", texto: "Produz o veneno, que segue por um ducto até a presa." },
+  pele: { nome: "Pele e tecidos", texto: "O veneno da jararaca causa dor, inchaço, sangramento e pode destruir tecidos no local." },
+  veneno: { nome: "Veneno", texto: "Mistura de proteínas e outras substâncias." },
+  anticorpo: { nome: "Anticorpos do soro", texto: "Proteínas prontas, produzidas por cavalos, que se ligam ao veneno e o neutralizam." },
+};
+const PASSOS = [
+  { titulo: "Dois animais peçonhentos", texto: "Os dois têm veneno e uma estrutura para injetá-lo. Toque nas partes. Os tamanhos não estão em proporção.", cam: [0.2, 3.6, 9.2], olhar: [0.1, 0.4, 0] },
+  { titulo: "1. O ferrão do escorpião", texto: "Para se defender ou caçar, ele curva a cauda sobre o corpo e injeta o veneno pelo ferrão.", cam: [-3.6, 2.4, 5.6], olhar: [-2, 0.7, 0] },
+  { titulo: "2. A cabeça da jararaca", texto: "Entre o olho e a narina fica a fosseta loreal, que percebe calor. Nem toda serpente peçonhenta tem: a coral-verdadeira não tem.", cam: [3.0, 1.5, 3.3], olhar: [2.55, 1.15, 0.2] },
+  { titulo: "3. O veneno entra", texto: "A presa funciona como agulha. O veneno (vermelho) se espalha pelos tecidos. Torniquete, corte e sucção só pioram a lesão.", cam: [0, 0.8, 7], olhar: [0, 0, 0] },
+  { titulo: "4. O soro neutraliza", texto: "Os anticorpos do soro (menta) se ligam ao veneno. Agem logo, mas não deixam memória. Cada soro serve para um grupo de veneno.", cam: [0, 0.8, 7], olhar: [0, 0, 0] },
+  { titulo: "5. O que fazer", texto: "Lave com água e sabão, mantenha a pessoa em repouso com o membro elevado e vá logo ao serviço de saúde. Em Pernambuco, CIATox: 0800 722 6001.", cam: [0.2, 1.6, 7.4], olhar: [0.1, 0.4, 0] },
+];
+iniciarFicha({
+  partes: PARTES, chips: ["pincas", "corpoE", "telson", "corpoS", "fosseta", "presa"], passos: PASSOS, envolventes: ["pele"],
+  rotuloComecar: "Observar de perto ›", girarNoInicio: false, distMin: 2.6, distMax: 24,
+  construir({ THREE, cena, mat, marcar }) {
+    const bichos = grupo(cena), tec = grupo(cena), soc = grupo(cena);
+    bichos.add(cilindro(4.4, 4.5, 0.12, mat(0xe9d6b0), [0.1, -0.06, 0], 60));
+    // ---------- escorpião (cabeça para +z) ----------
+    const es = grupo(bichos); es.position.set(-2.2, 0.32, 0.3); es.rotation.y = 0.45; const am = () => mat(0xd9a43a), esc = () => mat(0x8a5a1e); const corpo = grupo(es); corpo.add(esfera(0.34, am(), [0, 0, 0.62], [1, 0.6, 1.1])); for (let i = 0; i < 7; i++) corpo.add(esfera(0.4 - Math.abs(i - 2.5) * 0.025, i % 2 ? am() : esc(), [0, 0.02, 0.32 - i * 0.17], [1, 0.6, 0.42])); [-0.07, 0.07].forEach((x) => corpo.add(esfera(0.04, mat(0x141414), [x, 0.2, 0.72], [1, 1, 1], 8)));
+    for (let i = 0; i < 4; i++) [-1, 1].forEach((s) => { const z = 0.55 - i * 0.24, a = 0.5 - i * 0.42; corpo.add(tubinho([[s * 0.28, 0, z], [s * 0.72, 0.34, z + a * 0.4], [s * 1.02, 0.05, z + a * 0.75], [s * 1.2, -0.3, z + a]], 0.045, am(), false, 24)); }); marcar(corpo, "corpoE");
+    const pin = grupo(es); [-1, 1].forEach((s) => { pin.add(tubinho([[s * 0.2, 0, 0.85], [s * 0.72, 0.1, 1.05], [s * 0.62, 0.08, 1.5]], 0.07, am(), false, 20), esfera(0.17, am(), [s * 0.58, 0.08, 1.66], [0.8, 0.7, 1.35])); [-1, 1].forEach((k) => pin.add(tubinho([[s * 0.58 + k * 0.08, 0.08, 1.8], [s * 0.58 + k * 0.13, 0.08, 2.0], [s * 0.58 + k * 0.02, 0.08, 2.2]], 0.04, esc(), false, 12))); }); marcar(pin, "pincas");
+    const segs = []; let pai = grupo(es); pai.position.set(0, 0.05, -0.78); for (let i = 0; i < 5; i++) { const g = i ? grupo(pai) : pai; if (i) g.position.z = -0.36; g.add(marcar(esfera(0.17 - i * 0.008, i % 2 ? esc() : am(), [0, 0, -0.18], [1, 0.9, 1.25], 18), "corpoE")); segs.push(g); pai = g; } const tel = grupo(pai); tel.position.z = -0.36; tel.add(esfera(0.19, mat(0xc2562e), [0, 0, -0.15], [0.95, 0.95, 1.2], 18), tuboVar([[0, 0, -0.32], [0, 0.1, -0.5], [0, 0.28, -0.56]], (u) => 0.065 * (1 - u) + 0.006, mat(0x3a1a10), 16, 10)); marcar(tel, "telson"); const gt = Array.from({ length: 5 }, () => { const m = esfera(0.05, mat(0xff3040, { emissive: 0x550a10 }), [0, 0, 0], [1, 1.3, 1], 10); cena.add(m); return m; });
+    // ---------- jararaca ----------
+    const sr = grupo(bichos); sr.position.set(1.75, 0, -0.2); const esp = Array.from({ length: 46 }, (_, i) => { const u = i / 45, a = -u * Math.PI * 4.3 + 0.6, r = 1.45 - 0.95 * u; return [Math.cos(a) * r, 0.2 + 0.42 * u, Math.sin(a) * r * 0.95]; }); const f = esp.at(-1); esp.push([f[0] + 0.15, 0.95, f[2] + 0.18], [0.45, 1.15, 0.35], [0.85, 1.15, 0.5]);
+    const cs = tuboVar(esp, (u) => 0.04 + 0.2 * Math.pow(Math.sin(Math.PI * Math.min(1, u * 0.86 + 0.02)), 0.6), mat(0xffffff, { vertexColors: true }), 320, 18); const cols = [], c1 = new THREE.Color(0x8a7a52), c2 = new THREE.Color(0x3a3220), c3 = new THREE.Color(0xd8cfa8); for (let i = 0; i <= 320; i++) for (let j = 0; j <= 18; j++) { const tri = (i % 14) / 14, lado = Math.abs(Math.sin((j / 18) * Math.PI * 2)); const c = Math.abs(tri - 0.5) < 0.36 * lado ? c2 : lado < 0.2 ? c3 : c1; cols.push(c.r, c.g, c.b); } cs.geometry.setAttribute("color", new THREE.Float32BufferAttribute(cols, 3)); sr.add(marcar(cs, "corpoS"));
+    const cb = grupo(sr); cb.position.set(0.98, 1.17, 0.55); cb.rotation.y = -0.45; const gC = new THREE.SphereGeometry(1, 36, 24), pc = gC.attributes.position; for (let i = 0; i < pc.count; i++) { const x = pc.getX(i), y = pc.getY(i), z = pc.getZ(i), w = x < 0 ? 1.15 + 0.2 * x : 1.15 - 0.55 * x; pc.setXYZ(i, x * 0.55, y * 0.2 * (1 - 0.15 * x), z * 0.3 * w); } gC.computeVertexNormals(); cb.add(marcar(new THREE.Mesh(gC, mat(0x7a6a44)), "corpoS")); const man = new THREE.Mesh(gC, mat(0xd8cfa8)); man.scale.set(0.9, 0.45, 0.9); man.position.set(-0.03, -0.17, 0); man.rotation.z = -0.35; cb.add(marcar(man, "corpoS"));
+    [-1, 1].forEach((s) => { const o = grupo(cb); o.add(esfera(0.065, mat(0xffd23c), [0.14, 0.1, s * 0.27], [1, 1, 0.6], 14), caixa(0.016, 0.1, 0.03, mat(0x141414), [0.14, 0.1, s * 0.305])); marcar(o, "olho"); cb.add(marcar(esfera(0.034, mat(0xff5a1f, { emissive: 0x7a2200 }), [0.31, 0.045, s * 0.203], [1, 1, 0.6], 12), "fosseta"), marcar(esfera(0.02, mat(0x141414), [0.44, 0.06, s * 0.128], [1, 1, 0.7], 10), "narina")); const p = tuboVar([[0.36, -0.1, s * 0.1], [0.39, -0.22, s * 0.1], [0.34, -0.33, s * 0.1]], (u) => 0.025 * (1 - u) + 0.003, mat(0xffffff), 12, 8); cb.add(marcar(p, "presa")); });
+    const lin = tubinho([[0.5, -0.06, 0], [0.72, -0.05, 0], [0.85, 0.0, 0.05]], 0.012, mat(0x3a1a20), false, 10), li2 = tubinho([[0.72, -0.05, 0], [0.8, -0.06, -0.03], [0.86, -0.04, -0.07]], 0.01, mat(0x3a1a20), false, 8); cb.add(lin, li2);
+    const RF = [nome(cb, "olho", [0.08, 0.36, 0.45], "#141414", 0.13), nome(cb, "fosseta loreal", [0.52, 0.27, 0.5], "#B03A00", 0.13), nome(cb, "narina", [0.8, 0.1, 0.4], "#141414", 0.13), nome(cb, "presa", [0.6, -0.36, 0.4], "#3815E8", 0.13)];
+    // ---------- corte da pele ----------
+    [[0.9, 0.35, 0xe8b08a], [0.25, 0.95, 0xf7c9b0], [-0.85, 1.25, 0xd86a6a]].forEach(([y, h, c]) => tec.add(marcar(caixa(5.6, h, 1.6, mat(c, { transparent: true, opacity: y < 0.8 ? 0.55 : 0.9, depthWrite: y > 0.8 }), [0, y, 0]), "pele"))); tec.add(marcar(tubinho([[-2.8, -0.55, 0.4], [-1, -0.7, 0.4], [1, -0.5, 0.4], [2.8, -0.75, 0.4]], 0.16, mat(0xc01820), false, 50), "pele"));
+    const pr = grupo(tec); pr.add(marcar(tuboVar([[-0.75, 2.9, 0.3], [-0.2, 2.2, 0.3], [0.05, 1.3, 0.3], [0, 0.35, 0.3]], (u) => 0.3 * (1 - u) + 0.02, mat(0xffffff, { transparent: true, opacity: 0.75 }), 40, 20), "presa"), marcar(esfera(0.42, mat(0xd86aa8), [-0.95, 3.05, 0.3], [1.3, 0.8, 0.8]), "glandula")); const nG = nome(pr, "glândula de veneno", [0.95, 3.05, 0.6], "#9A3A78", 0.3);
+    const ven = Array.from({ length: 34 }, (_, i) => { const m = new THREE.Mesh(new THREE.IcosahedronGeometry(0.1), mat(0xff3040, { emissive: 0x44060c })); tec.add(marcar(m, "veneno")); m.userData = { x: (ale(i, 2) - 0.5) * 4.6, y: 0.35 - ale(i, 3) * 1.6, z: 0.85, f: i / 34 }; return m; });
+    const ant = ven.map((v, i) => { const g = grupo(tec), m = mat(CORES.menta, { emissive: 0x0a5a40 }); g.add(tubinho([[0, -0.2, 0], [0, -0.1, 0], [0, 0, 0]], 0.03, m, false, 6), tubinho([[0, 0, 0], [0.07, 0.07, 0], [0.13, 0.14, 0]], 0.03, m, false, 6), tubinho([[0, 0, 0], [-0.07, 0.07, 0], [-0.13, 0.14, 0]], 0.03, m, false, 6)); g.rotation.z = i; return marcar(g, "anticorpo"); }); const nS = nome(tec, "soro", [-2.2, 2.0, 0.6], "#1C8D70", 0.42);
+    // ---------- socorro: pessoa deitada com a perna elevada ----------
+    const pele = mat(0xc98d63), rou = mat(CORES.roxo), cal = mat(0x2a2d44); soc.add(caixa(5.4, 0.22, 1.7, mat(0xe6e3f7), [0, -0.6, 0]), caixa(0.8, 0.24, 1.1, mat(0xffffff), [-2.1, -0.38, 0]), esfera(0.33, pele, [-2.05, 0.0, 0]), esfera(0.35, mat(0x221a18), [-2.13, 0.04, -0.02], [1, 0.95, 1]), tuboVar([[-1.65, -0.18, 0], [-0.9, -0.15, 0], [0.05, -0.2, 0]], (u) => 0.34 + 0.02 * u, rou, 20, 22), tubinho([[-1.45, -0.1, 0.38], [-0.8, -0.25, 0.55], [-0.1, -0.3, 0.52]], 0.09, pele, false, 20)); soc.children[4].position.x -= 0; soc.add(tuboVar([[0.0, -0.22, -0.18], [1.0, -0.3, -0.2], [2.1, -0.38, -0.2]], (u) => 0.19 - 0.06 * u, cal, 24, 16), tuboVar([[0.0, -0.18, 0.2], [0.95, 0.12, 0.2], [1.3, 0.25, 0.2]], () => 0.18, cal, 20, 16), tuboVar([[1.25, 0.23, 0.2], [1.75, 0.38, 0.2], [2.2, 0.52, 0.2]], (u) => 0.14 - 0.04 * u, pele, 20, 16), esfera(0.13, pele, [2.33, 0.68, 0.2], [0.8, 1.7, 0.8], 14), esfera(0.13, pele, [2.2, -0.28, -0.2], [0.8, 1.6, 0.8], 14), caixa(0.95, 0.5, 0.8, mat(0xffffff), [1.75, -0.15, 0.25]));
+    const pic = [0, 1].map((k) => esfera(0.035, mat(0xc01820), [1.65 + k * 0.11, 0.41 + k * 0.03, 0.315], [1, 1, 1], 8)); soc.add(...pic); const got = Array.from({ length: 16 }, () => { const m = esfera(0.045, mat(0x2c9be6, { emissive: 0x0a2a55 }), [0, 0, 0], [1, 1.5, 1], 8); soc.add(m); return m; }); const RS = [["1. água e sabão", [1.5, 1.45, 0.4], "#2C7BD6"], ["2. repouso, membro elevado", [-0.7, 0.85, 0.4], "#3815E8"], ["3. serviço de saúde ou 192", [0.2, 2.05, 0.4], "#1C8D70"], ["sem torniquete, corte ou sucção", [0, -1.25, 0.7], "#C22020"]].map(([x, p, c]) => nome(soc, x, p, c, 0.3)); const pw = new THREE.Vector3();
+    return {
+      animar(dt, passo, t) {
+        bichos.visible = passo <= 2; tec.visible = passo === 3 || passo === 4; soc.visible = passo === 5;
+        const c = passo === 1 ? t % 3.2 : 0, gol = passo === 1 ? suave(limitar((c - 0.8) / 0.25)) * (1 - suave(limitar((c - 1.7) / 0.8))) : 0; segs.forEach((g, i) => (g.rotation.x = (i ? 0.5 : 0.55) + gol * (i ? 0.13 : 0.18) + 0.02 * Math.sin(t * 1.5 + i))); tel.rotation.x = 0.45 + gol * 0.1;
+        gt.forEach((m, i) => { const f = (c - 1.1 - i * 0.1) / 0.8; m.visible = passo === 1 && f > 0 && f < 1; if (m.visible) { pw.set(0, 0.28, -0.56); tel.localToWorld(pw); m.position.set(pw.x + 0.25 * f, pw.y - 0.9 * f * f, pw.z + 0.35 * f); } });
+        lin.visible = li2.visible = Math.sin(t * 2.2) > 0.2; RF.forEach((r) => (r.visible = passo === 2)); cb.position.y = 1.17 + 0.02 * Math.sin(t * 1.4);
+        pr.visible = passo === 3; nG.visible = passo === 3; nS.visible = passo === 4;
+        ven.forEach((m, i) => { const d = m.userData; if (passo === 3) { const q = suave(limitar((t - 0.4 - i * 0.13) / 2.6)); m.visible = q > 0; m.position.set(d.x * q, 0.35 + (d.y - 0.35) * q, 0.4 + (d.z - 0.4) * q); m.scale.setScalar(1); } else { m.visible = true; const q = limitar((t - 1.2 - i * 0.12) / 1.2); m.position.set(d.x, d.y, d.z); m.scale.setScalar(1 - 0.4 * q); m.material.color.setHex(q >= 1 ? 0x8d8d96 : 0xff3040); m.material.emissive.setHex(q >= 1 ? 0 : 0x44060c); } if (passo === 3) { m.material.color.setHex(0xff3040); m.material.emissive.setHex(0x44060c); } m.rotation.y += dt; });
+        ant.forEach((g, i) => { g.visible = passo === 4; const d = ven[i].userData, q = suave(limitar((t - i * 0.12) / 2.2)), a = g.rotation.z; g.position.set(-3 + (d.x + Math.sin(a) * 0.2 + 3) * q, 1.9 + (d.y - Math.cos(a) * 0.2 - 1.9) * q, d.z + 0.05); });
+        got.forEach((m, i) => { m.visible = passo === 5 && t > 0.6; const f = (i / 16 + t * 0.8) % 1; m.position.set(1.7 + 0.12 * Math.sin(i * 4), 1.15 - 0.72 * f, 0.33); }); RS.forEach((r, i) => (r.visible = passo === 5 && t > 0.4 + i * 0.9));
+      },
+    };
+  },
+});

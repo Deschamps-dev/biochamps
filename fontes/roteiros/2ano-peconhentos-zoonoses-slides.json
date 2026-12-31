@@ -10,7 +10,7 @@
    "sub": "Acidentes, soros e zoonoses",
    "svg": "escorpiao",
    "tam": 90,
-   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; OMS (zoonoses e Saúde Única)."
+   "notas": "Planejamento 2027, 2º ano, 3º trimestre. Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
   },
   {
    "tipo": "cards",
@@ -30,7 +30,7 @@
     }
    ],
    "cols": 2,
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; OMS (zoonoses e Saúde Única)."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
   },
   {
    "tipo": "tabela",
@@ -73,7 +73,7 @@
     0.22,
     0.48
    ],
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; OMS (zoonoses e Saúde Única)."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
   },
   {
    "tipo": "l1",
@@ -88,7 +88,7 @@
     "Inseticida comum **não resolve**"
    ],
    "cor": "laranja",
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; OMS (zoonoses e Saúde Única)."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
   },
   {
    "tipo": "tabela",
@@ -126,7 +126,7 @@
     0.42,
     0.32
    ],
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; OMS (zoonoses e Saúde Única)."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
   },
   {
    "tipo": "fluxo",
@@ -150,7 +150,7 @@
      "Anticorpos prontos"
     ]
    ],
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; OMS (zoonoses e Saúde Única)."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
   },
   {
    "tipo": "cards",
@@ -170,7 +170,7 @@
     }
    ],
    "cols": 2,
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; OMS (zoonoses e Saúde Única)."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
   },
   {
    "tipo": "tabela",
@@ -208,7 +208,7 @@
     0.38,
     0.36
    ],
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; OMS (zoonoses e Saúde Única)."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
   },
   {
    "tipo": "l1",
@@ -223,7 +223,7 @@
     "**Nunca toque** em morcego caído"
    ],
    "cor": "laranja",
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; OMS (zoonoses e Saúde Única)."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
   },
   {
    "tipo": "l1",
@@ -238,7 +238,7 @@
     "**Macaco** é alerta, não vilão"
    ],
    "cor": "verde",
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; OMS (zoonoses e Saúde Única)."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
   },
   {
    "tipo": "revisao",
@@ -250,7 +250,7 @@
     "Nada de **torniquete**",
     "Raiva: **lavar e procurar atendimento**"
    ],
-   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; OMS (zoonoses e Saúde Única)."
+   "notas": "Fontes: Apostila Saúde pública (Thiago Deschamps, 2026); Ministério da Saúde, Boletim de Morbimortalidade por Animais Peçonhentos 2010 a 2024 e Protocolo de Acidentes Escorpiônicos 2025; Conitec, protocolo de acidentes escorpiônicos (2026); Unicamp, controle de escorpiões; esquema de profilaxia da raiva."
   },
   {
    "tipo": "final"
