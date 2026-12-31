@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Tecido epitelial · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:epitelio}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:42pt">Tecido epitelial</h1>
+    <div class="barra">Revestir, proteger, absorver e secretar</div>
+    <p class="sub">O que é um tecido, como as células epiteliais se unem, os tipos de epitélio, as glândulas, a pele e os primeiros socorros em queimaduras.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que é um tecido?</li>
+    <li>Como as células se mantêm unidas</li>
+    <li>Epitélios de revestimento</li>
+    <li>Epitélio glandular</li>
+    <li>Pele: um órgão completo</li>
+    <li>Melanina, cor da pele e sol</li>
+    <li>Primeiros socorros: queimaduras</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Esta é a primeira apostila de <strong>Histologia</strong>. Guarde a ideia central de cada tecido: no epitelial, <strong>células muito unidas e pouca matriz</strong>. Nas próximas você vai compará-lo ao conjuntivo, ao muscular e ao nervoso. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que é um tecido?</h2></div>
+  <p>A <strong>histologia</strong> estuda os <strong>tecidos</strong>: conjuntos de células, em geral semelhantes, e da <strong>matriz extracelular</strong> produzida por elas, que atuam juntos em uma função. Nos vertebrados há quatro tipos básicos:</p>
+  <table><thead><tr><th style="width:24%">Tecido</th><th>Marca registrada</th><th>Função principal</th></tr></thead><tbody>
+      <tr><td><strong>Epitelial</strong></td><td>Células muito unidas, pouca matriz, sem vasos sanguíneos</td><td>Revestir, absorver, secretar</td></tr>
+      <tr><td><strong>Conjuntivo</strong></td><td>Células afastadas, <strong>muita matriz</strong></td><td>Unir, sustentar, nutrir, defender</td></tr>
+      <tr><td><strong>Muscular</strong></td><td>Células alongadas, com actina e miosina</td><td>Contrair</td></tr>
+      <tr><td><strong>Nervoso</strong></td><td>Neurônios e células da glia</td><td>Receber, processar e transmitir informações</td></tr>
+    </tbody></table>
+  <p>Os órgãos reúnem tecidos diferentes. O estômago, por exemplo, é revestido por epitélio, sustentado por conjuntivo, movido por músculo e controlado por tecido nervoso.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:epitelio}}</div>
+    <div class="leg"><strong>Epitélio.</strong> Células justapostas, com núcleos alinhados, apoiadas sobre a lâmina basal (em verde).</div>
+  </div>
+  <h3>Características do tecido epitelial</h3>
+  <ul class="marcadores">
+    <li><strong>Células justapostas</strong>, com pouquíssima matriz entre elas.</li>
+    <li><strong>Avascular</strong>: não tem vasos. Recebe oxigênio e nutrientes por <strong>difusão</strong>, a partir do <strong>tecido conjuntivo</strong> que fica abaixo.</li>
+    <li>Apoiado sobre a <strong>lâmina basal</strong>, camada fina de proteínas e glicoproteínas que o separa do conjuntivo.</li>
+    <li><strong>Polaridade</strong>: a face <strong>apical</strong> fica voltada para o exterior ou para uma cavidade; a face <strong>basal</strong>, para o conjuntivo.</li>
+    <li><strong>Renovação rápida</strong>, por mitoses.</li>
+    <li>Origem em qualquer folheto: a epiderme vem da <strong>ectoderme</strong>; o revestimento do intestino, da <strong>endoderme</strong>; o revestimento dos vasos, da <strong>mesoderme</strong>.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Como o epitélio <strong>não tem vasos</strong>, um arranhão superficial na epiderme <strong>não sangra</strong>. Se sangrou, a lesão chegou à <strong>derme</strong>, que é tecido conjuntivo.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Como as células se mantêm unidas</h2></div>
+  <p>As células epiteliais resistem à tração, ao atrito e à passagem de substâncias graças às <strong>junções celulares</strong>.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:juncoes}}</div>
+    <div class="leg"><strong>Junções entre duas células.</strong> De cima para baixo: junção de oclusão, desmossomo e junções comunicantes.</div>
+  </div>
+  <table><thead><tr><th style="width:28%">Estrutura</th><th>Função</th></tr></thead><tbody>
+      <tr><td>Junção de oclusão</td><td><strong>Veda</strong> o espaço entre as células; controla o que passa entre elas</td></tr>
+      <tr><td>Junção de adesão</td><td>Cinturão de adesão ligado a filamentos de <strong>actina</strong></td></tr>
+      <tr><td>Desmossomo</td><td>Ponto de forte <strong>adesão</strong>, ligado a filamentos de queratina; resiste à tração</td></tr>
+      <tr><td>Hemidesmossomo</td><td>Prende a célula à <strong>lâmina basal</strong></td></tr>
+      <tr><td>Junção comunicante (<em>gap</em>)</td><td>Canais que permitem a passagem de íons e pequenas moléculas de uma célula para outra</td></tr>
+    </tbody></table>
+  <h3>Especializações da face apical</h3>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Microvilosidades</h4><ol><li>Dobras da membrana, com filamentos de actina.</li><li><strong>Aumentam a superfície</strong> de absorção.</li><li>Ex.: intestino delgado e túbulos dos rins.</li></ol></div>
+    <div class="ciclo g"><h4>Cílios</h4><ol><li>Projeções móveis, com microtúbulos.</li><li><strong>Movimentam</strong> muco e partículas.</li><li>Ex.: traqueia e tuba uterina.</li></ol></div>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Não confunda. <strong>Microvilosidade absorve; cílio movimenta.</strong> A fumaça do cigarro prejudica os cílios das vias respiratórias. O muco se acumula, e a tosse passa a fazer o trabalho que eles deixaram de fazer.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Epitélios de revestimento</h2></div>
+  <p>Os epitélios de revestimento recebem o nome de acordo com dois critérios: o <strong>número de camadas</strong> e a <strong>forma das células</strong> (da camada mais superficial, no caso dos estratificados).</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:formas}}</div>
+    <div class="leg"><strong>Formas das células.</strong> De cima para baixo: pavimentosas (achatadas), cúbicas e prismáticas (altas, também chamadas de colunares ou cilíndricas).</div>
+  </div>
+  <ul class="marcadores">
+    <li><strong>Simples</strong>: uma única camada. Bom para <strong>trocas</strong> e absorção.</li>
+    <li><strong>Estratificado</strong>: várias camadas. Bom para <strong>proteção</strong>.</li>
+    <li><strong>Pseudoestratificado</strong>: uma só camada, mas com núcleos em alturas diferentes. Todas as células tocam a lâmina basal.</li>
+    <li><strong>De transição</strong>: várias camadas, com células que mudam de forma quando o órgão <strong>se enche</strong>.</li>
+  </ul>
+  <table><thead><tr><th style="width:36%">Epitélio</th><th>Onde fica</th><th>Vantagem</th></tr></thead><tbody>
+      <tr><td>Simples pavimentoso</td><td>Alvéolos dos pulmões, vasos sanguíneos (<strong>endotélio</strong>)</td><td>Fino: facilita a difusão</td></tr>
+      <tr><td>Simples cúbico</td><td>Túbulos dos rins, superfície do ovário</td><td>Absorção e secreção</td></tr>
+      <tr><td>Simples prismático</td><td>Estômago e intestinos</td><td>Absorção e secreção</td></tr>
+      <tr><td>Pseudoestratificado ciliado</td><td>Traqueia e cavidade nasal</td><td>Muco e cílios limpam o ar</td></tr>
+      <tr><td>Estratificado pavimentoso queratinizado</td><td><strong>Epiderme</strong></td><td>Resiste ao atrito e à perda de água</td></tr>
+      <tr><td>Estratificado pavimentoso não queratinizado</td><td>Boca, esôfago, vagina</td><td>Resiste ao atrito em superfície úmida</td></tr>
+      <tr><td>De transição (urotélio)</td><td>Bexiga e ureteres</td><td>Distende-se sem romper</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Associe <strong>estrutura e função</strong>. Onde há trocas, o epitélio é fino e <strong>simples</strong>. Onde há atrito, é <strong>estratificado</strong>. Onde há absorção, há <strong>microvilosidades</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Epitélio glandular</h2></div>
+  <p>As <strong>glândulas</strong> são formadas por células epiteliais especializadas em produzir e liberar substâncias, as <strong>secreções</strong>.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:glandulas}}</div>
+    <div class="leg"><strong>Exócrina e endócrina.</strong> À esquerda, a secreção sai por um ducto. À direita, o hormônio vai para o sangue.</div>
+  </div>
+  <table><thead><tr><th style="width:20%">Tipo</th><th>Destino da secreção</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Exócrina</strong></td><td>Sai por um <strong>ducto</strong> para a superfície ou uma cavidade</td><td>Sudoríparas, salivares, sebáceas, mamárias</td></tr>
+      <tr><td><strong>Endócrina</strong></td><td><strong>Sem ducto</strong>: lança <strong>hormônios</strong> no sangue</td><td>Tireoide, hipófise, suprarrenais</td></tr>
+      <tr><td><strong>Mista (anfícrina)</strong></td><td>Tem partes exócrina e endócrina</td><td><strong>Pâncreas</strong>: suco pancreático (exócrina) e insulina e glucagon (endócrina)</td></tr>
+    </tbody></table>
+  <h3>Como a secreção é liberada</h3>
+  <ul class="marcadores">
+    <li><strong>Merócrina</strong>: por exocitose, sem perda de citoplasma. Ex.: glândulas salivares, pâncreas e a maioria das sudoríparas.</li>
+    <li><strong>Apócrina</strong>: parte do citoplasma sai junto. Ex.: a liberação da gordura do leite nas glândulas mamárias.</li>
+    <li><strong>Holócrina</strong>: a <strong>célula inteira</strong> se rompe e vira secreção. Ex.: <strong>glândulas sebáceas</strong>.</li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O suor sai <strong>quase sem cheiro</strong>. O odor aparece quando <strong>bactérias</strong> da pele decompõem substâncias do suor, principalmente o das axilas. Na puberdade, os hormônios ativam essas glândulas, e por isso o cheiro muda.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Pele: um órgão completo</h2></div>
+  <p>A <strong>pele</strong> é um dos maiores órgãos do corpo. Ela reúne vários tecidos e tem duas camadas: a <strong>epiderme</strong> e a <strong>derme</strong>. Abaixo delas fica a <strong>hipoderme</strong> (tela subcutânea), que não faz parte da pele.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:pele}}</div>
+    <div class="leg"><strong>Pele em corte.</strong> Em cima, a epiderme. No meio, a derme, com glândula sudorípara e folículo piloso. Embaixo, a hipoderme, com células de gordura.</div>
+  </div>
+  <table><thead><tr><th style="width:20%">Camada</th><th>Tecido</th><th>O que tem</th></tr></thead><tbody>
+      <tr><td><strong>Epiderme</strong></td><td>Epitelial estratificado pavimentoso queratinizado</td><td>Queratinócitos, melanócitos, células de defesa; <strong>sem vasos</strong></td></tr>
+      <tr><td><strong>Derme</strong></td><td>Conjuntivo</td><td>Vasos, nervos, colágeno, elastina, folículos pilosos e glândulas</td></tr>
+      <tr><td><strong>Hipoderme</strong></td><td>Conjuntivo, rico em tecido adiposo</td><td>Reserva de energia, isolamento térmico, proteção contra choques</td></tr>
+    </tbody></table>
+  <h3>As camadas da epiderme</h3>
+  <ol class="etapas">
+    <li><strong>Basal</strong> (ou germinativa): mitoses constantes renovam a epiderme. Aqui ficam os <strong>melanócitos</strong>.</li>
+    <li><strong>Espinhosa</strong>: células unidas por muitos <strong>desmossomos</strong>.</li>
+    <li><strong>Granulosa</strong>: acúmulo de grânulos que participam da <strong>queratinização</strong> e da impermeabilização.</li>
+    <li><strong>Lúcida</strong>: visível só na pele grossa, como a da palma das mãos e a da planta dos pés.</li>
+    <li><strong>Córnea</strong>: células <strong>mortas</strong>, achatadas e cheias de <strong>queratina</strong>, que descamam.</li>
+  </ol>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A queratina e os lipídios entre as células tornam a epiderme pouco permeável, o que reduz a <strong>perda de água</strong>. Foi uma adaptação essencial para a vida dos vertebrados em ambiente terrestre.</p>
+  </div>
+  <h3>O que a pele faz</h3>
+  <ul class="marcadores">
+    <li><strong>Proteção</strong> contra microrganismos, atrito, perda de água e radiação.</li>
+    <li><strong>Regulação da temperatura</strong>: o suor resfria ao evaporar; os vasos da derme se dilatam no calor e se contraem no frio.</li>
+    <li><strong>Sensibilidade</strong>: receptores de toque, pressão, temperatura e dor.</li>
+    <li><strong>Produção de vitamina D</strong>, iniciada pela radiação ultravioleta B.</li>
+  </ul>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Melanina, cor da pele e sol</h2></div>
+  <p>Os <strong>melanócitos</strong> produzem <strong>melanina</strong>, pigmento que protege o DNA das células contra a <strong>radiação ultravioleta</strong> (UV). O pigmento é transferido para os queratinócitos.</p>
+  <p>As pessoas têm <strong>quantidade parecida de melanócitos</strong>, qualquer que seja a cor da pele. O que varia é a <strong>quantidade, o tipo e a distribuição da melanina</strong> produzida.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A cor da pele é uma adaptação biológica, relacionada à intensidade da radiação UV no ambiente onde viveram nossos antepassados. <strong>Não existem raças humanas do ponto de vista biológico</strong>, e nenhuma cor de pele está ligada a capacidade ou valor. Racismo é crime.</p>
+  </div>
+  <ul class="marcadores">
+    <li>O <strong>albinismo</strong> é uma condição genética em que há pouca ou nenhuma produção de melanina. A proteção solar precisa ser rigorosa.</li>
+    <li>O <strong>vitiligo</strong> ocorre quando melanócitos são destruídos em áreas da pele. <strong>Não é contagioso.</strong></li>
+    <li>O <strong>câncer de pele</strong> é o tipo mais frequente no Brasil. Prevenção: sombra, roupa, chapéu e protetor solar, sobretudo entre 10 h e 16 h.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Tatuagem</strong>: a tinta é colocada na <strong>derme</strong>. Se ficasse na epiderme, sumiria em poucas semanas, com a descamação das células.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Primeiros socorros: queimaduras</h2></div>
+  <p>As queimaduras são classificadas pela profundidade.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:queimadura}}</div>
+    <div class="leg"><strong>Queimadura.</strong> Fogo, líquidos quentes, eletricidade, produtos químicos e sol podem destruir as camadas da pele.</div>
+  </div>
+  <table><thead><tr><th style="width:18%">Grau</th><th>Até onde chega</th><th>Sinais</th></tr></thead><tbody>
+      <tr><td>1º grau</td><td>Epiderme</td><td>Vermelhidão e dor, sem bolhas (como na queimadura de sol)</td></tr>
+      <tr><td>2º grau</td><td>Epiderme e parte da derme</td><td><strong>Bolhas</strong> e muita dor</td></tr>
+      <tr><td>3º grau</td><td>Toda a pele, podendo atingir tecidos mais profundos</td><td>Área esbranquiçada ou escura; <strong>pouca dor</strong> no local, porque as terminações nervosas foram destruídas</td></tr>
+    </tbody></table>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Faça</h4><ol><li>Afaste a pessoa da fonte de calor com segurança.</li><li>Resfrie com <strong>água corrente</strong> em temperatura ambiente.</li><li>Retire anéis e pulseiras antes de inchar.</li><li>Cubra com pano limpo e procure atendimento.</li><li>Em casos graves, ligue <strong>192</strong> (SAMU) ou <strong>193</strong> (Bombeiros).</li></ol></div>
+    <div class="ciclo g"><h4>Não faça</h4><ol><li>Não passe <strong>pasta de dente, manteiga, borra de café</strong> ou pomada caseira.</li><li>Não use gelo diretamente na pele.</li><li>Não <strong>estoure as bolhas</strong>.</li><li>Não arranque roupa grudada na pele.</li><li>Em choque elétrico, não toque na vítima antes de <strong>desligar a energia</strong>.</li></ol></div>
+  </div>
+  <p>O grande perigo das queimaduras extensas está na perda da <strong>barreira</strong> da pele: o corpo perde água e fica exposto a <strong>infecções</strong>.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Epitélio</strong>: células unidas, pouca matriz, <strong>avascular</strong>, sobre a <strong>lâmina basal</strong>.</li>
+      <li><strong>Oclusão</strong> veda; <strong>desmossomo</strong> prende; <strong>junção comunicante</strong> troca íons.</li>
+      <li><strong>Microvilosidades</strong> aumentam a absorção; <strong>cílios</strong> movimentam muco.</li>
+      <li>Classificação: número de camadas (<strong>simples, estratificado, pseudoestratificado, transição</strong>) + forma (<strong>pavimentosa, cúbica, prismática</strong>).</li>
+      <li><strong>Exócrina</strong>: ducto. <strong>Endócrina</strong>: hormônio no sangue. <strong>Mista</strong>: pâncreas.</li>
+      <li><strong>Merócrina</strong>: exocitose. <strong>Holócrina</strong>: célula inteira (sebácea).</li>
+      <li>Pele = <strong>epiderme</strong> (epitelial) + <strong>derme</strong> (conjuntivo). A hipoderme fica abaixo.</li>
+      <li><strong>Melanócitos</strong> produzem melanina, que protege da radiação UV.</li>
+      <li>Queimadura: <strong>água corrente, pano limpo, 192 ou 193</strong>. Nada de pasta de dente.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Uma característica que diferencia o tecido epitelial do conjuntivo é o fato de o epitelial apresentar</p>
+    <ol class="longas"><li>a) muita matriz extracelular e células afastadas.</li><li>b) grande quantidade de vasos sanguíneos.</li><li>c) células justapostas e ausência de vasos sanguíneos.</li><li>d) células capazes de se contrair.</li><li>e) neurônios e células da glia.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Um estudante arranhou o braço de leve e percebeu que não houve sangramento. A explicação é que a lesão atingiu apenas</p>
+    <ol><li>a) a hipoderme, rica em gordura.</li><li>b) a derme, que não tem vasos.</li><li>c) o tecido muscular.</li><li>d) o endotélio.</li><li>e) a epiderme, que é avascular.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span><span class="fonte">(FGV, adaptada)</span> A tatuagem é permanente porque os pigmentos são aplicados</p>
+    <ol class="longas"><li>a) na camada córnea, formada por células mortas.</li><li>b) na derme, que não descama como a epiderme.</li><li>c) nos melanócitos da camada basal.</li><li>d) nos pelos.</li><li>e) nas glândulas sebáceas.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>O epitélio dos alvéolos pulmonares é simples e pavimentoso. Essa estrutura favorece</p>
+    <ol><li>a) a troca de gases por difusão.</li><li>b) a resistência ao atrito.</li><li>c) a produção de hormônios.</li><li>d) a contração do pulmão.</li><li>e) a produção de queratina.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Em uma pessoa fumante, a fumaça danifica os cílios da traqueia. Uma consequência direta é</p>
+    <ol class="longas"><li>a) a redução da absorção de nutrientes.</li><li>b) o aumento da produção de melanina.</li><li>c) a perda da queratina da epiderme.</li><li>d) o acúmulo de muco com partículas nas vias respiratórias.</li><li>e) a distensão da bexiga.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>O pâncreas é uma glândula mista porque</p>
+    <ol class="longas"><li>a) tem células epiteliais e musculares.</li><li>b) lança enzimas digestivas por ductos e hormônios no sangue.</li><li>c) secreta apenas insulina.</li><li>d) sua secreção é sempre holócrina.</li><li>e) só funciona durante a digestão.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>As glândulas sebáceas liberam sua secreção com a ruptura de células inteiras. Essa secreção é chamada de</p>
+    <ol><li>a) holócrina.</li><li>b) merócrina.</li><li>c) endócrina.</li><li>d) apócrina.</li><li>e) parácrina.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Sobre a cor da pele humana, é correto afirmar que</p>
+    <ol class="longas"><li>a) pessoas de pele clara não têm melanócitos.</li><li>b) a melanina é produzida pela derme.</li><li>c) a cor depende da espessura da hipoderme.</li><li>d) a diferença está no número de camadas da epiderme.</li><li>e) a variação se deve sobretudo à quantidade, ao tipo e à distribuição da melanina, e não ao número de melanócitos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Uma pessoa derrubou água fervente no braço, e surgiram bolhas. A conduta correta é</p>
+    <ol class="longas"><li>a) furar as bolhas e passar pomada.</li><li>b) passar pasta de dente para aliviar a dor.</li><li>c) aplicar gelo diretamente na pele.</li><li>d) resfriar com água corrente, cobrir com pano limpo e procurar atendimento.</li><li>e) esfregar o local para retirar a pele morta.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>A membrana das células do intestino delgado tem muitas microvilosidades. Elas servem para</p>
+    <ol><li>a) movimentar os alimentos.</li><li>b) vedar o espaço entre as células.</li><li>c) aumentar a superfície de absorção.</li><li>d) produzir anticorpos.</li><li>e) prender a célula à lâmina basal.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Explique por que uma queimadura de terceiro grau pode doer menos, no centro da lesão, do que uma de segundo grau, embora seja mais grave.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Relacione a estrutura da epiderme (camada basal e camada córnea) à sua função protetora.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. C.</strong> O epitélio é avascular, com células muito unidas. É nutrido por difusão a partir do conjuntivo.</div>
+  <div class="item"><strong>2. E.</strong> A epiderme é um epitélio e não tem vasos. Eles ficam na derme e na hipoderme.</div>
+  <div class="item"><strong>3. B.</strong> A epiderme se renova o tempo todo. Na derme, os pigmentos ficam retidos no tecido conjuntivo e em células de defesa.</div>
+  <div class="item"><strong>4. A.</strong> Quanto mais fina a barreira, mais fácil a difusão de oxigênio e gás carbônico entre o ar e o sangue.</div>
+  <div class="item"><strong>5. D.</strong> Os cílios movem o muco que retém poeira e microrganismos. Sem eles, o muco se acumula e favorece infecções.</div>
+  <div class="item"><strong>6. B.</strong> A parte exócrina produz o suco pancreático, levado por ductos ao duodeno. A endócrina lança insulina e glucagon no sangue.</div>
+  <div class="item"><strong>7. A.</strong> Na secreção holócrina a célula se enche de produto, morre e se desfaz. O sebo lubrifica a pele e os pelos.</div>
+  <div class="item"><strong>8. E.</strong> O número de melanócitos é parecido entre as pessoas. O que muda é a melanina produzida, que protege o DNA contra a radiação UV.</div>
+  <div class="item"><strong>9. D.</strong> A água interrompe a ação do calor e alivia a dor. A bolha protege contra infecção e não deve ser rompida. Produtos caseiros podem infeccionar e dificultar a avaliação.</div>
+  <div class="item"><strong>10. C.</strong> As dobras aumentam muito a área da membrana em contato com os nutrientes. Vedar é papel da junção de oclusão.</div>
+  <div class="item"><strong>11.</strong> Na de terceiro grau, toda a pele é destruída, inclusive as terminações nervosas da derme, e por isso a sensibilidade no local diminui. Na de segundo grau, parte das terminações continua ativa e exposta, o que causa muita dor. A menor dor não indica menor gravidade.</div>
+  <div class="item"><strong>12.</strong> Na camada basal, as mitoses produzem novas células sem parar, o que repõe as perdidas. À medida que sobem, as células acumulam queratina e morrem. Na camada córnea, elas formam uma barreira resistente ao atrito, à perda de água e à entrada de microrganismos.</div>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,230 @@
+{
+ "nome": "1ano-reproducao-slides",
+ "titulo": "Reprodução e gametogênese",
+ "serie": "1º ano",
+ "tema": "reproducao",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Reprodução",
+   "sub": "Assexuada, sexuada e gametogênese",
+   "svg": "gametas",
+   "tam": 96,
+   "notas": "Planejamento 2027, 3º trimestre. Fonte: Biologia Total (Jubilut), 8 Reprodução e 9 Gametogênese."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Visão geral",
+   "titulo": "Duas estratégias",
+   "cards": [
+    {
+     "t": "Assexuada",
+     "svg": "brotamento",
+     "txt": "Um indivíduo; clones; rápida; baixa variabilidade"
+    },
+    {
+     "t": "Sexuada",
+     "svg": "gametas",
+     "dest": true,
+     "txt": "Gametas e fecundação; mais lenta; alta variabilidade"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 8 Reprodução e 9 Gametogênese."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Assexuada",
+   "titulo": "Tipos de reprodução assexuada",
+   "minis": [
+    [
+     "Bipartição",
+     "Bactérias e protozoários"
+    ],
+    [
+     "Brotamento",
+     "Hidra, esponja, levedura"
+    ],
+    [
+     "Fragmentação",
+     "Planária"
+    ],
+    [
+     "Esporulação",
+     "Fungos e algumas algas"
+    ],
+    [
+     "Estrobilização",
+     "Pólipos de águas-vivas"
+    ],
+    [
+     "Propagação vegetativa",
+     "Batata, cana, mandioca"
+    ],
+    [
+     "Regenerar",
+     "Só é reprodução se surgem novos indivíduos"
+    ],
+    [
+     "Resultado",
+     "Clones, salvo mutações"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 8 Reprodução e 9 Gametogênese."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Sexuada",
+   "titulo": "Onde e como?",
+   "cab": [
+    "Critério",
+    "Opção 1",
+    "Opção 2"
+   ],
+   "linhas": [
+    [
+     "Fecundação",
+     "Externa: sapos, muitos peixes",
+     "Interna: répteis, aves, mamíferos"
+    ],
+    [
+     "Sexos",
+     "Dioicos: separados",
+     "Hermafroditas: minhoca, caramujo"
+    ],
+    [
+     "Desenvolvimento",
+     "Direto: sem larva",
+     "Indireto: com metamorfose"
+    ]
+   ],
+   "larg": [
+    0.28,
+    0.36,
+    0.36
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 8 Reprodução e 9 Gametogênese."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Embrião",
+   "titulo": "Onde o embrião se desenvolve",
+   "cards": [
+    {
+     "t": "Ovíparo",
+     "txt": "Põe ovos. Aves, muitos répteis, insetos"
+    },
+    {
+     "t": "Ovovivíparo",
+     "txt": "Ovo retido até a eclosão. Alguns tubarões e serpentes"
+    },
+    {
+     "t": "Vivíparo",
+     "dest": true,
+     "txt": "Nutrido pela mãe. Maioria dos mamíferos"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 8 Reprodução e 9 Gametogênese."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Casos especiais",
+   "titulo": "Partenogênese",
+   "svg": "abelha",
+   "legenda": "A colmeia",
+   "itens": [
+    "Embrião sem fecundação",
+    "**Zangão**: n = **16**",
+    "**Operária e rainha**: 2n = **32**",
+    "**Geleia real** diferencia a rainha"
+   ],
+   "cor": "laranja",
+   "notas": "Fonte: Biologia Total (Jubilut), 8 Reprodução e 9 Gametogênese."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Gametogênese",
+   "titulo": "As etapas gerais",
+   "passos": [
+    [
+     "Multiplicação",
+     "Gônias, por mitose"
+    ],
+    [
+     "Crescimento",
+     "Citos I (2n)"
+    ],
+    [
+     "Maturação",
+     "Meiose"
+    ],
+    [
+     "Diferenciação",
+     "Só nos machos"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 8 Reprodução e 9 Gametogênese."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Testículos",
+   "titulo": "Espermatogênese",
+   "svg": "espermatogenese",
+   "legenda": "1 cito I → 4 espermatozoides",
+   "itens": [
+    "Começa na **puberdade**",
+    "Nos **túbulos seminíferos**",
+    "Dura cerca de **74 dias**",
+    "Final: **espermiogênese**, sem divisão"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 8 Reprodução e 9 Gametogênese."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Ovários",
+   "titulo": "Ovogênese",
+   "svg": "ovogenese",
+   "legenda": "1 cito I → 1 óvulo",
+   "itens": [
+    "Começa na **vida intrauterina**",
+    "Para na **prófase I** e na **metáfase II**",
+    "Só termina se houver **fecundação**",
+    "Citoplasma dividido de forma **desigual**"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), 8 Reprodução e 9 Gametogênese."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Gametas",
+   "titulo": "Por dentro dos gametas",
+   "cards": [
+    {
+     "t": "Espermatozoide",
+     "txt": "Acrossomo com enzimas, mitocôndrias na peça intermediária e flagelo"
+    },
+    {
+     "t": "Ovócito II",
+     "svg": "gametas",
+     "dest": true,
+     "txt": "Citoplasma com reservas, zona pelúcida e corona radiata"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 8 Reprodução e 9 Gametogênese."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Conjugação **não** aumenta o número de indivíduos",
+    "Ovulação libera **ovócito II**",
+    "Espermiogênese **≠** espermatogênese",
+    "Zangão faz gametas por **mitose**",
+    "Hermafrodita nem sempre faz **autofecundação**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 8 Reprodução e 9 Gametogênese."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

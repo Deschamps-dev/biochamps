@@ -1,0 +1,225 @@
+{
+ "nome": "1ano-sangue-slides",
+ "titulo": "Sangue e tecido hematopoético",
+ "serie": "1º ano",
+ "tema": "sangue",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Sangue",
+   "sub": "Transporte, defesa e coagulação",
+   "svg": "gota",
+   "tam": 90,
+   "notas": "Planejamento 2027, 3º trimestre. Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido hematopoético); Pesquisa Nacional de Saúde (SciELO); gov.br e Hemoba (doação)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Composição",
+   "titulo": "Do que é feito o sangue",
+   "svg": "tubo",
+   "legenda": "Sangue centrifugado",
+   "itens": [
+    "**Plasma**: cerca de 55%",
+    "**Elementos figurados**: cerca de 45%",
+    "Albumina, anticorpos e fibrinogênio",
+    "É tecido **conjuntivo**, com matriz líquida"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido hematopoético); Pesquisa Nacional de Saúde (SciELO); gov.br e Hemoba (doação)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Hemácias",
+   "titulo": "Transporte de gases",
+   "svg": "hemacia",
+   "legenda": "Disco bicôncavo",
+   "itens": [
+    "**Hemoglobina** com ferro",
+    "**Sem núcleo** e sem mitocôndrias nos mamíferos",
+    "Vivem cerca de **120 dias**",
+    "**Eritropoetina** estimula sua produção"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido hematopoético); Pesquisa Nacional de Saúde (SciELO); gov.br e Hemoba (doação)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Leucócitos",
+   "titulo": "As células de defesa",
+   "cab": [
+    "Tipo",
+    "Função"
+   ],
+   "linhas": [
+    [
+     "Neutrófilo",
+     "Fagocita bactérias"
+    ],
+    [
+     "Eosinófilo",
+     "Atua contra vermes e em alergias"
+    ],
+    [
+     "Basófilo",
+     "Libera histamina"
+    ],
+    [
+     "Linfócito",
+     "B: anticorpos. T: coordena e destrói células infectadas"
+    ],
+    [
+     "Monócito",
+     "Vira macrófago nos tecidos"
+    ]
+   ],
+   "larg": [
+    0.24,
+    0.76
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido hematopoético); Pesquisa Nacional de Saúde (SciELO); gov.br e Hemoba (doação)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Coagulação",
+   "titulo": "Como se forma o coágulo",
+   "passos": [
+    [
+     "Lesão",
+     "Vaso se contrai"
+    ],
+    [
+     "Tampão",
+     "Plaquetas aderem"
+    ],
+    [
+     "Trombina",
+     "Vem da protrombina, com cálcio"
+    ],
+    [
+     "Fibrina",
+     "Rede que prende as células"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido hematopoético); Pesquisa Nacional de Saúde (SciELO); gov.br e Hemoba (doação)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Coagulação",
+   "titulo": "Quando algo falha",
+   "svg": "plaquetas",
+   "legenda": "Plaquetas e fibrina",
+   "itens": [
+    "**Hemofilia**: falta um fator de coagulação",
+    "**Trombose**: coágulo dentro do vaso",
+    "**Dengue**: plaquetas podem cair; sem aspirina"
+   ],
+   "cor": "laranja",
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido hematopoético); Pesquisa Nacional de Saúde (SciELO); gov.br e Hemoba (doação)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Hematopoese",
+   "titulo": "A fábrica do sangue",
+   "svg": "medula",
+   "legenda": "Medula óssea vermelha",
+   "itens": [
+    "**Mieloide**: hemácias, plaquetas, granulócitos, monócitos",
+    "**Linfoide**: linfócitos e NK",
+    "Linfócitos **T** amadurecem no **timo**"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido hematopoético); Pesquisa Nacional de Saúde (SciELO); gov.br e Hemoba (doação)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Hemograma",
+   "titulo": "Faixas aproximadas em adultos",
+   "cab": [
+    "Exame",
+    "Homens",
+    "Mulheres",
+    "Se baixo"
+   ],
+   "linhas": [
+    [
+     "Hemácias (milhões/mm³)",
+     "4,3 a 5,8",
+     "3,9 a 5,1",
+     "Anemia"
+    ],
+    [
+     "Hemoglobina (g/dL)",
+     "13,0 a 16,9",
+     "11,5 a 14,9",
+     "Anemia"
+    ],
+    [
+     "Leucócitos (mil/mm³)",
+     "2,8 a 9,4",
+     "2,9 a 10,0",
+     "Defesa reduzida"
+    ],
+    [
+     "Plaquetas (mil/mm³)",
+     "128 a 300",
+     "136 a 343",
+     "Sangramento"
+    ]
+   ],
+   "larg": [
+    0.34,
+    0.22,
+    0.22,
+    0.22
+   ],
+   "peq": true,
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido hematopoético); Pesquisa Nacional de Saúde (SciELO); gov.br e Hemoba (doação)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Cidadania",
+   "titulo": "Doação de sangue",
+   "svg": "doacao",
+   "legenda": "Um gesto voluntário",
+   "itens": [
+    "**16 a 69 anos** e mínimo de **50 kg**",
+    "Menores: com **consentimento**",
+    "Homens a cada **60 dias**; mulheres a cada **90 dias**",
+    "Alimentado e descansado"
+   ],
+   "cor": "laranja",
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido hematopoético); Pesquisa Nacional de Saúde (SciELO); gov.br e Hemoba (doação)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Primeiros socorros",
+   "titulo": "Sangramentos",
+   "cards": [
+    {
+     "t": "Faça",
+     "dest": true,
+     "txt": "Comprimir com pano limpo; no nariz, cabeça para a frente"
+    },
+    {
+     "t": "Não faça",
+     "txt": "Pó de café, açúcar, retirar objetos cravados, cabeça para trás"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido hematopoético); Pesquisa Nacional de Saúde (SciELO); gov.br e Hemoba (doação)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Plaquetas são **fragmentos** de células",
+    "Hemácias de aves **têm** núcleo",
+    "Plasma **≠** soro",
+    "Trombina forma **fibrina**",
+    "Valor alterado **não é** diagnóstico"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 15 Tecidos Conjuntivos; IESDE Pré-vestibular, Biologia (Tecido hematopoético); Pesquisa Nacional de Saúde (SciELO); gov.br e Hemoba (doação)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

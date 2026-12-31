@@ -1,0 +1,244 @@
+{
+ "nome": "1ano-ciclo-celular-slides",
+ "titulo": "Ciclo celular e interfase",
+ "serie": "1º ano",
+ "tema": "ciclo-celular",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Ciclo celular",
+   "sub": "Interfase e duplicação do DNA",
+   "svg": "ciclo",
+   "tam": 104,
+   "notas": "Planejamento 2027, 3º trimestre. Fonte: Biologia Total (Jubilut), 17 Mitose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Para que serve",
+   "titulo": "Por que as células se dividem?",
+   "cards": [
+    {
+     "t": "Crescimento",
+     "svg": "ciclo",
+     "txt": "Mais células no organismo"
+    },
+    {
+     "t": "Renovação",
+     "txt": "Pele, sangue e intestino trocam células sempre"
+    },
+    {
+     "t": "Regeneração",
+     "dest": true,
+     "txt": "Cicatrização de cortes e lesões"
+    },
+    {
+     "t": "Reprodução",
+     "txt": "Em unicelulares, dividir é reproduzir"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Visão geral",
+   "titulo": "O ciclo celular",
+   "svg": "ciclo",
+   "legenda": "Interfase + divisão",
+   "itens": [
+    "**Interfase**: a maior parte do ciclo",
+    "**Divisão**: mitose e citocinese",
+    "Célula humana em cultura: cerca de **24 h**, com **1 h** de divisão",
+    "Interfase **não é repouso**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Interfase",
+   "titulo": "G1, S e G2",
+   "passos": [
+    [
+     "G1",
+     "Cresce e produz proteínas"
+    ],
+    [
+     "S",
+     "Duplica o DNA"
+    ],
+    [
+     "G2",
+     "Confere o DNA e se prepara"
+    ],
+    [
+     "Divisão",
+     "Mitose e citocinese"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Período S",
+   "titulo": "O que muda no cromossomo?",
+   "svg": "cromossomo",
+   "legenda": "Uma cromátide → duas cromátides",
+   "itens": [
+    "Antes do S: **1 cromátide**",
+    "Depois do S: **2 cromátides-irmãs**",
+    "Unidas pelo **centrômero**",
+    "Número de cromossomos: **não muda** (46)"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "G0",
+   "titulo": "Células fora do ciclo",
+   "cards": [
+    {
+     "t": "G0 temporário",
+     "svg": "checagem",
+     "txt": "Células do fígado: voltam a se dividir quando há lesão"
+    },
+    {
+     "t": "G0 permanente",
+     "dest": true,
+     "txt": "Maioria dos neurônios e fibras musculares esqueléticas"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "DNA",
+   "titulo": "Duplicação semiconservativa",
+   "svg": "replicacao",
+   "legenda": "Cada fita antiga é um molde",
+   "itens": [
+    "**Helicase** separa as fitas",
+    "**DNA-polimerase** encaixa: A-T e C-G",
+    "Resultado: **uma fita antiga + uma nova**",
+    "Confirmada por **Meselson e Stahl** (1958)"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Gráfico",
+   "titulo": "A quantidade de DNA",
+   "svg": "grafico",
+   "legenda": "DNA por célula ao longo do ciclo",
+   "itens": [
+    "**G1**: 2C",
+    "**S**: sobe de 2C para 4C",
+    "**G2 e mitose**: 4C",
+    "**Fim da divisão**: cai para 2C",
+    "Duas quedas seguidas: **meiose**"
+   ],
+   "cor": "laranja",
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Controle",
+   "titulo": "Pontos de checagem",
+   "cab": [
+    "Ponto",
+    "O que é verificado"
+   ],
+   "linhas": [
+    [
+     "Fim de G1",
+     "Tamanho, nutrientes, DNA íntegro e sinal para dividir"
+    ],
+    [
+     "Fim de G2",
+     "DNA todo duplicado e sem danos"
+    ],
+    [
+     "Metáfase",
+     "Todos os cromossomos presos ao fuso"
+    ]
+   ],
+   "larg": [
+    0.26,
+    0.74
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Tumores",
+   "titulo": "Benigno × maligno",
+   "cards": [
+    {
+     "t": "Benigno",
+     "txt": "Localizado, com limites definidos; não invade nem se espalha"
+    },
+    {
+     "t": "Maligno (câncer)",
+     "svg": "tumor",
+     "dest": true,
+     "txt": "Divisões sem controle; invade tecidos e pode formar metástases"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Prevenção",
+   "titulo": "Reduzindo o risco de câncer",
+   "minis": [
+    [
+     "Fumo",
+     "Não fumar e evitar a fumaça"
+    ],
+    [
+     "Sol",
+     "Chapéu, roupa e protetor"
+    ],
+    [
+     "Vacinas",
+     "HPV e hepatite B"
+    ],
+    [
+     "Álcool",
+     "Quanto menos, melhor"
+    ],
+    [
+     "Alimentação",
+     "Mais frutas e verduras"
+    ],
+    [
+     "Movimento",
+     "Atividade física regular"
+    ],
+    [
+     "Exames",
+     "Diagnóstico precoce"
+    ],
+    [
+     "Tratamento",
+     "Cirurgia, rádio e quimioterapia"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Interfase **não** é repouso",
+    "O S dobra o **DNA**, não os cromossomos",
+    "G0: célula **viva e ativa**",
+    "Duplicação: **uma fita antiga e uma nova**",
+    "Apoptose é **programada**; câncer é **descontrole**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 17 Mitose; IESDE Pré-vestibular, Biologia (Interfase, mitose e meiose)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

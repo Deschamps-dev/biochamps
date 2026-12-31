@@ -1,0 +1,234 @@
+{
+ "nome": "1ano-embriologia-slides",
+ "titulo": "Embriologia",
+ "serie": "1º ano",
+ "tema": "embriologia",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Embriologia",
+   "sub": "Do zigoto ao organismo completo",
+   "svg": "embriao",
+   "tam": 96,
+   "notas": "Planejamento 2027, 3º trimestre. Fonte: Biologia Total (Jubilut), 12 Tipos de Ovos e 13 Desenvolvimento Embrionário; IESDE Pré-vestibular, Biologia (Embriologia)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Início",
+   "titulo": "Fecundação",
+   "svg": "fecundacao",
+   "legenda": "Na tuba uterina",
+   "itens": [
+    "Restaura **2n = 46**",
+    "Ovócito II **termina a meiose**",
+    "Bloqueio à entrada de outros espermatozoides"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Tipos de Ovos e 13 Desenvolvimento Embrionário; IESDE Pré-vestibular, Biologia (Embriologia)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Vitelo",
+   "titulo": "Tipos de ovos",
+   "cab": [
+    "Ovo",
+    "Exemplos",
+    "Segmentação"
+   ],
+   "linhas": [
+    [
+     "Oligolécito",
+     "Mamíferos placentários",
+     "Total"
+    ],
+    [
+     "Heterolécito",
+     "Anfíbios",
+     "Total e desigual"
+    ],
+    [
+     "Telolécito",
+     "Aves e répteis",
+     "Parcial, discoidal"
+    ],
+    [
+     "Centrolécito",
+     "Insetos",
+     "Parcial, superficial"
+    ]
+   ],
+   "larg": [
+    0.26,
+    0.36,
+    0.38
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Tipos de Ovos e 13 Desenvolvimento Embrionário; IESDE Pré-vestibular, Biologia (Embriologia)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Sequência",
+   "titulo": "As fases do desenvolvimento",
+   "passos": [
+    [
+     "Mórula",
+     "Esfera maciça"
+    ],
+    [
+     "Blástula",
+     "Cavidade: blastocele"
+    ],
+    [
+     "Gástrula",
+     "Folhetos e arquêntero"
+    ],
+    [
+     "Nêurula",
+     "Tubo neural"
+    ]
+   ],
+   "verde": true,
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Tipos de Ovos e 13 Desenvolvimento Embrionário; IESDE Pré-vestibular, Biologia (Embriologia)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Segmentação",
+   "titulo": "Muitas células, mesmo tamanho",
+   "svg": "morula",
+   "legenda": "Mórula",
+   "itens": [
+    "Mitoses rápidas formam os **blastômeros**",
+    "Células cada vez **menores**",
+    "Em humanos: **blastocisto**",
+    "**Embrioblasto** (embrião) e **trofoblasto** (placenta)"
+   ],
+   "cor": "laranja",
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Tipos de Ovos e 13 Desenvolvimento Embrionário; IESDE Pré-vestibular, Biologia (Embriologia)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Gastrulação",
+   "titulo": "O embrião ganha camadas",
+   "svg": "gastrula",
+   "legenda": "Gástrula",
+   "itens": [
+    "**Folhetos**: ecto, meso e endoderme",
+    "**Arquêntero**: intestino primitivo",
+    "**Blastóporo**: boca (protostômios) ou ânus (deuterostômios)"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Tipos de Ovos e 13 Desenvolvimento Embrionário; IESDE Pré-vestibular, Biologia (Embriologia)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Organogênese",
+   "titulo": "O destino dos folhetos",
+   "cards": [
+    {
+     "t": "Ectoderme",
+     "txt": "Epiderme, pelos, unhas e sistema nervoso"
+    },
+    {
+     "t": "Mesoderme",
+     "svg": "folhetos",
+     "dest": true,
+     "txt": "Derme, músculos, ossos, sangue, rins e gônadas"
+    },
+    {
+     "t": "Endoderme",
+     "txt": "Revestimento digestório e respiratório, fígado e pâncreas"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Tipos de Ovos e 13 Desenvolvimento Embrionário; IESDE Pré-vestibular, Biologia (Embriologia)."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Saúde",
+   "titulo": "Ácido fólico e tubo neural",
+   "paragrafos": [
+    "O tubo neural se fecha por volta da **quarta semana**, muitas vezes antes de a gravidez ser descoberta.",
+    "A vitamina **B9** antes e no início da gestação reduz o risco de espinha bífida e anencefalia."
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Tipos de Ovos e 13 Desenvolvimento Embrionário; IESDE Pré-vestibular, Biologia (Embriologia)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Anexos",
+   "titulo": "Anexos embrionários",
+   "cab": [
+    "Anexo",
+    "Função"
+   ],
+   "linhas": [
+    [
+     "Saco vitelínico",
+     "Nutrição"
+    ],
+    [
+     "Âmnio",
+     "Líquido que protege de choques e dessecação"
+    ],
+    [
+     "Cório",
+     "Trocas gasosas; participa da placenta"
+    ],
+    [
+     "Alantoide",
+     "Excretas e trocas gasosas"
+    ],
+    [
+     "Placenta",
+     "Trocas mãe-feto e hormônios"
+    ]
+   ],
+   "larg": [
+    0.26,
+    0.74
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Tipos de Ovos e 13 Desenvolvimento Embrionário; IESDE Pré-vestibular, Biologia (Embriologia)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Gravidez humana",
+   "titulo": "Linha do tempo",
+   "svg": "placenta",
+   "legenda": "Placenta e cordão umbilical",
+   "itens": [
+    "**Cerca de 6 dias**: implantação",
+    "**3ª semana**: gastrulação",
+    "**4ª a 8ª semana**: órgãos se formam",
+    "**A partir da 9ª**: feto"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Tipos de Ovos e 13 Desenvolvimento Embrionário; IESDE Pré-vestibular, Biologia (Embriologia)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Gêmeos",
+   "titulo": "Idênticos ou fraternos?",
+   "cards": [
+    {
+     "t": "Monozigóticos",
+     "txt": "Um zigoto que se divide; mesmo material genético"
+    },
+    {
+     "t": "Dizigóticos",
+     "dest": true,
+     "txt": "Dois ovócitos e dois espermatozoides; podem ter sexos diferentes"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Tipos de Ovos e 13 Desenvolvimento Embrionário; IESDE Pré-vestibular, Biologia (Embriologia)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "**Epiderme** é ectoderme; **derme** é mesoderme",
+    "Mórula é **maciça**; blástula tem **cavidade**",
+    "Sangue da mãe e do feto **não se misturam** normalmente",
+    "Anfíbios **não** têm âmnio"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 12 Tipos de Ovos e 13 Desenvolvimento Embrionário; IESDE Pré-vestibular, Biologia (Embriologia)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Embriologia · 1º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+  .questao .linhas { height: 11mm; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:embriao}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 1º ano</div>
+    <h1 style="font-size:32pt">Embriologia</h1>
+    <div class="barra">Do zigoto ao organismo completo</div>
+    <p class="sub">Fecundação, tipos de ovos, segmentação, gastrulação, folhetos embrionários, anexos e as etapas da gravidez humana.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Fecundação: o início</li>
+    <li>Tipos de ovos</li>
+    <li>Segmentação: de uma célula a muitas</li>
+    <li>Gastrulação e neurulação</li>
+    <li>Organogênese: o destino dos folhetos</li>
+    <li>Anexos embrionários</li>
+    <li>Desenvolvimento humano</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Este assunto continua <strong>Reprodução e gametogênese</strong> e <strong>Reprodução humana</strong>. Estude as fases como uma sequência: em cada uma, pergunte o que mudou em relação à anterior. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Fecundação: o início</h2></div>
+  <p>A <strong>embriologia</strong> estuda o desenvolvimento do organismo a partir do <strong>zigoto</strong>, a célula formada na fecundação. Cada célula do seu corpo descende dessa primeira célula por <strong>mitoses</strong> e por <strong>diferenciação</strong>, processo em que as células se especializam.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:fecundacao}}</div>
+    <div class="leg"><strong>Fecundação.</strong> Muitos espermatozoides chegam ao ovócito, mas, em geral, só um consegue entrar.</div>
+  </div>
+  <p>Na espécie humana, a fecundação ocorre na <strong>tuba uterina</strong>:</p>
+  <ol class="etapas">
+    <li>Os espermatozoides atravessam a <strong>corona radiata</strong>, camada de células que envolve o ovócito.</li>
+    <li>O <strong>acrossomo</strong> libera enzimas que ajudam a atravessar a <strong>zona pelúcida</strong>.</li>
+    <li>As membranas dos dois gametas se fundem e o ovócito altera seus envoltórios. Isso <strong>bloqueia</strong> a entrada de outros espermatozoides (<strong>poliespermia</strong>).</li>
+    <li>O ovócito II <strong>termina a meiose II</strong> e libera o segundo corpúsculo polar.</li>
+    <li>Os núcleos dos gametas, os <strong>pronúcleos</strong>, reúnem seus cromossomos. Forma-se o <strong>zigoto</strong>, com 2n = 46.</li>
+  </ol>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A fecundação tem três consequências muito cobradas: <strong>restaura o número diploide</strong>, <strong>reúne genes de dois indivíduos</strong> e <strong>ativa</strong> o ovócito para começar as divisões.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Tipos de ovos</h2></div>
+  <p>O <strong>vitelo</strong> é a reserva nutritiva do ovo. A quantidade e a distribuição do vitelo definem o tipo de ovo e a maneira como ele se divide. A região com mais vitelo é o <strong>polo vegetativo</strong>; a região com menos vitelo é o <strong>polo animal</strong>.</p>
+  <div class="fig">
+    <div class="arte verde">{{svg:ovos}}</div>
+    <div class="leg"><strong>Quatro tipos.</strong> Em cima: oligolécito e heterolécito. Embaixo: telolécito e centrolécito. A parte verde representa o vitelo.</div>
+  </div>
+  <table><thead><tr><th style="width:30%">Tipo de ovo</th><th>Vitelo</th><th>Exemplos</th><th>Segmentação</th></tr></thead><tbody>
+      <tr><td>Oligolécito (isolécito)</td><td>Pouco, bem distribuído</td><td>Mamíferos placentários, equinodermos, anfioxo</td><td><strong>Holoblástica</strong> (total)</td></tr>
+      <tr><td>Heterolécito (mesolécito)</td><td>Quantidade média, concentrada no polo vegetativo</td><td>Anfíbios, muitos moluscos e anelídeos</td><td><strong>Holoblástica desigual</strong></td></tr>
+      <tr><td>Telolécito (megalécito)</td><td>Muito; ocupa quase todo o ovo</td><td>Aves, répteis, muitos peixes, ornitorrinco</td><td><strong>Meroblástica discoidal</strong></td></tr>
+      <tr><td>Centrolécito</td><td>No centro do ovo</td><td>Insetos e outros artrópodes</td><td><strong>Meroblástica superficial</strong></td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Quanto <strong>mais vitelo</strong>, <strong>mais difícil</strong> é a divisão. Por isso o ovo da galinha só se divide em um pequeno disco, a <strong>cicatrícula</strong>. O ovo humano tem pouco vitelo e se divide por inteiro. Isso só é possível porque o embrião logo passa a receber nutrientes da <strong>mãe</strong>.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>A gema do ovo de galinha é, em sua maior parte, <strong>vitelo</strong>. O ovo que compramos no mercado em geral <strong>não foi fecundado</strong>: não há embrião nele e nenhum pintinho nasceria dali.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Segmentação: de uma célula a muitas</h2></div>
+  <p><strong>Segmentação</strong> ou <strong>clivagem</strong> é a série de mitoses rápidas que ocorre depois da fecundação. As células formadas chamam-se <strong>blastômeros</strong>. Nessa etapa, o número de células aumenta, mas o <strong>tamanho total do embrião quase não muda</strong>: as células ficam cada vez <strong>menores</strong>.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:morula}}</div>
+    <div class="leg"><strong>Mórula.</strong> Esfera maciça de blastômeros, com aspecto de amora. Ela ainda tem quase o tamanho do zigoto.</div>
+  </div>
+  <ol class="etapas">
+    <li><strong>Mórula</strong>: esfera <strong>maciça</strong> de células.</li>
+    <li><strong>Blástula</strong>: as células se organizam ao redor de uma cavidade com líquido, a <strong>blastocele</strong>.</li>
+  </ol>
+  <h3>O blastocisto humano</h3>
+  <p>Nos mamíferos, a fase equivalente à blástula é o <strong>blastocisto</strong>. Ele tem duas partes:</p>
+  <ul class="marcadores">
+    <li><strong>Trofoblasto</strong>: camada externa, que participa da formação da <strong>placenta</strong>.</li>
+    <li><strong>Embrioblasto</strong> (massa celular interna): origina o <strong>embrião</strong>.</li>
+  </ul>
+  <h3>Células-tronco embrionárias</h3>
+  <p>As células do embrioblasto são <strong>pluripotentes</strong>: podem originar todos os tipos de células do corpo. Já o zigoto e os primeiros blastômeros são <strong>totipotentes</strong>, pois originam também os tecidos que formam a placenta.</p>
+  <p>No Brasil, a <strong>Lei de Biossegurança</strong> (Lei 11.105/2005) permite, sob condições, a pesquisa com células-tronco de embriões que sobraram de fertilização <em>in vitro</em>, com autorização dos genitores.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Gastrulação e neurulação</h2></div>
+  <h3>Gastrulação</h3>
+  <p>Na <strong>gastrulação</strong>, as células mudam de posição e o embrião ganha camadas. É a fase em que se define o <strong>plano corporal</strong>. Surgem:</p>
+  <ul class="marcadores">
+    <li>os <strong>folhetos embrionários</strong> (ou germinativos): <strong>ectoderme</strong>, <strong>mesoderme</strong> e <strong>endoderme</strong>;</li>
+    <li>o <strong>arquêntero</strong>, o intestino primitivo;</li>
+    <li>o <strong>blastóporo</strong>, abertura do arquêntero para o exterior.</li>
+  </ul>
+  <div class="fig">
+    <div class="arte verde">{{svg:gastrula}}</div>
+    <div class="leg"><strong>Gástrula de um animal como o anfioxo.</strong> A camada externa é a ectoderme. A interna reveste o arquêntero, que se abre pelo blastóporo.</div>
+  </div>
+  <h3>Neurulação</h3>
+  <p>Nos cordados, a ectoderme do dorso se dobra e forma o <strong>tubo neural</strong>, que origina o <strong>encéfalo</strong> e a <strong>medula espinal</strong>. Logo abaixo dele fica a <strong>notocorda</strong>, um bastão de sustentação que dá nome ao grupo dos cordados. A mesoderme forma os <strong>somitos</strong>, blocos que originam, por exemplo, vértebras e músculos.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O tubo neural humano se fecha por volta da <strong>quarta semana</strong>, quando muitas pessoas ainda nem sabem da gravidez. A falta de <strong>ácido fólico</strong> (vitamina B9) aumenta o risco de defeitos como a <strong>espinha bífida</strong> e a <strong>anencefalia</strong>. Por isso ele é recomendado <strong>antes</strong> e no início da gestação, e as farinhas de trigo e de milho são enriquecidas com ele no Brasil.</p>
+  </div>
+  <h3>Critérios para classificar os animais</h3>
+  <table><thead><tr><th style="width:30%">Critério</th><th style="width:44%">Tipo</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td>Número de folhetos</td><td><strong>Diblásticos</strong>: só ectoderme e endoderme</td><td>Cnidários</td></tr>
+      <tr><td>Número de folhetos</td><td><strong>Triblásticos</strong>: os três folhetos</td><td>De platelmintos a cordados</td></tr>
+      <tr><td>Destino do blastóporo</td><td><strong>Protostômios</strong>: origina a <strong>boca</strong></td><td>Moluscos, anelídeos, artrópodes</td></tr>
+      <tr><td>Destino do blastóporo</td><td><strong>Deuterostômios</strong>: origina o <strong>ânus</strong></td><td>Equinodermos, cordados</td></tr>
+      <tr><td>Celoma (cavidade)</td><td><strong>Acelomados</strong>: sem cavidade</td><td>Platelmintos</td></tr>
+      <tr><td>Celoma (cavidade)</td><td><strong>Pseudocelomados</strong>: só em parte revestida por mesoderme</td><td>Nematódeos</td></tr>
+      <tr><td>Celoma (cavidade)</td><td><strong>Celomados</strong>: toda revestida por mesoderme</td><td>Anelídeos, moluscos, artrópodes, equinodermos, cordados</td></tr>
+    </tbody></table>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Organogênese: o destino dos folhetos</h2></div>
+  <p>Na <strong>organogênese</strong>, cada folheto origina tecidos e órgãos.</p>
+  <div class="fig">
+    <div class="arte ">{{svg:folhetos}}</div>
+    <div class="leg"><strong>Três folhetos em corte.</strong> De fora para dentro: ectoderme, mesoderme e endoderme.</div>
+  </div>
+  <table><thead><tr><th style="width:20%">Folheto</th><th>O que origina</th></tr></thead><tbody>
+      <tr><td><strong>Ectoderme</strong></td><td>Epiderme, pelos, unhas; glândulas sudoríparas, sebáceas e mamárias; <strong>sistema nervoso</strong>; esmalte dos dentes; revestimento da boca, do nariz e do ânus</td></tr>
+      <tr><td><strong>Mesoderme</strong></td><td><strong>Derme</strong>; músculos; ossos e cartilagens; sangue, vasos e coração; rins; gônadas</td></tr>
+      <tr><td><strong>Endoderme</strong></td><td>Revestimento interno do <strong>tubo digestório</strong> e das <strong>vias respiratórias</strong>; fígado e pâncreas; tireoide; revestimento da bexiga</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Três dicas resolvem a maioria das questões. <strong>Ectoderme</strong>: o que está por fora e o que percebe o mundo (pele e sistema nervoso). <strong>Mesoderme</strong>: o que sustenta, move e circula. <strong>Endoderme</strong>: o que reveste por dentro o tubo digestório e as vias respiratórias, além do fígado e do pâncreas.</p>
+  </div>
+  <p>A pele é uma ótima pegadinha: a <strong>epiderme</strong> vem da <strong>ectoderme</strong>, mas a <strong>derme</strong> vem, em sua maior parte, da <strong>mesoderme</strong>.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Anexos embrionários</h2></div>
+  <p>São estruturas que surgem do embrião, mas <strong>não fazem parte do corpo</strong> depois do nascimento. Elas protegem, nutrem e permitem trocas.</p>
+  <table><thead><tr><th style="width:24%">Anexo</th><th>Função</th><th>Onde ocorre</th></tr></thead><tbody>
+      <tr><td>Saco vitelínico</td><td>Armazena vitelo e nutre; nos mamíferos placentários é reduzido e forma as primeiras células do sangue</td><td>Peixes, répteis, aves e mamíferos</td></tr>
+      <tr><td>Âmnio</td><td>Bolsa com <strong>líquido amniótico</strong>: evita dessecação e amortece choques</td><td>Répteis, aves e mamíferos</td></tr>
+      <tr><td>Cório</td><td>Membrana mais externa; participa das trocas gasosas e, nos mamíferos, da <strong>placenta</strong></td><td>Répteis, aves e mamíferos</td></tr>
+      <tr><td>Alantoide</td><td>Armazena excretas e faz trocas gasosas; nos mamíferos placentários é reduzido e participa do <strong>cordão umbilical</strong></td><td>Répteis, aves e mamíferos</td></tr>
+      <tr><td>Placenta</td><td>Trocas de gases, nutrientes e excretas; produz hormônios</td><td>Mamíferos placentários</td></tr>
+    </tbody></table>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Anamniotas</h4><ol><li>Peixes e anfíbios.</li><li><strong>Sem âmnio.</strong></li><li>Embrião depende da água ou de lugares úmidos.</li></ol></div>
+    <div class="ciclo g"><h4>Amniotas</h4><ol><li>Répteis, aves e mamíferos.</li><li><strong>Com âmnio.</strong></li><li>O embrião se desenvolve em um meio líquido próprio, o que ajudou na <strong>conquista do ambiente terrestre</strong>.</li></ol></div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O <strong>ovo com casca</strong> e o <strong>âmnio</strong> são adaptações decisivas à vida em terra firme. Nos anfíbios não há âmnio: por isso seus ovos, sem casca, ressecam fora da água ou da umidade.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Desenvolvimento humano</h2></div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:placenta}}</div>
+    <div class="leg"><strong>Placenta e cordão umbilical.</strong> O sangue da mãe e o do bebê circulam próximos, mas normalmente não se misturam.</div>
+  </div>
+  <ol class="etapas">
+    <li><strong>Primeiros dias</strong>: a segmentação ocorre enquanto o embrião percorre a <strong>tuba uterina</strong>.</li>
+    <li><strong>Cerca de 6 dias</strong>: o blastocisto começa a se fixar no <strong>endométrio</strong>. É a <strong>implantação</strong> ou <strong>nidação</strong>.</li>
+    <li><strong>Terceira semana</strong>: <strong>gastrulação</strong>, com a formação dos três folhetos.</li>
+    <li><strong>Quarta a oitava semana</strong>: <strong>organogênese</strong>. Os principais órgãos se formam.</li>
+    <li><strong>Da nona semana até o nascimento</strong>: período <strong>fetal</strong>, de crescimento e amadurecimento.</li>
+  </ol>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>As primeiras oito semanas são as <strong>mais sensíveis</strong> a agentes que causam malformações, chamados <strong>teratogênicos</strong>: álcool, alguns medicamentos e infecções como <strong>rubéola</strong>, <strong>toxoplasmose</strong> e <strong>zika</strong>. Não há dose segura de álcool na gravidez. Nenhum remédio deve ser tomado sem orientação, e o <strong>pré-natal</strong> deve começar o mais cedo possível.</p>
+  </div>
+  <h3>O que a placenta faz</h3>
+  <ul class="marcadores">
+    <li>Leva <strong>oxigênio, nutrientes e anticorpos</strong> da mãe para o feto.</li>
+    <li>Retira <strong>gás carbônico e ureia</strong> do sangue do feto.</li>
+    <li>Produz <strong>hCG</strong>, <strong>progesterona</strong> e <strong>estrogênios</strong>, que mantêm a gravidez.</li>
+  </ul>
+  <p>No <strong>cordão umbilical</strong> há <strong>duas artérias</strong>, que levam sangue pobre em oxigênio do feto para a placenta, e <strong>uma veia</strong>, que traz sangue rico em oxigênio.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>A gravidez dura cerca de <strong>40 semanas</strong> contadas a partir do primeiro dia da <strong>última menstruação</strong>, e não da fecundação, que ocorre em torno de duas semanas depois. Por isso, uma gestante "de 6 semanas" tem um embrião de cerca de 4 semanas.</p>
+  </div>
+  <h3>Gêmeos</h3>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Monozigóticos (idênticos)</h4><ol><li><strong>Um</strong> ovócito e <strong>um</strong> espermatozoide.</li><li>O embrião se divide em dois.</li><li>Mesmo material genético, salvo mutações.</li><li>Mesmo sexo cromossômico.</li></ol></div>
+    <div class="ciclo g"><h4>Dizigóticos (fraternos)</h4><ol><li><strong>Dois</strong> ovócitos e <strong>dois</strong> espermatozoides.</li><li>Dois zigotos diferentes.</li><li>Parecidos como quaisquer irmãos.</li><li>Podem ter sexos diferentes.</li></ol></div>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Fecundação</strong>: restaura 2n; o ovócito II termina a meiose. Na espécie humana, ocorre na <strong>tuba uterina</strong>.</li>
+      <li>Ovos: <strong>oligolécito</strong> (humano), <strong>heterolécito</strong> (anfíbios), <strong>telolécito</strong> (aves), <strong>centrolécito</strong> (insetos).</li>
+      <li>Mais vitelo, segmentação mais difícil: <strong>holoblástica</strong> (total) ou <strong>meroblástica</strong> (parcial).</li>
+      <li>Sequência: <strong>zigoto → mórula → blástula → gástrula → nêurula → organogênese</strong>.</li>
+      <li>Gástrula: <strong>folhetos, arquêntero e blastóporo</strong>. Nêurula: <strong>tubo neural</strong>.</li>
+      <li><strong>Ectoderme</strong>: epiderme e sistema nervoso. <strong>Mesoderme</strong>: músculos, ossos, sangue, derme. <strong>Endoderme</strong>: revestimento digestório e respiratório, fígado e pâncreas.</li>
+      <li>Blastóporo vira <strong>boca</strong> (protostômios) ou <strong>ânus</strong> (deuterostômios).</li>
+      <li><strong>Âmnio</strong>: independência da água. <strong>Placenta</strong>: trocas e hormônios.</li>
+      <li><strong>Ácido fólico</strong> previne defeitos do tubo neural.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>A sequência correta das fases do desenvolvimento embrionário de um cordado é</p>
+    <ol><li>a) blástula, mórula, nêurula e gástrula.</li><li>b) mórula, gástrula, blástula e nêurula.</li><li>c) mórula, blástula, gástrula e nêurula.</li><li>d) gástrula, mórula, blástula e nêurula.</li><li>e) nêurula, mórula, gástrula e blástula.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span><span class="fonte">(FUVEST, adaptada)</span> A principal diferença, no desenvolvimento embrionário, entre animais com ovos oligolécitos e animais com ovos telolécitos está</p>
+    <ol><li>a) no tipo de segmentação do ovo.</li><li>b) no número de folhetos embrionários.</li><li>c) na presença ou ausência de celoma.</li><li>d) na presença ou ausência de notocorda.</li><li>e) no modo de formação do tubo neural.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span><span class="fonte">(UDESC, adaptada)</span> Sobre o desenvolvimento embrionário, é correto afirmar que</p>
+    <ol class="longas"><li>a) a organogênese transforma a blástula em gástrula.</li><li>b) a gastrulação é a formação dos blastômeros.</li><li>c) a neurulação dá origem à blastocele.</li><li>d) na segmentação, o zigoto sofre divisões que originam os blastômeros.</li><li>e) o arquêntero é a cavidade da mórula.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span><span class="fonte">(PUC-RS, adaptada)</span> Associe os folhetos (1) ectoderme, (2) endoderme e (3) mesoderme aos derivados: músculos e ossos; fígado; sistema nervoso; pâncreas e tireoide. A sequência correta é</p>
+    <ol><li>a) 1, 2, 3, 1.</li><li>b) 1, 3, 2, 3.</li><li>c) 2, 1, 3, 3.</li><li>d) 2, 3, 1, 2.</li><li>e) 3, 2, 1, 2.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span><span class="fonte">(UPE, adaptada)</span> Durante a gestação de uma cadela, a deficiência de uma vitamina pode causar defeitos na estrutura que dará origem ao sistema nervoso. A vitamina e a estrutura são</p>
+    <ol><li>a) vitamina C e notocorda.</li><li>b) folato e tubo neural.</li><li>c) vitamina D e somitos.</li><li>d) vitamina A e arquêntero.</li><li>e) vitamina K e placenta.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Um animal triblástico, celomado, em que o blastóporo origina o ânus, pode ser</p>
+    <ol><li>a) uma água-viva.</li><li>b) uma minhoca.</li><li>c) uma estrela-do-mar.</li><li>d) um caranguejo.</li><li>e) uma planária.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>O anexo embrionário que permitiu a répteis, aves e mamíferos se desenvolverem sem depender da água do ambiente é</p>
+    <ol><li>a) a placenta.</li><li>b) o cordão umbilical.</li><li>c) o saco vitelínico.</li><li>d) o arquêntero.</li><li>e) o âmnio.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Sobre a placenta humana, é correto afirmar que</p>
+    <ol class="longas"><li>a) mistura o sangue da mãe com o do feto.</li><li>b) permite trocas de gases, nutrientes e excretas e produz hormônios.</li><li>c) impede a passagem de álcool e de vírus.</li><li>d) é formada apenas por tecidos maternos.</li><li>e) origina o sistema nervoso do feto.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Um casal teve gêmeos: um menino e uma menina. O mais provável é que eles tenham se originado de</p>
+    <ol class="longas"><li>a) dois ovócitos fecundados por dois espermatozoides.</li><li>b) um ovócito fecundado por dois espermatozoides.</li><li>c) um único zigoto que se dividiu.</li><li>d) um ovócito não fecundado.</li><li>e) um blastocisto que se partiu em dois.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>As células do embrioblasto despertam grande interesse da medicina porque são</p>
+    <ol class="longas"><li>a) haploides e móveis.</li><li>b) incapazes de se dividir.</li><li>c) já diferenciadas em neurônios.</li><li>d) pluripotentes, capazes de originar os diversos tipos de células do corpo.</li><li>e) formadas apenas por vitelo.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Explique por que, durante a segmentação, o número de células aumenta muito, mas o embrião quase não cresce.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Uma gestante quer saber por que deve evitar álcool e medicamentos sem orientação, sobretudo no começo da gravidez. Escreva uma resposta com base na embriologia.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+  <div class="item"><strong>1. C.</strong> Primeiro se forma a esfera maciça (mórula), depois a cavidade (blástula), os folhetos (gástrula) e, por fim, o tubo neural (nêurula).</div>
+  <div class="item"><strong>2. A.</strong> A quantidade de vitelo interfere na clivagem: ela é total nos oligolécitos e parcial (discoidal) nos telolécitos.</div>
+  <div class="item"><strong>3. D.</strong> A segmentação é a série de mitoses que forma os blastômeros. O arquêntero surge na gastrulação, e a mórula é maciça.</div>
+  <div class="item"><strong>4. E.</strong> Músculos e ossos vêm da mesoderme; fígado, pâncreas e tireoide, da endoderme; o sistema nervoso, da ectoderme.</div>
+  <div class="item"><strong>5. B.</strong> O folato (vitamina B9) é necessário para o fechamento correto do tubo neural, também nos seres humanos.</div>
+  <div class="item"><strong>6. C.</strong> Equinodermos e cordados são deuterostômios. Minhoca e caranguejo são protostômios; a planária é acelomada; a água-viva é diblástica.</div>
+  <div class="item"><strong>7. E.</strong> O âmnio forma uma bolsa com líquido que protege o embrião da dessecação e de choques. O saco vitelínico existe também em peixes, e a placenta só em mamíferos.</div>
+  <div class="item"><strong>8. B.</strong> As trocas ocorrem sem que os sangues normalmente se misturem. A placenta não bloqueia o álcool nem muitos agentes infecciosos e tem origem fetal e materna.</div>
+  <div class="item"><strong>9. A.</strong> São dizigóticos: cada um veio de um zigoto diferente, por isso podem ter sexos diferentes.</div>
+  <div class="item"><strong>10. D.</strong> As células-tronco embrionárias pluripotentes podem se diferenciar em células de todos os tecidos do corpo.</div>
+  <div class="item"><strong>11.</strong> As mitoses da segmentação são rápidas e ocorrem quase sem crescimento celular entre uma divisão e outra. O citoplasma do zigoto é repartido entre os blastômeros, que ficam cada vez menores, enquanto o tamanho total permanece quase o mesmo.</div>
+  <div class="item"><strong>12.</strong> Entre a terceira e a oitava semana formam-se os folhetos e os principais órgãos. Substâncias teratogênicas que atravessam a placenta nesse período podem alterar a organogênese e causar malformações. O álcool atravessa a placenta e pode prejudicar o desenvolvimento em toda a gravidez, por isso não há dose segura.</div>
+  </div>
+</section>
+
+</body>
+</html>

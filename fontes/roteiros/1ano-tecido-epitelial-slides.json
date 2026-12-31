@@ -1,0 +1,230 @@
+{
+ "nome": "1ano-tecido-epitelial-slides",
+ "titulo": "Tecido epitelial",
+ "serie": "1º ano",
+ "tema": "tecido-epitelial",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Tecido epitelial",
+   "sub": "Revestir, proteger, absorver e secretar",
+   "svg": "epitelio",
+   "tam": 96,
+   "notas": "Planejamento 2027, 3º trimestre. Fonte: Biologia Total (Jubilut), 14 Tecido Epitelial; IESDE Pré-vestibular, Biologia (Histologia); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Histologia",
+   "titulo": "Os quatro tecidos",
+   "cab": [
+    "Tecido",
+    "Marca",
+    "Função"
+   ],
+   "linhas": [
+    [
+     "Epitelial",
+     "Células unidas, sem vasos",
+     "Revestir e secretar"
+    ],
+    [
+     "Conjuntivo",
+     "Muita matriz",
+     "Unir e sustentar"
+    ],
+    [
+     "Muscular",
+     "Actina e miosina",
+     "Contrair"
+    ],
+    [
+     "Nervoso",
+     "Neurônios e glia",
+     "Transmitir informações"
+    ]
+   ],
+   "larg": [
+    0.24,
+    0.42,
+    0.34
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 14 Tecido Epitelial; IESDE Pré-vestibular, Biologia (Histologia); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Características",
+   "titulo": "Como reconhecer",
+   "svg": "epitelio",
+   "legenda": "Células justapostas",
+   "itens": [
+    "**Pouca matriz** entre as células",
+    "**Avascular**: nutrido por difusão",
+    "Apoiado na **lâmina basal**",
+    "Renovação rápida por **mitoses**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 14 Tecido Epitelial; IESDE Pré-vestibular, Biologia (Histologia); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "l1",
+   "rot": "União",
+   "titulo": "Junções celulares",
+   "svg": "juncoes",
+   "legenda": "Entre duas células",
+   "itens": [
+    "**Oclusão**: veda",
+    "**Desmossomo**: prende",
+    "**Comunicante**: troca íons e pequenas moléculas",
+    "**Hemidesmossomo**: prende à lâmina basal"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), 14 Tecido Epitelial; IESDE Pré-vestibular, Biologia (Histologia); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Revestimento",
+   "titulo": "Forma e função",
+   "cab": [
+    "Epitélio",
+    "Onde",
+    "Função"
+   ],
+   "linhas": [
+    [
+     "Simples pavimentoso",
+     "Alvéolos e vasos",
+     "Trocas"
+    ],
+    [
+     "Simples prismático",
+     "Intestino",
+     "Absorção"
+    ],
+    [
+     "Pseudoestratificado ciliado",
+     "Traqueia",
+     "Limpeza do ar"
+    ],
+    [
+     "Estratificado queratinizado",
+     "Epiderme",
+     "Proteção"
+    ],
+    [
+     "De transição",
+     "Bexiga",
+     "Distensão"
+    ]
+   ],
+   "larg": [
+    0.34,
+    0.34,
+    0.32
+   ],
+   "peq": true,
+   "notas": "Fonte: Biologia Total (Jubilut), 14 Tecido Epitelial; IESDE Pré-vestibular, Biologia (Histologia); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Glândulas",
+   "titulo": "Para onde vai a secreção?",
+   "cards": [
+    {
+     "t": "Exócrina",
+     "txt": "Ducto: suor, saliva, sebo"
+    },
+    {
+     "t": "Endócrina",
+     "txt": "Sangue: hormônios da tireoide e da hipófise"
+    },
+    {
+     "t": "Mista",
+     "svg": "glandulas",
+     "dest": true,
+     "txt": "Pâncreas: suco pancreático e insulina"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 14 Tecido Epitelial; IESDE Pré-vestibular, Biologia (Histologia); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Pele",
+   "titulo": "Um órgão completo",
+   "svg": "pele",
+   "legenda": "Epiderme, derme e hipoderme",
+   "itens": [
+    "**Epiderme**: epitelial, queratina e melanina",
+    "**Derme**: conjuntivo, vasos, nervos e glândulas",
+    "**Hipoderme**: gordura, abaixo da pele"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), 14 Tecido Epitelial; IESDE Pré-vestibular, Biologia (Histologia); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Epiderme",
+   "titulo": "Da base à superfície",
+   "passos": [
+    [
+     "Basal",
+     "Mitoses e melanócitos"
+    ],
+    [
+     "Espinhosa",
+     "Desmossomos"
+    ],
+    [
+     "Granulosa",
+     "Queratinização"
+    ],
+    [
+     "Córnea",
+     "Células mortas que descamam"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 14 Tecido Epitelial; IESDE Pré-vestibular, Biologia (Histologia); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Melanina",
+   "titulo": "Cor da pele e sol",
+   "paragrafos": [
+    "O número de melanócitos é **parecido** entre as pessoas. O que varia é a melanina: quantidade, tipo e distribuição.",
+    "Do ponto de vista biológico, **não existem raças humanas**. Racismo é crime."
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 14 Tecido Epitelial; IESDE Pré-vestibular, Biologia (Histologia); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Primeiros socorros",
+   "titulo": "Queimaduras",
+   "cards": [
+    {
+     "t": "Faça",
+     "svg": "queimadura",
+     "dest": true,
+     "txt": "Água corrente, pano limpo, retirar anéis, 192 ou 193"
+    },
+    {
+     "t": "Não faça",
+     "txt": "Pasta de dente, manteiga, gelo direto, estourar bolhas"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 14 Tecido Epitelial; IESDE Pré-vestibular, Biologia (Histologia); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Epiderme **não sangra**: não tem vasos",
+    "Cílio movimenta; microvilosidade **absorve**",
+    "Tatuagem fica na **derme**",
+    "Glândula sebácea é **holócrina**",
+    "Queimadura de 3º grau pode doer **menos**"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 14 Tecido Epitelial; IESDE Pré-vestibular, Biologia (Histologia); cartilhas de primeiros socorros do governo federal e dos Bombeiros."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "nome": "1ano-reproducao-humana-slides",
+ "titulo": "Reprodução humana",
+ "serie": "1º ano",
+ "tema": "reproducao-humana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Reprodução humana",
+   "sub": "Corpo, hormônios, prevenção e cuidado",
+   "svg": "utero",
+   "tam": 96,
+   "notas": "Planejamento 2027, 3º trimestre. Fonte: Biologia Total (Jubilut), 10 Aparelho Reprodutor, 11 Ciclo Menstrual e apostila de ISTs; Ministério da Saúde (gov.br)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Puberdade",
+   "titulo": "O comando hormonal",
+   "passos": [
+    [
+     "Hipotálamo",
+     "Libera GnRH"
+    ],
+    [
+     "Hipófise",
+     "Libera FSH e LH"
+    ],
+    [
+     "Gônadas",
+     "Gametas e hormônios sexuais"
+    ],
+    [
+     "Corpo",
+     "Características secundárias"
+    ]
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Aparelho Reprodutor, 11 Ciclo Menstrual e apostila de ISTs; Ministério da Saúde (gov.br)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Sistema genital",
+   "titulo": "Masculino",
+   "svg": "masculino",
+   "legenda": "Caminho do espermatozoide",
+   "itens": [
+    "**Testículos**: espermatozoides e testosterona",
+    "**Epidídimo**: amadurecimento",
+    "**Ductos deferentes**: condução",
+    "**Glândulas** seminais e próstata: líquidos do sêmen"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Aparelho Reprodutor, 11 Ciclo Menstrual e apostila de ISTs; Ministério da Saúde (gov.br)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Sistema genital",
+   "titulo": "Feminino",
+   "svg": "utero",
+   "legenda": "Órgãos internos",
+   "itens": [
+    "**Ovários**: ovócitos e hormônios",
+    "**Tubas**: local comum da fecundação",
+    "**Útero**: endométrio e miométrio",
+    "**Vagina**: canal; **vulva**: parte externa"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Aparelho Reprodutor, 11 Ciclo Menstrual e apostila de ISTs; Ministério da Saúde (gov.br)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Ciclo menstrual",
+   "titulo": "O ciclo-modelo de 28 dias",
+   "cab": [
+    "Dias",
+    "Hormônio",
+    "O que acontece"
+   ],
+   "linhas": [
+    [
+     "1 a 5",
+     "FSH",
+     "Menstruação; folículos começam a crescer"
+    ],
+    [
+     "6 a 13",
+     "Estrogênios",
+     "Folículo se destaca; endométrio cresce"
+    ],
+    [
+     "14",
+     "Pico de LH",
+     "Ovulação"
+    ],
+    [
+     "15 a 28",
+     "Progesterona",
+     "Corpo lúteo mantém o endométrio"
+    ]
+   ],
+   "larg": [
+    0.2,
+    0.26,
+    0.54
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Aparelho Reprodutor, 11 Ciclo Menstrual e apostila de ISTs; Ministério da Saúde (gov.br)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "Fim do ciclo",
+   "titulo": "E se houver gravidez?",
+   "cards": [
+    {
+     "t": "Sem fecundação",
+     "svg": "calendario",
+     "txt": "Corpo lúteo regride, hormônios caem e o endométrio descama"
+    },
+    {
+     "t": "Com gravidez",
+     "svg": "utero",
+     "dest": true,
+     "txt": "hCG mantém o corpo lúteo; não há menstruação"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Aparelho Reprodutor, 11 Ciclo Menstrual e apostila de ISTs; Ministério da Saúde (gov.br)."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Respeito",
+   "titulo": "Diversidade e consentimento",
+   "paragrafos": [
+    "Orientação sexual e identidade de gênero **não são doenças**. Em 2019 o STF enquadrou homofobia e transfobia na lei dos crimes de racismo.",
+    "Consentimento é livre, claro e pode ser retirado a qualquer momento. Denúncias: **Disque 100**."
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Aparelho Reprodutor, 11 Ciclo Menstrual e apostila de ISTs; Ministério da Saúde (gov.br)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Contracepção",
+   "titulo": "Métodos contraceptivos",
+   "cab": [
+    "Método",
+    "Como age",
+    "Evita ISTs?"
+   ],
+   "linhas": [
+    [
+     "Preservativo",
+     "Barreira",
+     "Sim"
+    ],
+    [
+     "Pílula, injetável, implante",
+     "Inibem a ovulação",
+     "Não"
+    ],
+    [
+     "DIU de cobre",
+     "Impede a fecundação",
+     "Não"
+    ],
+    [
+     "Laqueadura",
+     "Interrompe as tubas",
+     "Não"
+    ],
+    [
+     "Vasectomia",
+     "Interrompe os ductos deferentes",
+     "Não"
+    ]
+   ],
+   "larg": [
+    0.32,
+    0.46,
+    0.22
+   ],
+   "peq": true,
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Aparelho Reprodutor, 11 Ciclo Menstrual e apostila de ISTs; Ministério da Saúde (gov.br)."
+  },
+  {
+   "tipo": "cards",
+   "rot": "ISTs",
+   "titulo": "Curar, controlar, prevenir",
+   "cards": [
+    {
+     "t": "Têm cura",
+     "txt": "Sífilis, gonorreia, clamídia e tricomoníase"
+    },
+    {
+     "t": "Têm controle",
+     "txt": "HIV e herpes"
+    },
+    {
+     "t": "Têm vacina",
+     "dest": true,
+     "txt": "HPV (9 a 14 anos, dose única no SUS) e hepatite B"
+    }
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Aparelho Reprodutor, 11 Ciclo Menstrual e apostila de ISTs; Ministério da Saúde (gov.br)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Prevenção",
+   "titulo": "Prevenção combinada",
+   "svg": "escudo",
+   "legenda": "Tudo gratuito no SUS",
+   "itens": [
+    "**Preservativo** e vacinas",
+    "**Testes rápidos**: HIV, sífilis e hepatites",
+    "**PEP**: até **72 horas** após o risco",
+    "HIV **indetectável não se transmite** por via sexual"
+   ],
+   "cor": "verde",
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Aparelho Reprodutor, 11 Ciclo Menstrual e apostila de ISTs; Ministério da Saúde (gov.br)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "Pegadinhas de prova",
+   "itens": [
+    "Vasectomia **não** reduz a testosterona",
+    "A ferida da sífilis some **sem cura**",
+    "HIV **≠** aids",
+    "Progesterona sobe **depois** da ovulação",
+    "Só o **preservativo** evita ISTs"
+   ],
+   "notas": "Fonte: Biologia Total (Jubilut), 10 Aparelho Reprodutor, 11 Ciclo Menstrual e apostila de ISTs; Ministério da Saúde (gov.br)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}
