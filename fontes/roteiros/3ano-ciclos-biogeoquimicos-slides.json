@@ -1,0 +1,202 @@
+{
+ "nome": "3ano-ciclos-biogeoquimicos-slides",
+ "titulo": "Ciclos biogeoquímicos",
+ "serie": "3º ano",
+ "tema": "ciclos-biogeoquimicos",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Ciclos da matéria",
+   "sub": "Água, carbono e nitrogênio",
+   "svg": "ciclo",
+   "tam": 84,
+   "notas": "Planejamento 2027, 3º ano, 3º trimestre. Fontes: apostilas BioTotal (Ciclos Biogeoquímicos) e IESDE (Ciclos Biogeoquímicos) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM, Boletim de Gases de Efeito Estufa nº 22 (2026); Global Carbon Budget 2026 (ICOS)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Conceito",
+   "titulo": "A matéria circula",
+   "svg": "ciclo",
+   "legenda": "Entre seres vivos, ar, água e solo",
+   "itens": [
+    "**Bio** (vida), **geo** (Terra), **químico** (elementos)",
+    "Reservatório **gasoso**: carbono, nitrogênio",
+    "Reservatório **sedimentar**: fósforo",
+    "**Decompositores** fecham o ciclo"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: apostilas BioTotal (Ciclos Biogeoquímicos) e IESDE (Ciclos Biogeoquímicos) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM, Boletim de Gases de Efeito Estufa nº 22 (2026); Global Carbon Budget 2026 (ICOS)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Água",
+   "titulo": "O ciclo da água",
+   "passos": [
+    [
+     "Evaporar",
+     "E transpirar"
+    ],
+    [
+     "Condensar",
+     "Formar nuvens"
+    ],
+    [
+     "Precipitar",
+     "Chuva"
+    ],
+    [
+     "Infiltrar",
+     "Aquíferos"
+    ],
+    [
+     "Escoar",
+     "Rios e mar"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ciclos Biogeoquímicos) e IESDE (Ciclos Biogeoquímicos) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM, Boletim de Gases de Efeito Estufa nº 22 (2026); Global Carbon Budget 2026 (ICOS)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Água",
+   "titulo": "Interferência humana",
+   "svg": "nuvem",
+   "legenda": "Menos árvores, menos infiltração",
+   "itens": [
+    "**Desmatamento**: menos transpiração",
+    "**Asfalto**: menos infiltração, mais enchente",
+    "**Poços em excesso**: aquíferos mais baixos"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ciclos Biogeoquímicos) e IESDE (Ciclos Biogeoquímicos) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM, Boletim de Gases de Efeito Estufa nº 22 (2026); Global Carbon Budget 2026 (ICOS)."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Carbono",
+   "titulo": "Quem tira e quem devolve",
+   "minis": [
+    [
+     "Fotossíntese",
+     "Retira CO₂ do ar"
+    ],
+    [
+     "Respiração",
+     "Devolve CO₂ ao ar"
+    ],
+    [
+     "Decomposição",
+     "Devolve CO₂ ao ar"
+    ],
+    [
+     "Combustão",
+     "Devolve carbono antigo"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ciclos Biogeoquímicos) e IESDE (Ciclos Biogeoquímicos) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM, Boletim de Gases de Efeito Estufa nº 22 (2026); Global Carbon Budget 2026 (ICOS)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Carbono",
+   "titulo": "O carbono fóssil",
+   "svg": "fabrica",
+   "legenda": "Milhões de anos em poucas décadas",
+   "itens": [
+    "**426,8 ppm** de CO₂ em 2025",
+    "**53%** acima do nível pré-industrial",
+    "Oceano absorve **27%**; terra, **22%**",
+    "O mar fica **mais ácido**"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: apostilas BioTotal (Ciclos Biogeoquímicos) e IESDE (Ciclos Biogeoquímicos) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM, Boletim de Gases de Efeito Estufa nº 22 (2026); Global Carbon Budget 2026 (ICOS)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Nitrogênio",
+   "titulo": "As etapas",
+   "cab": [
+    "Etapa",
+    "Transformação",
+    "Quem faz"
+   ],
+   "linhas": [
+    [
+     "Fixação",
+     "N₂ em amônia",
+     "*Rhizobium*, cianobactérias"
+    ],
+    [
+     "Amonificação",
+     "Restos em amônia",
+     "Decompositores"
+    ],
+    [
+     "Nitrificação",
+     "Amônia em nitrito e nitrato",
+     "*Nitrosomonas* e *Nitrobacter*"
+    ],
+    [
+     "Desnitrificação",
+     "Nitrato em N₂",
+     "*Pseudomonas*"
+    ]
+   ],
+   "larg": [
+    0.26,
+    0.36,
+    0.38
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ciclos Biogeoquímicos) e IESDE (Ciclos Biogeoquímicos) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM, Boletim de Gases de Efeito Estufa nº 22 (2026); Global Carbon Budget 2026 (ICOS)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Nitrogênio",
+   "titulo": "Leguminosas adubam",
+   "svg": "raiz",
+   "legenda": "Nódulos com bactérias fixadoras",
+   "itens": [
+    "**Mutualismo**: açúcar em troca de nitrogênio",
+    "**Rotação de culturas** poupa adubo",
+    "Adubo em excesso causa **eutrofização**"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: apostilas BioTotal (Ciclos Biogeoquímicos) e IESDE (Ciclos Biogeoquímicos) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM, Boletim de Gases de Efeito Estufa nº 22 (2026); Global Carbon Budget 2026 (ICOS)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Fósforo",
+   "titulo": "Sem fase gasosa importante",
+   "passos": [
+    [
+     "Rocha",
+     "Libera fosfato"
+    ],
+    [
+     "Solo",
+     "Raízes absorvem"
+    ],
+    [
+     "Seres vivos",
+     "DNA, ATP, ossos"
+    ],
+    [
+     "Sedimento",
+     "Volta a ser rocha"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ciclos Biogeoquímicos) e IESDE (Ciclos Biogeoquímicos) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM, Boletim de Gases de Efeito Estufa nº 22 (2026); Global Carbon Budget 2026 (ICOS)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "Fotossíntese **retira** CO₂",
+    "**Queima** devolve carbono antigo",
+    "**Fixadoras**: N₂ em amônia",
+    "**Desnitrificantes**: nitrato em N₂",
+    "**Fósforo**: ciclo sedimentar"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ciclos Biogeoquímicos) e IESDE (Ciclos Biogeoquímicos) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM, Boletim de Gases de Efeito Estufa nº 22 (2026); Global Carbon Budget 2026 (ICOS)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

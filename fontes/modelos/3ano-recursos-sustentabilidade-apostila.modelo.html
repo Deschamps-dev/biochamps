@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Recursos naturais e sustentabilidade · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:turbina}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:21pt">Sustentabilidade</h1>
+    <div class="barra">Usar hoje sem faltar amanhã</div>
+    <p class="sub">Recursos renováveis e não renováveis, matriz energética, resíduos sólidos, tecnologias ambientais e práticas sustentáveis.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Recursos naturais</li>
+    <li>A energia do Brasil</li>
+    <li>Fontes de energia</li>
+    <li>Resíduos sólidos</li>
+    <li>Tecnologias ambientais</li>
+    <li>Práticas sustentáveis</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Este é o fechamento do trimestre: ele junta ciclos, poluição e clima em soluções práticas. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Recursos naturais</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:recursos}}</div>
+    <div class="leg"><strong>Renovável ou não?</strong> A diferença está no tempo que a natureza leva para repor.</div>
+  </div>
+  <p><strong>Recurso natural</strong> é tudo o que retiramos da natureza para viver ou produzir.</p>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Renováveis</h4><ol><li>A natureza <strong>repõe</strong> em tempo curto</li><li>Sol, vento, água, solo fértil, florestas, biomassa</li></ol></div>
+    <div class="ciclo g"><h4>Não renováveis</h4><ol><li>Levam <strong>milhões de anos</strong> para se formar</li><li>Petróleo, carvão mineral, gás natural, minérios, urânio</li></ol></div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Renovável não quer dizer inesgotável.</strong> Se retiramos mais rápido do que a natureza repõe, a água, a floresta e os peixes também <strong>acabam</strong>. Sol e vento não se esgotam pelo uso.</p>
+  </div>
+  <h3>Exemplo: a pesca</h3>
+  <p>Se os barcos pescam menos do que nasce a cada ano, há peixe sempre. Se pescam mais, a população encolhe até não valer mais a pena pescar. Por isso existem <strong>tamanho mínimo</strong>, <strong>cotas</strong> e <strong>defeso</strong>.</p>
+  <h3>Desenvolvimento sustentável</h3>
+  <p>Em <strong>1987</strong>, o <strong>Relatório Brundtland</strong>, da ONU, definiu: é aquele que atende às necessidades do presente <strong>sem comprometer</strong> a capacidade das gerações futuras de atender às suas.</p>
+  <p>A sustentabilidade tem três dimensões, que precisam andar juntas:</p>
+  <table><thead><tr><th style="width:26%">Dimensão</th><th>Pergunta que ela faz</th></tr></thead><tbody>
+      <tr><td><strong>Ambiental</strong></td><td>A natureza aguenta?</td></tr>
+      <tr><td><strong>Social</strong></td><td>É justo para todas as pessoas?</td></tr>
+      <tr><td><strong>Econômica</strong></td><td>É viável e gera renda?</td></tr>
+    </tbody></table>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Em 2015, os países da ONU aprovaram <strong>17 Objetivos de Desenvolvimento Sustentável (ODS)</strong> para alcançar até <strong>2030</strong>, como água limpa, energia limpa, ação contra a mudança do clima e fim da fome.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>A energia do Brasil</h2></div>
+  <p>Não confunda dois conceitos:</p>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Matriz energética</h4><ol><li><strong>Toda</strong> a energia usada no país</li><li>Inclui combustíveis de carros, gás de cozinha e eletricidade</li></ol></div>
+    <div class="ciclo g"><h4>Matriz elétrica</h4><ol><li><strong>Só</strong> a geração de <strong>eletricidade</strong></li><li>É uma parte da matriz energética</li></ol></div>
+  </div>
+  <p>Em 2025, as fontes renováveis foram <strong>49,4%</strong> da matriz <strong>energética</strong> e <strong>86,8%</strong> da matriz <strong>elétrica</strong> do Brasil, valores bem acima da média mundial.</p>
+  <table><thead><tr><th style="width:50%">Fonte de eletricidade</th><th>Parte em 2025</th></tr></thead><tbody>
+      <tr><td><strong>Hidráulica</strong></td><td>51,2%</td></tr>
+      <tr><td><strong>Eólica</strong></td><td>14,9%</td></tr>
+      <tr><td><strong>Solar</strong></td><td>11,4%</td></tr>
+      <tr><td><strong>Biomassa</strong></td><td>8,4%</td></tr>
+      <tr><td><strong>Gás natural</strong></td><td>7,5%</td></tr>
+      <tr><td><strong>Carvão e derivados</strong></td><td>2,2%</td></tr>
+      <tr><td><strong>Nuclear</strong></td><td>2,0%</td></tr>
+      <tr><td><strong>Derivados de petróleo</strong></td><td>1,5%</td></tr>
+      <tr><td><strong>Eletricidade importada</strong></td><td>0,9%</td></tr>
+    </tbody></table>
+  <p>Na matriz <strong>energética</strong>, porém, a maior fonte ainda é o <strong>petróleo</strong>, com <strong>33,7%</strong>, por causa do <strong>transporte</strong>.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Se a questão diz "eletricidade", pense em <strong>hidrelétricas</strong>. Se diz "matriz energética", lembre-se do <strong>petróleo</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Fontes de energia</h2></div>
+  <div class="figs3">
+    <div><div class="arte">{{svg:turbina}}</div><strong>Eólica</strong>força do vento</div>
+    <div><div class="arte">{{svg:solar}}</div><strong>Solar</strong>luz do Sol</div>
+    <div><div class="arte">{{svg:bacterias}}</div><strong>Biomassa</strong>cana, lenha, biogás</div>
+  </div>
+  <p>Nenhuma fonte é livre de impacto. Compare:</p>
+  <table><thead><tr><th style="width:17%">Fonte</th><th>Vantagens</th><th>Desvantagens</th></tr></thead><tbody>
+      <tr><td><strong>Hidrelétrica</strong></td><td>Renovável, barata para operar, pouca emissão na operação</td><td>Alaga áreas, desloca pessoas, barra peixes; o reservatório pode emitir metano; depende da chuva</td></tr>
+      <tr><td><strong>Eólica</strong></td><td>Renovável, sem emissão na operação</td><td>Depende do vento; ruído; choque de aves e morcegos; conflitos com comunidades</td></tr>
+      <tr><td><strong>Solar</strong></td><td>Renovável, pode ficar no telhado</td><td>Não gera à noite; grandes usinas podem exigir desmatamento</td></tr>
+      <tr><td><strong>Biomassa</strong></td><td>Renovável, usa resíduos como o bagaço da cana</td><td>Queima polui o ar; pode ocupar área de alimentos</td></tr>
+      <tr><td><strong>Nuclear</strong></td><td>Muita energia em pouco espaço, pouca emissão</td><td>Não renovável; resíduo radioativo; risco de acidente</td></tr>
+      <tr><td><strong>Fósseis</strong></td><td>Fáceis de transportar, geram a qualquer hora</td><td>Não renováveis; emitem CO₂ e poluentes</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Energia nuclear não é renovável</strong>, pois depende do urânio, que é um minério. Mas emite pouco CO₂. "Renovável" e "pouco poluente" são ideias diferentes.</p>
+  </div>
+  <h3>Biocombustíveis</h3>
+  <p>O <strong>etanol</strong> da cana e o <strong>biodiesel</strong> também liberam CO₂ quando queimam. A diferença é que esse carbono foi retirado do ar <strong>há pouco tempo</strong>, pela fotossíntese da planta. O balanço só não é zero porque há emissões no cultivo e no transporte.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O <strong>Nordeste</strong> é o principal polo de energia <strong>eólica</strong> do Brasil. O desafio é gerar energia limpa <strong>sem derrubar a Caatinga</strong> e com respeito às comunidades vizinhas.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Resíduos sólidos</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:lixeira}}</div>
+    <div class="leg"><strong>Resíduo não é tudo igual.</strong> O que ainda serve é resíduo. O que não tem mais uso é <strong>rejeito</strong>.</div>
+  </div>
+  <p>Em <strong>2025</strong>, o Brasil gerou <strong>82,9 milhões de toneladas</strong> de resíduos urbanos. Só <strong>8,8%</strong> foram reciclados. Do que foi para a disposição final, <strong>30,5%</strong> ainda tiveram <strong>destino inadequado</strong>, como lixões.</p>
+  <table><thead><tr><th style="width:24%">Destino</th><th>Como funciona</th><th>Problema</th></tr></thead><tbody>
+      <tr><td><strong>Lixão</strong></td><td>Lixo a céu aberto, sem proteção</td><td>Chorume no solo, ratos, insetos, metano, pessoas expostas</td></tr>
+      <tr><td><strong>Aterro controlado</strong></td><td>Lixo coberto com terra, em geral sem impermeabilização</td><td>O chorume ainda pode contaminar</td></tr>
+      <tr><td><strong>Aterro sanitário</strong></td><td>Solo impermeabilizado, chorume tratado e gás captado</td><td>Ocupa espaço e tem vida útil</td></tr>
+      <tr><td><strong>Incineração</strong></td><td>Queima controlada, usada em resíduo hospitalar</td><td>Cara; exige filtros para gases tóxicos</td></tr>
+    </tbody></table>
+  <p><strong>Chorume</strong> é o líquido escuro da decomposição do lixo. O gás que se forma é rico em <strong>metano</strong>, que pode virar energia.</p>
+  <h3>A ordem certa</h3>
+  <p>A <strong>Política Nacional de Resíduos Sólidos</strong> (Lei 12.305/2010) define a prioridade:</p>
+  <ol class="etapas">
+    <li><strong>Não gerar</strong></li>
+    <li><strong>Reduzir</strong></li>
+    <li><strong>Reutilizar</strong></li>
+    <li><strong>Reciclar</strong></li>
+    <li><strong>Tratar</strong></li>
+    <li><strong>Dispor</strong> os rejeitos de forma correta</li>
+  </ol>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Reciclar vem depois</strong> de não gerar, reduzir e reutilizar. Questões que perguntam a <strong>melhor</strong> medida costumam ter "reduzir o consumo" como resposta.</p>
+  </div>
+  <p><strong>Logística reversa</strong>: quem fabrica e vende deve receber de volta produtos como <strong>pilhas, pneus, lâmpadas, eletrônicos e embalagens de agrotóxico</strong>.</p>
+  <h3>Compostagem</h3>
+  <div class="fig">
+    <div class="arte laranja">{{svg:composteira}}</div>
+    <div class="leg"><strong>Do lixo ao adubo.</strong> Cascas e folhas viram húmus com a ajuda de decompositores.</div>
+  </div>
+  <p>Quase metade do lixo doméstico é <strong>matéria orgânica</strong>. Na <strong>compostagem</strong>, fungos, bactérias e minhocas a transformam em adubo. O processo precisa de <strong>ar</strong> e <strong>umidade</strong>. Sem ar, atuam bactérias que liberam mau cheiro e metano.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Tecnologias ambientais</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:bacterias}}</div>
+    <div class="leg"><strong>Microrganismos que limpam.</strong> Algumas bactérias usam petróleo como alimento.</div>
+  </div>
+  <table><thead><tr><th style="width:26%">Tecnologia</th><th>Como funciona</th><th>Uso</th></tr></thead><tbody>
+      <tr><td><strong>Biorremediação</strong></td><td><strong>Microrganismos</strong> degradam poluentes</td><td>Petróleo no mar, solo de postos de gasolina</td></tr>
+      <tr><td><strong>Fitorremediação</strong></td><td><strong>Plantas</strong> absorvem ou transformam poluentes</td><td>Metais no solo, esgoto em lagoas com plantas</td></tr>
+      <tr><td><strong>Biodigestor</strong></td><td>Bactérias <strong>anaeróbicas</strong> decompõem restos</td><td>Produz <strong>biogás</strong> (metano) e biofertilizante</td></tr>
+      <tr><td><strong>Plásticos biodegradáveis</strong></td><td>Feitos de amido ou por bactérias</td><td>Embalagens, com descarte correto</td></tr>
+      <tr><td><strong>Filtros e catalisadores</strong></td><td>Retêm ou transformam gases tóxicos</td><td>Chaminés e carros</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A biorremediação tem limites: funciona bem com <strong>compostos orgânicos</strong>, como petróleo. <strong>Metais</strong> não são degradados, apenas transformados ou retirados do local.</p>
+  </div>
+  <h3>Água no Semiárido</h3>
+  <div class="fig">
+    <div class="arte verde">{{svg:cisterna}}</div>
+    <div class="leg"><strong>Cisterna.</strong> Guarda a água da chuva que cai no telhado para os meses de seca.</div>
+  </div>
+  <p>A cisterna familiar mais comum no Semiárido armazena <strong>16 mil litros</strong>, usados para beber e cozinhar. Outras tecnologias: <strong>barragem subterrânea</strong>, <strong>reúso</strong> de água de pia e banho na horta e <strong>dessalinização</strong> de poços salobros.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>"<strong>Conviver com o Semiárido</strong>" é a ideia central: em vez de "combater a seca", guardar água, plantar espécies adaptadas e manter a Caatinga em pé.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Práticas sustentáveis</h2></div>
+  <h3>No campo</h3>
+  <ul class="marcadores">
+    <li><strong>Agroecologia e agrofloresta</strong>: árvores e alimentos juntos, com menos veneno e mais biodiversidade.</li>
+    <li><strong>Rotação de culturas</strong> e adubação verde, com leguminosas.</li>
+    <li><strong>Plantio direto</strong>: planta-se sobre a palha, sem revirar o solo, o que reduz a erosão.</li>
+    <li><strong>Curvas de nível</strong>: seguram a água e a terra nas encostas.</li>
+    <li><strong>Controle biológico</strong> de pragas.</li>
+  </ul>
+  <h3>Na cidade</h3>
+  <ul class="marcadores">
+    <li>Transporte coletivo, bicicleta e caminhada.</li>
+    <li>Árvores, jardins de chuva e pisos permeáveis contra calor e enchentes.</li>
+    <li>Coleta seletiva, com valorização dos <strong>catadores</strong>, responsáveis por grande parte do que o Brasil recicla.</li>
+  </ul>
+  <h3>No consumo</h3>
+  <div class="fig">
+    <div class="arte ">{{svg:reciclar}}</div>
+    <div class="leg"><strong>Economia circular.</strong> O produto é pensado para durar, ser consertado e voltar à produção.</div>
+  </div>
+  <p><strong>Pegada ecológica</strong> é a área de terra e de mar necessária para sustentar o consumo de uma pessoa ou de um país. A pegada da humanidade é <strong>maior</strong> do que o planeta consegue repor em um ano.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Greenwashing</strong> é a propaganda que faz um produto parecer mais ecológico do que é. Desconfie de frases vagas, como "amigo da natureza", sem dados nem selo reconhecido.</p>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Atitudes individuais importam, mas <strong>não bastam</strong>. Grandes mudanças dependem de leis, empresas, cidades e fiscalização. Uma boa resposta de prova junta os dois lados.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Renovável</strong> é o recurso que a natureza repõe em tempo curto, mas ele pode acabar.</li>
+      <li><strong>Sustentável</strong>: atende o presente sem prejudicar o futuro.</li>
+      <li>Matriz <strong>elétrica</strong> do Brasil: <strong>86,8%</strong> renovável. Matriz <strong>energética</strong>: <strong>49,4%</strong>.</li>
+      <li><strong>Nuclear</strong> não é renovável, mas emite pouco CO₂.</li>
+      <li>Ordem: <strong>não gerar, reduzir, reutilizar, reciclar</strong>, tratar e dispor.</li>
+      <li><strong>Aterro sanitário</strong> impermeabiliza o solo e trata o chorume; o <strong>lixão</strong>, não.</li>
+      <li><strong>Biorremediação</strong> usa microrganismos; <strong>fitorremediação</strong>, plantas.</li>
+      <li><strong>Biodigestor</strong> produz biogás e biofertilizante sem oxigênio.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Entre os recursos listados, o único <strong>não renovável</strong> é</p>
+    <ol><li>a) a biomassa da cana.</li><li>b) a madeira de reflorestamento.</li><li>c) o gás natural.</li><li>d) a luz do Sol.</li><li>e) a energia do vento.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Uma floresta foi cortada em um ritmo maior do que o de seu crescimento, e a madeira acabou. O caso mostra que um recurso renovável</p>
+    <ol class="longas"><li>a) não deve ser usado em nenhuma situação.</li><li>b) nunca se esgota, pois sempre se renova.</li><li>c) passa a ser fóssil quando é usado.</li><li>d) pode se esgotar, se o uso superar a reposição.</li><li>e) só se renova em milhões de anos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>No Brasil, a eletricidade é majoritariamente renovável, mas o petróleo ainda é a maior fonte da matriz energética. Isso se explica pelo grande uso de derivados</p>
+    <ol><li>a) nas usinas hidrelétricas.</li><li>b) no transporte.</li><li>c) nos painéis solares.</li><li>d) na agricultura familiar sem máquinas.</li><li>e) na iluminação das casas.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>A queima do etanol também libera CO₂. Mesmo assim, ele contribui menos para o aquecimento que a gasolina porque</p>
+    <ol class="longas"><li>a) o etanol não contém átomos de carbono.</li><li>b) o CO₂ do etanol não retém calor.</li><li>c) o etanol é um combustível fóssil.</li><li>d) o carbono foi retirado do ar há pouco tempo pela cana.</li><li>e) a cana libera ozônio ao crescer.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Um município quer fechar seu lixão e construir uma estrutura com solo impermeabilizado, tratamento de chorume e captação de gás. Trata-se de</p>
+    <ol><li>a) um aterro sanitário.</li><li>b) um incinerador.</li><li>c) uma composteira.</li><li>d) uma cisterna.</li><li>e) um aterro controlado.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Pela Política Nacional de Resíduos Sólidos, a primeira prioridade é</p>
+    <ol><li>a) exportar os resíduos.</li><li>b) queimar os resíduos.</li><li>c) enterrar os resíduos.</li><li>d) reciclar os resíduos.</li><li>e) não gerar resíduos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Após um vazamento de petróleo, técnicos aplicaram nutrientes para estimular bactérias capazes de degradar o óleo. A técnica é a</p>
+    <ol><li>a) clonagem.</li><li>b) bioacumulação.</li><li>c) biorremediação.</li><li>d) eutrofização.</li><li>e) dessalinização.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Uma criadora de porcos instalou um biodigestor. Com ele, os dejetos passam a gerar</p>
+    <ol class="longas"><li>a) carvão mineral e etanol, pela ação de leveduras.</li><li>b) biogás e biofertilizante, pela ação de bactérias anaeróbicas.</li><li>c) gás oxigênio e petróleo, pela ação de algas.</li><li>d) energia nuclear e adubo, pela ação de fungos.</li><li>e) ozônio e água potável, pela ação de vírus.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Uma família troca o fogão a gás de cozinha por biogás e separa cascas para compostagem. A vantagem da compostagem é</p>
+    <ol class="longas"><li>a) transformar matéria orgânica em adubo e reduzir o lixo enviado ao aterro.</li><li>b) produzir metano em condições com muito oxigênio.</li><li>c) transformar plástico em húmus.</li><li>d) eliminar os decompositores do solo.</li><li>e) impedir a circulação de nutrientes.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>No Semiárido, a tecnologia que capta a água da chuva do telhado e a armazena para o consumo da família é</p>
+    <ol><li>a) o plantio direto.</li><li>b) a turbina eólica.</li><li>c) o biodigestor.</li><li>d) o aterro sanitário.</li><li>e) a cisterna.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Uma empresa quer instalar uma grande usina solar em área de Caatinga preservada. Apresente um argumento a favor e um contra e proponha uma alternativa.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Por que reduzir o consumo é melhor para o ambiente do que apenas reciclar?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+    <div class="item"><strong>1. C.</strong> O gás natural é um combustível fóssil, formado ao longo de milhões de anos.</div>
+    <div class="item"><strong>2. D.</strong> Renovável não é o mesmo que inesgotável.</div>
+    <div class="item"><strong>3. B.</strong> Gasolina e diesel movem a maior parte dos veículos. A matriz energética inclui todos os usos.</div>
+    <div class="item"><strong>4. D.</strong> O ciclo do carbono do etanol é curto. O da gasolina devolve ao ar carbono de milhões de anos.</div>
+    <div class="item"><strong>5. A.</strong> São as três características que diferenciam o aterro sanitário do lixão.</div>
+    <div class="item"><strong>6. E.</strong> A ordem é não gerar, reduzir, reutilizar, reciclar, tratar e dispor.</div>
+    <div class="item"><strong>7. C.</strong> Microrganismos usam os compostos do petróleo como fonte de energia e carbono.</div>
+    <div class="item"><strong>8. B.</strong> A decomposição sem oxigênio produz metano, usado como combustível, e um resíduo rico em nutrientes.</div>
+    <div class="item"><strong>9. A.</strong> Fungos, bactérias e minhocas reciclam os restos. O processo exige ar, para evitar metano e mau cheiro.</div>
+    <div class="item"><strong>10. E.</strong> A cisterna guarda a água do período chuvoso para a estação seca.</div>
+    <div class="item"><strong>11.</strong> A favor: gera eletricidade renovável, sem emitir CO₂ na operação, e pode criar renda. Contra: o desmatamento destrói habitats, expõe o solo e libera carbono. Alternativa: usar telhados ou áreas já degradadas, com estudo de impacto e participação da comunidade.</div>
+    <div class="item"><strong>12.</strong> A reciclagem também gasta água, energia e transporte, e nem todo material é reciclado: no Brasil, foram só 8,8% em 2025. Ao reduzir o consumo, evitam-se a retirada de recursos, a fabricação e o próprio resíduo.</div>
+  </div>
+</section>
+
+</body></html>

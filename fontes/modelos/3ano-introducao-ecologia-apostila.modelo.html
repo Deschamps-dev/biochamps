@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Introdução à ecologia · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:ecossistema}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:38pt">Ecologia</h1>
+    <div class="barra">Conceitos e primeiras ideias</div>
+    <p class="sub">Níveis de organização, fatores bióticos e abióticos, habitat, nicho ecológico, ecótono e os três biociclos da Terra.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que é ecologia</li>
+    <li>Níveis de organização</li>
+    <li>Fatores bióticos e abióticos</li>
+    <li>Habitat e nicho ecológico</li>
+    <li>Ecótono e efeito de borda</li>
+    <li>Os três biociclos</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Este assunto é a base de todo o trimestre: domine o vocabulário antes de seguir para cadeias alimentares. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que é ecologia</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:ecossistema}}</div>
+    <div class="leg"><strong>Um açude é um ecossistema.</strong> Peixes, algas e bactérias convivem com a luz, a água, os sais e o calor, e um lado influencia o outro.</div>
+  </div>
+  <p><strong>Ecologia</strong> é a área da Biologia que estuda as <strong>interações dos seres vivos entre si e com o ambiente</strong>. A palavra foi proposta pelo biólogo alemão <strong>Ernst Haeckel</strong>, em <strong>1866</strong>, a partir do grego <em>oikos</em> (casa) e <em>logos</em> (estudo). É, portanto, o estudo da "casa" dos seres vivos.</p>
+  <p>Nada na natureza funciona sozinho. A planta depende da luz, da água e dos minerais do solo. O inseto depende da planta. O solo depende dos fungos e das bactérias que devolvem a ele os minerais. Quando uma parte muda, as outras respondem.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Ecologia não é o mesmo que ambientalismo.</strong> A ecologia é uma <strong>ciência</strong>: observa, mede, testa hipóteses. O ambientalismo é um movimento social que usa esse conhecimento para defender o ambiente.</p>
+  </div>
+  <h3>Para que serve</h3>
+  <ul class="marcadores">
+    <li><strong>Conservar</strong> espécies e recuperar áreas degradadas.</li>
+    <li><strong>Produzir alimentos</strong> usando menos veneno, com controle biológico de pragas.</li>
+    <li><strong>Prevenir doenças</strong>, entendendo onde vivem vetores e reservatórios.</li>
+    <li><strong>Planejar</strong> cidades, pesca, uso da água e geração de energia.</li>
+  </ul>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Níveis de organização</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:niveis}}</div>
+    <div class="leg"><strong>Do menor para o maior.</strong> Cada nível inclui o anterior.</div>
+  </div>
+  <p>A ecologia trabalha do organismo para cima. Memorize a sequência:</p>
+  <table><thead><tr><th style="width:21%">Nível</th><th>O que é</th><th>Exemplo na Caatinga</th></tr></thead><tbody>
+      <tr><td><strong>Organismo</strong></td><td>Um indivíduo</td><td>Um mandacaru</td></tr>
+      <tr><td><strong>População</strong></td><td>Indivíduos da <strong>mesma espécie</strong>, na mesma área e ao mesmo tempo</td><td>Todos os mandacarus de um vale</td></tr>
+      <tr><td><strong>Comunidade (biocenose ou biota)</strong></td><td><strong>Todas as populações</strong> de uma área que interagem</td><td>Mandacarus, abelhas, preás, fungos, bactérias</td></tr>
+      <tr><td><strong>Ecossistema</strong></td><td>Comunidade <strong>mais</strong> o ambiente físico e químico</td><td>A comunidade, o solo raso, o calor e a chuva irregular</td></tr>
+      <tr><td><strong>Biosfera</strong></td><td>Conjunto de <strong>todos os ecossistemas</strong> da Terra</td><td>Do fundo do mar às montanhas</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Comunidade tem <strong>só seres vivos</strong>. Quando entram água, luz, solo ou temperatura, já se trata de <strong>ecossistema</strong>. Essa troca é uma das mais cobradas.</p>
+  </div>
+  <h3>Biótopo e biocenose</h3>
+  <p>O ecossistema tem duas partes inseparáveis: o <strong>biótopo</strong>, que é o ambiente físico e químico, e a <strong>biocenose</strong>, que são os seres vivos.</p>
+  <p>Um ecossistema não tem tamanho fixo. Uma poça, um aquário, um açude e uma floresta são ecossistemas, porque em todos há seres vivos trocando matéria e energia com o ambiente.</p>
+  <h3>E o bioma?</h3>
+  <p><strong>Bioma</strong> é uma grande área com clima, solo, relevo e vegetação parecidos, que reúne muitos ecossistemas. A Caatinga é um bioma. Uma lagoa temporária dentro dela é um ecossistema.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Fatores bióticos e abióticos</h2></div>
+  <div class="figs3">
+    <div><div class="arte">{{svg:sol}}</div><strong>Abióticos</strong>luz, água, calor, sais</div>
+    <div><div class="arte">{{svg:biotico}}</div><strong>Bióticos</strong>plantas, animais, microrganismos</div>
+    <div><div class="arte">{{svg:ecossistema}}</div><strong>Juntos</strong>formam o ecossistema</div>
+  </div>
+  <table><thead><tr><th style="width:18%">Fator</th><th>O que é</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Abiótico</strong></td><td>Componente <strong>sem vida</strong> do ambiente</td><td>Luz, temperatura, água, umidade, vento, salinidade, pH, gases, minerais do solo</td></tr>
+      <tr><td><strong>Biótico</strong></td><td><strong>Seres vivos</strong> e as relações entre eles</td><td>Predadores, presas, parasitas, polinizadores, decompositores, competidores</td></tr>
+    </tbody></table>
+  <h3>Como os abióticos influenciam a vida</h3>
+  <ul class="marcadores">
+    <li><strong>Luz</strong>: fonte de energia da fotossíntese. Na água, só chega às camadas de cima, e por isso as algas vivem ali.</li>
+    <li><strong>Temperatura</strong>: altera a velocidade das reações do corpo e define onde cada espécie consegue viver.</li>
+    <li><strong>Água</strong>: a falta dela seleciona plantas com espinhos, raízes extensas e folhas que caem na seca.</li>
+    <li><strong>Salinidade</strong>: poucos organismos toleram tanto a água doce quanto a salgada.</li>
+    <li><strong>Oxigênio dissolvido</strong>: diminui quando a água esquenta, o que pode matar peixes.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A influência é <strong>de mão dupla</strong>. As árvores (bióticas) sombreiam o solo, aumentam a umidade e baixam a temperatura (abióticos). Ao desmatar, muda-se também o clima local.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Cadáveres, folhas caídas e fezes já não têm vida, mas são <strong>matéria orgânica</strong>, produzida por seres vivos. Nas questões, a classificação mais comum de fator abiótico se refere a componentes <strong>físicos e químicos</strong>, como luz, água e minerais.</p>
+  </div>
+  <h3>Fatores limitantes</h3>
+  <p>Um <strong>fator limitante</strong> é aquele que, em falta ou em excesso, <strong>impede</strong> o crescimento de uma população. No Sertão, costuma ser a água. No mar aberto, costumam ser nutrientes, como nitrogênio e ferro. No fundo do oceano, a luz.</p>
+  <p>Cada espécie tem uma faixa de <strong>tolerância</strong> para cada fator. Dentro dela, sobrevive. Fora dela, morre ou se muda.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Habitat e nicho ecológico</h2></div>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Habitat</h4><ol><li>É o <strong>lugar</strong> onde a espécie vive</li><li>Responde à pergunta: <strong>onde?</strong></li><li>É o "endereço"</li><li>Exemplo: a copa das árvores</li></ol></div>
+    <div class="ciclo g"><h4>Nicho ecológico</h4><ol><li>É o <strong>modo de vida</strong> da espécie e o conjunto de condições e recursos de que ela precisa</li><li>Responde à pergunta: <strong>como vive?</strong></li><li>É a "profissão"</li><li>Exemplo: come frutos à noite e espalha sementes</li></ol></div>
+  </div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:nicho}}</div>
+    <div class="leg"><strong>O nicho reúne muitas dimensões</strong>: o que a espécie come, quem a come, quando é ativa, como se reproduz e que temperatura suporta.</div>
+  </div>
+  <p>Duas espécies podem dividir o <strong>mesmo habitat</strong> e ter <strong>nichos diferentes</strong>. Em uma mesma mata, o gavião caça de dia e a coruja caça à noite. As duas são aves de rapina, mas usam os recursos em horários diferentes.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Princípio da exclusão competitiva (Gause).</strong> Duas espécies com nichos <strong>muito parecidos</strong> não coexistem por muito tempo quando o recurso é limitado. Uma elimina a outra, ou elas passam a usar recursos diferentes.</p>
+  </div>
+  <h3>Nicho fundamental e nicho realizado</h3>
+  <ul class="marcadores">
+    <li><strong>Fundamental</strong>: tudo o que a espécie conseguiria usar <strong>se estivesse sozinha</strong>.</li>
+    <li><strong>Realizado</strong>: o que ela <strong>de fato</strong> usa, diante de competidores e predadores. Em geral, é menor que o fundamental.</li>
+  </ul>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Os morcegos mostram bem o que é nicho. Há espécies que comem insetos, outras que comem frutos, outras que bebem néctar e só <strong>três</strong> que se alimentam de sangue. Todas podem usar a mesma caverna como abrigo.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Ecótono e efeito de borda</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:ecotono}}</div>
+    <div class="leg"><strong>Ecótono.</strong> Faixa de transição entre dois ecossistemas, com espécies dos dois lados.</div>
+  </div>
+  <p><strong>Ecótono</strong> é a região de <strong>transição</strong> entre comunidades ou ecossistemas vizinhos. Ali vivem espécies de um lado, do outro e, às vezes, espécies próprias. Por isso, a diversidade costuma ser alta.</p>
+  <ul class="marcadores">
+    <li><strong>Manguezal</strong>: entre a terra, o rio e o mar.</li>
+    <li><strong>Agreste</strong>: entre a Zona da Mata úmida e o Sertão semiárido de Pernambuco.</li>
+    <li><strong>Margem de rio</strong>: entre a água e a mata.</li>
+  </ul>
+  <h3>Quando a borda é criada pelo ser humano</h3>
+  <p>O desmatamento divide a floresta em pedaços. É a <strong>fragmentação</strong>. A beira de cada pedaço recebe mais luz, vento e calor. Esse <strong>efeito de borda</strong> resseca o solo, derruba árvores e prejudica as espécies do interior da mata.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Não confunda. O <strong>ecótono</strong> é uma transição natural e, em geral, rica em espécies. O <strong>efeito de borda</strong> causado por desmatamento prejudica as espécies que dependem do interior da floresta.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p><strong>Corredores ecológicos</strong> são faixas de vegetação que ligam fragmentos. Por eles, os animais circulam, as sementes se espalham e as populações trocam genes.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Os três biociclos</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:biociclos}}</div>
+    <div class="leg"><strong>Terra, água doce e mar.</strong> A biosfera é dividida em três grandes biociclos.</div>
+  </div>
+  <p>A biosfera pode ser dividida em três <strong>biociclos</strong>, um tema que aparece no programa do SSA 3:</p>
+  <table><thead><tr><th style="width:22%">Biociclo</th><th>Ambiente</th><th>Características</th></tr></thead><tbody>
+      <tr><td><strong>Epinociclo</strong></td><td><strong>Terrestre</strong></td><td>Grande variação de temperatura e umidade. Reúne florestas, campos, savanas e desertos</td></tr>
+      <tr><td><strong>Limnociclo</strong></td><td><strong>Água doce</strong></td><td>Menor dos três em área. Inclui águas <strong>lênticas</strong> (paradas: lagos, açudes) e <strong>lóticas</strong> (correntes: rios, riachos)</td></tr>
+      <tr><td><strong>Talassociclo</strong></td><td><strong>Marinho</strong></td><td>Maior dos três. Cobre cerca de 70% da superfície do planeta, com salinidade média próxima de 3,5%</td></tr>
+    </tbody></table>
+  <h3>Quem vive na água</h3>
+  <table><thead><tr><th style="width:20%">Grupo</th><th>Como vive</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Plâncton</strong></td><td><strong>Flutua</strong> e é levado pela água</td><td>Fitoplâncton (algas e cianobactérias) e zooplâncton (microcrustáceos, larvas)</td></tr>
+      <tr><td><strong>Nécton</strong></td><td><strong>Nada</strong> e vence a correnteza</td><td>Peixes, golfinhos, tartarugas, lulas</td></tr>
+      <tr><td><strong>Bentos</strong></td><td>Vive <strong>no fundo</strong> ou preso a ele</td><td>Corais, caranguejos, estrelas-do-mar, algas fixas</td></tr>
+    </tbody></table>
+  <h3>A luz divide o mar</h3>
+  <p>A <strong>zona eufótica</strong>, iluminada, vai até cerca de 200 metros nas águas mais claras. É onde ocorre a fotossíntese. Abaixo fica a <strong>zona afótica</strong>, sem luz suficiente, onde quase todos dependem da matéria orgânica que desce.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O <strong>manguezal</strong> é a pegadinha favorita: por ser um <strong>ecótono</strong>, ele une características do ambiente <strong>terrestre</strong>, da <strong>água doce</strong> e do <strong>mar</strong>. Não pertence a um só biociclo.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Em fontes quentes do fundo do mar, a base da vida não é a luz. Bactérias e arqueas fazem <strong>quimiossíntese</strong>: usam a energia de reações químicas para produzir matéria orgânica.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Ecologia</strong> estuda as interações entre os seres vivos e deles com o ambiente.</li>
+      <li>Níveis: organismo, <strong>população</strong>, <strong>comunidade</strong>, <strong>ecossistema</strong> e <strong>biosfera</strong>.</li>
+      <li><strong>Comunidade</strong> tem só seres vivos; <strong>ecossistema</strong> inclui o ambiente.</li>
+      <li><strong>Bióticos</strong> são os seres vivos; <strong>abióticos</strong> são luz, água, temperatura, sais e gases.</li>
+      <li><strong>Habitat</strong> é o endereço; <strong>nicho</strong> é o modo de vida.</li>
+      <li>Nichos muito parecidos levam à <strong>exclusão competitiva</strong>.</li>
+      <li><strong>Ecótono</strong> é a transição entre ecossistemas, como o <strong>manguezal</strong>.</li>
+      <li>Biociclos: <strong>epinociclo</strong> (terra), <strong>limnociclo</strong> (água doce) e <strong>talassociclo</strong> (mar).</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Em um açude do Agreste, um grupo de alunos contou apenas as tilápias. Eles estudaram uma</p>
+    <ol><li>a) biocenose.</li><li>b) biosfera.</li><li>c) população.</li><li>d) comunidade.</li><li>e) cadeia alimentar.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Um pesquisador passou a medir, além de todos os seres vivos de uma lagoa, a temperatura, a luz e o oxigênio da água. Seu objeto de estudo passou de</p>
+    <ol><li>a) organismo para população.</li><li>b) comunidade para ecossistema.</li><li>c) ecossistema para biótopo.</li><li>d) população para comunidade.</li><li>e) ecossistema para biosfera.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Assinale a opção que traz somente fatores abióticos.</p>
+    <ol><li>a) Predadores, parasitas e fungos.</li><li>b) Bactérias, água e vento.</li><li>c) Luz, algas e temperatura.</li><li>d) Umidade, pH e polinizadores.</li><li>e) Luz, salinidade e temperatura.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Em uma mata, uma espécie de ave come insetos nas copas pela manhã, espalha sementes e é caçada por gaviões. Essa descrição corresponde</p>
+    <ol><li>a) ao biociclo da ave.</li><li>b) ao habitat da ave.</li><li>c) ao bioma da ave.</li><li>d) ao nicho ecológico da ave.</li><li>e) ao ecótono da ave.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Duas espécies de protozoários foram cultivadas no mesmo frasco, com um único tipo de alimento em quantidade limitada. Depois de alguns dias, só uma restou. O resultado ilustra</p>
+    <ol class="longas"><li>a) a exclusão competitiva, por nichos muito parecidos.</li><li>b) a formação de um ecótono entre as espécies.</li><li>c) o efeito de borda, por mudança na luz do frasco.</li><li>d) a cooperação entre as populações.</li><li>e) a mudança de habitat das duas espécies.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>O manguezal recebe água do rio e do mar e tem vegetação enraizada em solo lamacento. Sobre ele, é correto afirmar que</p>
+    <ol class="longas"><li>a) pertence apenas ao talassociclo, por receber a maré.</li><li>b) não é um ecossistema, por estar em área de transição.</li><li>c) é um ecótono, com características dos ambientes terrestre, de água doce e marinho.</li><li>d) pertence apenas ao epinociclo, por ter árvores.</li><li>e) é um ambiente lêntico, típico do limnociclo.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Uma rodovia dividiu uma floresta. Perto da estrada, os pesquisadores encontraram solo mais seco, mais vento e árvores caídas. Essas mudanças são exemplo de</p>
+    <ol><li>a) efeito de borda.</li><li>b) quimiossíntese.</li><li>c) nicho realizado.</li><li>d) exclusão competitiva.</li><li>e) corredor ecológico.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Um organismo aquático nada com força suficiente para vencer a correnteza. Ele faz parte do</p>
+    <ol><li>a) fitoplâncton.</li><li>b) nécton.</li><li>c) bentos.</li><li>d) zooplâncton.</li><li>e) plâncton.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>No Sertão, uma plantação sem irrigação não cresceu, embora houvesse luz, calor e minerais suficientes. A água atuou como</p>
+    <ol><li>a) fator biótico.</li><li>b) nicho realizado.</li><li>c) biocenose.</li><li>d) ecótono.</li><li>e) fator limitante.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Rios e açudes são ambientes de água doce. A diferença entre eles, quanto ao movimento da água, é que</p>
+    <ol class="longas"><li>a) os dois são lóticos, pois têm peixes.</li><li>b) os rios são lênticos e os açudes são lóticos.</li><li>c) os dois são afóticos, pois têm água parada.</li><li>d) os rios são lóticos e os açudes são lênticos.</li><li>e) os rios pertencem ao talassociclo e os açudes, ao limnociclo.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Explique por que retirar as árvores de uma área altera também os fatores abióticos do local. Cite dois fatores.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Uma coruja e um gavião vivem na mesma mata e comem pequenos animais. Por que as duas espécies conseguem conviver? Use os conceitos de habitat e nicho.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+    <div class="item"><strong>1. C.</strong> Indivíduos da mesma espécie, na mesma área e no mesmo período, formam uma população.</div>
+    <div class="item"><strong>2. B.</strong> Os seres vivos formam a comunidade. Com os fatores abióticos, o estudo abrange o ecossistema.</div>
+    <div class="item"><strong>3. E.</strong> Luz, salinidade e temperatura são componentes físicos e químicos. Algas, bactérias e polinizadores são bióticos.</div>
+    <div class="item"><strong>4. D.</strong> A descrição trata do modo de vida e das relações da ave. A copa das árvores, sozinha, seria o habitat.</div>
+    <div class="item"><strong>5. A.</strong> É o princípio de Gause: com o mesmo recurso limitado, uma espécie elimina a outra.</div>
+    <div class="item"><strong>6. C.</strong> Por ser uma zona de transição, o manguezal reúne características dos três biociclos.</div>
+    <div class="item"><strong>7. A.</strong> A beira do fragmento recebe mais luz, calor e vento. Uma solução é criar corredores ecológicos.</div>
+    <div class="item"><strong>8. B.</strong> O nécton nada ativamente. O plâncton é levado pela água e o bentos vive no fundo.</div>
+    <div class="item"><strong>9. E.</strong> O recurso em falta limita o crescimento, mesmo quando os outros são abundantes.</div>
+    <div class="item"><strong>10. D.</strong> Lótico é o ambiente de água corrente. Lêntico é o de água parada. Ambos são do limnociclo.</div>
+    <div class="item"><strong>11.</strong> As árvores fazem sombra, liberam vapor de água e protegem o solo. Sem elas, aumentam a luz e a temperatura junto ao solo, e diminui a umidade. O solo exposto também sofre mais erosão. Bastam dois fatores com a explicação.</div>
+    <div class="item"><strong>12.</strong> Elas compartilham o habitat (a mata), mas têm nichos diferentes: o gavião caça de dia e a coruja, à noite. Como os recursos são usados de formas distintas, a competição diminui e a coexistência é possível.</div>
+  </div>
+</section>
+
+</body></html>

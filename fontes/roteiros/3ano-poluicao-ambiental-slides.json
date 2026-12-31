@@ -1,0 +1,183 @@
+{
+ "nome": "3ano-poluicao-ambiental-slides",
+ "titulo": "Poluição e desequilíbrios ambientais",
+ "serie": "3º ano",
+ "tema": "poluicao-ambiental",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Poluição",
+   "sub": "Ar, água e solo",
+   "svg": "fumaca",
+   "tam": 100,
+   "notas": "Planejamento 2027, 3º ano, 3º trimestre. Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (camada de ozônio, 2025); Fiocruz (mercúrio em peixes, 2023)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Ar",
+   "titulo": "De onde vem, o que causa",
+   "cab": [
+    "Poluente",
+    "Origem",
+    "Efeito"
+   ],
+   "linhas": [
+    [
+     "CO",
+     "Queima incompleta",
+     "Menos O₂ no sangue"
+    ],
+    [
+     "Óxidos de enxofre e nitrogênio",
+     "Carvão, diesel, motores",
+     "Chuva ácida"
+    ],
+    [
+     "Material particulado",
+     "Fumaça e queimadas",
+     "Doenças respiratórias"
+    ]
+   ],
+   "larg": [
+    0.36,
+    0.32,
+    0.32
+   ],
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (camada de ozônio, 2025); Fiocruz (mercúrio em peixes, 2023)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Ar",
+   "titulo": "Chuva ácida",
+   "svg": "chuva",
+   "legenda": "O vento leva os gases para longe",
+   "itens": [
+    "Chuva comum: pH próximo de **5,6**",
+    "Óxidos formam ácidos **sulfúrico** e **nítrico**",
+    "Danifica folhas, solo, rios e **monumentos**"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (camada de ozônio, 2025); Fiocruz (mercúrio em peixes, 2023)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Ozônio",
+   "titulo": "Um filtro em recuperação",
+   "svg": "ozonio",
+   "legenda": "Absorve radiação ultravioleta",
+   "itens": [
+    "**CFC** libera cloro, que destrói o ozônio",
+    "**Protocolo de Montreal**, 1987",
+    "Recuperação: **2040** a **2066**",
+    "**Não** é a causa do aquecimento global"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (camada de ozônio, 2025); Fiocruz (mercúrio em peixes, 2023)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Água",
+   "titulo": "Eutrofização",
+   "passos": [
+    [
+     "Nutrientes",
+     "Esgoto e adubo"
+    ],
+    [
+     "Algas",
+     "Cobrem a superfície"
+    ],
+    [
+     "Sem luz",
+     "Plantas morrem"
+    ],
+    [
+     "Decomposição",
+     "Gasta o oxigênio"
+    ],
+    [
+     "Peixes",
+     "Morrem sem O₂"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (camada de ozônio, 2025); Fiocruz (mercúrio em peixes, 2023)."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Mar",
+   "titulo": "Petróleo e plástico",
+   "minis": [
+    [
+     "Luz",
+     "O óleo bloqueia a fotossíntese"
+    ],
+    [
+     "Penas",
+     "Perdem a proteção"
+    ],
+    [
+     "Microplástico",
+     "Menos de 5 mm"
+    ],
+    [
+     "Nordeste, 2019",
+     "Óleo nos nove estados"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (camada de ozônio, 2025); Fiocruz (mercúrio em peixes, 2023)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Cadeia",
+   "titulo": "Biomagnificação",
+   "svg": "peixes",
+   "legenda": "O topo tem a maior concentração",
+   "itens": [
+    "**Bioacumulação**: no indivíduo",
+    "**Biomagnificação**: ao longo da cadeia",
+    "Energia **diminui**, poluente **aumenta**"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (camada de ozônio, 2025); Fiocruz (mercúrio em peixes, 2023)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Caso",
+   "titulo": "Mercúrio na Amazônia",
+   "svg": "peixes",
+   "legenda": "Garimpo, rio, peixe e pessoa",
+   "itens": [
+    "**1 em cada 5** peixes acima do limite",
+    "Carnívoros: **14 vezes** mais",
+    "Afeta o **sistema nervoso**",
+    "Maior risco: **fetos e crianças**"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (camada de ozônio, 2025); Fiocruz (mercúrio em peixes, 2023)."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Pegadinha",
+   "titulo": "O veneno não cria resistência",
+   "paragrafos": [
+    "Os insetos resistentes **já existiam**.",
+    "O agrotóxico mata os outros: é **seleção natural**."
+   ],
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (camada de ozônio, 2025); Fiocruz (mercúrio em peixes, 2023)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "Chuva ácida: **enxofre e nitrogênio**",
+    "Ozônio: **CFC** é o vilão",
+    "Eutrofização: peixes morrem **sem O₂**",
+    "Biomagnificação: **topo** tem mais",
+    "Tratar a **causa**: o esgoto"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (camada de ozônio, 2025); Fiocruz (mercúrio em peixes, 2023)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

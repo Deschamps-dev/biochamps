@@ -895,6 +895,118 @@
         "Animação",
         "Atividades"
       ]
+    },
+    {
+      "id": "acude",
+      "titulo": "O ecossistema de um açude",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "pagina": "ficha-acude.html",
+      "capa": "introducao-ecologia/ecossistema.svg",
+      "descricao": "Explore um açude em 3D: fatores bióticos e abióticos, população, comunidade, habitat, nicho e a margem como ecótono.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "piramide-energia",
+      "titulo": "A pirâmide de energia",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "pagina": "ficha-piramide-energia.html",
+      "capa": "cadeias-energia/piramide.svg",
+      "descricao": "Siga a energia do Sol até o predador em 3D: a regra dos 10%, a perda de calor, a cascata trófica e a pirâmide invertida.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "relacoes-arvore",
+      "titulo": "Relações em uma árvore",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "pagina": "ficha-relacoes-arvore.html",
+      "capa": "relacoes-ecologicas/abelha.svg",
+      "descricao": "Encontre em uma árvore 3D abelhas, bromélia, cipó-chumbo, formigas, pulgões e joaninha e descubra quem ganha e quem perde.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "sucessao",
+      "titulo": "Da rocha à floresta",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "pagina": "ficha-sucessao.html",
+      "capa": "populacoes-sucessao/sucessao.svg",
+      "descricao": "Avance no tempo em 3D: líquens, ervas, arbustos e floresta. Compare biomassa e diversidade e veja a sucessão secundária após o fogo.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "ciclo-carbono",
+      "titulo": "Carbono e nitrogênio em ciclo",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "pagina": "ficha-ciclo-carbono.html",
+      "capa": "ciclos-biogeoquimicos/carbono.svg",
+      "descricao": "Siga em 3D o carbono e o nitrogênio entre o ar, as plantas, o solo e o mar e veja o efeito dos combustíveis fósseis.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "eutrofizacao",
+      "titulo": "Eutrofização de uma lagoa",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "pagina": "ficha-eutrofizacao.html",
+      "capa": "poluicao-ambiental/eutrofizacao.svg",
+      "descricao": "Veja em 3D uma lagoa receber esgoto e adubo, perder luz e oxigênio e depois se recuperar.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "efeito-estufa",
+      "titulo": "O efeito estufa em 3D",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "pagina": "ficha-efeito-estufa.html",
+      "capa": "clima-biomas/estufa.svg",
+      "descricao": "Compare a Terra sem gases de efeito estufa, com o efeito natural e com o efeito intensificado e veja como frear o aquecimento.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
+    },
+    {
+      "id": "comunidade-sustentavel",
+      "titulo": "Uma comunidade sustentável",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "pagina": "ficha-comunidade-sustentavel.html",
+      "capa": "recursos-sustentabilidade/cisterna.svg",
+      "descricao": "Visite em 3D uma comunidade do Semiárido com turbinas, painéis solares, cisterna, biodigestor, compostagem e agrofloresta.",
+      "recursos": [
+        "Modelo 3D",
+        "Animação",
+        "Atividades"
+      ]
     }
   ]
 }

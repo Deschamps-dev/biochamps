@@ -1082,6 +1082,102 @@
       "capa": "materiais/capas/2ano-peconhentos-zoonoses-apostila.jpg",
       "paginas": 12,
       "data": "2026-12-31"
+    },
+    {
+      "id": "3ano-introducao-ecologia-apostila",
+      "titulo": "Apostila: Introdução à ecologia",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "descricao": "O que a ecologia estuda, níveis de organização, fatores bióticos e abióticos, habitat e nicho ecológico, fatores limitantes, ecótono e efeito de borda e os biociclos terrestre, de água doce e marinho, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-introducao-ecologia-apostila.pdf",
+      "capa": "materiais/capas/3ano-introducao-ecologia-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "3ano-cadeias-energia-apostila",
+      "titulo": "Apostila: Cadeias alimentares e energia",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "descricao": "Produtores, consumidores e decompositores, níveis tróficos, cadeias e teias alimentares, cascata trófica, fluxo de energia, produtividade primária e pirâmides de números, biomassa e energia, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-cadeias-energia-apostila.pdf",
+      "capa": "materiais/capas/3ano-cadeias-energia-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "3ano-relacoes-ecologicas-apostila",
+      "titulo": "Apostila: Relações ecológicas",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "descricao": "Relações intraespecíficas e interespecíficas, harmônicas e desarmônicas: colônia, sociedade, mutualismo, protocooperação, comensalismo, inquilinismo, competição, predação, parasitismo, amensalismo e esclavagismo, com adaptações e controle biológico, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-relacoes-ecologicas-apostila.pdf",
+      "capa": "materiais/capas/3ano-relacoes-ecologicas-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "3ano-populacoes-sucessao-apostila",
+      "titulo": "Apostila: Populações e sucessão ecológica",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "descricao": "Densidade populacional e fatores que a alteram, crescimento exponencial e logístico, capacidade de suporte, resistência ambiental, estratégias reprodutivas, pirâmides etárias, sucessão primária e secundária, comunidade clímax e recuperação de áreas degradadas, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-populacoes-sucessao-apostila.pdf",
+      "capa": "materiais/capas/3ano-populacoes-sucessao-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "3ano-ciclos-biogeoquimicos-apostila",
+      "titulo": "Apostila: Ciclos biogeoquímicos",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "descricao": "O que são ciclos biogeoquímicos, ciclo da água, ciclo do carbono, ciclo do nitrogênio com as bactérias de cada etapa, noções dos ciclos do oxigênio e do fósforo e a interferência humana em cada um, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-ciclos-biogeoquimicos-apostila.pdf",
+      "capa": "materiais/capas/3ano-ciclos-biogeoquimicos-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "3ano-poluicao-ambiental-apostila",
+      "titulo": "Apostila: Poluição e desequilíbrios ambientais",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "descricao": "Poluição do ar, inversão térmica, chuva ácida, camada de ozônio, poluição da água, eutrofização e marés vermelhas, petróleo e microplásticos, poluição do solo, bioacumulação e biomagnificação, mercúrio e bioindicadores, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-poluicao-ambiental-apostila.pdf",
+      "capa": "materiais/capas/3ano-poluicao-ambiental-apostila.jpg",
+      "paginas": 11,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "3ano-clima-biomas-apostila",
+      "titulo": "Apostila: Mudanças climáticas e biomas",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "descricao": "Efeito estufa e aquecimento global, dados atuais do clima, desmatamento e queimadas, espécies exóticas invasoras, biomas do Brasil com destaque para Caatinga, Mata Atlântica e manguezais, desertificação e unidades de conservação, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-clima-biomas-apostila.pdf",
+      "capa": "materiais/capas/3ano-clima-biomas-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-31"
+    },
+    {
+      "id": "3ano-recursos-sustentabilidade-apostila",
+      "titulo": "Apostila: Recursos naturais e sustentabilidade",
+      "tipo": "Apostila",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "descricao": "Recursos renováveis e não renováveis, desenvolvimento sustentável, matriz energética e elétrica do Brasil, fontes de energia, resíduos sólidos e reciclagem, água no Semiárido, biorremediação e outras tecnologias ambientais, agricultura sustentável e consumo, com resumo e 12 exercícios com gabarito comentado.",
+      "arquivo": "materiais/3ano-recursos-sustentabilidade-apostila.pdf",
+      "capa": "materiais/capas/3ano-recursos-sustentabilidade-apostila.jpg",
+      "paginas": 12,
+      "data": "2026-12-31"
     }
   ]
 }

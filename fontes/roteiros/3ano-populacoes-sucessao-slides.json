@@ -1,0 +1,217 @@
+{
+ "nome": "3ano-populacoes-sucessao-slides",
+ "titulo": "Populações e sucessão ecológica",
+ "serie": "3º ano",
+ "tema": "populacoes-sucessao",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Populações",
+   "sub": "Crescimento e sucessão",
+   "svg": "sucessao",
+   "tam": 92,
+   "notas": "Planejamento 2027, 3º ano, 3º trimestre. Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa e prova do SSA 3 2027 (UPE); IBGE (Censo 2022); Lei 12.651/2012 (Código Florestal)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "População",
+   "titulo": "Entradas e saídas",
+   "svg": "fluxo",
+   "legenda": "Quem entra e quem sai",
+   "itens": [
+    "**Entram**: natalidade e imigração",
+    "**Saem**: mortalidade e emigração",
+    "Densidade: **indivíduos ÷ área**",
+    "Brasil em 2022: cerca de **24 hab./km²**"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa e prova do SSA 3 2027 (UPE); IBGE (Censo 2022); Lei 12.651/2012 (Código Florestal)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Crescimento",
+   "titulo": "Curva em J e em S",
+   "svg": "curvas",
+   "legenda": "Potencial biótico e crescimento real",
+   "itens": [
+    "**J**: recursos ilimitados",
+    "**S**: recursos limitados",
+    "O que freia: **resistência ambiental**",
+    "O limite: **capacidade de suporte**"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa e prova do SSA 3 2027 (UPE); IBGE (Censo 2022); Lei 12.651/2012 (Código Florestal)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Controle",
+   "titulo": "O que limita as populações",
+   "cab": [
+    "Fator",
+    "Como age",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Dependente da densidade",
+     "Piora com mais indivíduos",
+     "Doenças, competição"
+    ],
+    [
+     "Independente da densidade",
+     "Atinge qualquer tamanho",
+     "Seca, incêndio"
+    ]
+   ],
+   "larg": [
+    0.35,
+    0.35,
+    0.3
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa e prova do SSA 3 2027 (UPE); IBGE (Censo 2022); Lei 12.651/2012 (Código Florestal)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Reprodução",
+   "titulo": "Estratégias r e K",
+   "cab": [
+    "Característica",
+    "r",
+    "K"
+   ],
+   "linhas": [
+    [
+     "Filhotes",
+     "Muitos",
+     "Poucos"
+    ],
+    [
+     "Cuidado",
+     "Pouco",
+     "Intenso"
+    ],
+    [
+     "Vida",
+     "Curta",
+     "Longa"
+    ],
+    [
+     "Exemplo",
+     "Mosquito",
+     "Elefante"
+    ]
+   ],
+   "larg": [
+    0.34,
+    0.33,
+    0.33
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa e prova do SSA 3 2027 (UPE); IBGE (Censo 2022); Lei 12.651/2012 (Código Florestal)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Idades",
+   "titulo": "Pirâmide etária",
+   "svg": "etaria",
+   "legenda": "A base são os mais jovens",
+   "itens": [
+    "**Base larga**: crescimento",
+    "**Lados retos**: estabilidade",
+    "**Base estreita**: envelhecimento",
+    "O Brasil está **envelhecendo**"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa e prova do SSA 3 2027 (UPE); IBGE (Censo 2022); Lei 12.651/2012 (Código Florestal)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Sucessão",
+   "titulo": "Da rocha à floresta",
+   "passos": [
+    [
+     "Pioneiras",
+     "Líquens e musgos"
+    ],
+    [
+     "Ervas",
+     "Capins e solo raso"
+    ],
+    [
+     "Arbustos",
+     "Mais sombra e umidade"
+    ],
+    [
+     "Clímax",
+     "Alta biomassa e diversidade"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa e prova do SSA 3 2027 (UPE); IBGE (Censo 2022); Lei 12.651/2012 (Código Florestal)."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Sucessão",
+   "titulo": "Primária ou secundária",
+   "minis": [
+    [
+     "Primária",
+     "Sem solo: rocha, lava, duna"
+    ],
+    [
+     "Secundária",
+     "Com solo: roça abandonada"
+    ],
+    [
+     "Mais rápida",
+     "A secundária"
+    ],
+    [
+     "Clímax",
+     "Equilíbrio dinâmico"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa e prova do SSA 3 2027 (UPE); IBGE (Censo 2022); Lei 12.651/2012 (Código Florestal)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Recuperação",
+   "titulo": "Imitar a sucessão",
+   "passos": [
+    [
+     "Retirar a causa",
+     "Gado, fogo, invasoras"
+    ],
+    [
+     "Pioneiras",
+     "Nativas de crescimento rápido"
+    ],
+    [
+     "Tardias",
+     "Crescem na sombra"
+    ],
+    [
+     "Fauna",
+     "Traz sementes"
+    ],
+    [
+     "Acompanhar",
+     "Repor mudas"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa e prova do SSA 3 2027 (UPE); IBGE (Censo 2022); Lei 12.651/2012 (Código Florestal)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "**J** é ideal, **S** é real",
+    "**K** é o limite do ambiente",
+    "Secundária: **solo permanece**",
+    "Clímax: **PPB próxima de R**",
+    "Recuperar: tirar a **causa** primeiro"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa e prova do SSA 3 2027 (UPE); IBGE (Censo 2022); Lei 12.651/2012 (Código Florestal)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

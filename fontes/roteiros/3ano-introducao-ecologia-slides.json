@@ -1,0 +1,199 @@
+{
+ "nome": "3ano-introducao-ecologia-slides",
+ "titulo": "Introdução à ecologia",
+ "serie": "3º ano",
+ "tema": "introducao-ecologia",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Ecologia",
+   "sub": "Conceitos e primeiras ideias",
+   "svg": "ecossistema",
+   "tam": 100,
+   "notas": "Planejamento 2027, 3º ano, 3º trimestre. Fontes: apostilas BioTotal (Ecologia A, Biomas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); ICMBio (manguezais)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Conceito",
+   "titulo": "O estudo da casa",
+   "svg": "ecossistema",
+   "legenda": "Um açude é um ecossistema",
+   "itens": [
+    "Estuda as **interações** dos seres vivos entre si e com o ambiente",
+    "Do grego *oikos*, casa",
+    "Termo criado por **Haeckel**, em 1866",
+    "É uma **ciência**, não um movimento"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: apostilas BioTotal (Ecologia A, Biomas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); ICMBio (manguezais)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Níveis",
+   "titulo": "Do organismo à biosfera",
+   "cab": [
+    "Nível",
+    "O que é"
+   ],
+   "linhas": [
+    [
+     "População",
+     "Mesma espécie, mesma área e mesmo tempo"
+    ],
+    [
+     "Comunidade",
+     "Todas as populações da área"
+    ],
+    [
+     "Ecossistema",
+     "Comunidade e ambiente físico"
+    ],
+    [
+     "Biosfera",
+     "Todos os ecossistemas da Terra"
+    ]
+   ],
+   "larg": [
+    0.28,
+    0.72
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A, Biomas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); ICMBio (manguezais)."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Fatores",
+   "titulo": "Bióticos e abióticos",
+   "minis": [
+    [
+     "Abióticos",
+     "Luz, água, temperatura, sais"
+    ],
+    [
+     "Bióticos",
+     "Plantas, animais, microrganismos"
+    ],
+    [
+     "Limitante",
+     "Em falta ou excesso, impede crescer"
+    ],
+    [
+     "Mão dupla",
+     "A mata também muda o clima local"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A, Biomas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); ICMBio (manguezais)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Habitat e nicho",
+   "titulo": "Endereço e profissão",
+   "svg": "nicho",
+   "legenda": "O nicho tem muitas dimensões",
+   "itens": [
+    "**Habitat**: onde a espécie vive",
+    "**Nicho**: como ela vive",
+    "Mesmo habitat, **nichos diferentes**",
+    "Nichos muito parecidos: **exclusão competitiva**"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: apostilas BioTotal (Ecologia A, Biomas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); ICMBio (manguezais)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Transição",
+   "titulo": "Ecótono",
+   "svg": "ecotono",
+   "legenda": "Entre dois ecossistemas",
+   "itens": [
+    "Transição **natural**, rica em espécies",
+    "Exemplos: **manguezal** e Agreste",
+    "**Efeito de borda**: mais luz, vento e calor",
+    "**Corredores** ligam os fragmentos"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: apostilas BioTotal (Ecologia A, Biomas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); ICMBio (manguezais)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Biociclos",
+   "titulo": "Terra, água doce e mar",
+   "cab": [
+    "Biociclo",
+    "Ambiente",
+    "Destaque"
+   ],
+   "linhas": [
+    [
+     "Epinociclo",
+     "Terrestre",
+     "Grande variação de temperatura"
+    ],
+    [
+     "Limnociclo",
+     "Água doce",
+     "Lêntico (parada) e lótico (corrente)"
+    ],
+    [
+     "Talassociclo",
+     "Marinho",
+     "Cerca de 70% da superfície"
+    ]
+   ],
+   "larg": [
+    0.25,
+    0.25,
+    0.5
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A, Biomas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); ICMBio (manguezais)."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Vida na água",
+   "titulo": "Quem flutua, quem nada",
+   "minis": [
+    [
+     "Plâncton",
+     "Levado pela água"
+    ],
+    [
+     "Nécton",
+     "Nada ativamente"
+    ],
+    [
+     "Bentos",
+     "Vive no fundo"
+    ],
+    [
+     "Zona eufótica",
+     "Camada com luz para a fotossíntese"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A, Biomas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); ICMBio (manguezais)."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Pegadinha",
+   "titulo": "Comunidade ou ecossistema?",
+   "paragrafos": [
+    "**Comunidade** tem só seres vivos.",
+    "Apareceu luz, água, solo ou temperatura? Já é **ecossistema**."
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A, Biomas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); ICMBio (manguezais)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "**População**: mesma espécie",
+    "**Ecossistema**: vivos e ambiente",
+    "**Habitat** é o endereço",
+    "**Nicho** é a profissão",
+    "**Manguezal** é um ecótono"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A, Biomas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); ICMBio (manguezais)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

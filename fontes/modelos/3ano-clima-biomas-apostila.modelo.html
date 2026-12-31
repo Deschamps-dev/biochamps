@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Mudanças climáticas e biomas · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:planeta}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:36pt">Clima e biomas</h1>
+    <div class="barra">Caatinga, Mata Atlântica e mangue</div>
+    <p class="sub">Efeito estufa, aquecimento global, desmatamento, espécies exóticas invasoras e os biomas brasileiros.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Efeito estufa e aquecimento global</li>
+    <li>Consequências e respostas</li>
+    <li>Desmatamento</li>
+    <li>Espécies exóticas invasoras</li>
+    <li>Os biomas do Brasil</li>
+    <li>Caatinga</li>
+    <li>Mata Atlântica</li>
+    <li>Manguezais</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Os números desta apostila são de 2024 a 2026: use-os em redações e questões abertas. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Efeito estufa e aquecimento global</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:estufa}}</div>
+    <div class="leg"><strong>Efeito estufa.</strong> A luz do Sol aquece a superfície, e os gases retêm parte do calor que ela emite.</div>
+  </div>
+  <p>O <strong>efeito estufa</strong> é <strong>natural</strong> e necessário. Sem ele, a temperatura média da Terra seria de cerca de <strong>−18 °C</strong>, em vez dos cerca de 15 °C atuais. O problema é a <strong>intensificação</strong> causada pelo ser humano.</p>
+  <ol class="etapas">
+    <li>A luz do Sol atravessa a atmosfera e <strong>aquece</strong> a superfície.</li>
+    <li>A superfície emite calor na forma de <strong>radiação infravermelha</strong>.</li>
+    <li>Os <strong>gases de efeito estufa</strong> absorvem parte desse calor e o reemitem.</li>
+    <li>Mais gases significam <strong>mais calor retido</strong>.</li>
+  </ol>
+  <table><thead><tr><th style="width:25%">Gás</th><th>Principais fontes humanas</th><th>No ar em 2025 (aumento desde 1750)</th></tr></thead><tbody>
+      <tr><td><strong>Gás carbônico (CO₂)</strong></td><td>Combustíveis fósseis e desmatamento</td><td>426,8 ppm (<strong>+53%</strong>)</td></tr>
+      <tr><td><strong>Metano (CH₄)</strong></td><td>Gado, lixões, arroz irrigado, petróleo e gás</td><td>1.948 ppb (<strong>+167%</strong>)</td></tr>
+      <tr><td><strong>Óxido nitroso (N₂O)</strong></td><td>Fertilizantes e esterco</td><td>339,1 ppb (<strong>+26%</strong>)</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Efeito estufa não é sinônimo de aquecimento global.</strong> O primeiro é natural. O segundo é o aumento da temperatura média causado, principalmente, pela ação humana. E nenhum dos dois é o <strong>buraco na camada de ozônio</strong>.</p>
+  </div>
+  <h3>O tamanho do problema</h3>
+  <p>Em <strong>2025</strong>, a temperatura média da superfície ficou <strong>1,44 °C acima</strong> da média de 1850 a 1900. Foi um dos <strong>três anos mais quentes</strong> já registrados, e os últimos <strong>11 anos</strong> foram os 11 mais quentes.</p>
+  <h3>De onde vêm as emissões do Brasil</h3>
+  <table><thead><tr><th style="width:50%">Setor (2025)</th><th>Parte das emissões brutas</th></tr></thead><tbody>
+      <tr><td><strong>Mudança de uso da terra (desmatamento)</strong></td><td>39%</td></tr>
+      <tr><td><strong>Agropecuária</strong></td><td>30%</td></tr>
+      <tr><td><strong>Energia</strong></td><td>21%</td></tr>
+      <tr><td><strong>Processos industriais</strong></td><td>5%</td></tr>
+      <tr><td><strong>Resíduos</strong></td><td>5%</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>No mundo, a maior parte das emissões vem da <strong>energia</strong>. No Brasil, vem do <strong>desmatamento e da agropecuária</strong>. Por isso, manter a vegetação em pé é a medida de maior efeito aqui.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Consequências e respostas</h2></div>
+  <ul class="marcadores">
+    <li><strong>Extremos do clima</strong>: ondas de calor, secas e chuvas intensas mais frequentes.</li>
+    <li><strong>Nível do mar</strong> mais alto: a água se expande ao aquecer, e o gelo dos continentes derrete.</li>
+    <li><strong>Saúde</strong>: áreas favoráveis ao <em>Aedes aegypti</em> se ampliam.</li>
+    <li><strong>Biodiversidade</strong>: espécies mudam de lugar ou somem.</li>
+  </ul>
+  <h3>Recifes de coral</h3>
+  <p>Os corais vivem em <strong>mutualismo</strong> com microalgas, que fornecem alimento e cor. Com a água muito quente, o coral <strong>expulsa</strong> as algas e fica branco: é o <strong>branqueamento</strong>. Se o calor dura pouco, ele se recupera. Se dura muito, morre. Na onda de calor de <strong>2024</strong>, <strong>88%</strong> dos corais monitorados em <strong>Maragogi</strong> (AL) morreram.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O derretimento do <strong>gelo que flutua</strong> no mar quase não altera o nível da água. Quem eleva o mar é o gelo que está <strong>sobre os continentes</strong>, como na Groenlândia e na Antártida.</p>
+  </div>
+  <h3>O que fazer</h3>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Mitigação</h4><ol><li>Atacar a <strong>causa</strong></li><li>Energia limpa</li><li>Fim do desmatamento</li><li>Restauração de florestas</li></ol></div>
+    <div class="ciclo g"><h4>Adaptação</h4><ol><li>Reduzir os <strong>danos</strong></li><li>Sistemas de alerta e drenagem</li><li>Proteger encostas</li><li>Lavouras resistentes à seca</li></ol></div>
+  </div>
+  <p>No <strong>Acordo de Paris</strong> (2015), os países se comprometeram a manter o aquecimento <strong>bem abaixo de 2 °C</strong> e a buscar o limite de <strong>1,5 °C</strong>.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Desmatamento</h2></div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:queimada}}</div>
+    <div class="leg"><strong>Fogo e corte.</strong> Liberam carbono, expõem o solo e destroem habitats.</div>
+  </div>
+  <p><strong>Consequências</strong>: perda de espécies, erosão, assoreamento de rios, menos chuva, mais CO₂ no ar e contato maior com vetores de doenças.</p>
+  <h3>O que dizem os dados mais recentes</h3>
+  <table><thead><tr><th style="width:26%">Bioma</th><th>Área desmatada</th><th>Variação</th></tr></thead><tbody>
+      <tr><td><strong>Amazônia</strong></td><td>3.335 km² (ago. 2025 a jul. 2026, estimativa)</td><td>−41,8%</td></tr>
+      <tr><td><strong>Cerrado</strong></td><td>5.517 km² (ago. 2025 a jul. 2026)</td><td>−23,8%</td></tr>
+      <tr><td><strong>Mata Atlântica</strong></td><td>8.668 hectares de mata madura (2024 a 2025)</td><td>−40%</td></tr>
+      <tr><td><strong>Caatinga</strong></td><td>128.947 hectares (2025)</td><td>−25,9%</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Atenção às <strong>unidades</strong> e aos períodos: 1 km² são 100 hectares. As fontes usam métodos diferentes, por isso não some nem compare os valores diretamente. A <strong>tendência</strong> é comum: queda.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Queda no desmatamento não é recuperação.</strong> A área continua diminuindo, só que mais devagar.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Espécies exóticas invasoras</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:peixeleao}}</div>
+    <div class="leg"><strong>Peixe-leão.</strong> Vem dos oceanos Índico e Pacífico, tem espinhos venenosos e já está no litoral de Pernambuco.</div>
+  </div>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Exótica</h4><ol><li>Vive <strong>fora</strong> da sua área natural</li><li>Trazida, em geral, pelo ser humano</li><li>Pode não causar dano</li></ol></div>
+    <div class="ciclo g"><h4>Exótica invasora</h4><ol><li>Está fora da sua área <strong>e se espalha</strong></li><li>Prejudica espécies nativas</li><li>Faltam predadores, parasitas e competidores que a controlem</li></ol></div>
+  </div>
+  <p>Um relatório de 2024 listou <strong>476</strong> espécies exóticas invasoras no Brasil: <strong>268</strong> animais e <strong>208</strong> plantas e algas.</p>
+  <table><thead><tr><th style="width:28%">Espécie</th><th>Problema</th></tr></thead><tbody>
+      <tr><td><strong>Peixe-leão</strong></td><td>Come peixes jovens e crustáceos dos recifes. Houve registros em Noronha, Boa Viagem e Candeias em 2026</td></tr>
+      <tr><td><strong>Mexilhão-dourado</strong></td><td>Entope tubulações de hidrelétricas</td></tr>
+      <tr><td><strong>Caramujo-gigante-africano</strong></td><td>Destrói plantações e pode transmitir vermes</td></tr>
+      <tr><td><strong>Coral-sol</strong></td><td>Cobre rochas e ocupa o lugar dos corais nativos</td></tr>
+      <tr><td><strong>Algaroba</strong></td><td>Trazida para alimentar o gado, ocupa margens de rios na Caatinga</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>O invasor cresce rápido porque chegou <strong>sem seus inimigos naturais</strong>. Se a questão pede a causa da explosão populacional, é essa a resposta.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Não solte animais de aquário, plantas ou tartarugas em rios e açudes. Muitas invasões começam assim.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Os biomas do Brasil</h2></div>
+  <table><thead><tr><th style="width:18%">Bioma</th><th>Parte do Brasil</th><th>Marcas principais</th></tr></thead><tbody>
+      <tr><td><strong>Amazônia</strong></td><td>49,5%</td><td>Floresta densa e úmida. Solo em geral <strong>pobre</strong>: os nutrientes vêm da decomposição rápida das folhas</td></tr>
+      <tr><td><strong>Cerrado</strong></td><td>23,3%</td><td>Savana com árvores tortuosas, casca grossa e <strong>raízes profundas</strong>. Abriga nascentes de grandes bacias</td></tr>
+      <tr><td><strong>Mata Atlântica</strong></td><td>13%</td><td>Floresta úmida do litoral, com muitas espécies <strong>endêmicas</strong></td></tr>
+      <tr><td><strong>Caatinga</strong></td><td>10,1%</td><td>Semiárido, plantas que <strong>perdem as folhas</strong> na seca</td></tr>
+      <tr><td><strong>Pampa</strong></td><td>2,3%</td><td>Campos de gramíneas no Rio Grande do Sul</td></tr>
+      <tr><td><strong>Pantanal</strong></td><td>1,8%</td><td>Planície que <strong>alaga</strong> todo ano, rica em aves e jacarés</td></tr>
+    </tbody></table>
+  <p><strong>Espécie endêmica</strong> é a que só existe em uma região. <strong>Hotspot</strong> é uma área com muitas espécies endêmicas e muito ameaçada. O Brasil tem dois: <strong>Mata Atlântica</strong> e <strong>Cerrado</strong>.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A floresta amazônica é exuberante, mas seu solo é, em geral, pobre em minerais. Sem as árvores, a chuva leva a camada fértil em poucos anos.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Caatinga</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:cacto}}</div>
+    <div class="leg"><strong>Mandacaru.</strong> Guarda água no caule, e suas folhas se transformaram em espinhos.</div>
+  </div>
+  <p>É o <strong>único bioma exclusivamente brasileiro</strong>. O nome vem do tupi e significa "<strong>mata branca</strong>", pela cor dos troncos na seca.</p>
+  <h3>Como as plantas enfrentam a seca</h3>
+  <ul class="marcadores">
+    <li><strong>Folhas que caem</strong> na estação seca: reduzem a perda de água.</li>
+    <li><strong>Espinhos</strong> no lugar de folhas: perdem menos água e defendem a planta.</li>
+    <li><strong>Caules que armazenam água</strong>, como no mandacaru, e raízes-tubérculo, como no <strong>umbuzeiro</strong>.</li>
+    <li><strong>Cutícula espessa</strong> e estômatos que se abrem à <strong>noite</strong>, nos cactos.</li>
+  </ul>
+  <p>Essas plantas são chamadas de <strong>xerófitas</strong>.</p>
+  <h3>Ameaças</h3>
+  <p>Em 2024, cerca de <strong>60%</strong> do bioma ainda tinha vegetação nativa. Desde 1985, a Caatinga perdeu cerca de <strong>9,25 milhões de hectares</strong> de áreas naturais, por lenha, pasto, lavouras e queimadas.</p>
+  <p><strong>Desertificação</strong> é a <strong>degradação da terra</strong> em regiões áridas, semiáridas e subúmidas secas, causada pelo clima <strong>e</strong> pela ação humana, como desmatamento, excesso de gado e irrigação que saliniza o solo. Um dos núcleos do Nordeste fica em <strong>Cabrobó</strong>, no Sertão de Pernambuco.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Caatinga não é deserto nem é pobre em vida.</strong> Desertificação também não é "falta de chuva": é <strong>solo que perdeu a capacidade de produzir</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">07</span><h2>Mata Atlântica</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:mata}}</div>
+    <div class="leg"><strong>Floresta em camadas.</strong> Árvores altas, sub-bosque sombreado e muitas epífitas, como bromélias e orquídeas.</div>
+  </div>
+  <p>Acompanhava quase todo o litoral. Foi o primeiro bioma explorado na colonização, com o <strong>pau-brasil</strong> e, em Pernambuco, a <strong>cana-de-açúcar</strong>. Resta cerca de <strong>24%</strong> da cobertura original, e só <strong>12,4%</strong> é de mata madura, em <strong>fragmentos</strong> pequenos e isolados.</p>
+  <p>O bioma protege nascentes que abastecem grandes cidades, segura encostas e abriga espécies como o mico-leão-dourado e o muriqui. Na Zona da Mata pernambucana, a paisagem é de pedaços de mata cercados por canaviais.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Em fragmentos isolados, a população fica pequena, há cruzamento entre parentes e <strong>perda de variabilidade genética</strong>. A solução cobrada nas provas: <strong>corredores ecológicos</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">08</span><h2>Manguezais</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:mangue}}</div>
+    <div class="leg"><strong>Mangue.</strong> As raízes-escora firmam a planta na lama, e os pneumatóforos sobem para captar ar.</div>
+  </div>
+  <p>O <strong>manguezal</strong> é um ecossistema costeiro, no encontro do rio com o mar. O solo é lodoso, salgado e <strong>pobre em oxigênio</strong>.</p>
+  <table><thead><tr><th style="width:34%">Adaptação das plantas</th><th>Para que serve</th></tr></thead><tbody>
+      <tr><td><strong>Raízes-escora</strong></td><td>Dão firmeza no solo mole</td></tr>
+      <tr><td><strong>Pneumatóforos (raízes respiratórias)</strong></td><td>Captam oxigênio do ar</td></tr>
+      <tr><td><strong>Glândulas de sal ou raízes que o barram</strong></td><td>Controlam o excesso de sal</td></tr>
+      <tr><td><strong>Viviparidade: a semente germina na planta-mãe</strong></td><td>A muda cai pronta para se fixar na lama</td></tr>
+    </tbody></table>
+  <h3>Por que protegê-lo</h3>
+  <ul class="marcadores">
+    <li>É <strong>berçário</strong> de peixes, camarões e caranguejos.</li>
+    <li><strong>Protege a costa</strong> contra ondas e erosão.</li>
+    <li><strong>Guarda carbono</strong> no solo por muito tempo.</li>
+    <li>Sustenta milhares de famílias de <strong>pescadores e marisqueiras</strong>.</li>
+  </ul>
+  <p>O Brasil tem mais de <strong>1 milhão de hectares</strong> de mangue, uma das maiores áreas do mundo. Por lei, manguezais são <strong>Área de Preservação Permanente</strong>. Mesmo assim, sofrem com aterros, esgoto e criação de camarão.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>O <strong>caranguejo-uçá</strong> come folhas caídas e revira a lama, o que ajuda a arejar o solo. Respeitar o <strong>defeso</strong>, período em que a captura é proibida, garante a reprodução.</p>
+  </div>
+  <h3>Unidades de conservação</h3>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Proteção integral</h4><ol><li>Uso <strong>indireto</strong> dos recursos: pesquisa, educação e visita</li><li>Ex.: <strong>parque nacional</strong>, como o do Catimbau (PE), e reserva biológica</li></ol></div>
+    <div class="ciclo g"><h4>Uso sustentável</h4><ol><li>Uso dos recursos com <strong>regras</strong></li><li>Ex.: <strong>APA</strong> e <strong>reserva extrativista</strong>, como a Acaú-Goiana (PE e PB)</li></ol></div>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Efeito estufa</strong> é natural; a intensificação humana causa o <strong>aquecimento global</strong>.</li>
+      <li>Em <strong>2025</strong>, a Terra ficou <strong>1,44 °C</strong> acima do nível de 1850 a 1900.</li>
+      <li>No Brasil, <strong>desmatamento</strong> e <strong>agropecuária</strong> emitem mais que a energia.</li>
+      <li><strong>Mitigar</strong> é atacar a causa; <strong>adaptar</strong> é reduzir os danos.</li>
+      <li><strong>Invasora</strong> se espalha porque chega sem seus inimigos naturais.</li>
+      <li><strong>Caatinga</strong>: só no Brasil, plantas <strong>xerófitas</strong>, risco de <strong>desertificação</strong>.</li>
+      <li><strong>Mata Atlântica</strong>: hotspot muito <strong>fragmentado</strong>, com 24% da cobertura original.</li>
+      <li><strong>Manguezal</strong>: ecótono, berçário e depósito de carbono.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Sobre o efeito estufa, é correto afirmar que</p>
+    <ol class="longas"><li>a) surgiu com a Revolução Industrial.</li><li>b) é natural e mantém a Terra aquecida, mas foi intensificado pela ação humana.</li><li>c) ocorre porque os gases impedem a entrada da luz do Sol.</li><li>d) é causado pelo buraco na camada de ozônio.</li><li>e) deve ser eliminado para a vida continuar.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Qual medida teria o maior efeito na redução das emissões brasileiras, com base nos setores que mais emitem no país?</p>
+    <ol><li>a) Proibir o uso de geladeiras.</li><li>b) Aumentar a área de pastagens.</li><li>c) Trocar todas as lâmpadas das casas.</li><li>d) Fechar as usinas hidrelétricas.</li><li>e) Zerar o desmatamento.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Uma prefeitura instalou sirenes de alerta e refez a drenagem em bairros sujeitos a enchentes, que se tornaram mais comuns. Essas ações são de</p>
+    <ol><li>a) controle biológico.</li><li>b) adaptação às mudanças do clima.</li><li>c) mitigação das emissões.</li><li>d) biorremediação.</li><li>e) compensação de carbono.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>O peixe-leão se multiplicou rapidamente no litoral brasileiro. Um fator que ajuda a explicar esse sucesso é</p>
+    <ol class="longas"><li>a) a relação de mutualismo com os peixes nativos.</li><li>b) a incapacidade de se reproduzir em água quente.</li><li>c) a competição com seus inimigos do oceano Pacífico.</li><li>d) a ausência de alimento nos recifes.</li><li>e) a falta de predadores naturais em número suficiente.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>O mandacaru tem espinhos no lugar de folhas e armazena água no caule. Essas características favorecem a sobrevivência</p>
+    <ol><li>a) no clima semiárido da Caatinga.</li><li>b) no frio do Pampa.</li><li>c) na água salgada do manguezal.</li><li>d) no solo alagado do Pantanal.</li><li>e) na sombra da floresta amazônica.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Em áreas do Sertão, o solo perdeu a cobertura vegetal e deixou de produzir após décadas de corte de lenha e excesso de gado. O processo é a</p>
+    <ol><li>a) inversão térmica.</li><li>b) magnificação trófica.</li><li>c) desertificação.</li><li>d) sucessão primária.</li><li>e) eutrofização.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Árvores do manguezal têm raízes que crescem para cima, para fora da lama. Elas são importantes porque</p>
+    <ol><li>a) retiram seiva de outras plantas.</li><li>b) armazenam água doce para a seca.</li><li>c) produzem sementes com asas.</li><li>d) captam oxigênio, escasso no solo encharcado.</li><li>e) absorvem a luz usada na fotossíntese.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>A Mata Atlântica está dividida em pedaços isolados. Uma medida que favorece a troca de genes entre as populações é</p>
+    <ol class="longas"><li>a) criar corredores ecológicos entre os fragmentos.</li><li>b) retirar as árvores das bordas.</li><li>c) cercar cada fragmento com muros.</li><li>d) abrir estradas entre os fragmentos.</li><li>e) introduzir espécies exóticas em cada fragmento.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>O solo da Amazônia costuma ser pobre em minerais. A floresta se mantém porque</p>
+    <ol class="longas"><li>a) a chuva traz todos os minerais do mar.</li><li>b) as árvores não precisam de minerais.</li><li>c) os nutrientes das folhas caídas são reciclados rapidamente.</li><li>d) os animais produzem os minerais por fotossíntese.</li><li>e) o solo recebe adubo todos os anos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>O branqueamento dos corais ocorre quando a água esquenta demais e</p>
+    <ol class="longas"><li>a) os peixes deixam ovos sobre os corais.</li><li>b) as microalgas passam a comer o esqueleto dos corais.</li><li>c) os corais se transformam em algas brancas.</li><li>d) os corais perdem as microalgas com que vivem em mutualismo.</li><li>e) o sal da água cobre os corais.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Um colega disse: "O desmatamento caiu mais de 40% na Amazônia, então a floresta está se recuperando". Avalie a frase.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Cite dois serviços que o manguezal presta às pessoas e uma ameaça a esse ecossistema.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+    <div class="item"><strong>1. B.</strong> Sem ele, a Terra seria gelada. O problema é o aumento dos gases por atividades humanas.</div>
+    <div class="item"><strong>2. E.</strong> A mudança de uso da terra respondeu por 39% das emissões brutas em 2025.</div>
+    <div class="item"><strong>3. B.</strong> Elas reduzem os danos, mas não atacam a causa do aquecimento.</div>
+    <div class="item"><strong>4. E.</strong> Fora de sua área de origem, a espécie invasora encontra poucos inimigos naturais.</div>
+    <div class="item"><strong>5. A.</strong> São adaptações de plantas xerófitas à falta de água.</div>
+    <div class="item"><strong>6. C.</strong> É a degradação da terra em regiões secas, por causas climáticas e humanas.</div>
+    <div class="item"><strong>7. D.</strong> São os pneumatóforos. O solo lodoso tem pouco oxigênio.</div>
+    <div class="item"><strong>8. A.</strong> Os corredores permitem a passagem de animais, pólen e sementes.</div>
+    <div class="item"><strong>9. C.</strong> O calor e a umidade aceleram a decomposição, e as raízes logo reabsorvem os nutrientes.</div>
+    <div class="item"><strong>10. D.</strong> Sem as microalgas, o coral perde a cor e a principal fonte de alimento.</div>
+    <div class="item"><strong>11.</strong> A frase está errada. A queda significa que se desmatou menos do que no ano anterior, mas a área de floresta continuou diminuindo. Só haveria recuperação se a área regenerada fosse maior que a perdida e com o retorno das espécies.</div>
+    <div class="item"><strong>12.</strong> Serviços: berçário de peixes, camarões e caranguejos, que sustentam a pesca; proteção da costa contra erosão e ondas; armazenamento de carbono; retenção de poluentes. Ameaças: aterro para construções, esgoto, criação de camarão, derramamento de óleo. Bastam dois serviços e uma ameaça.</div>
+  </div>
+</section>
+
+</body></html>
