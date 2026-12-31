@@ -1,0 +1,222 @@
+{
+ "nome": "3ano-clima-biomas-slides",
+ "titulo": "Mudanças climáticas e biomas",
+ "serie": "3º ano",
+ "tema": "clima-biomas",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Clima e biomas",
+   "sub": "Caatinga, Mata Atlântica e mangue",
+   "svg": "planeta",
+   "tam": 92,
+   "notas": "Planejamento 2027, 3º ano, 3º trimestre. Fontes: apostilas BioTotal (Biomas, Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (gases, 2026; temperatura, 2026); SEEG 2026; Inpe (Prodes 2026; Atlas da Mata Atlântica 2026); MapBiomas (Caatinga, 2025; RAD 2025); IBGE (biomas, 2019); BPBES (espécies invasoras, 2024); Folha de Pernambuco (peixe-leão, 2026); MMA (manguezais); Embrapa (desertificação); Pesquisa FAPESP (corais, 2026)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Clima",
+   "titulo": "O efeito estufa",
+   "passos": [
+    [
+     "Luz do Sol",
+     "Atravessa o ar"
+    ],
+    [
+     "Superfície",
+     "Aquece"
+    ],
+    [
+     "Infravermelho",
+     "Calor emitido"
+    ],
+    [
+     "Gases",
+     "Retêm parte do calor"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Biomas, Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (gases, 2026; temperatura, 2026); SEEG 2026; Inpe (Prodes 2026; Atlas da Mata Atlântica 2026); MapBiomas (Caatinga, 2025; RAD 2025); IBGE (biomas, 2019); BPBES (espécies invasoras, 2024); Folha de Pernambuco (peixe-leão, 2026); MMA (manguezais); Embrapa (desertificação); Pesquisa FAPESP (corais, 2026)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Brasil",
+   "titulo": "Quem mais emite (2025)",
+   "cab": [
+    "Setor",
+    "Parte das emissões brutas"
+   ],
+   "linhas": [
+    [
+     "Mudança de uso da terra",
+     "39%"
+    ],
+    [
+     "Agropecuária",
+     "30%"
+    ],
+    [
+     "Energia",
+     "21%"
+    ],
+    [
+     "Indústria",
+     "5%"
+    ],
+    [
+     "Resíduos",
+     "5%"
+    ]
+   ],
+   "larg": [
+    0.6,
+    0.4
+   ],
+   "notas": "Fontes: apostilas BioTotal (Biomas, Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (gases, 2026; temperatura, 2026); SEEG 2026; Inpe (Prodes 2026; Atlas da Mata Atlântica 2026); MapBiomas (Caatinga, 2025; RAD 2025); IBGE (biomas, 2019); BPBES (espécies invasoras, 2024); Folha de Pernambuco (peixe-leão, 2026); MMA (manguezais); Embrapa (desertificação); Pesquisa FAPESP (corais, 2026)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Desmatamento",
+   "titulo": "Caiu, mas não parou",
+   "svg": "queimada",
+   "legenda": "Carbono, solo e habitats perdidos",
+   "itens": [
+    "Amazônia: **3.335 km²**, queda de 41,8%",
+    "Cerrado: **5.517 km²**, queda de 23,8%",
+    "Queda **não** é recuperação",
+    "Dados do Inpe, ago. 2025 a jul. 2026"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: apostilas BioTotal (Biomas, Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (gases, 2026; temperatura, 2026); SEEG 2026; Inpe (Prodes 2026; Atlas da Mata Atlântica 2026); MapBiomas (Caatinga, 2025; RAD 2025); IBGE (biomas, 2019); BPBES (espécies invasoras, 2024); Folha de Pernambuco (peixe-leão, 2026); MMA (manguezais); Embrapa (desertificação); Pesquisa FAPESP (corais, 2026)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Invasoras",
+   "titulo": "Peixe-leão em Pernambuco",
+   "svg": "peixeleao",
+   "legenda": "Vem dos oceanos Índico e Pacífico",
+   "itens": [
+    "**476** espécies invasoras no Brasil",
+    "Chegam **sem inimigos naturais**",
+    "Comem ou expulsam as **nativas**",
+    "Não solte animais de aquário"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Biomas, Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (gases, 2026; temperatura, 2026); SEEG 2026; Inpe (Prodes 2026; Atlas da Mata Atlântica 2026); MapBiomas (Caatinga, 2025; RAD 2025); IBGE (biomas, 2019); BPBES (espécies invasoras, 2024); Folha de Pernambuco (peixe-leão, 2026); MMA (manguezais); Embrapa (desertificação); Pesquisa FAPESP (corais, 2026)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Biomas",
+   "titulo": "Os seis biomas",
+   "cab": [
+    "Bioma",
+    "Área",
+    "Marca"
+   ],
+   "linhas": [
+    [
+     "Amazônia",
+     "49,5%",
+     "Floresta úmida, solo pobre"
+    ],
+    [
+     "Cerrado",
+     "23,3%",
+     "Savana, raízes profundas"
+    ],
+    [
+     "Mata Atlântica",
+     "13%",
+     "Floresta do litoral"
+    ],
+    [
+     "Caatinga",
+     "10,1%",
+     "Semiárido, folhas que caem"
+    ],
+    [
+     "Pampa",
+     "2,3%",
+     "Campos"
+    ],
+    [
+     "Pantanal",
+     "1,8%",
+     "Planície alagável"
+    ]
+   ],
+   "larg": [
+    0.28,
+    0.18,
+    0.54
+   ],
+   "notas": "Fontes: apostilas BioTotal (Biomas, Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (gases, 2026; temperatura, 2026); SEEG 2026; Inpe (Prodes 2026; Atlas da Mata Atlântica 2026); MapBiomas (Caatinga, 2025; RAD 2025); IBGE (biomas, 2019); BPBES (espécies invasoras, 2024); Folha de Pernambuco (peixe-leão, 2026); MMA (manguezais); Embrapa (desertificação); Pesquisa FAPESP (corais, 2026)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Caatinga",
+   "titulo": "A mata branca",
+   "svg": "cacto",
+   "legenda": "Mandacaru: caule que guarda água",
+   "itens": [
+    "Único bioma **só do Brasil**",
+    "Plantas **xerófitas**",
+    "Cerca de **60%** de vegetação nativa",
+    "**Desertificação**: núcleo de Cabrobó"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: apostilas BioTotal (Biomas, Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (gases, 2026; temperatura, 2026); SEEG 2026; Inpe (Prodes 2026; Atlas da Mata Atlântica 2026); MapBiomas (Caatinga, 2025; RAD 2025); IBGE (biomas, 2019); BPBES (espécies invasoras, 2024); Folha de Pernambuco (peixe-leão, 2026); MMA (manguezais); Embrapa (desertificação); Pesquisa FAPESP (corais, 2026)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Mata Atlântica",
+   "titulo": "Uma floresta em pedaços",
+   "svg": "mata",
+   "legenda": "Resta 24% da cobertura original",
+   "itens": [
+    "**Hotspot**: muitas espécies endêmicas",
+    "Só **12,4%** de mata madura",
+    "Fragmentos perdem **variabilidade genética**",
+    "Solução: **corredores**"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Biomas, Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (gases, 2026; temperatura, 2026); SEEG 2026; Inpe (Prodes 2026; Atlas da Mata Atlântica 2026); MapBiomas (Caatinga, 2025; RAD 2025); IBGE (biomas, 2019); BPBES (espécies invasoras, 2024); Folha de Pernambuco (peixe-leão, 2026); MMA (manguezais); Embrapa (desertificação); Pesquisa FAPESP (corais, 2026)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Manguezal",
+   "titulo": "O berçário do mar",
+   "svg": "mangue",
+   "legenda": "Raízes-escora e pneumatóforos",
+   "itens": [
+    "Solo lodoso, salgado, **sem oxigênio**",
+    "**Berçário** de peixes e caranguejos",
+    "Protege a **costa**",
+    "Guarda **carbono**"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: apostilas BioTotal (Biomas, Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (gases, 2026; temperatura, 2026); SEEG 2026; Inpe (Prodes 2026; Atlas da Mata Atlântica 2026); MapBiomas (Caatinga, 2025; RAD 2025); IBGE (biomas, 2019); BPBES (espécies invasoras, 2024); Folha de Pernambuco (peixe-leão, 2026); MMA (manguezais); Embrapa (desertificação); Pesquisa FAPESP (corais, 2026)."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Pegadinha",
+   "titulo": "Três coisas diferentes",
+   "paragrafos": [
+    "**Efeito estufa**: natural. **Aquecimento global**: intensificação humana.",
+    "**Buraco no ozônio**: outro problema, causado pelos CFCs."
+   ],
+   "notas": "Fontes: apostilas BioTotal (Biomas, Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (gases, 2026; temperatura, 2026); SEEG 2026; Inpe (Prodes 2026; Atlas da Mata Atlântica 2026); MapBiomas (Caatinga, 2025; RAD 2025); IBGE (biomas, 2019); BPBES (espécies invasoras, 2024); Folha de Pernambuco (peixe-leão, 2026); MMA (manguezais); Embrapa (desertificação); Pesquisa FAPESP (corais, 2026)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "**1,44 °C** a mais em 2025",
+    "Brasil: **desmatamento** lidera",
+    "Invasora chega **sem inimigos**",
+    "Caatinga: **só no Brasil**",
+    "Mangue: **berçário**"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Biomas, Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); OMM (gases, 2026; temperatura, 2026); SEEG 2026; Inpe (Prodes 2026; Atlas da Mata Atlântica 2026); MapBiomas (Caatinga, 2025; RAD 2025); IBGE (biomas, 2019); BPBES (espécies invasoras, 2024); Folha de Pernambuco (peixe-leão, 2026); MMA (manguezais); Embrapa (desertificação); Pesquisa FAPESP (corais, 2026)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

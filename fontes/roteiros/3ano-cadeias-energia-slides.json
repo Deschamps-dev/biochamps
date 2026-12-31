@@ -1,0 +1,208 @@
+{
+ "nome": "3ano-cadeias-energia-slides",
+ "titulo": "Cadeias alimentares e energia",
+ "serie": "3º ano",
+ "tema": "cadeias-energia",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Cadeias e energia",
+   "sub": "Quem come quem",
+   "svg": "teia",
+   "tam": 84,
+   "notas": "Planejamento 2027, 3º ano, 3º trimestre. Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Papéis",
+   "titulo": "Quem é quem",
+   "minis": [
+    [
+     "Produtores",
+     "Fazem o próprio alimento"
+    ],
+    [
+     "Consumidores",
+     "Comem outros seres vivos"
+    ],
+    [
+     "Decompositores",
+     "Devolvem minerais ao ambiente"
+    ],
+    [
+     "Detritívoros",
+     "Ingerem restos: minhoca, urubu"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Cadeia",
+   "titulo": "Os níveis tróficos",
+   "passos": [
+    [
+     "Capim",
+     "1º nível: produtor"
+    ],
+    [
+     "Gafanhoto",
+     "2º: consumidor primário"
+    ],
+    [
+     "Sapo",
+     "3º: consumidor secundário"
+    ],
+    [
+     "Cobra",
+     "4º: consumidora terciária"
+    ],
+    [
+     "Gavião",
+     "5º: consumidor quaternário"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Teia",
+   "titulo": "Muitas cadeias ligadas",
+   "svg": "teia",
+   "legenda": "Mais ligações, mais estabilidade",
+   "itens": [
+    "Um animal pode ocupar **vários níveis**",
+    "Se o predador some, a presa **aumenta**",
+    "Efeito em série: **cascata trófica**",
+    "Monocultura: teia **frágil**"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Energia",
+   "titulo": "A energia flui",
+   "svg": "energia",
+   "legenda": "Entra como luz, sai como calor",
+   "itens": [
+    "A **matéria circula**",
+    "A **energia flui** em um só sentido",
+    "Cerca de **10%** passa ao nível seguinte",
+    "O resto vira **calor**, fezes e partes não comidas"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Conta",
+   "titulo": "A regra dos 10%",
+   "cab": [
+    "Nível",
+    "Energia"
+   ],
+   "linhas": [
+    [
+     "Produtores",
+     "10.000 kcal"
+    ],
+    [
+     "Consumidores primários",
+     "1.000 kcal"
+    ],
+    [
+     "Consumidores secundários",
+     "100 kcal"
+    ],
+    [
+     "Consumidores terciários",
+     "10 kcal"
+    ]
+   ],
+   "larg": [
+    0.6,
+    0.4
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Produtividade",
+   "titulo": "PPL = PPB − R",
+   "passos": [
+    [
+     "PPB",
+     "Tudo o que se produz"
+    ],
+    [
+     "Respiração",
+     "O que a planta gasta"
+    ],
+    [
+     "PPL",
+     "O que sobra para os consumidores"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Pirâmides",
+   "titulo": "Pode inverter?",
+   "cab": [
+    "Pirâmide",
+    "Mostra",
+    "Inverte?"
+   ],
+   "linhas": [
+    [
+     "Números",
+     "Quantidade de indivíduos",
+     "Sim"
+    ],
+    [
+     "Biomassa",
+     "Massa de matéria orgânica",
+     "Sim"
+    ],
+    [
+     "Energia",
+     "Energia por área e tempo",
+     "Nunca"
+    ]
+   ],
+   "larg": [
+    0.25,
+    0.5,
+    0.25
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Mito",
+   "titulo": "O pulmão do mundo",
+   "paragrafos": [
+    "A Amazônia madura **consome** quase todo o oxigênio que produz.",
+    "Ela é vital para o **clima**, as **chuvas** e a biodiversidade."
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "Seta aponta para **quem come**",
+    "Consumidor primário: **2º nível**",
+    "Matéria **circula**, energia **flui**",
+    "Cerca de **10%** por nível",
+    "Pirâmide de energia **nunca** inverte"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Ecologia A) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

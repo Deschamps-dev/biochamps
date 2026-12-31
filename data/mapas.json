@@ -8184,6 +8184,970 @@
           ]
         }
       ]
+    },
+    {
+      "id": "3ano-introducao-ecologia",
+      "titulo": "Introdução à ecologia",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-introducao-ecologia-apostila",
+      "baralho": "3ano-introducao-ecologia",
+      "capa": "introducao-ecologia/ecossistema.svg",
+      "descricao": "Níveis de organização, fatores bióticos e abióticos, habitat e nicho, ecótono e biociclos.",
+      "ramos": [
+        {
+          "t": "Níveis",
+          "img": "introducao-ecologia/niveis.svg",
+          "filhos": [
+            {
+              "t": "População",
+              "n": "Mesma espécie."
+            },
+            {
+              "t": "Comunidade",
+              "n": "Todas as populações."
+            },
+            {
+              "t": "Ecossistema",
+              "n": "Comunidade e ambiente."
+            },
+            {
+              "t": "Biosfera",
+              "n": "Todos os ecossistemas."
+            }
+          ]
+        },
+        {
+          "t": "Fatores",
+          "img": "introducao-ecologia/sol.svg",
+          "filhos": [
+            {
+              "t": "Abióticos",
+              "n": "Luz, água, temperatura."
+            },
+            {
+              "t": "Bióticos",
+              "n": "Seres vivos."
+            },
+            {
+              "t": "Limitante",
+              "n": "Impede o crescimento."
+            }
+          ]
+        },
+        {
+          "t": "Habitat",
+          "img": "introducao-ecologia/habitat.svg",
+          "filhos": [
+            {
+              "t": "Ideia",
+              "n": "O endereço."
+            },
+            {
+              "t": "Pergunta",
+              "n": "Onde vive?"
+            }
+          ]
+        },
+        {
+          "t": "Nicho",
+          "img": "introducao-ecologia/nicho.svg",
+          "filhos": [
+            {
+              "t": "Ideia",
+              "n": "A profissão."
+            },
+            {
+              "t": "Fundamental",
+              "n": "Se vivesse sozinha."
+            },
+            {
+              "t": "Realizado",
+              "n": "O que de fato usa."
+            },
+            {
+              "t": "Gause",
+              "n": "Exclusão competitiva."
+            }
+          ]
+        },
+        {
+          "t": "Transições",
+          "img": "introducao-ecologia/ecotono.svg",
+          "filhos": [
+            {
+              "t": "Ecótono",
+              "n": "Manguezal, Agreste."
+            },
+            {
+              "t": "Efeito de borda",
+              "n": "Fragmentação da mata."
+            },
+            {
+              "t": "Corredor ecológico",
+              "n": "Liga os fragmentos."
+            }
+          ]
+        },
+        {
+          "t": "Biociclos",
+          "img": "introducao-ecologia/biociclos.svg",
+          "filhos": [
+            {
+              "t": "Epinociclo",
+              "n": "Terra."
+            },
+            {
+              "t": "Limnociclo",
+              "n": "Água doce."
+            },
+            {
+              "t": "Talassociclo",
+              "n": "Mar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-cadeias-energia",
+      "titulo": "Cadeias alimentares e energia",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-cadeias-energia-apostila",
+      "baralho": "3ano-cadeias-energia",
+      "capa": "cadeias-energia/teia.svg",
+      "descricao": "Níveis tróficos, cadeias e teias, fluxo de energia, produtividade e pirâmides ecológicas.",
+      "ramos": [
+        {
+          "t": "Papéis",
+          "img": "cadeias-energia/produtor.svg",
+          "filhos": [
+            {
+              "t": "Produtores",
+              "n": "Plantas, algas, cianobactérias."
+            },
+            {
+              "t": "Consumidores",
+              "n": "Comem outros seres."
+            },
+            {
+              "t": "Decompositores",
+              "n": "Fungos e bactérias."
+            },
+            {
+              "t": "Detritívoros",
+              "n": "Minhoca, urubu."
+            }
+          ]
+        },
+        {
+          "t": "Cadeia",
+          "img": "cadeias-energia/consumidor.svg",
+          "filhos": [
+            {
+              "t": "Seta",
+              "n": "Aponta para quem come."
+            },
+            {
+              "t": "Pastejo",
+              "n": "Começa por produtor."
+            },
+            {
+              "t": "Detritos",
+              "n": "Começa por restos."
+            }
+          ]
+        },
+        {
+          "t": "Teia",
+          "img": "cadeias-energia/teia.svg",
+          "filhos": [
+            {
+              "t": "Ideia",
+              "n": "Cadeias ligadas."
+            },
+            {
+              "t": "Cascata trófica",
+              "n": "Efeito em série."
+            },
+            {
+              "t": "Espécie-chave",
+              "n": "Grande efeito."
+            }
+          ]
+        },
+        {
+          "t": "Energia",
+          "img": "cadeias-energia/energia.svg",
+          "filhos": [
+            {
+              "t": "Sentido",
+              "n": "Um só, sem retorno."
+            },
+            {
+              "t": "Passagem",
+              "n": "Cerca de 10%."
+            },
+            {
+              "t": "Perda",
+              "n": "Calor."
+            }
+          ]
+        },
+        {
+          "t": "Produtividade",
+          "img": "cadeias-energia/plancton.svg",
+          "filhos": [
+            {
+              "t": "PPB",
+              "n": "Tudo o que é produzido."
+            },
+            {
+              "t": "PPL",
+              "n": "PPB menos respiração."
+            }
+          ]
+        },
+        {
+          "t": "Pirâmides",
+          "img": "cadeias-energia/piramide.svg",
+          "filhos": [
+            {
+              "t": "Números",
+              "n": "Pode inverter."
+            },
+            {
+              "t": "Biomassa",
+              "n": "Pode inverter."
+            },
+            {
+              "t": "Energia",
+              "n": "Nunca inverte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-relacoes-ecologicas",
+      "titulo": "Relações ecológicas",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-relacoes-ecologicas-apostila",
+      "baralho": "3ano-relacoes-ecologicas",
+      "capa": "relacoes-ecologicas/abelha.svg",
+      "descricao": "Relações intra e interespecíficas, harmônicas e desarmônicas, defesas e controle biológico.",
+      "ramos": [
+        {
+          "t": "Mesma espécie",
+          "img": "relacoes-ecologicas/formiga.svg",
+          "filhos": [
+            {
+              "t": "Colônia",
+              "n": "Corpos unidos."
+            },
+            {
+              "t": "Sociedade",
+              "n": "Tarefas divididas."
+            },
+            {
+              "t": "Competição",
+              "n": "Mesmo recurso."
+            },
+            {
+              "t": "Canibalismo",
+              "n": "Come a própria espécie."
+            }
+          ]
+        },
+        {
+          "t": "As duas ganham",
+          "img": "relacoes-ecologicas/liquen.svg",
+          "filhos": [
+            {
+              "t": "Mutualismo",
+              "n": "Com dependência."
+            },
+            {
+              "t": "Protocooperação",
+              "n": "Sem dependência."
+            }
+          ]
+        },
+        {
+          "t": "Uma ganha, a outra é neutra",
+          "img": "relacoes-ecologicas/bromelia.svg",
+          "filhos": [
+            {
+              "t": "Comensalismo",
+              "n": "Restos de alimento."
+            },
+            {
+              "t": "Inquilinismo",
+              "n": "Abrigo ou suporte."
+            },
+            {
+              "t": "Epifitismo",
+              "n": "Bromélia, orquídea."
+            }
+          ]
+        },
+        {
+          "t": "Alguém perde",
+          "img": "relacoes-ecologicas/carrapato.svg",
+          "filhos": [
+            {
+              "t": "Predação",
+              "n": "Mata e come."
+            },
+            {
+              "t": "Parasitismo",
+              "n": "Vive à custa."
+            },
+            {
+              "t": "Competição",
+              "n": "As duas perdem."
+            },
+            {
+              "t": "Amensalismo",
+              "n": "Inibe com substâncias."
+            }
+          ]
+        },
+        {
+          "t": "Defesas",
+          "img": "relacoes-ecologicas/cobra.svg",
+          "filhos": [
+            {
+              "t": "Camuflagem",
+              "n": "Parece o ambiente."
+            },
+            {
+              "t": "Aposematismo",
+              "n": "Cor de aviso."
+            },
+            {
+              "t": "Mimetismo",
+              "n": "Parece outra espécie."
+            }
+          ]
+        },
+        {
+          "t": "Controle biológico",
+          "img": "relacoes-ecologicas/joaninha.svg",
+          "filhos": [
+            {
+              "t": "Ideia",
+              "n": "Inimigo natural da praga."
+            },
+            {
+              "t": "Exemplo",
+              "n": "Joaninha contra pulgão."
+            },
+            {
+              "t": "Cuidado",
+              "n": "Risco de invasoras."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-populacoes-sucessao",
+      "titulo": "Populações e sucessão ecológica",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-populacoes-sucessao-apostila",
+      "baralho": "3ano-populacoes-sucessao",
+      "capa": "populacoes-sucessao/sucessao.svg",
+      "descricao": "Densidade, curvas de crescimento, capacidade de suporte, sucessão ecológica e recuperação de áreas.",
+      "ramos": [
+        {
+          "t": "População",
+          "img": "populacoes-sucessao/populacao.svg",
+          "filhos": [
+            {
+              "t": "Densidade",
+              "n": "Indivíduos por área."
+            },
+            {
+              "t": "Entram",
+              "n": "Natalidade e imigração."
+            },
+            {
+              "t": "Saem",
+              "n": "Mortalidade e emigração."
+            }
+          ]
+        },
+        {
+          "t": "Crescimento",
+          "img": "populacoes-sucessao/curvas.svg",
+          "filhos": [
+            {
+              "t": "Curva em J",
+              "n": "Potencial biótico."
+            },
+            {
+              "t": "Curva em S",
+              "n": "Crescimento real."
+            },
+            {
+              "t": "Capacidade de suporte",
+              "n": "Máximo sustentado."
+            }
+          ]
+        },
+        {
+          "t": "Controle",
+          "img": "populacoes-sucessao/fluxo.svg",
+          "filhos": [
+            {
+              "t": "Depende da densidade",
+              "n": "Doença, competição."
+            },
+            {
+              "t": "Não depende",
+              "n": "Seca, incêndio."
+            },
+            {
+              "t": "r e K",
+              "n": "Muitos ou poucos filhotes."
+            }
+          ]
+        },
+        {
+          "t": "Pirâmide etária",
+          "img": "populacoes-sucessao/etaria.svg",
+          "filhos": [
+            {
+              "t": "Base larga",
+              "n": "Crescimento."
+            },
+            {
+              "t": "Base estreita",
+              "n": "Envelhecimento."
+            }
+          ]
+        },
+        {
+          "t": "Sucessão",
+          "img": "populacoes-sucessao/sucessao.svg",
+          "filhos": [
+            {
+              "t": "Primária",
+              "n": "Sem solo."
+            },
+            {
+              "t": "Secundária",
+              "n": "Solo permanece."
+            },
+            {
+              "t": "Clímax",
+              "n": "Alta biomassa."
+            }
+          ]
+        },
+        {
+          "t": "Recuperação",
+          "img": "populacoes-sucessao/muda.svg",
+          "filhos": [
+            {
+              "t": "Retirar a causa",
+              "n": "Gado, fogo, invasoras."
+            },
+            {
+              "t": "Plantar",
+              "n": "Pioneiras nativas."
+            },
+            {
+              "t": "Lei",
+              "n": "APP e Reserva Legal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-ciclos-biogeoquimicos",
+      "titulo": "Ciclos biogeoquímicos",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-ciclos-biogeoquimicos-apostila",
+      "baralho": "3ano-ciclos-biogeoquimicos",
+      "capa": "ciclos-biogeoquimicos/ciclo.svg",
+      "descricao": "Ciclos da água, do carbono, do nitrogênio, do oxigênio e do fósforo e a interferência humana.",
+      "ramos": [
+        {
+          "t": "Ideia",
+          "img": "ciclos-biogeoquimicos/ciclo.svg",
+          "filhos": [
+            {
+              "t": "Matéria",
+              "n": "Circula."
+            },
+            {
+              "t": "Gasoso",
+              "n": "Carbono, nitrogênio."
+            },
+            {
+              "t": "Sedimentar",
+              "n": "Fósforo."
+            }
+          ]
+        },
+        {
+          "t": "Água",
+          "img": "ciclos-biogeoquimicos/nuvem.svg",
+          "filhos": [
+            {
+              "t": "Sobe",
+              "n": "Evaporação e transpiração."
+            },
+            {
+              "t": "Desce",
+              "n": "Chuva."
+            },
+            {
+              "t": "Entra no solo",
+              "n": "Infiltração."
+            },
+            {
+              "t": "Ameaça",
+              "n": "Asfalto e desmatamento."
+            }
+          ]
+        },
+        {
+          "t": "Carbono",
+          "img": "ciclos-biogeoquimicos/carbono.svg",
+          "filhos": [
+            {
+              "t": "Retira do ar",
+              "n": "Fotossíntese."
+            },
+            {
+              "t": "Devolve ao ar",
+              "n": "Respiração, decomposição, queima."
+            },
+            {
+              "t": "Mar",
+              "n": "Acidificação."
+            }
+          ]
+        },
+        {
+          "t": "Nitrogênio",
+          "img": "ciclos-biogeoquimicos/raiz.svg",
+          "filhos": [
+            {
+              "t": "Fixação",
+              "n": "N₂ em amônia."
+            },
+            {
+              "t": "Nitrificação",
+              "n": "Amônia em nitrato."
+            },
+            {
+              "t": "Desnitrificação",
+              "n": "Nitrato em N₂."
+            }
+          ]
+        },
+        {
+          "t": "Fósforo",
+          "img": "ciclos-biogeoquimicos/fosforo.svg",
+          "filhos": [
+            {
+              "t": "Reservatório",
+              "n": "Rochas."
+            },
+            {
+              "t": "Uso",
+              "n": "DNA, ATP, ossos."
+            }
+          ]
+        },
+        {
+          "t": "Ação humana",
+          "img": "ciclos-biogeoquimicos/fabrica.svg",
+          "filhos": [
+            {
+              "t": "Combustíveis fósseis",
+              "n": "Mais CO₂."
+            },
+            {
+              "t": "Fertilizantes",
+              "n": "Eutrofização e N₂O."
+            },
+            {
+              "t": "Desmatamento",
+              "n": "Afeta água e carbono."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-poluicao-ambiental",
+      "titulo": "Poluição e desequilíbrios ambientais",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-poluicao-ambiental-apostila",
+      "baralho": "3ano-poluicao-ambiental",
+      "capa": "poluicao-ambiental/fumaca.svg",
+      "descricao": "Poluição do ar, da água e do solo, eutrofização, bioacumulação e biomagnificação.",
+      "ramos": [
+        {
+          "t": "Ar",
+          "img": "poluicao-ambiental/fumaca.svg",
+          "filhos": [
+            {
+              "t": "Chuva ácida",
+              "n": "Enxofre e nitrogênio."
+            },
+            {
+              "t": "Inversão térmica",
+              "n": "Poluição presa."
+            },
+            {
+              "t": "CO",
+              "n": "Atrapalha a hemoglobina."
+            }
+          ]
+        },
+        {
+          "t": "Ozônio",
+          "img": "poluicao-ambiental/ozonio.svg",
+          "filhos": [
+            {
+              "t": "Função",
+              "n": "Filtra raios UV."
+            },
+            {
+              "t": "Vilão",
+              "n": "CFC."
+            },
+            {
+              "t": "Solução",
+              "n": "Protocolo de Montreal."
+            }
+          ]
+        },
+        {
+          "t": "Eutrofização",
+          "img": "poluicao-ambiental/eutrofizacao.svg",
+          "filhos": [
+            {
+              "t": "Causa",
+              "n": "Nitrogênio e fósforo."
+            },
+            {
+              "t": "Efeito",
+              "n": "Explosão de algas."
+            },
+            {
+              "t": "Fim",
+              "n": "Falta de oxigênio."
+            }
+          ]
+        },
+        {
+          "t": "Mar",
+          "img": "poluicao-ambiental/oleo.svg",
+          "filhos": [
+            {
+              "t": "Petróleo",
+              "n": "Bloqueia a luz."
+            },
+            {
+              "t": "Plásticos",
+              "n": "Viram microplásticos."
+            },
+            {
+              "t": "Maré vermelha",
+              "n": "Algas com toxinas."
+            }
+          ]
+        },
+        {
+          "t": "Solo",
+          "img": "poluicao-ambiental/solo.svg",
+          "filhos": [
+            {
+              "t": "Lixão",
+              "n": "Chorume."
+            },
+            {
+              "t": "Agrotóxico",
+              "n": "Seleciona resistentes."
+            },
+            {
+              "t": "Metais",
+              "n": "Pilhas e mineração."
+            }
+          ]
+        },
+        {
+          "t": "Na cadeia",
+          "img": "poluicao-ambiental/peixes.svg",
+          "filhos": [
+            {
+              "t": "Bioacumulação",
+              "n": "No indivíduo."
+            },
+            {
+              "t": "Biomagnificação",
+              "n": "A cada nível."
+            },
+            {
+              "t": "Mercúrio",
+              "n": "Garimpo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-clima-biomas",
+      "titulo": "Mudanças climáticas e biomas",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-clima-biomas-apostila",
+      "baralho": "3ano-clima-biomas",
+      "capa": "clima-biomas/planeta.svg",
+      "descricao": "Efeito estufa, aquecimento global, desmatamento, espécies invasoras e biomas do Brasil.",
+      "ramos": [
+        {
+          "t": "Clima",
+          "img": "clima-biomas/estufa.svg",
+          "filhos": [
+            {
+              "t": "Efeito estufa",
+              "n": "Natural."
+            },
+            {
+              "t": "Aquecimento",
+              "n": "1,44 °C em 2025."
+            },
+            {
+              "t": "Gases",
+              "n": "CO₂, CH₄, N₂O."
+            }
+          ]
+        },
+        {
+          "t": "Respostas",
+          "img": "clima-biomas/planeta.svg",
+          "filhos": [
+            {
+              "t": "Mitigação",
+              "n": "Ataca a causa."
+            },
+            {
+              "t": "Adaptação",
+              "n": "Reduz os danos."
+            },
+            {
+              "t": "Acordo de Paris",
+              "n": "Limite de 1,5 °C."
+            }
+          ]
+        },
+        {
+          "t": "Ameaças",
+          "img": "clima-biomas/queimada.svg",
+          "filhos": [
+            {
+              "t": "Desmatamento",
+              "n": "Maior emissor do Brasil."
+            },
+            {
+              "t": "Fragmentação",
+              "n": "Menos troca de genes."
+            },
+            {
+              "t": "Invasoras",
+              "n": "Sem inimigos naturais."
+            }
+          ]
+        },
+        {
+          "t": "Caatinga",
+          "img": "clima-biomas/cacto.svg",
+          "filhos": [
+            {
+              "t": "Só no Brasil",
+              "n": "Mata branca."
+            },
+            {
+              "t": "Xerófitas",
+              "n": "Espinhos, caule com água."
+            },
+            {
+              "t": "Risco",
+              "n": "Desertificação."
+            }
+          ]
+        },
+        {
+          "t": "Mata Atlântica",
+          "img": "clima-biomas/mata.svg",
+          "filhos": [
+            {
+              "t": "Resta",
+              "n": "24% da cobertura."
+            },
+            {
+              "t": "Hotspot",
+              "n": "Muitas endêmicas."
+            },
+            {
+              "t": "Solução",
+              "n": "Corredores ecológicos."
+            }
+          ]
+        },
+        {
+          "t": "Manguezal",
+          "img": "clima-biomas/mangue.svg",
+          "filhos": [
+            {
+              "t": "Ecótono",
+              "n": "Terra, rio e mar."
+            },
+            {
+              "t": "Raízes",
+              "n": "Pneumatóforos e escora."
+            },
+            {
+              "t": "Valor",
+              "n": "Berçário e carbono."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ano-recursos-sustentabilidade",
+      "titulo": "Recursos naturais e sustentabilidade",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-recursos-sustentabilidade-apostila",
+      "baralho": "3ano-recursos-sustentabilidade",
+      "capa": "recursos-sustentabilidade/turbina.svg",
+      "descricao": "Recursos renováveis e não renováveis, energia, resíduos, tecnologias ambientais e sustentabilidade.",
+      "ramos": [
+        {
+          "t": "Recursos",
+          "img": "recursos-sustentabilidade/recursos.svg",
+          "filhos": [
+            {
+              "t": "Renováveis",
+              "n": "Sol, vento, água, florestas."
+            },
+            {
+              "t": "Não renováveis",
+              "n": "Petróleo, carvão, urânio."
+            },
+            {
+              "t": "Cuidado",
+              "n": "Renovável pode acabar."
+            }
+          ]
+        },
+        {
+          "t": "Energia",
+          "img": "recursos-sustentabilidade/turbina.svg",
+          "filhos": [
+            {
+              "t": "Matriz elétrica",
+              "n": "86,8% renovável."
+            },
+            {
+              "t": "Matriz energética",
+              "n": "49,4% renovável."
+            },
+            {
+              "t": "Petróleo",
+              "n": "Transporte."
+            }
+          ]
+        },
+        {
+          "t": "Resíduos",
+          "img": "recursos-sustentabilidade/lixeira.svg",
+          "filhos": [
+            {
+              "t": "Ordem",
+              "n": "Não gerar vem primeiro."
+            },
+            {
+              "t": "Aterro sanitário",
+              "n": "Solo impermeável."
+            },
+            {
+              "t": "Lixão",
+              "n": "Chorume no solo."
+            }
+          ]
+        },
+        {
+          "t": "Reaproveitar",
+          "img": "recursos-sustentabilidade/reciclar.svg",
+          "filhos": [
+            {
+              "t": "Reciclagem",
+              "n": "Só 8,8% em 2025."
+            },
+            {
+              "t": "Compostagem",
+              "n": "Vira adubo."
+            },
+            {
+              "t": "Logística reversa",
+              "n": "Volta ao fabricante."
+            }
+          ]
+        },
+        {
+          "t": "Tecnologias",
+          "img": "recursos-sustentabilidade/bacterias.svg",
+          "filhos": [
+            {
+              "t": "Biorremediação",
+              "n": "Microrganismos."
+            },
+            {
+              "t": "Fitorremediação",
+              "n": "Plantas."
+            },
+            {
+              "t": "Biodigestor",
+              "n": "Biogás."
+            }
+          ]
+        },
+        {
+          "t": "Conviver",
+          "img": "recursos-sustentabilidade/cisterna.svg",
+          "filhos": [
+            {
+              "t": "Cisterna",
+              "n": "Água da chuva."
+            },
+            {
+              "t": "Agrofloresta",
+              "n": "Árvores e alimentos."
+            },
+            {
+              "t": "Plantio direto",
+              "n": "Menos erosão."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

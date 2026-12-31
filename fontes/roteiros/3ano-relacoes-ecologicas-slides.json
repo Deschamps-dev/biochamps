@@ -1,0 +1,213 @@
+{
+ "nome": "3ano-relacoes-ecologicas-slides",
+ "titulo": "Relações ecológicas",
+ "serie": "3º ano",
+ "tema": "relacoes-ecologicas",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Relações",
+   "sub": "Quem ganha e quem perde",
+   "svg": "abelha",
+   "tam": 95,
+   "notas": "Planejamento 2027, 3º ano, 3º trimestre. Fontes: apostilas BioTotal (Relações Ecológicas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Classificar",
+   "titulo": "Duas perguntas",
+   "minis": [
+    [
+     "Mesma espécie?",
+     "Sim: intraespecífica"
+    ],
+    [
+     "Espécies diferentes?",
+     "Interespecífica"
+    ],
+    [
+     "Ninguém perde?",
+     "Harmônica"
+    ],
+    [
+     "Alguém perde?",
+     "Desarmônica"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Relações Ecológicas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Mesma espécie",
+   "titulo": "Colônia ou sociedade",
+   "svg": "colonia",
+   "legenda": "Colônia: corpos unidos",
+   "itens": [
+    "**Colônia**: corais, caravela-portuguesa",
+    "**Sociedade**: abelhas, formigas, cupins",
+    "**Competição**: disputa pelo mesmo recurso",
+    "**Canibalismo**: falta de alimento"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: apostilas BioTotal (Relações Ecológicas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Harmônicas",
+   "titulo": "Entre espécies",
+   "cab": [
+    "Relação",
+    "Sinais",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Mutualismo",
+     "+ / +",
+     "Líquen, micorriza"
+    ],
+    [
+     "Protocooperação",
+     "+ / +",
+     "Paguro e anêmona"
+    ],
+    [
+     "Comensalismo",
+     "+ / 0",
+     "Urubu e restos da onça"
+    ],
+    [
+     "Inquilinismo",
+     "+ / 0",
+     "Bromélia na árvore"
+    ]
+   ],
+   "larg": [
+    0.3,
+    0.2,
+    0.5
+   ],
+   "notas": "Fontes: apostilas BioTotal (Relações Ecológicas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Desarmônicas",
+   "titulo": "Alguém sai perdendo",
+   "cab": [
+    "Relação",
+    "Sinais",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Competição",
+     "− / −",
+     "Nichos parecidos"
+    ],
+    [
+     "Predação",
+     "+ / −",
+     "Cobra e rato"
+    ],
+    [
+     "Parasitismo",
+     "+ / −",
+     "Carrapato e cão"
+    ],
+    [
+     "Amensalismo",
+     "0 / −",
+     "*Penicillium* e bactérias"
+    ],
+    [
+     "Esclavagismo",
+     "+ / −",
+     "Chupim e tico-tico"
+    ]
+   ],
+   "larg": [
+    0.3,
+    0.2,
+    0.5
+   ],
+   "notas": "Fontes: apostilas BioTotal (Relações Ecológicas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Pegadinha",
+   "titulo": "Epífita não é parasita",
+   "svg": "bromelia",
+   "legenda": "A bromélia só se apoia",
+   "itens": [
+    "**Bromélia e orquídea**: apoio, sem retirar seiva",
+    "**Erva-de-passarinho**: hemiparasita",
+    "**Cipó-chumbo**: holoparasita"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Relações Ecológicas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Defesas",
+   "titulo": "Como escapar do predador",
+   "minis": [
+    [
+     "Camuflagem",
+     "Parece o ambiente"
+    ],
+    [
+     "Aposematismo",
+     "Cor viva de aviso"
+    ],
+    [
+     "Batesiano",
+     "Inofensivo imita perigoso"
+    ],
+    [
+     "Mülleriano",
+     "Perigosos se parecem"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Relações Ecológicas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Aplicação",
+   "titulo": "Controle biológico",
+   "svg": "joaninha",
+   "legenda": "Joaninha come pulgões",
+   "itens": [
+    "Usa **inimigos naturais** contra a praga",
+    "*Cotesia* contra a **broca-da-cana**",
+    "Menos **agrotóxicos**",
+    "Risco: agente virar **invasor**"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: apostilas BioTotal (Relações Ecológicas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Reflexão",
+   "titulo": "Desarmônica não é vilã",
+   "paragrafos": [
+    "Predação e parasitismo **controlam** as populações.",
+    "Sem predadores, os herbívoros se multiplicam e destroem a vegetação."
+   ],
+   "notas": "Fontes: apostilas BioTotal (Relações Ecológicas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "**Colônia**: corpos unidos",
+    "**Mutualismo**: há dependência",
+    "**Bromélia** não é parasita",
+    "**Camuflagem** não é mimetismo",
+    "**Controle biológico** reduz veneno"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Relações Ecológicas) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

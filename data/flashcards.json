@@ -5688,6 +5688,744 @@
           "img": "peconhentos-zoonoses/saudeunica.svg"
         }
       ]
+    },
+    {
+      "id": "3ano-introducao-ecologia",
+      "titulo": "Introdução à ecologia",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-introducao-ecologia-apostila",
+      "capa": "introducao-ecologia/ecossistema.svg",
+      "descricao": "Níveis de organização, fatores bióticos e abióticos, habitat e nicho, ecótono e biociclos.",
+      "cartoes": [
+        {
+          "f": "O que a ecologia estuda?",
+          "v": "As interações dos seres vivos entre si e com o ambiente.",
+          "img": "introducao-ecologia/ecossistema.svg"
+        },
+        {
+          "f": "Quem criou o termo ecologia?",
+          "v": "Ernst Haeckel, em 1866.",
+          "img": "introducao-ecologia/ecossistema.svg"
+        },
+        {
+          "f": "O que é população?",
+          "v": "Indivíduos da mesma espécie, na mesma área e ao mesmo tempo.",
+          "img": "introducao-ecologia/niveis.svg"
+        },
+        {
+          "f": "O que é comunidade?",
+          "v": "Todas as populações de uma área. Só seres vivos.",
+          "img": "introducao-ecologia/niveis.svg"
+        },
+        {
+          "f": "O que é ecossistema?",
+          "v": "A comunidade mais o ambiente físico e químico.",
+          "img": "introducao-ecologia/ecossistema.svg"
+        },
+        {
+          "f": "O que é biosfera?",
+          "v": "O conjunto de todos os ecossistemas da Terra.",
+          "img": "introducao-ecologia/niveis.svg"
+        },
+        {
+          "f": "O que são fatores abióticos?",
+          "v": "Componentes sem vida: luz, água, temperatura, sais, gases.",
+          "img": "introducao-ecologia/sol.svg"
+        },
+        {
+          "f": "O que são fatores bióticos?",
+          "v": "Os seres vivos e as relações entre eles.",
+          "img": "introducao-ecologia/biotico.svg"
+        },
+        {
+          "f": "O que é habitat?",
+          "v": "O lugar onde a espécie vive: o \"endereço\".",
+          "img": "introducao-ecologia/habitat.svg"
+        },
+        {
+          "f": "O que é nicho ecológico?",
+          "v": "O modo de vida e as condições de que a espécie precisa: a \"profissão\".",
+          "img": "introducao-ecologia/nicho.svg"
+        },
+        {
+          "f": "O que diz o princípio de Gause?",
+          "v": "Nichos muito parecidos não coexistem por muito tempo com recurso limitado.",
+          "img": "introducao-ecologia/nicho.svg"
+        },
+        {
+          "f": "O que é fator limitante?",
+          "v": "O que, em falta ou excesso, impede a população de crescer.",
+          "img": "introducao-ecologia/sol.svg"
+        },
+        {
+          "f": "O que é ecótono?",
+          "v": "Transição entre ecossistemas, em geral com muitas espécies.",
+          "img": "introducao-ecologia/ecotono.svg"
+        },
+        {
+          "f": "O que é efeito de borda?",
+          "v": "Mais luz, vento e calor na beira do fragmento de mata.",
+          "img": "introducao-ecologia/ecotono.svg"
+        },
+        {
+          "f": "Quais são os três biociclos?",
+          "v": "Epinociclo (terra), limnociclo (água doce) e talassociclo (mar).",
+          "img": "introducao-ecologia/biociclos.svg"
+        },
+        {
+          "f": "Lêntico ou lótico?",
+          "v": "Lêntico é água parada. Lótico é água corrente.",
+          "img": "introducao-ecologia/biociclos.svg"
+        },
+        {
+          "f": "Plâncton, nécton e bentos?",
+          "v": "Flutua, nada e vive no fundo.",
+          "img": "introducao-ecologia/biociclos.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-cadeias-energia",
+      "titulo": "Cadeias alimentares e energia",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-cadeias-energia-apostila",
+      "capa": "cadeias-energia/teia.svg",
+      "descricao": "Níveis tróficos, cadeias e teias, fluxo de energia, produtividade e pirâmides ecológicas.",
+      "cartoes": [
+        {
+          "f": "O que faz o produtor?",
+          "v": "Fabrica matéria orgânica por fotossíntese ou quimiossíntese.",
+          "img": "cadeias-energia/produtor.svg"
+        },
+        {
+          "f": "O que faz o decompositor?",
+          "v": "Digere restos e devolve minerais ao ambiente.",
+          "img": "cadeias-energia/decompositor.svg"
+        },
+        {
+          "f": "Minhoca e urubu são decompositores?",
+          "v": "Não. São detritívoros, pois ingerem os restos.",
+          "img": "cadeias-energia/decompositor.svg"
+        },
+        {
+          "f": "O que é nível trófico?",
+          "v": "A posição do ser vivo na cadeia alimentar.",
+          "img": "cadeias-energia/piramide.svg"
+        },
+        {
+          "f": "Qual é o nível do consumidor primário?",
+          "v": "O segundo nível trófico.",
+          "img": "cadeias-energia/consumidor.svg"
+        },
+        {
+          "f": "Para onde aponta a seta da cadeia?",
+          "v": "Para quem come: mostra o caminho da energia.",
+          "img": "cadeias-energia/energia.svg"
+        },
+        {
+          "f": "O que é teia alimentar?",
+          "v": "O conjunto de cadeias alimentares ligadas entre si.",
+          "img": "cadeias-energia/teia.svg"
+        },
+        {
+          "f": "O que é cascata trófica?",
+          "v": "Efeito em série na teia quando uma espécie muda.",
+          "img": "cadeias-energia/onca.svg"
+        },
+        {
+          "f": "O que é espécie-chave?",
+          "v": "A que tem efeito muito maior do que sugere sua quantidade.",
+          "img": "cadeias-energia/onca.svg"
+        },
+        {
+          "f": "Matéria e energia: qual circula?",
+          "v": "A matéria circula. A energia flui em um só sentido.",
+          "img": "cadeias-energia/energia.svg"
+        },
+        {
+          "f": "Quanto da energia passa ao nível seguinte?",
+          "v": "Cerca de 10%, em média.",
+          "img": "cadeias-energia/energia.svg"
+        },
+        {
+          "f": "Para onde vai a energia perdida?",
+          "v": "Principalmente para o ambiente, como calor da respiração.",
+          "img": "cadeias-energia/energia.svg"
+        },
+        {
+          "f": "O que é PPL?",
+          "v": "Produtividade primária bruta menos a respiração dos produtores.",
+          "img": "cadeias-energia/produtor.svg"
+        },
+        {
+          "f": "Que pirâmide nunca se inverte?",
+          "v": "A de energia.",
+          "img": "cadeias-energia/piramide.svg"
+        },
+        {
+          "f": "Quando a pirâmide de números se inverte?",
+          "v": "Quando um produtor grande sustenta muitos consumidores pequenos.",
+          "img": "cadeias-energia/piramide.svg"
+        },
+        {
+          "f": "Por que a biomassa pode ser invertida no mar?",
+          "v": "O fitoplâncton se reproduz muito rápido e é logo consumido.",
+          "img": "cadeias-energia/plancton.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-relacoes-ecologicas",
+      "titulo": "Relações ecológicas",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-relacoes-ecologicas-apostila",
+      "capa": "relacoes-ecologicas/abelha.svg",
+      "descricao": "Relações intra e interespecíficas, harmônicas e desarmônicas, defesas e controle biológico.",
+      "cartoes": [
+        {
+          "f": "O que é relação intraespecífica?",
+          "v": "A que ocorre entre indivíduos da mesma espécie.",
+          "img": "relacoes-ecologicas/formiga.svg"
+        },
+        {
+          "f": "O que é relação harmônica?",
+          "v": "Aquela em que ninguém é prejudicado.",
+          "img": "relacoes-ecologicas/abelha.svg"
+        },
+        {
+          "f": "Colônia ou sociedade?",
+          "v": "Colônia: corpos unidos. Sociedade: separados, com tarefas divididas.",
+          "img": "relacoes-ecologicas/colonia.svg"
+        },
+        {
+          "f": "A caravela-portuguesa é um animal só?",
+          "v": "Não. É uma colônia de indivíduos com funções diferentes.",
+          "img": "relacoes-ecologicas/colonia.svg"
+        },
+        {
+          "f": "O que é mutualismo?",
+          "v": "As duas espécies ganham e dependem uma da outra.",
+          "img": "relacoes-ecologicas/liquen.svg"
+        },
+        {
+          "f": "Quem forma o líquen?",
+          "v": "Fungo com alga ou cianobactéria.",
+          "img": "relacoes-ecologicas/liquen.svg"
+        },
+        {
+          "f": "O que é protocooperação?",
+          "v": "As duas ganham, mas podem viver separadas.",
+          "img": "relacoes-ecologicas/abelha.svg"
+        },
+        {
+          "f": "O que é comensalismo?",
+          "v": "Uma aproveita restos de alimento, sem afetar a outra.",
+          "img": "relacoes-ecologicas/formiga.svg"
+        },
+        {
+          "f": "O que é inquilinismo?",
+          "v": "Uma usa a outra como abrigo ou suporte, sem prejudicá-la.",
+          "img": "relacoes-ecologicas/bromelia.svg"
+        },
+        {
+          "f": "Bromélia é parasita?",
+          "v": "Não. É epífita: só usa a árvore como apoio.",
+          "img": "relacoes-ecologicas/bromelia.svg"
+        },
+        {
+          "f": "Erva-de-passarinho e cipó-chumbo são o quê?",
+          "v": "Plantas parasitas: hemiparasita e holoparasita.",
+          "img": "relacoes-ecologicas/bromelia.svg"
+        },
+        {
+          "f": "Predador ou parasita?",
+          "v": "O predador mata para comer. O parasita vive à custa do hospedeiro.",
+          "img": "relacoes-ecologicas/carrapato.svg"
+        },
+        {
+          "f": "O que é amensalismo?",
+          "v": "Uma espécie inibe a outra com substâncias, como o Penicillium.",
+          "img": "relacoes-ecologicas/liquen.svg"
+        },
+        {
+          "f": "Camuflagem ou mimetismo?",
+          "v": "Camuflagem: parece o ambiente. Mimetismo: parece outra espécie.",
+          "img": "relacoes-ecologicas/cobra.svg"
+        },
+        {
+          "f": "O que é aposematismo?",
+          "v": "Cores vivas que avisam perigo ou toxicidade.",
+          "img": "relacoes-ecologicas/cobra.svg"
+        },
+        {
+          "f": "O que é controle biológico?",
+          "v": "Uso de inimigos naturais para reduzir uma praga.",
+          "img": "relacoes-ecologicas/joaninha.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-populacoes-sucessao",
+      "titulo": "Populações e sucessão ecológica",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-populacoes-sucessao-apostila",
+      "capa": "populacoes-sucessao/sucessao.svg",
+      "descricao": "Densidade, curvas de crescimento, capacidade de suporte, sucessão ecológica e recuperação de áreas.",
+      "cartoes": [
+        {
+          "f": "O que é densidade populacional?",
+          "v": "Número de indivíduos por área ou volume.",
+          "img": "populacoes-sucessao/populacao.svg"
+        },
+        {
+          "f": "O que aumenta uma população?",
+          "v": "Natalidade e imigração.",
+          "img": "populacoes-sucessao/fluxo.svg"
+        },
+        {
+          "f": "O que diminui uma população?",
+          "v": "Mortalidade e emigração.",
+          "img": "populacoes-sucessao/fluxo.svg"
+        },
+        {
+          "f": "O que é potencial biótico?",
+          "v": "O crescimento máximo, em condições ideais (curva em J).",
+          "img": "populacoes-sucessao/curvas.svg"
+        },
+        {
+          "f": "O que é resistência ambiental?",
+          "v": "Tudo o que freia o crescimento da população.",
+          "img": "populacoes-sucessao/curvas.svg"
+        },
+        {
+          "f": "O que é capacidade de suporte?",
+          "v": "O máximo de indivíduos que o ambiente sustenta por longo tempo.",
+          "img": "populacoes-sucessao/curvas.svg"
+        },
+        {
+          "f": "Fator dependente da densidade?",
+          "v": "Efeito maior com mais indivíduos: competição, doenças, predação.",
+          "img": "populacoes-sucessao/populacao.svg"
+        },
+        {
+          "f": "Fator independente da densidade?",
+          "v": "Atinge qualquer tamanho de população: seca, incêndio, enchente.",
+          "img": "populacoes-sucessao/populacao.svg"
+        },
+        {
+          "f": "Estratégia r ou K?",
+          "v": "r: muitos filhotes, pouco cuidado. K: poucos filhotes, muito cuidado.",
+          "img": "populacoes-sucessao/populacao.svg"
+        },
+        {
+          "f": "O que indica uma pirâmide de base larga?",
+          "v": "Muitos nascimentos e tendência de crescimento.",
+          "img": "populacoes-sucessao/etaria.svg"
+        },
+        {
+          "f": "O que é sucessão ecológica?",
+          "v": "Mudança gradual das comunidades de um lugar ao longo do tempo.",
+          "img": "populacoes-sucessao/sucessao.svg"
+        },
+        {
+          "f": "Sucessão primária ou secundária?",
+          "v": "Primária: sem solo. Secundária: o solo já existe.",
+          "img": "populacoes-sucessao/sucessao.svg"
+        },
+        {
+          "f": "Quem são os pioneiros da rocha nua?",
+          "v": "Líquens, cianobactérias e musgos.",
+          "img": "populacoes-sucessao/liquen.svg"
+        },
+        {
+          "f": "O que é comunidade clímax?",
+          "v": "A comunidade madura, com alta biomassa e equilíbrio dinâmico.",
+          "img": "populacoes-sucessao/sucessao.svg"
+        },
+        {
+          "f": "Primeiro passo para recuperar uma área?",
+          "v": "Retirar a causa da degradação e controlar as invasoras.",
+          "img": "populacoes-sucessao/muda.svg"
+        },
+        {
+          "f": "O que é mata ciliar?",
+          "v": "Vegetação da margem dos rios, que evita erosão e assoreamento.",
+          "img": "populacoes-sucessao/muda.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-ciclos-biogeoquimicos",
+      "titulo": "Ciclos biogeoquímicos",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-ciclos-biogeoquimicos-apostila",
+      "capa": "ciclos-biogeoquimicos/ciclo.svg",
+      "descricao": "Ciclos da água, do carbono, do nitrogênio, do oxigênio e do fósforo e a interferência humana.",
+      "cartoes": [
+        {
+          "f": "O que é ciclo biogeoquímico?",
+          "v": "O caminho de um elemento entre os seres vivos e o ambiente.",
+          "img": "ciclos-biogeoquimicos/ciclo.svg"
+        },
+        {
+          "f": "O que é evapotranspiração?",
+          "v": "Evaporação do solo mais transpiração das plantas.",
+          "img": "ciclos-biogeoquimicos/nuvem.svg"
+        },
+        {
+          "f": "Pequeno ou grande ciclo da água?",
+          "v": "O grande inclui os seres vivos. O pequeno, não.",
+          "img": "ciclos-biogeoquimicos/nuvem.svg"
+        },
+        {
+          "f": "O que são rios voadores?",
+          "v": "Massas de vapor da Amazônia que levam chuva a outras regiões.",
+          "img": "ciclos-biogeoquimicos/nuvem.svg"
+        },
+        {
+          "f": "Por que o asfalto causa enchente?",
+          "v": "Porque impede a infiltração da água no solo.",
+          "img": "ciclos-biogeoquimicos/nuvem.svg"
+        },
+        {
+          "f": "Que processo retira CO₂ do ar?",
+          "v": "A fotossíntese.",
+          "img": "ciclos-biogeoquimicos/carbono.svg"
+        },
+        {
+          "f": "O que devolve CO₂ ao ar?",
+          "v": "Respiração, decomposição e combustão.",
+          "img": "ciclos-biogeoquimicos/carbono.svg"
+        },
+        {
+          "f": "Quanto CO₂ havia no ar em 2025?",
+          "v": "426,8 ppm, 53% acima do nível pré-industrial.",
+          "img": "ciclos-biogeoquimicos/fabrica.svg"
+        },
+        {
+          "f": "O que é acidificação dos oceanos?",
+          "v": "Queda do pH do mar porque o CO₂ forma ácido carbônico.",
+          "img": "ciclos-biogeoquimicos/carbono.svg"
+        },
+        {
+          "f": "Quanto do ar é N₂?",
+          "v": "Cerca de 78%.",
+          "img": "ciclos-biogeoquimicos/raio.svg"
+        },
+        {
+          "f": "O que é fixação do nitrogênio?",
+          "v": "Transformar N₂ em amônia.",
+          "img": "ciclos-biogeoquimicos/raiz.svg"
+        },
+        {
+          "f": "O que faz o Rhizobium?",
+          "v": "Fixa nitrogênio nas raízes de leguminosas, em mutualismo.",
+          "img": "ciclos-biogeoquimicos/raiz.svg"
+        },
+        {
+          "f": "O que é nitrificação?",
+          "v": "Amônia vira nitrito e depois nitrato.",
+          "img": "ciclos-biogeoquimicos/bacteria.svg"
+        },
+        {
+          "f": "Nitrosomonas ou Nitrobacter?",
+          "v": "Nitrosomonas: amônia em nitrito. Nitrobacter: nitrito em nitrato.",
+          "img": "ciclos-biogeoquimicos/bacteria.svg"
+        },
+        {
+          "f": "O que é desnitrificação?",
+          "v": "Bactérias transformam nitrato em N₂, que volta ao ar.",
+          "img": "ciclos-biogeoquimicos/bacteria.svg"
+        },
+        {
+          "f": "Que ciclo não tem fase gasosa importante?",
+          "v": "O do fósforo, que é sedimentar.",
+          "img": "ciclos-biogeoquimicos/fosforo.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-poluicao-ambiental",
+      "titulo": "Poluição e desequilíbrios ambientais",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-poluicao-ambiental-apostila",
+      "capa": "poluicao-ambiental/fumaca.svg",
+      "descricao": "Poluição do ar, da água e do solo, eutrofização, bioacumulação e biomagnificação.",
+      "cartoes": [
+        {
+          "f": "O que é poluição?",
+          "v": "Lançamento de matéria ou energia que prejudica o ambiente ou os seres vivos.",
+          "img": "poluicao-ambiental/fumaca.svg"
+        },
+        {
+          "f": "O que causa a chuva ácida?",
+          "v": "Óxidos de enxofre e de nitrogênio, que formam ácidos.",
+          "img": "poluicao-ambiental/chuva.svg"
+        },
+        {
+          "f": "Qual é o pH da chuva normal?",
+          "v": "Cerca de 5,6, por causa do CO₂ do ar.",
+          "img": "poluicao-ambiental/chuva.svg"
+        },
+        {
+          "f": "O que é inversão térmica?",
+          "v": "Ar frio preso sob ar quente, que impede a dispersão da poluição.",
+          "img": "poluicao-ambiental/fumaca.svg"
+        },
+        {
+          "f": "O que destrói a camada de ozônio?",
+          "v": "Os átomos de cloro liberados pelos CFCs.",
+          "img": "poluicao-ambiental/ozonio.svg"
+        },
+        {
+          "f": "O que fez o Protocolo de Montreal?",
+          "v": "Reduziu os CFCs e permitiu a recuperação do ozônio.",
+          "img": "poluicao-ambiental/ozonio.svg"
+        },
+        {
+          "f": "O que é eutrofização?",
+          "v": "Excesso de nutrientes na água, com explosão de algas e perda de oxigênio.",
+          "img": "poluicao-ambiental/eutrofizacao.svg"
+        },
+        {
+          "f": "Por que os peixes morrem na eutrofização?",
+          "v": "Porque a decomposição consome o oxigênio da água.",
+          "img": "poluicao-ambiental/eutrofizacao.svg"
+        },
+        {
+          "f": "O que indica uma DBO alta?",
+          "v": "Muita matéria orgânica, como esgoto, na água.",
+          "img": "poluicao-ambiental/eutrofizacao.svg"
+        },
+        {
+          "f": "O que é maré vermelha?",
+          "v": "Multiplicação de algas no mar, algumas com toxinas.",
+          "img": "poluicao-ambiental/eutrofizacao.svg"
+        },
+        {
+          "f": "Por que o petróleo mata aves?",
+          "v": "Gruda nas penas, que perdem a proteção contra a água e o frio.",
+          "img": "poluicao-ambiental/oleo.svg"
+        },
+        {
+          "f": "O que são microplásticos?",
+          "v": "Fragmentos de plástico com menos de 5 mm.",
+          "img": "poluicao-ambiental/garrafa.svg"
+        },
+        {
+          "f": "Bioacumulação ou biomagnificação?",
+          "v": "Bioacumulação: no indivíduo. Biomagnificação: ao longo da cadeia.",
+          "img": "poluicao-ambiental/peixes.svg"
+        },
+        {
+          "f": "Quem tem mais mercúrio na cadeia?",
+          "v": "Os animais do topo, como peixes carnívoros.",
+          "img": "poluicao-ambiental/peixes.svg"
+        },
+        {
+          "f": "O agrotóxico cria resistência?",
+          "v": "Não. Ele seleciona os insetos que já eram resistentes.",
+          "img": "poluicao-ambiental/solo.svg"
+        },
+        {
+          "f": "O que é um bioindicador?",
+          "v": "Espécie que mostra a qualidade do ambiente, como o líquen.",
+          "img": "poluicao-ambiental/solo.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-clima-biomas",
+      "titulo": "Mudanças climáticas e biomas",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-clima-biomas-apostila",
+      "capa": "clima-biomas/planeta.svg",
+      "descricao": "Efeito estufa, aquecimento global, desmatamento, espécies invasoras e biomas do Brasil.",
+      "cartoes": [
+        {
+          "f": "O efeito estufa é natural?",
+          "v": "Sim. O problema é a intensificação causada pelo ser humano.",
+          "img": "clima-biomas/estufa.svg"
+        },
+        {
+          "f": "Quais são os principais gases de efeito estufa emitidos por nós?",
+          "v": "Gás carbônico, metano e óxido nitroso.",
+          "img": "clima-biomas/estufa.svg"
+        },
+        {
+          "f": "Quanto a Terra aqueceu até 2025?",
+          "v": "1,44 °C acima da média de 1850 a 1900.",
+          "img": "clima-biomas/planeta.svg"
+        },
+        {
+          "f": "O que mais emite no Brasil?",
+          "v": "Desmatamento e agropecuária.",
+          "img": "clima-biomas/queimada.svg"
+        },
+        {
+          "f": "Mitigação ou adaptação?",
+          "v": "Mitigar ataca a causa. Adaptar reduz os danos.",
+          "img": "clima-biomas/planeta.svg"
+        },
+        {
+          "f": "O que é branqueamento dos corais?",
+          "v": "Perda das microalgas por causa da água quente.",
+          "img": "clima-biomas/planeta.svg"
+        },
+        {
+          "f": "Exótica ou invasora?",
+          "v": "Exótica está fora da sua área. Invasora, além disso, se espalha e causa danos.",
+          "img": "clima-biomas/peixeleao.svg"
+        },
+        {
+          "f": "Por que a invasora cresce tanto?",
+          "v": "Porque chega sem seus inimigos naturais.",
+          "img": "clima-biomas/peixeleao.svg"
+        },
+        {
+          "f": "Qual bioma só existe no Brasil?",
+          "v": "A Caatinga.",
+          "img": "clima-biomas/cacto.svg"
+        },
+        {
+          "f": "O que são plantas xerófitas?",
+          "v": "Plantas adaptadas à falta de água.",
+          "img": "clima-biomas/cacto.svg"
+        },
+        {
+          "f": "O que é desertificação?",
+          "v": "Degradação da terra em regiões secas, pelo clima e pela ação humana.",
+          "img": "clima-biomas/cacto.svg"
+        },
+        {
+          "f": "Quanto resta da Mata Atlântica?",
+          "v": "Cerca de 24% da cobertura original, em fragmentos.",
+          "img": "clima-biomas/mata.svg"
+        },
+        {
+          "f": "O que é hotspot?",
+          "v": "Área com muitas espécies endêmicas e muito ameaçada.",
+          "img": "clima-biomas/mata.svg"
+        },
+        {
+          "f": "O que são pneumatóforos?",
+          "v": "Raízes que saem da lama para captar oxigênio.",
+          "img": "clima-biomas/mangue.svg"
+        },
+        {
+          "f": "Por que o mangue é um berçário?",
+          "v": "Peixes, camarões e caranguejos crescem ali.",
+          "img": "clima-biomas/mangue.svg"
+        },
+        {
+          "f": "Proteção integral ou uso sustentável?",
+          "v": "Parque: uso indireto. APA e reserva extrativista: uso com regras.",
+          "img": "clima-biomas/escudo.svg"
+        }
+      ]
+    },
+    {
+      "id": "3ano-recursos-sustentabilidade",
+      "titulo": "Recursos naturais e sustentabilidade",
+      "serie": "3ano",
+      "tema": "ecologia",
+      "material": "3ano-recursos-sustentabilidade-apostila",
+      "capa": "recursos-sustentabilidade/turbina.svg",
+      "descricao": "Recursos renováveis e não renováveis, energia, resíduos, tecnologias ambientais e sustentabilidade.",
+      "cartoes": [
+        {
+          "f": "O que é recurso renovável?",
+          "v": "O que a natureza repõe em tempo curto.",
+          "img": "recursos-sustentabilidade/recursos.svg"
+        },
+        {
+          "f": "Recurso renovável pode acabar?",
+          "v": "Sim, se o uso for mais rápido que a reposição.",
+          "img": "recursos-sustentabilidade/recursos.svg"
+        },
+        {
+          "f": "O que é desenvolvimento sustentável?",
+          "v": "Atender o presente sem prejudicar as gerações futuras.",
+          "img": "recursos-sustentabilidade/recursos.svg"
+        },
+        {
+          "f": "Matriz energética ou elétrica?",
+          "v": "Energética: toda a energia. Elétrica: só a eletricidade.",
+          "img": "recursos-sustentabilidade/turbina.svg"
+        },
+        {
+          "f": "Quanto da eletricidade do Brasil é renovável?",
+          "v": "86,8%, em 2025.",
+          "img": "recursos-sustentabilidade/turbina.svg"
+        },
+        {
+          "f": "Qual é a maior fonte de eletricidade do Brasil?",
+          "v": "A hidráulica, com 51,2% em 2025.",
+          "img": "recursos-sustentabilidade/turbina.svg"
+        },
+        {
+          "f": "Energia nuclear é renovável?",
+          "v": "Não. Depende do urânio, mas emite pouco CO₂.",
+          "img": "recursos-sustentabilidade/solar.svg"
+        },
+        {
+          "f": "Por que o etanol afeta menos o clima que a gasolina?",
+          "v": "O carbono dele foi retirado do ar há pouco tempo pela planta.",
+          "img": "recursos-sustentabilidade/bacterias.svg"
+        },
+        {
+          "f": "Lixão ou aterro sanitário?",
+          "v": "O aterro impermeabiliza o solo, trata o chorume e capta o gás.",
+          "img": "recursos-sustentabilidade/lixeira.svg"
+        },
+        {
+          "f": "Qual é a ordem para os resíduos?",
+          "v": "Não gerar, reduzir, reutilizar, reciclar, tratar e dispor.",
+          "img": "recursos-sustentabilidade/reciclar.svg"
+        },
+        {
+          "f": "O que é logística reversa?",
+          "v": "Fabricantes e lojas recebem de volta pilhas, pneus, eletrônicos.",
+          "img": "recursos-sustentabilidade/reciclar.svg"
+        },
+        {
+          "f": "O que é compostagem?",
+          "v": "Decomposição de restos orgânicos, com ar, para gerar adubo.",
+          "img": "recursos-sustentabilidade/composteira.svg"
+        },
+        {
+          "f": "O que é biorremediação?",
+          "v": "Uso de microrganismos para degradar poluentes.",
+          "img": "recursos-sustentabilidade/bacterias.svg"
+        },
+        {
+          "f": "O que é fitorremediação?",
+          "v": "Uso de plantas para retirar ou transformar poluentes.",
+          "img": "recursos-sustentabilidade/composteira.svg"
+        },
+        {
+          "f": "O que o biodigestor produz?",
+          "v": "Biogás (metano) e biofertilizante.",
+          "img": "recursos-sustentabilidade/bacterias.svg"
+        },
+        {
+          "f": "Para que serve a cisterna?",
+          "v": "Guardar água da chuva para a seca.",
+          "img": "recursos-sustentabilidade/cisterna.svg"
+        },
+        {
+          "f": "O que é greenwashing?",
+          "v": "Propaganda ecológica enganosa.",
+          "img": "recursos-sustentabilidade/reciclar.svg"
+        }
+      ]
     }
   ]
 }

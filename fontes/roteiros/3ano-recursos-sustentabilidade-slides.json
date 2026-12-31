@@ -1,0 +1,204 @@
+{
+ "nome": "3ano-recursos-sustentabilidade-slides",
+ "titulo": "Recursos naturais e sustentabilidade",
+ "serie": "3º ano",
+ "tema": "recursos-sustentabilidade",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Sustentabilidade",
+   "sub": "Usar hoje sem faltar amanhã",
+   "svg": "turbina",
+   "tam": 72,
+   "notas": "Planejamento 2027, 3º ano, 3º trimestre. Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); EPE (Balanço Energético Nacional 2026); Abrema, Panorama 2026 (via Agência Brasil); Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Recursos",
+   "titulo": "Renovável ou não",
+   "minis": [
+    [
+     "Renováveis",
+     "Sol, vento, água, florestas"
+    ],
+    [
+     "Não renováveis",
+     "Petróleo, carvão, gás, urânio"
+    ],
+    [
+     "Renovável acaba?",
+     "Sim, se usado rápido demais"
+    ],
+    [
+     "Sustentável",
+     "Atende o presente e o futuro"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); EPE (Balanço Energético Nacional 2026); Abrema, Panorama 2026 (via Agência Brasil); Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)."
+  },
+  {
+   "tipo": "grade",
+   "rot": "Energia",
+   "titulo": "Duas matrizes",
+   "minis": [
+    [
+     "Matriz energética",
+     "Toda a energia: 49,4% renovável"
+    ],
+    [
+     "Matriz elétrica",
+     "Só eletricidade: 86,8% renovável"
+    ],
+    [
+     "Maior fonte geral",
+     "Petróleo, pelo transporte"
+    ],
+    [
+     "Maior fonte elétrica",
+     "Água, com 51,2%"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); EPE (Balanço Energético Nacional 2026); Abrema, Panorama 2026 (via Agência Brasil); Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)."
+  },
+  {
+   "tipo": "tabela",
+   "rot": "Energia",
+   "titulo": "Nenhuma fonte é perfeita",
+   "cab": [
+    "Fonte",
+    "Vantagem",
+    "Desvantagem"
+   ],
+   "linhas": [
+    [
+     "Hidrelétrica",
+     "Renovável",
+     "Alaga áreas"
+    ],
+    [
+     "Eólica",
+     "Sem emissão ao operar",
+     "Ruído e aves"
+    ],
+    [
+     "Solar",
+     "Cabe no telhado",
+     "Não gera à noite"
+    ],
+    [
+     "Nuclear",
+     "Pouco CO₂",
+     "Resíduo radioativo"
+    ],
+    [
+     "Fósseis",
+     "Geram a qualquer hora",
+     "Muito CO₂"
+    ]
+   ],
+   "larg": [
+    0.24,
+    0.38,
+    0.38
+   ],
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); EPE (Balanço Energético Nacional 2026); Abrema, Panorama 2026 (via Agência Brasil); Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)."
+  },
+  {
+   "tipo": "fluxo",
+   "rot": "Resíduos",
+   "titulo": "A ordem certa",
+   "passos": [
+    [
+     "Não gerar",
+     "Evitar o desnecessário"
+    ],
+    [
+     "Reduzir",
+     "Consumir menos"
+    ],
+    [
+     "Reutilizar",
+     "Usar de novo"
+    ],
+    [
+     "Reciclar",
+     "Virar matéria-prima"
+    ],
+    [
+     "Tratar e dispor",
+     "O que não se recicla"
+    ]
+   ],
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); EPE (Balanço Energético Nacional 2026); Abrema, Panorama 2026 (via Agência Brasil); Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Resíduos",
+   "titulo": "Para onde vai o lixo",
+   "svg": "lixeira",
+   "legenda": "82,9 milhões de toneladas em 2025",
+   "itens": [
+    "Só **8,8%** reciclados",
+    "**30,5%** da disposição final é inadequada",
+    "**Aterro sanitário**: solo protegido",
+    "**Lixão**: chorume e metano"
+   ],
+   "cor": "laranja",
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); EPE (Balanço Energético Nacional 2026); Abrema, Panorama 2026 (via Agência Brasil); Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Tecnologia",
+   "titulo": "Seres vivos que limpam",
+   "svg": "bacterias",
+   "legenda": "Bactérias que degradam petróleo",
+   "itens": [
+    "**Biorremediação**: microrganismos",
+    "**Fitorremediação**: plantas",
+    "**Biodigestor**: biogás e adubo",
+    "**Compostagem**: restos viram húmus"
+   ],
+   "cor": "verde",
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); EPE (Balanço Energético Nacional 2026); Abrema, Panorama 2026 (via Agência Brasil); Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)."
+  },
+  {
+   "tipo": "l1",
+   "rot": "Semiárido",
+   "titulo": "Conviver com a seca",
+   "svg": "cisterna",
+   "legenda": "16 mil litros de água da chuva",
+   "itens": [
+    "**Cisterna** para beber e cozinhar",
+    "**Reúso** da água na horta",
+    "Plantas **adaptadas** ao clima",
+    "**Caatinga em pé**"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); EPE (Balanço Energético Nacional 2026); Abrema, Panorama 2026 (via Agência Brasil); Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)."
+  },
+  {
+   "tipo": "alerta",
+   "rot": "Atenção",
+   "titulo": "Desconfie do rótulo verde",
+   "paragrafos": [
+    "**Greenwashing** é propaganda ecológica sem prova.",
+    "Procure **dados** e **selos** reconhecidos."
+   ],
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); EPE (Balanço Energético Nacional 2026); Abrema, Panorama 2026 (via Agência Brasil); Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)."
+  },
+  {
+   "tipo": "revisao",
+   "titulo": "O que você precisa lembrar",
+   "itens": [
+    "Renovável **pode** acabar",
+    "Eletricidade: **86,8%** renovável",
+    "Nuclear **não** é renovável",
+    "Primeiro: **não gerar**",
+    "Biodigestor: **sem oxigênio**"
+   ],
+   "notas": "Fontes: apostilas BioTotal (Impactos Ambientais) e IESDE (Ecologia) da pasta do Drive; Organizador Curricular de PE; programa do SSA 3 2027 (UPE); EPE (Balanço Energético Nacional 2026); Abrema, Panorama 2026 (via Agência Brasil); Lei 12.305/2010 (Política Nacional de Resíduos Sólidos)."
+  },
+  {
+   "tipo": "final"
+  }
+ ]
+}

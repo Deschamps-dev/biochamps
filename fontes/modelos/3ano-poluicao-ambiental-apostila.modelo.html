@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Poluição e desequilíbrios ambientais · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:fumaca}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:38pt">Poluição</h1>
+    <div class="barra">Ar, água e solo</div>
+    <p class="sub">Chuva ácida, ozônio, eutrofização, petróleo, plásticos, bioacumulação e biomagnificação.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>O que é poluição</li>
+    <li>Poluição do ar</li>
+    <li>Poluição da água e eutrofização</li>
+    <li>Petróleo e plásticos</li>
+    <li>Solo contaminado</li>
+    <li>Bioacumulação e biomagnificação</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Para entender a eutrofização, relembre o ciclo do nitrogênio. Para a biomagnificação, relembre as cadeias alimentares. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>O que é poluição</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:fumaca}}</div>
+    <div class="leg"><strong>Poluição.</strong> Lançamento de matéria ou energia em quantidade que prejudica os seres vivos ou o ambiente.</div>
+  </div>
+  <p><strong>Poluição</strong> não é só fumaça ou lixo. Barulho, luz e calor em excesso também poluem. O que define a poluição é o <strong>dano</strong>, e ele depende da <strong>quantidade</strong>.</p>
+  <table><thead><tr><th style="width:24%">Tipo de poluente</th><th>O que ocorre no ambiente</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Biodegradável</strong></td><td>Decompositores o transformam em substâncias simples</td><td>Restos de comida, papel, esgoto doméstico</td></tr>
+      <tr><td><strong>Persistente</strong></td><td>Demora décadas ou séculos, ou não se decompõe</td><td>Plásticos, metais pesados, alguns agrotóxicos</td></tr>
+    </tbody></table>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Biodegradável também polui.</strong> O esgoto é biodegradável, mas, em excesso, faz o rio perder oxigênio e os peixes morrerem.</p>
+  </div>
+  <h3>Outras formas de poluição</h3>
+  <ul class="marcadores">
+    <li><strong>Sonora</strong>: causa estresse e perda de audição e atrapalha a comunicação de aves e baleias.</li>
+    <li><strong>Luminosa</strong>: desorienta filhotes de tartaruga, que seguem as luzes da praia em vez do mar.</li>
+    <li><strong>Térmica</strong>: água quente de usinas reduz o oxigênio dissolvido dos rios.</li>
+    <li><strong>Radioativa</strong>: danifica o DNA. Em <strong>1987</strong>, em <strong>Goiânia</strong>, um aparelho de radioterapia abandonado expôs centenas de pessoas ao <strong>césio-137</strong>.</li>
+  </ul>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Poluição do ar</h2></div>
+  <table><thead><tr><th style="width:27%">Poluente</th><th>De onde vem</th><th>Efeito</th></tr></thead><tbody>
+      <tr><td><strong>Monóxido de carbono (CO)</strong></td><td>Queima incompleta</td><td>Liga-se à hemoglobina e reduz o transporte de O₂</td></tr>
+      <tr><td><strong>Óxidos de enxofre e de nitrogênio</strong></td><td>Carvão, diesel, indústrias, motores</td><td>Irritação das vias respiratórias e <strong>chuva ácida</strong></td></tr>
+      <tr><td><strong>Material particulado</strong></td><td>Fumaça, diesel, queimadas</td><td>Doenças respiratórias e cardíacas</td></tr>
+      <tr><td><strong>Ozônio ao nível do solo</strong></td><td>Reação entre poluentes sob a luz do Sol</td><td>Irrita olhos e pulmões</td></tr>
+    </tbody></table>
+  <h3>Chuva ácida</h3>
+  <div class="fig">
+    <div class="arte verde">{{svg:chuva}}</div>
+    <div class="leg"><strong>Chuva ácida.</strong> Os ventos levam os gases, e a chuva pode cair longe de onde eles foram lançados.</div>
+  </div>
+  <p>Toda chuva é levemente ácida, com pH próximo de <strong>5,6</strong>, porque o CO₂ do ar forma ácido carbônico. Fala-se em <strong>chuva ácida</strong> quando óxidos de <strong>enxofre</strong> e de <strong>nitrogênio</strong> formam ácidos <strong>sulfúrico</strong> e <strong>nítrico</strong> e baixam ainda mais o pH.</p>
+  <p>Consequências: perda de nutrientes do solo, folhas danificadas, morte de organismos aquáticos e corrosão de monumentos de mármore.</p>
+  <h3>Inversão térmica</h3>
+  <p>Em geral, o ar quente sobe e leva os poluentes. Em manhãs frias, uma camada de <strong>ar frio</strong> pode ficar presa junto ao solo, sob uma camada de ar quente. O ar não circula, e a <strong>poluição se acumula</strong> sobre a cidade.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A inversão térmica é um fenômeno <strong>natural</strong>. O problema é a poluição que fica presa sob ela.</p>
+  </div>
+  <h3>Camada de ozônio</h3>
+  <div class="fig">
+    <div class="arte laranja">{{svg:ozonio}}</div>
+    <div class="leg"><strong>Filtro natural.</strong> O ozônio da estratosfera absorve boa parte da radiação ultravioleta.</div>
+  </div>
+  <p>Os <strong>CFCs</strong>, antes usados em geladeiras e aerossóis, sobem até a estratosfera. Lá, a radiação ultravioleta libera <strong>átomos de cloro</strong>, que <strong>destroem o ozônio</strong>. Com menos ozônio, chega mais radiação UV, o que aumenta o risco de câncer de pele e catarata.</p>
+  <p>O <strong>Protocolo de Montreal</strong> (1987) reduziu esses gases. Mantidas as regras, a Organização Meteorológica Mundial espera a volta aos níveis de 1980 por volta de <strong>2040</strong> na maior parte do mundo, <strong>2045</strong> no Ártico e <strong>2066</strong> na Antártida.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p><strong>Ozônio bom e ozônio ruim.</strong> Na <strong>estratosfera</strong>, protege. Perto do <strong>solo</strong>, é poluente. E lembre: o buraco na camada de ozônio <strong>não é a causa</strong> do aquecimento global.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Poluição da água e eutrofização</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:eutrofizacao}}</div>
+    <div class="leg"><strong>Eutrofização.</strong> A superfície verde de algas esconde uma água sem oxigênio.</div>
+  </div>
+  <p><strong>Eutrofização</strong> é o enriquecimento da água com <strong>nutrientes</strong>, sobretudo <strong>nitrogênio e fósforo</strong>, vindos de esgoto e adubos. A sequência é cobrada todos os anos:</p>
+  <ol class="etapas">
+    <li>Esgoto ou adubo aumenta os <strong>nutrientes</strong> na água.</li>
+    <li><strong>Algas e cianobactérias</strong> se multiplicam e cobrem a superfície.</li>
+    <li>A <strong>luz não chega</strong> às plantas do fundo, que param de fazer fotossíntese e morrem.</li>
+    <li>Bactérias <strong>aeróbicas</strong> decompõem os restos e <strong>consomem o oxigênio</strong>.</li>
+    <li>Sem O₂, <strong>peixes</strong> e outros animais morrem.</li>
+    <li>Bactérias <strong>anaeróbicas</strong> passam a dominar e liberam gases de mau cheiro.</li>
+  </ol>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>Os peixes morrem por <strong>falta de oxigênio</strong>, causada principalmente pela <strong>decomposição</strong>. As algas não os "sufocam" diretamente.</p>
+  </div>
+  <h3>DBO</h3>
+  <p><strong>Demanda Bioquímica de Oxigênio (DBO)</strong> é a quantidade de O₂ que os microrganismos gastam para decompor a matéria orgânica da água. <strong>DBO alta</strong> indica água com muito esgoto e pouco oxigênio disponível.</p>
+  <h3>Maré vermelha</h3>
+  <p>É a multiplicação de algas, em geral <strong>dinoflagelados</strong>, no mar. Algumas liberam <strong>toxinas</strong> que matam peixes e se acumulam em ostras e mariscos.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Cianobactérias também produzem toxinas. Em <strong>1996</strong>, em <strong>Caruaru</strong>, dezenas de pacientes de uma clínica de hemodiálise morreram porque a água usada continha <strong>cianotoxinas</strong>. O caso ajudou a tornar mais rígido o controle da água no Brasil.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>Petróleo e plásticos</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:oleo}}</div>
+    <div class="leg"><strong>Petróleo no mar.</strong> Forma uma película que bloqueia a luz e as trocas de gases.</div>
+  </div>
+  <p>O petróleo derramado:</p>
+  <ul class="marcadores">
+    <li>impede a passagem de <strong>luz</strong> e prejudica o <strong>fitoplâncton</strong>;</li>
+    <li>dificulta a troca de <strong>oxigênio</strong> entre a água e o ar;</li>
+    <li>gruda nas <strong>penas e pelos</strong>, que perdem a proteção contra a água e o frio;</li>
+    <li>cobre raízes do <strong>manguezal</strong>, onde a limpeza é muito difícil.</li>
+  </ul>
+  <p>Em <strong>2019</strong>, manchas de óleo atingiram praias dos <strong>nove estados do Nordeste</strong>, inclusive Pernambuco, com danos a recifes, manguezais e pescadores.</p>
+  <h3>Plásticos</h3>
+  <div class="fig">
+    <div class="arte laranja">{{svg:garrafa}}</div>
+    <div class="leg"><strong>O plástico se quebra, mas não some.</strong> Vira pedaços cada vez menores.</div>
+  </div>
+  <p><strong>Microplásticos</strong> são fragmentos com menos de <strong>5 milímetros</strong>. Vêm da quebra de embalagens, do desgaste de pneus e da lavagem de tecidos sintéticos. São ingeridos por animais do plâncton, peixes e aves e chegam à nossa alimentação.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Tartarugas-marinhas confundem <strong>sacolas plásticas</strong> com águas-vivas. O plástico engolido bloqueia o intestino.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Solo contaminado</h2></div>
+  <div class="fig">
+    <div class="arte verde">{{svg:solo}}</div>
+    <div class="leg"><strong>O que cai no solo desce com a água.</strong> Os poluentes podem chegar aos aquíferos.</div>
+  </div>
+  <table><thead><tr><th style="width:26%">Fonte</th><th>O que causa</th></tr></thead><tbody>
+      <tr><td><strong>Lixão</strong></td><td>Chorume contamina o solo e a água subterrânea</td></tr>
+      <tr><td><strong>Agrotóxicos</strong></td><td>Matam polinizadores e inimigos naturais das pragas e contaminam água e alimentos</td></tr>
+      <tr><td><strong>Mineração</strong></td><td>Rejeitos com metais; risco de rompimento de barragens</td></tr>
+      <tr><td><strong>Pilhas e eletrônicos</strong></td><td>Metais pesados, como chumbo, cádmio e mercúrio</td></tr>
+    </tbody></table>
+  <h3>Por que os agrotóxicos perdem o efeito?</h3>
+  <p>Em toda população de insetos há alguns <strong>resistentes</strong> por acaso. O veneno mata os sensíveis, e os resistentes se reproduzem. Depois de várias gerações, quase todos são resistentes. É <strong>seleção natural</strong>.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O veneno <strong>não cria</strong> a resistência. Ele <strong>seleciona</strong> os insetos que já eram resistentes.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Bioacumulação e biomagnificação</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:peixes}}</div>
+    <div class="leg"><strong>Quanto mais alto na cadeia, mais poluente.</strong> Os pontos mostram a concentração no corpo.</div>
+  </div>
+  <p>Alguns poluentes não se decompõem e são difíceis de eliminar. Eles ficam no corpo, em geral na <strong>gordura</strong> ou ligados a <strong>proteínas</strong>.</p>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Bioacumulação</h4><ol><li>Ocorre em <strong>um indivíduo</strong></li><li>Aumenta <strong>ao longo da vida</strong></li><li>Absorve mais do que elimina</li></ol></div>
+    <div class="ciclo g"><h4>Biomagnificação</h4><ol><li>Ocorre ao longo da <strong>cadeia alimentar</strong></li><li>Aumenta <strong>a cada nível trófico</strong></li><li>O topo da cadeia tem a maior concentração</li></ol></div>
+  </div>
+  <p>Também se diz <strong>magnificação trófica</strong>. Exemplo com valores ilustrativos:</p>
+  <table><thead><tr><th style="width:40%">Nível</th><th>Concentração do poluente</th></tr></thead><tbody>
+      <tr><td><strong>Água</strong></td><td>0,00005</td></tr>
+      <tr><td><strong>Plâncton</strong></td><td>0,04</td></tr>
+      <tr><td><strong>Peixe pequeno</strong></td><td>0,5</td></tr>
+      <tr><td><strong>Peixe grande</strong></td><td>2</td></tr>
+      <tr><td><strong>Ave que come peixes</strong></td><td>25</td></tr>
+    </tbody></table>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Compare com a energia. Ao longo da cadeia, a <strong>energia diminui</strong> e o <strong>poluente persistente aumenta</strong>. São pirâmides opostas.</p>
+  </div>
+  <h3>O mercúrio</h3>
+  <p>O <strong>garimpo</strong> de ouro usa mercúrio, que chega aos rios. Bactérias o transformam em <strong>metilmercúrio</strong>, forma tóxica que se acumula nos músculos dos peixes e afeta o <strong>sistema nervoso</strong>, sobretudo de fetos e crianças.</p>
+  <p>Um estudo com participação da <strong>Fiocruz</strong> (2023) analisou peixes vendidos em seis estados da Amazônia: cerca de <strong>1 em cada 5</strong> estava acima do limite recomendado. A contaminação foi <strong>14 vezes maior</strong> nos peixes <strong>carnívoros</strong>.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Na década de 1950, em <strong>Minamata</strong>, no Japão, uma indústria lançava mercúrio na baía. Quem comia os peixes teve tremores, perda de visão e paralisias. A <strong>Convenção de Minamata</strong>, da qual o Brasil participa, busca reduzir o uso do metal no mundo.</p>
+  </div>
+  <h3>Seres que denunciam a poluição</h3>
+  <p><strong>Bioindicadores</strong> são espécies que mostram a qualidade do ambiente. Muitos <strong>líquens</strong> somem onde o ar é poluído, porque absorvem os poluentes. <strong>Coliformes fecais</strong> na água indicam contaminação por fezes.</p>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Chuva ácida</strong>: óxidos de enxofre e de nitrogênio.</li>
+      <li><strong>CFC</strong> destrói o ozônio; o <strong>Protocolo de Montreal</strong> está permitindo a recuperação.</li>
+      <li><strong>Eutrofização</strong>: nutrientes, algas, falta de luz, decomposição, <strong>falta de O₂</strong>, morte dos peixes.</li>
+      <li><strong>DBO alta</strong> indica muita matéria orgânica na água.</li>
+      <li><strong>Microplásticos</strong> têm menos de 5 mm e entram nas cadeias alimentares.</li>
+      <li>Agrotóxico <strong>seleciona</strong> insetos resistentes; não os cria.</li>
+      <li><strong>Bioacumulação</strong>: no indivíduo. <strong>Biomagnificação</strong>: ao longo da cadeia.</li>
+      <li>Peixes <strong>carnívoros</strong> têm mais <strong>mercúrio</strong> que os herbívoros.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Uma lagoa recebeu esgoto por meses. A água ficou verde e, depois, apareceram peixes mortos. A causa direta da morte dos peixes foi</p>
+    <ol class="longas"><li>a) a falta de nutrientes na água.</li><li>b) a chuva ácida, que aumentou o pH da água.</li><li>c) o excesso de oxigênio, produzido pelas algas.</li><li>d) a falta de oxigênio, consumido na decomposição.</li><li>e) o aumento da luz no fundo da lagoa.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>Os nutrientes que mais contribuem para a eutrofização são</p>
+    <ol><li>a) cloro e flúor.</li><li>b) oxigênio e hidrogênio.</li><li>c) nitrogênio e fósforo.</li><li>d) mercúrio e chumbo.</li><li>e) ferro e ouro.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Monumentos de mármore de uma cidade industrial estão se desgastando. O fenômeno se deve principalmente à chuva com ácidos formados por</p>
+    <ol><li>a) ozônio e gás hélio.</li><li>b) vapor de água e gás oxigênio.</li><li>c) CFC e metano.</li><li>d) óxidos de enxofre e de nitrogênio.</li><li>e) monóxido de carbono e argônio.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Sobre a camada de ozônio, é correto afirmar que ela</p>
+    <ol class="longas"><li>a) fica próxima ao solo e causa a chuva ácida.</li><li>b) já desapareceu, e o dano não tem volta.</li><li>c) absorve parte da radiação ultravioleta e se recupera com a redução dos CFCs.</li><li>d) é destruída pelo excesso de gás carbônico das plantas.</li><li>e) é a principal causa do aquecimento global.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Um poluente persistente foi encontrado em uma lagoa com a cadeia fitoplâncton → microcrustáceo → lambari → traíra. A maior concentração deve estar</p>
+    <ol><li>a) no lambari.</li><li>b) no fitoplâncton.</li><li>c) no microcrustáceo.</li><li>d) na água.</li><li>e) na traíra.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Ao longo de dez anos, a quantidade de mercúrio no corpo de um mesmo peixe aumentou, pois ele absorvia mais do que eliminava. Esse processo é a</p>
+    <ol><li>a) decomposição.</li><li>b) bioacumulação.</li><li>c) biorremediação.</li><li>d) biomagnificação.</li><li>e) eutrofização.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Um agricultor usou o mesmo inseticida por vários anos e notou que ele deixou de funcionar. A melhor explicação é que o produto</p>
+    <ol class="longas"><li>a) selecionou os insetos que já eram resistentes.</li><li>b) tornou os insetos herbívoros.</li><li>c) causou, de propósito, mutações de resistência.</li><li>d) fez os insetos se esforçarem para resistir.</li><li>e) aumentou o número de predadores dos insetos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Em uma manhã fria, uma camada de ar quente ficou sobre o ar frio próximo ao solo, e a poluição se concentrou na cidade. O fenômeno é</p>
+    <ol><li>a) a chuva ácida.</li><li>b) a maré vermelha.</li><li>c) a eutrofização.</li><li>d) o efeito estufa.</li><li>e) a inversão térmica.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>Em uma cidade, os líquens dos troncos desapareceram do centro, mas continuam abundantes na zona rural. Isso sugere que, no centro,</p>
+    <ol class="longas"><li>a) o ar está mais poluído.</li><li>b) há mais polinizadores.</li><li>c) as árvores produzem menos gás carbônico.</li><li>d) a chuva parou de cair.</li><li>e) há menos luz para a fotossíntese das bactérias.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>Um derramamento de petróleo no mar prejudica o fitoplâncton principalmente porque a mancha</p>
+    <ol><li>a) aumenta a troca de gases com a atmosfera.</li><li>b) impede a entrada de luz na água.</li><li>c) retira todo o nitrogênio do ar.</li><li>d) serve de alimento para os peixes.</li><li>e) aumenta a salinidade até formar gelo.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Uma prefeitura propõe retirar as algas de uma lagoa eutrofizada sem mudar mais nada. Por que essa medida, sozinha, não resolve?</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Gestantes de áreas com garimpo são orientadas a preferir peixes herbívoros aos carnívoros. Explique com base na biomagnificação.</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+    <div class="item"><strong>1. D.</strong> As bactérias aeróbicas que decompõem os restos gastam o O₂ dissolvido.</div>
+    <div class="item"><strong>2. C.</strong> Esgoto e fertilizantes são ricos em nitrogênio e fósforo, que estimulam as algas.</div>
+    <div class="item"><strong>3. D.</strong> Eles formam os ácidos sulfúrico e nítrico, que reagem com o mármore.</div>
+    <div class="item"><strong>4. C.</strong> Graças ao Protocolo de Montreal, a recuperação está em andamento.</div>
+    <div class="item"><strong>5. E.</strong> Na biomagnificação, a concentração aumenta a cada nível trófico.</div>
+    <div class="item"><strong>6. B.</strong> Ocorre no indivíduo, ao longo da vida. A biomagnificação compara níveis da cadeia.</div>
+    <div class="item"><strong>7. A.</strong> É um caso de seleção natural: os resistentes sobrevivem e deixam mais descendentes.</div>
+    <div class="item"><strong>8. E.</strong> A camada quente impede a subida do ar frio e a dispersão dos poluentes.</div>
+    <div class="item"><strong>9. A.</strong> Líquens são bioindicadores: muitos são sensíveis aos poluentes do ar.</div>
+    <div class="item"><strong>10. B.</strong> Sem luz, a fotossíntese diminui, e toda a cadeia alimentar é afetada.</div>
+    <div class="item"><strong>11.</strong> Porque a causa continua: o esgoto ou o adubo segue levando nitrogênio e fósforo para a água, e as algas voltam a crescer. É preciso coletar e tratar o esgoto e reduzir a chegada de adubo, por exemplo com mata ciliar.</div>
+    <div class="item"><strong>12.</strong> O mercúrio não é eliminado com facilidade e aumenta a cada nível trófico. Peixes carnívoros comem muitos peixes contaminados e acumulam mais. Os herbívoros, mais perto da base, têm menos. A orientação protege o sistema nervoso do bebê.</div>
+  </div>
+</section>
+
+</body></html>

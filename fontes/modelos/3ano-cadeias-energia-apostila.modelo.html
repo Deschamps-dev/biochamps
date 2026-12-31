@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<title>Apostila · Cadeias alimentares e energia · 3º ano · Deschamps Biologia</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 18mm 16mm 20mm; }
+  @page :first { margin: 0; }
+  :root { --roxo:#3815E8; --roxo2:#2509B0; --menta:#3EFFB6; --menta2:#D8FFEF; --verde:#1C8D70; --laranja:#E07A00; --preto:#141414; --cinza:#55555F; --borda:#DCDCE2; --fundo:#F3F3F6; --fundo2:#EFEFEF; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 10.3pt; line-height: 1.5; color: var(--preto); }
+  h1, h2, h3, h4 { font-family: "Archivo", Arial, sans-serif; font-weight: 800; letter-spacing: -.01em; }
+  p { margin: 0 0 .6em; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  li { text-align: justify; hyphens: auto; }
+  strong { font-weight: 700; }
+  .roxo { color: var(--roxo); }
+  .verde { color: var(--verde); }
+
+  /* ===== Capa ===== */
+  .capa { height: 297mm; position: relative; overflow: hidden; background: var(--fundo); page-break-after: always; }
+  .capa::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 70% 35%, #FCFCFE, #EFEFEF 75%); }
+  .capa .faixa-lado { position: absolute; left: 0; top: 0; bottom: 0; width: 82mm; background: linear-gradient(160deg, var(--roxo), var(--roxo2)); overflow: hidden; }
+  .capa .faixa-lado::after { content: ""; position: absolute; left: -30mm; top: -30mm; width: 90mm; height: 90mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.45), rgba(62,255,182,0) 70%); }
+  .capa .arte { position: absolute; left: 14mm; top: 78mm; width: 108mm; height: 108mm; color: #fff; --acento: var(--menta); }
+  .capa .arte svg { width: 100%; height: 100%; }
+  .capa .arte svg * { stroke-width: 3; }
+  .capa .anel { position: absolute; right: -42mm; bottom: -42mm; width: 124mm; height: 124mm; border-radius: 50%; border: 20mm solid var(--roxo); }
+  .capa .anel2 { position: absolute; right: 22mm; top: 22mm; width: 24mm; height: 24mm; border-radius: 50%; border: 5.5mm solid var(--menta); }
+  .capa .texto { position: absolute; left: 132mm; right: 12mm; top: 58mm; }
+  .capa .logo { width: 50mm; display: block; margin: 0 0 14mm -3mm; }
+  .capa .tipo { font-family: "Archivo"; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; font-size: 10pt; color: var(--verde); margin-bottom: 3mm; }
+  .capa h1 { font-size: 50pt; line-height: .95; margin: 0 0 6mm; }
+  .capa .barra { display: inline-block; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 12pt; line-height: 1.3; padding: 2.2mm 4mm; border-radius: 2mm; margin-bottom: 7mm; }
+  .capa .sub { font-size: 10.5pt; color: var(--cinza); max-width: 64mm; text-align: left; hyphens: manual; }
+  .capa .rodape { position: absolute; left: 12mm; bottom: 14mm; font-weight: 700; color: #fff; font-size: 11pt; }
+
+  /* ===== Sumário ===== */
+  .sumario { page-break-after: always; }
+  .sumario ol { list-style: none; padding: 0; margin: 6mm 0 0; counter-reset: s; }
+  .sumario li { counter-increment: s; display: flex; align-items: center; gap: 4mm; padding: 2.6mm 0; border-bottom: 1px solid var(--borda); font-size: 12pt; font-weight: 600; text-align: left; }
+  .sumario li::before { content: counter(s, decimal-leading-zero); font-family: "Archivo"; font-weight: 800; color: var(--roxo); font-size: 16pt; width: 12mm; }
+  .como { background: var(--fundo); border-radius: 4mm; padding: 5mm 6mm; margin-top: 8mm; }
+  .como h3 { margin-top: 0; }
+
+  /* ===== Capítulos ===== */
+  .cap { margin: 2mm 0 5mm; display: flex; align-items: center; gap: 4mm; break-after: avoid; }
+  .cap .num { font-family: "Archivo"; font-weight: 800; font-size: 30pt; color: var(--roxo); line-height: 1; }
+  .cap h2 { margin: 0; font-size: 17pt; background: var(--menta); padding: 1.6mm 4.5mm; border-radius: 2.5mm; text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; }
+  section.capitulo { margin-bottom: 7mm; }
+  section.nova { break-before: page; }
+  h3 { font-size: 12.5pt; margin: 5mm 0 2mm; color: var(--roxo); break-after: avoid; }
+  h4 { font-size: 11pt; margin: 3mm 0 1.5mm; color: var(--verde); break-after: avoid; }
+
+  /* ===== Quadros ===== */
+  .quadro { border-radius: 3.5mm; padding: 4mm 5mm; margin: 4mm 0; break-inside: avoid; }
+  .quadro .rotulo { display: inline-block; font-family: "Archivo"; font-weight: 800; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .08em; padding: .6mm 2.5mm; border-radius: 10mm; margin-bottom: 2mm; }
+  .quadro p:last-child, .quadro ul:last-child { margin-bottom: 0; }
+  .olho { background: #EEEBFF; border-left: 2mm solid var(--roxo); }
+  .olho .rotulo { background: var(--roxo); color: #fff; }
+  .curio { background: var(--menta2); border-left: 2mm solid var(--verde); }
+  .curio .rotulo { background: var(--verde); color: #fff; }
+  .atencao { background: #FFF2E2; border-left: 2mm solid var(--laranja); }
+  .atencao .rotulo { background: var(--laranja); color: #fff; }
+
+  /* ===== Figuras ===== */
+  .fig { display: flex; gap: 5mm; align-items: center; break-inside: avoid; margin: 4mm 0; }
+  .fig .arte { flex: 0 0 30mm; height: 30mm; border-radius: 4mm; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; --acento: var(--menta); padding: 4mm; }
+  .fig .arte svg { width: 100%; height: 100%; display: block; }
+  .fig .arte.verde { background: linear-gradient(150deg, var(--verde), #0D5A47); }
+  .fig .arte.laranja { background: linear-gradient(150deg, var(--laranja), #B4400A); }
+  .fig .leg { font-size: 9.6pt; color: var(--cinza); text-align: justify; }
+  .fig .leg strong { color: var(--preto); }
+  .figs3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 4mm 0; break-inside: avoid; }
+  .figs3 > div { font-size: 9pt; color: var(--cinza); text-align: center; }
+  .figs3 .arte { height: 30mm; border-radius: 4mm; background: var(--fundo); color: var(--roxo); --acento: var(--verde); padding: 3mm; margin-bottom: 1.5mm; }
+  .figs3 .arte svg { width: 100%; height: 100%; }
+  .figs3 strong { display: block; color: var(--preto); font-size: 10pt; }
+
+  /* ===== Listas e tabelas ===== */
+  ul.marcadores { padding-left: 5mm; margin: 0 0 3mm; }
+  ul.marcadores li { margin-bottom: 1.2mm; }
+  ul.marcadores li::marker { color: var(--roxo); }
+  table { width: 100%; border-collapse: collapse; font-size: 9.2pt; line-height: 1.4; margin: 3mm 0 5mm; }
+  thead { display: table-header-group; }
+  th { background: var(--roxo); color: #fff; text-align: left; padding: 2mm 2.5mm; font-family: "Archivo"; font-weight: 700; }
+  th:first-child { border-top-left-radius: 2mm; }
+  th:last-child { border-top-right-radius: 2mm; }
+  td { padding: 2mm 2.5mm; border-bottom: 1px solid var(--borda); vertical-align: top; text-align: left; }
+  tr { break-inside: avoid; }
+  tbody tr:nth-child(even) td { background: #F7F7FA; }
+  td:first-child { font-weight: 700; }
+
+  /* ===== Etapas (ciclos) ===== */
+  .ciclos { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin: 4mm 0; break-inside: avoid; }
+  .ciclo { border: 1.5px solid var(--borda); border-top: 2mm solid var(--roxo); border-radius: 4mm; padding: 4mm; background: #fff; }
+  .ciclo.g { border-top-color: var(--verde); }
+  .ciclo h4 { margin: 0 0 2mm; font-size: 12pt; color: var(--roxo); }
+  .ciclo.g h4 { color: var(--verde); }
+  .ciclo ol { margin: 0; padding-left: 5mm; font-size: 9.8pt; }
+  .ciclo li { margin-bottom: 1.5mm; text-align: left; }
+  .etapas { list-style: none; padding: 0; margin: 3mm 0 4mm; counter-reset: e; }
+  .etapas li { counter-increment: e; position: relative; padding: 0 0 2.5mm 11mm; break-inside: avoid; }
+  .etapas li::before { content: counter(e); position: absolute; left: 0; top: .5mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; display: grid; place-items: center; }
+
+  /* ===== Resumo ===== */
+  .resumo { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--roxo), var(--roxo2)); color: #fff; border-radius: 5mm; padding: 7mm 8mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .resumo { break-inside: avoid; }
+  .resumo::after { content: ""; position: absolute; right: -25mm; top: -25mm; width: 70mm; height: 70mm; border-radius: 50%; background: radial-gradient(circle, rgba(62,255,182,.35), rgba(62,255,182,0) 70%); }
+  .resumo h3 { color: var(--menta); margin-top: 0; font-size: 14pt; }
+  .resumo ul { margin: 0; padding-left: 5mm; position: relative; z-index: 1; }
+  .resumo li { margin-bottom: 1.6mm; }
+  .resumo li::marker { color: var(--menta); }
+  .resumo strong { color: var(--menta); }
+
+  /* ===== Exercícios ===== */
+  .questao { break-inside: avoid; margin-bottom: 4.5mm; padding-bottom: 3.5mm; border-bottom: 1px dashed var(--borda); }
+  .questao > p:first-child { text-align: justify; }
+  .questao .n { display: inline-grid; place-items: center; width: 7mm; height: 7mm; border-radius: 50%; background: var(--roxo); color: #fff; font-family: "Archivo"; font-weight: 800; font-size: 9.5pt; margin-right: 2mm; vertical-align: middle; }
+  .questao .fonte { color: var(--verde); font-weight: 700; }
+  .questao ol { list-style: none; padding: 0; margin: 2mm 0 0; }
+  .questao ol li { margin-bottom: 1mm; padding-left: 7mm; text-indent: -7mm; text-align: left; }
+  .questao .linhas { margin-top: 2mm; height: 21mm; border-radius: 2mm; border: 1px solid var(--borda); background: repeating-linear-gradient(to bottom, transparent 0, transparent 7mm, #E3E3EA 7mm, #E3E3EA calc(7mm + 1px)); }
+  .lista-q { font-size: 9.6pt; line-height: 1.45; }
+  .lista-q .questao { margin-bottom: 3.5mm; padding-bottom: 3mm; }
+  .lista-q ol { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; }
+  .lista-q ol.longas { grid-template-columns: 1fr; }
+  .gabarito .itens { column-count: 2; column-gap: 7mm; font-size: 9.2pt; line-height: 1.42; }
+  .gabarito .item { margin-bottom: 3mm; break-inside: avoid; text-align: justify; }
+  .gabarito .item strong:first-child { color: var(--roxo); }
+  .fontes { font-size: 8pt; color: var(--cinza); }
+  .fontes p { text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="capa">
+  <div class="faixa-lado"></div>
+  <div class="arte">{{svg:teia}}</div>
+  <div class="anel"></div>
+  <div class="anel2"></div>
+  <div class="texto">
+    <img class="logo" src="{{logo}}" alt="Deschamps Biologia">
+    <div class="tipo">Apostila · 3º ano</div>
+    <h1 style="font-size:33pt">Cadeias e energia</h1>
+    <div class="barra">Quem come quem</div>
+    <p class="sub">Produtores, consumidores e decompositores, cadeias e teias, fluxo de energia, produtividade e pirâmides ecológicas.</p>
+  </div>
+  <div class="rodape">@deschamps.bio</div>
+</div>
+
+<div class="sumario">
+  <div class="cap"><h2>Sumário</h2></div>
+  <ol>
+    <li>Quem é quem no ecossistema</li>
+    <li>Níveis tróficos e cadeias</li>
+    <li>Teias alimentares</li>
+    <li>O fluxo de energia</li>
+    <li>Produtividade</li>
+    <li>Pirâmides ecológicas</li>
+    <li>Resumo</li>
+    <li>Exercícios e gabarito comentado</li>
+  </ol>
+  <div class="como">
+    <h3>Como estudar com esta apostila</h3>
+    <p>Leia um capítulo por vez e pare nos quadros coloridos. O quadro <strong class="roxo">Fique de olho</strong> mostra o que mais cai no ENEM e no SSA. O quadro <strong class="verde">Curiosidade</strong> liga o conteúdo ao dia a dia. O quadro <strong style="color:#B45F00">Atenção</strong> aponta os erros mais comuns.</p>
+    <p>Se fotossíntese e respiração celular ainda confundem você, revise antes as apostilas do 1º ano. No site Biochamps você encontra também os <strong>flashcards</strong>, o <strong>mapa mental</strong> e a <strong>ficha interativa</strong> deste assunto.</p>
+  </div>
+</div>
+<section class="capitulo">
+  <div class="cap"><span class="num">01</span><h2>Quem é quem no ecossistema</h2></div>
+  <div class="figs3">
+    <div><div class="arte">{{svg:produtor}}</div><strong>Produtores</strong>fazem o próprio alimento</div>
+    <div><div class="arte">{{svg:consumidor}}</div><strong>Consumidores</strong>comem outros seres</div>
+    <div><div class="arte">{{svg:decompositor}}</div><strong>Decompositores</strong>reciclam a matéria</div>
+  </div>
+  <p>Todo ser vivo precisa de <strong>energia</strong> e de <strong>matéria</strong>. A forma de obtê-las define seu papel no ecossistema.</p>
+  <table><thead><tr><th style="width:21%">Papel</th><th>Como obtém alimento</th><th>Exemplos</th></tr></thead><tbody>
+      <tr><td><strong>Produtores (autótrofos)</strong></td><td>Produzem matéria orgânica por <strong>fotossíntese</strong> ou <strong>quimiossíntese</strong></td><td>Plantas, algas, cianobactérias</td></tr>
+      <tr><td><strong>Consumidores (heterótrofos)</strong></td><td><strong>Comem</strong> outros seres vivos</td><td>Gafanhoto, sapo, gavião, ser humano</td></tr>
+      <tr><td><strong>Decompositores (heterótrofos)</strong></td><td>Digerem <strong>restos e cadáveres</strong> e devolvem minerais ao ambiente</td><td>Muitos fungos e bactérias</td></tr>
+    </tbody></table>
+  <h3>Dieta dos consumidores</h3>
+  <ul class="marcadores">
+    <li><strong>Herbívoros</strong>: comem produtores (preá, capivara, gafanhoto).</li>
+    <li><strong>Carnívoros</strong>: comem animais (onça, gavião, jararaca).</li>
+    <li><strong>Onívoros</strong>: comem plantas e animais (ser humano, porco, lobo-guará).</li>
+    <li><strong>Detritívoros</strong>: ingerem restos em pedaços (minhoca, urubu, tatuzinho-de-jardim).</li>
+  </ul>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p><strong>Minhoca e urubu não são decompositores.</strong> Eles são <strong>detritívoros</strong>: ingerem os restos. O decompositor lança enzimas <strong>para fora do corpo</strong> e absorve os nutrientes já digeridos.</p>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Sem decompositores, os minerais ficariam presos nos restos, e as plantas parariam de crescer. São eles que <strong>fecham o ciclo da matéria</strong>.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">02</span><h2>Níveis tróficos e cadeias</h2></div>
+  <p><strong>Cadeia alimentar</strong> é uma sequência em que cada ser serve de alimento ao seguinte. Cada posição é um <strong>nível trófico</strong>.</p>
+  <table><thead><tr><th style="width:24%">Nível trófico</th><th>Quem ocupa</th><th>Exemplo</th></tr></thead><tbody>
+      <tr><td><strong>1º nível</strong></td><td>Produtor</td><td>Capim</td></tr>
+      <tr><td><strong>2º nível</strong></td><td>Consumidor <strong>primário</strong></td><td>Gafanhoto</td></tr>
+      <tr><td><strong>3º nível</strong></td><td>Consumidor <strong>secundário</strong></td><td>Sapo</td></tr>
+      <tr><td><strong>4º nível</strong></td><td>Consumidor <strong>terciário</strong></td><td>Cobra</td></tr>
+      <tr><td><strong>5º nível</strong></td><td>Consumidor <strong>quaternário</strong></td><td>Gavião</td></tr>
+    </tbody></table>
+  <p>Representamos assim: <strong>capim → gafanhoto → sapo → cobra → gavião</strong></p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A seta aponta <strong>para quem come</strong>, porque mostra o caminho da <strong>matéria e da energia</strong>. Leia "→" como "serve de alimento para".</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>O consumidor <strong>primário</strong> está no <strong>segundo</strong> nível trófico. O número do consumidor é sempre <strong>um a menos</strong> que o do nível.</p>
+  </div>
+  <h3>Dois tipos de cadeia</h3>
+  <div class="ciclos">
+    <div class="ciclo"><h4>Cadeia de pastejo</h4><ol><li>Começa por um <strong>produtor</strong> vivo</li><li>Capim → preá → jiboia</li><li>Fitoplâncton → zooplâncton → peixe</li></ol></div>
+    <div class="ciclo g"><h4>Cadeia de detritos</h4><ol><li>Começa por <strong>restos</strong> orgânicos</li><li>Folhas mortas → minhoca → galinha</li><li>Comum em manguezais e no solo das florestas</li></ol></div>
+  </div>
+  <div class="fig">
+    <div class="arte verde">{{svg:plancton}}</div>
+    <div class="leg"><strong>No mar, a base é microscópica.</strong> O fitoplâncton sustenta quase todas as cadeias alimentares do oceano aberto.</div>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">03</span><h2>Teias alimentares</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:teia}}</div>
+    <div class="leg"><strong>Teia alimentar.</strong> Várias cadeias ligadas. É mais próxima do que ocorre na natureza.</div>
+  </div>
+  <p>Na natureza, uma espécie come e é comida por várias outras. O conjunto de cadeias ligadas forma a <strong>teia alimentar</strong>. Nela, o mesmo animal pode ocupar <strong>mais de um nível trófico</strong>.</p>
+  <p>Exemplo: se a galinha come milho, é consumidora primária. Se come um gafanhoto, é consumidora secundária.</p>
+  <h3>O que acontece quando uma espécie some</h3>
+  <p>Imagine a cadeia <strong>capim → preá → jaguatirica</strong>. Se a jaguatirica desaparece:</p>
+  <ol class="etapas">
+    <li>A população de <strong>preás aumenta</strong>, porque há menos predadores.</li>
+    <li>O <strong>capim diminui</strong>, porque há mais herbívoros.</li>
+    <li>Com pouco alimento, a população de <strong>preás cai</strong>.</li>
+  </ol>
+  <p>Esse efeito em série se chama <strong>cascata trófica</strong>.</p>
+  <div class="fig">
+    <div class="arte laranja">{{svg:onca}}</div>
+    <div class="leg"><strong>Predadores de topo</strong> controlam as populações abaixo deles. Sua perda desorganiza a teia inteira.</div>
+  </div>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Teias com <strong>mais espécies e mais ligações</strong> tendem a ser mais estáveis: se um alimento falta, há outros. Monoculturas são frágeis porque têm poucas ligações.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p><strong>Espécie-chave</strong> é aquela cujo efeito no ecossistema é muito maior do que sugere sua quantidade. No Pacífico Norte, a lontra-marinha come ouriços. Quando ela some, os ouriços devoram as florestas de algas, e muitos peixes perdem o abrigo.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">04</span><h2>O fluxo de energia</h2></div>
+  <div class="fig">
+    <div class="arte laranja">{{svg:energia}}</div>
+    <div class="leg"><strong>A energia entra como luz e sai como calor.</strong> Por isso, precisa ser reposta o tempo todo pelo Sol.</div>
+  </div>
+  <p>Regra de ouro: a <strong>matéria circula</strong> e a <strong>energia flui</strong>. Os átomos são reaproveitados sem fim. A energia segue em <strong>um só sentido</strong> e se dispersa.</p>
+  <p>Em cada nível trófico, a maior parte da energia <strong>não passa</strong> para o seguinte, pois:</p>
+  <ul class="marcadores">
+    <li>é gasta na <strong>respiração celular</strong> e liberada como <strong>calor</strong>;</li>
+    <li>vai embora nas <strong>fezes</strong> e na urina;</li>
+    <li>fica em partes que <strong>não são comidas</strong>, como ossos e raízes.</li>
+  </ul>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>Em média, cerca de <strong>10%</strong> da energia de um nível chega ao seguinte. É uma <strong>aproximação</strong>: os valores reais variam bastante entre ecossistemas.</p>
+  </div>
+  <h3>Fazendo a conta</h3>
+  <p>Se as plantas de uma área têm 10.000 kcal disponíveis:</p>
+  <table><thead><tr><th style="width:40%">Nível</th><th>Energia disponível (10%)</th></tr></thead><tbody>
+      <tr><td><strong>Produtores</strong></td><td>10.000 kcal</td></tr>
+      <tr><td><strong>Consumidores primários</strong></td><td>1.000 kcal</td></tr>
+      <tr><td><strong>Consumidores secundários</strong></td><td>100 kcal</td></tr>
+      <tr><td><strong>Consumidores terciários</strong></td><td>10 kcal</td></tr>
+    </tbody></table>
+  <p>É por isso que as cadeias são <strong>curtas</strong>, em geral com quatro ou cinco níveis, e que há poucos predadores de topo.</p>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Comer mais perto da base da cadeia aproveita melhor a energia. A mesma lavoura alimenta mais pessoas quando os grãos vão direto para o prato do que quando viram ração para o gado.</p>
+  </div>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A energia <strong>não é destruída</strong>. Ela se transforma em <strong>calor</strong>, que o ser vivo não consegue reaproveitar para produzir alimento.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">05</span><h2>Produtividade</h2></div>
+  <p><strong>Produtividade</strong> é a velocidade com que se produz matéria orgânica em uma área.</p>
+  <table><thead><tr><th style="width:34%">Conceito</th><th>O que significa</th></tr></thead><tbody>
+      <tr><td><strong>Produtividade primária bruta (PPB)</strong></td><td><strong>Tudo</strong> o que os produtores fabricam na fotossíntese</td></tr>
+      <tr><td><strong>Respiração (R)</strong></td><td>O que os próprios produtores <strong>gastam</strong></td></tr>
+      <tr><td><strong>Produtividade primária líquida (PPL)</strong></td><td>O que <strong>sobra</strong> e fica disponível para os consumidores</td></tr>
+    </tbody></table>
+  <h3>A fórmula</h3>
+  <p><strong>PPL = PPB − R</strong></p>
+  <p>Exemplo: uma mata produz 20 toneladas de matéria orgânica por hectare ao ano e gasta 12 na respiração. A PPL é de <strong>8 toneladas</strong>.</p>
+  <h3>O que aumenta a produtividade</h3>
+  <p>Luz, água, calor e nutrientes. Por área, <strong>florestas tropicais, manguezais, estuários e recifes de coral</strong> estão entre os ambientes mais produtivos. O <strong>oceano aberto</strong> é pobre em nutrientes e produz pouco por metro quadrado, mas, por ser enorme, soma muito no total.</p>
+  <div class="quadro atencao">
+    <span class="rotulo">Atenção</span>
+    <p>A Amazônia <strong>não é o "pulmão do mundo"</strong>. Uma floresta madura consome, na respiração e na decomposição, quase todo o oxigênio que produz. Sua importância está no clima, nas chuvas, no estoque de carbono e na biodiversidade.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><span class="num">06</span><h2>Pirâmides ecológicas</h2></div>
+  <div class="fig">
+    <div class="arte ">{{svg:piramide}}</div>
+    <div class="leg"><strong>Pirâmide ecológica.</strong> A base são os produtores. Cada degrau acima é um nível trófico.</div>
+  </div>
+  <table><thead><tr><th style="width:17%">Pirâmide</th><th>O que mostra</th><th>Pode ser invertida?</th></tr></thead><tbody>
+      <tr><td><strong>De números</strong></td><td><strong>Quantidade</strong> de indivíduos</td><td><strong>Sim.</strong> Uma árvore sustenta milhares de insetos</td></tr>
+      <tr><td><strong>De biomassa</strong></td><td><strong>Massa</strong> de matéria orgânica (por exemplo, g/m²)</td><td><strong>Sim.</strong> Em alguns mares, a massa de fitoplâncton é menor que a de zooplâncton em certo momento</td></tr>
+      <tr><td><strong>De energia</strong></td><td><strong>Energia</strong> por área e por tempo (kcal/m²/ano)</td><td><strong>Nunca</strong></td></tr>
+    </tbody></table>
+  <h3>Por que o fitoplâncton consegue sustentar mais massa que a dele?</h3>
+  <p>Porque ele se <strong>reproduz muito rápido</strong>. A pirâmide de biomassa é uma foto de um instante. O fitoplâncton é consumido e reposto o tempo todo.</p>
+  <div class="quadro olho">
+    <span class="rotulo">Fique de olho</span>
+    <p>A pirâmide de <strong>energia nunca se inverte</strong>, pois sempre há perda na passagem de um nível para o outro. Se a questão mostra uma pirâmide invertida, ela é de <strong>números</strong> ou de <strong>biomassa</strong>.</p>
+  </div>
+  <div class="quadro curio">
+    <span class="rotulo">Curiosidade</span>
+    <p>Parasitas também invertem a pirâmide de números: um cachorro pode sustentar centenas de carrapatos, e cada carrapato, milhões de bactérias.</p>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Resumo</h2></div>
+  <div class="resumo">
+    <h3>O que você precisa lembrar</h3>
+    <ul>
+      <li><strong>Produtores</strong> fabricam alimento; <strong>consumidores</strong> comem; <strong>decompositores</strong> reciclam.</li>
+      <li>A seta da cadeia aponta <strong>para quem come</strong>.</li>
+      <li>Consumidor <strong>primário</strong> ocupa o <strong>segundo</strong> nível trófico.</li>
+      <li><strong>Teia</strong> é o conjunto de cadeias ligadas; um animal pode ter vários níveis.</li>
+      <li>A <strong>matéria circula</strong>, e a <strong>energia flui</strong> em um só sentido.</li>
+      <li>Cerca de <strong>10%</strong> da energia passa para o nível seguinte.</li>
+      <li><strong>PPL = PPB − R</strong>: é o que sobra para os consumidores.</li>
+      <li>A pirâmide de <strong>energia nunca</strong> é invertida.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="capitulo">
+  <div class="cap"><h2>Exercícios</h2></div>
+  <div class="lista-q">
+  <div class="questao">
+    <p><span class="n">1</span>Em uma cadeia formada por milho, rato, cobra e gavião, a cobra é</p>
+    <ol class="longas"><li>a) produtora e ocupa o primeiro nível trófico.</li><li>b) consumidora primária e ocupa o segundo nível trófico.</li><li>c) consumidora terciária e ocupa o terceiro nível trófico.</li><li>d) consumidora secundária e ocupa o segundo nível trófico.</li><li>e) consumidora secundária e ocupa o terceiro nível trófico.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">2</span>A função dos fungos e das bactérias que decompõem folhas mortas é importante porque eles</p>
+    <ol class="longas"><li>a) devolvem ao ambiente minerais que as plantas voltam a usar.</li><li>b) ocupam sempre o primeiro nível trófico.</li><li>c) criam energia nova para os consumidores.</li><li>d) produzem a energia luminosa usada na fotossíntese.</li><li>e) impedem que a matéria circule no ecossistema.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">3</span>Sobre a matéria e a energia nos ecossistemas, é correto dizer que</p>
+    <ol class="longas"><li>a) as duas aumentam ao longo da cadeia.</li><li>b) a matéria circula, e a energia flui em um só sentido.</li><li>c) a energia circula, e a matéria flui em um só sentido.</li><li>d) a matéria e a energia circulam sem perdas.</li><li>e) as duas são destruídas no último nível.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">4</span>Os produtores de um campo têm 50.000 kcal disponíveis. Com transferência de 10% por nível, a energia que chega aos consumidores secundários é de</p>
+    <ol><li>a) 500 kcal.</li><li>b) 5.000 kcal.</li><li>c) 50 kcal.</li><li>d) 10.000 kcal.</li><li>e) 45.000 kcal.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">5</span>Uma pirâmide ecológica tem a base menor que o segundo degrau. Ela <strong>não</strong> pode ser uma pirâmide</p>
+    <ol><li>a) de números com parasitas.</li><li>b) de números.</li><li>c) de biomassa no mar.</li><li>d) de energia.</li><li>e) de números em uma árvore com insetos.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">6</span>Uma lavoura foi pulverizada, e quase todos os sapos morreram. Logo depois, houve uma explosão de gafanhotos. A explicação é que</p>
+    <ol class="longas"><li>a) os sapos eram os produtores da cadeia.</li><li>b) a energia da cadeia passou a circular.</li><li>c) os gafanhotos perderam um de seus predadores.</li><li>d) os gafanhotos passaram a fazer fotossíntese.</li><li>e) os sapos competiam com os gafanhotos por folhas.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">7</span>Um lobo-guará come frutos da lobeira e também pequenos roedores que se alimentam de sementes. Nessa teia, ele atua como</p>
+    <ol><li>a) apenas consumidor terciário.</li><li>b) consumidor primário e secundário.</li><li>c) produtor e consumidor primário.</li><li>d) decompositor e consumidor secundário.</li><li>e) apenas consumidor primário.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">8</span>Uma floresta fixa 30 toneladas de matéria orgânica por hectare ao ano, e suas plantas consomem 18 na respiração. A produtividade primária líquida é de</p>
+    <ol><li>a) 18 toneladas por hectare ao ano.</li><li>b) 1,6 tonelada por hectare ao ano.</li><li>c) 48 toneladas por hectare ao ano.</li><li>d) 30 toneladas por hectare ao ano.</li><li>e) 12 toneladas por hectare ao ano.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">9</span>As cadeias alimentares raramente passam de cinco níveis. O motivo principal é que</p>
+    <ol class="longas"><li>a) os consumidores primários são sempre poucos.</li><li>b) os predadores de topo não respiram.</li><li>c) os decompositores consomem todos os produtores.</li><li>d) a energia disponível diminui a cada nível trófico.</li><li>e) a matéria é destruída a cada nível trófico.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">10</span>A chamada cadeia de detritos se diferencia da cadeia de pastejo porque começa por</p>
+    <ol><li>a) luz do Sol usada por animais.</li><li>b) plantas vivas comidas por herbívoros.</li><li>c) matéria orgânica morta.</li><li>d) minerais absorvidos por carnívoros.</li><li>e) um predador de topo.</li></ol>
+  </div>
+  <div class="questao">
+    <p><span class="n">11</span>Um aluno afirmou: "Minhocas e urubus são decompositores". Corrija a frase e explique a diferença.</p>
+    <div class="linhas"></div>
+  </div>
+  <div class="questao">
+    <p><span class="n">12</span>Por que uma mesma área de plantação alimenta mais pessoas com grãos do que com carne de gado alimentado por esses grãos?</p>
+    <div class="linhas"></div>
+  </div>
+  </div>
+</section>
+
+<section class="capitulo gabarito">
+  <div class="cap"><h2>Gabarito comentado</h2></div>
+  <div class="itens">
+    <div class="item"><strong>1. E.</strong> Milho: 1º nível. Rato: consumidor primário, 2º nível. Cobra: consumidora secundária, 3º nível.</div>
+    <div class="item"><strong>2. A.</strong> A decomposição libera os minerais presos nos restos e fecha o ciclo da matéria.</div>
+    <div class="item"><strong>3. B.</strong> Os átomos são reaproveitados. A energia se dispersa como calor e precisa ser reposta pelo Sol.</div>
+    <div class="item"><strong>4. A.</strong> 50.000 passa a 5.000 nos primários e a 500 nos secundários.</div>
+    <div class="item"><strong>5. D.</strong> A energia sempre diminui de um nível para o seguinte, e sua pirâmide nunca se inverte.</div>
+    <div class="item"><strong>6. C.</strong> Os sapos comem gafanhotos. Sem o predador, a presa aumenta: é uma cascata trófica.</div>
+    <div class="item"><strong>7. B.</strong> Ao comer frutos, é consumidor primário. Ao comer roedores herbívoros, é consumidor secundário.</div>
+    <div class="item"><strong>8. E.</strong> PPL = PPB − R = 30 − 18 = 12.</div>
+    <div class="item"><strong>9. D.</strong> Depois de várias perdas, resta pouca energia para sustentar mais um nível.</div>
+    <div class="item"><strong>10. C.</strong> A cadeia de detritos parte de restos orgânicos, como folhas mortas, e é comum no solo e no manguezal.</div>
+    <div class="item"><strong>11.</strong> São detritívoros: ingerem restos e fazem a digestão dentro do corpo. Os decompositores, como muitos fungos e bactérias, lançam enzimas no ambiente e absorvem os nutrientes já digeridos, devolvendo minerais ao solo.</div>
+    <div class="item"><strong>12.</strong> Ao comer os grãos, a pessoa é consumidora primária e recebe cerca de 10% da energia deles. Se os grãos vão para o gado, há um nível a mais, e grande parte da energia se perde no metabolismo do animal, como calor. A carne contém só uma fração da energia dos grãos.</div>
+  </div>
+</section>
+
+</body></html>
